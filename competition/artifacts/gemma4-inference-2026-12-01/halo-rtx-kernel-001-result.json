@@ -1,0 +1,2893 @@
+{
+  "status": "passed",
+  "started_at": "2026-12-02T04:45:16.510460+00:00",
+  "cases": {
+    "k2816-n1408-empty": {
+      "shape_a": [
+        0,
+        2816
+      ],
+      "shape_b": [
+        128,
+        2816,
+        1408
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warm_seconds_including_jit": 0.0010235600000001455,
+      "correctness": {
+        "baseline_vs_fp32_max_abs": 0.0,
+        "triton": {
+          "vs_baseline_max_abs": 0.0,
+          "vs_baseline_rmse": 0.0,
+          "vs_fp32_max_abs": 0.0,
+          "bitwise_equal": true,
+          "exact_element_fraction": 1.0
+        },
+        "gather_bmm": {
+          "vs_baseline_max_abs": 0.0,
+          "vs_baseline_rmse": 0.0,
+          "vs_fp32_max_abs": 0.0,
+          "bitwise_equal": true,
+          "exact_element_fraction": 1.0
+        }
+      },
+      "measurements": {
+        "baseline": [
+          {
+            "wall_ms_per_call": 0.15030299999998498,
+            "peak_allocated_bytes": 1015022080,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.15934450000001377,
+            "peak_allocated_bytes": 1015022080,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.1446634999999752,
+            "peak_allocated_bytes": 1015022080,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "triton": [
+          {
+            "wall_ms_per_call": 0.00817549999996281,
+            "peak_allocated_bytes": 1015022080,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.005898499999990037,
+            "peak_allocated_bytes": 1015022080,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.006115500000003493,
+            "peak_allocated_bytes": 1015022080,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "gather_bmm": [
+          {
+            "wall_ms_per_call": 0.006072499999998371,
+            "peak_allocated_bytes": 1015022080,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.005836000000014607,
+            "peak_allocated_bytes": 1015022080,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.006233999999993856,
+            "peak_allocated_bytes": 1015022080,
+            "peak_reserved_bytes": 2032140288
+          }
+        ]
+      },
+      "measurement_order": [
+        [
+          "baseline",
+          "triton",
+          "gather_bmm"
+        ],
+        [
+          "triton",
+          "gather_bmm",
+          "baseline"
+        ],
+        [
+          "gather_bmm",
+          "baseline",
+          "triton"
+        ]
+      ],
+      "median_wall_ms": {
+        "baseline": 0.15030299999998498,
+        "triton": 0.006115500000003493,
+        "gather_bmm": 0.006072499999998371
+      },
+      "isolated_speedup": {
+        "triton": 24.577385332335723,
+        "gather_bmm": 24.75142033759165
+      }
+    },
+    "k2816-n1408-first": {
+      "shape_a": [
+        1,
+        2816
+      ],
+      "shape_b": [
+        128,
+        2816,
+        1408
+      ],
+      "counts": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warm_seconds_including_jit": 2.2921150610000005,
+      "correctness": {
+        "baseline_vs_fp32_max_abs": 0.010332584381103516,
+        "triton": {
+          "vs_baseline_max_abs": 0.0001220703125,
+          "vs_baseline_rmse": 3.2531847864447627e-06,
+          "vs_fp32_max_abs": 0.010332584381103516,
+          "bitwise_equal": false,
+          "exact_element_fraction": 0.9992898106575012
+        },
+        "gather_bmm": {
+          "vs_baseline_max_abs": 0.0,
+          "vs_baseline_rmse": 0.0,
+          "vs_fp32_max_abs": 0.010332584381103516,
+          "bitwise_equal": true,
+          "exact_element_fraction": 1.0
+        }
+      },
+      "measurements": {
+        "baseline": [
+          {
+            "wall_ms_per_call": 0.16473850000000567,
+            "peak_allocated_bytes": 1023550464,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.15721050000001568,
+            "peak_allocated_bytes": 1023550464,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.15401099999996504,
+            "peak_allocated_bytes": 1023550464,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "triton": [
+          {
+            "wall_ms_per_call": 0.03234000000000847,
+            "peak_allocated_bytes": 1023550464,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.026508500000055335,
+            "peak_allocated_bytes": 1023550464,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.02715249999996061,
+            "peak_allocated_bytes": 1023550464,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "gather_bmm": [
+          {
+            "wall_ms_per_call": 0.03528449999992134,
+            "peak_allocated_bytes": 1031481344,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.028959499999992033,
+            "peak_allocated_bytes": 1031481344,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.029524000000069606,
+            "peak_allocated_bytes": 1031481344,
+            "peak_reserved_bytes": 2032140288
+          }
+        ]
+      },
+      "measurement_order": [
+        [
+          "baseline",
+          "triton",
+          "gather_bmm"
+        ],
+        [
+          "triton",
+          "gather_bmm",
+          "baseline"
+        ],
+        [
+          "gather_bmm",
+          "baseline",
+          "triton"
+        ]
+      ],
+      "median_wall_ms": {
+        "baseline": 0.15721050000001568,
+        "triton": 0.02715249999996061,
+        "gather_bmm": 0.029524000000069606
+      },
+      "isolated_speedup": {
+        "triton": 5.789908848181336,
+        "gather_bmm": 5.324837420391717
+      }
+    },
+    "k2816-n1408-last": {
+      "shape_a": [
+        1,
+        2816
+      ],
+      "shape_b": [
+        128,
+        2816,
+        1408
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "warm_seconds_including_jit": 0.0005884299999987519,
+      "correctness": {
+        "baseline_vs_fp32_max_abs": 0.007612705230712891,
+        "triton": {
+          "vs_baseline_max_abs": 7.62939453125e-06,
+          "vs_baseline_rmse": 2.0332404915279767e-07,
+          "vs_fp32_max_abs": 0.007612705230712891,
+          "bitwise_equal": false,
+          "exact_element_fraction": 0.9992898106575012
+        },
+        "gather_bmm": {
+          "vs_baseline_max_abs": 0.0,
+          "vs_baseline_rmse": 0.0,
+          "vs_fp32_max_abs": 0.007612705230712891,
+          "bitwise_equal": true,
+          "exact_element_fraction": 1.0
+        }
+      },
+      "measurements": {
+        "baseline": [
+          {
+            "wall_ms_per_call": 0.15577599999998526,
+            "peak_allocated_bytes": 1023550464,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.15587049999998825,
+            "peak_allocated_bytes": 1023550464,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.15371599999998153,
+            "peak_allocated_bytes": 1023550464,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "triton": [
+          {
+            "wall_ms_per_call": 0.027326499999968945,
+            "peak_allocated_bytes": 1023550464,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.026205999999984186,
+            "peak_allocated_bytes": 1023550464,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.02695550000000324,
+            "peak_allocated_bytes": 1023550464,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "gather_bmm": [
+          {
+            "wall_ms_per_call": 0.031558499999917444,
+            "peak_allocated_bytes": 1031481344,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.028902000000030625,
+            "peak_allocated_bytes": 1031481344,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.0295935000000469,
+            "peak_allocated_bytes": 1031481344,
+            "peak_reserved_bytes": 2032140288
+          }
+        ]
+      },
+      "measurement_order": [
+        [
+          "baseline",
+          "triton",
+          "gather_bmm"
+        ],
+        [
+          "triton",
+          "gather_bmm",
+          "baseline"
+        ],
+        [
+          "gather_bmm",
+          "baseline",
+          "triton"
+        ]
+      ],
+      "median_wall_ms": {
+        "baseline": 0.15577599999998526,
+        "triton": 0.02695550000000324,
+        "gather_bmm": 0.0295935000000469
+      },
+      "isolated_speedup": {
+        "triton": 5.779006139747604,
+        "gather_bmm": 5.263858617592998
+      }
+    },
+    "k2816-n1408-eight_spread": {
+      "shape_a": [
+        8,
+        2816
+      ],
+      "shape_b": [
+        128,
+        2816,
+        1408
+      ],
+      "counts": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "warm_seconds_including_jit": 0.0010405699999989082,
+      "correctness": {
+        "baseline_vs_fp32_max_abs": 0.007809638977050781,
+        "triton": {
+          "vs_baseline_max_abs": 4.470348358154297e-08,
+          "vs_baseline_rmse": 4.2120648635624036e-10,
+          "vs_fp32_max_abs": 0.007809638977050781,
+          "bitwise_equal": false,
+          "exact_element_fraction": 0.9999112486839294
+        },
+        "gather_bmm": {
+          "vs_baseline_max_abs": 0.015625,
+          "vs_baseline_rmse": 0.00014973204815760255,
+          "vs_fp32_max_abs": 0.007815361022949219,
+          "bitwise_equal": false,
+          "exact_element_fraction": 0.9977805614471436
+        }
+      },
+      "measurements": {
+        "baseline": [
+          {
+            "wall_ms_per_call": 0.21608400000001637,
+            "peak_allocated_bytes": 1023609344,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.20605549999999084,
+            "peak_allocated_bytes": 1023609344,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.20833649999998372,
+            "peak_allocated_bytes": 1023609344,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "triton": [
+          {
+            "wall_ms_per_call": 0.034855999999994225,
+            "peak_allocated_bytes": 1023609344,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.03015550000000644,
+            "peak_allocated_bytes": 1023609344,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.030620500000022588,
+            "peak_allocated_bytes": 1023609344,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "gather_bmm": [
+          {
+            "wall_ms_per_call": 0.08087799999998424,
+            "peak_allocated_bytes": 1087049216,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.07704600000000283,
+            "peak_allocated_bytes": 1087049216,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.07754300000000214,
+            "peak_allocated_bytes": 1087049216,
+            "peak_reserved_bytes": 2032140288
+          }
+        ]
+      },
+      "measurement_order": [
+        [
+          "baseline",
+          "triton",
+          "gather_bmm"
+        ],
+        [
+          "triton",
+          "gather_bmm",
+          "baseline"
+        ],
+        [
+          "gather_bmm",
+          "baseline",
+          "triton"
+        ]
+      ],
+      "median_wall_ms": {
+        "baseline": 0.20833649999998372,
+        "triton": 0.030620500000022588,
+        "gather_bmm": 0.07754300000000214
+      },
+      "isolated_speedup": {
+        "triton": 6.8038242353923035,
+        "gather_bmm": 2.6867222057436257
+      }
+    },
+    "k2816-n1408-eight_duplicate": {
+      "shape_a": [
+        8,
+        2816
+      ],
+      "shape_b": [
+        128,
+        2816,
+        1408
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warm_seconds_including_jit": 0.0016025800000001311,
+      "correctness": {
+        "baseline_vs_fp32_max_abs": 0.007808685302734375,
+        "triton": {
+          "vs_baseline_max_abs": 0.0009765625,
+          "vs_baseline_rmse": 1.0541527444729581e-05,
+          "vs_fp32_max_abs": 0.007808685302734375,
+          "bitwise_equal": false,
+          "exact_element_fraction": 0.999644935131073
+        },
+        "gather_bmm": {
+          "vs_baseline_max_abs": 0.0078125,
+          "vs_baseline_rmse": 9.166885865852237e-05,
+          "vs_fp32_max_abs": 0.007808685302734375,
+          "bitwise_equal": false,
+          "exact_element_fraction": 0.9989346861839294
+        }
+      },
+      "measurements": {
+        "baseline": [
+          {
+            "wall_ms_per_call": 0.15497345000001772,
+            "peak_allocated_bytes": 1023609344,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.15496949999995735,
+            "peak_allocated_bytes": 1023609344,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.1537764999999247,
+            "peak_allocated_bytes": 1023609344,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "triton": [
+          {
+            "wall_ms_per_call": 0.030879000000005874,
+            "peak_allocated_bytes": 1023609344,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.0299749999999932,
+            "peak_allocated_bytes": 1023609344,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.030459999999976617,
+            "peak_allocated_bytes": 1023609344,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "gather_bmm": [
+          {
+            "wall_ms_per_call": 0.06851549999993267,
+            "peak_allocated_bytes": 1087049216,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.06804999999996397,
+            "peak_allocated_bytes": 1087049216,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.06839499999999887,
+            "peak_allocated_bytes": 1087049216,
+            "peak_reserved_bytes": 2032140288
+          }
+        ]
+      },
+      "measurement_order": [
+        [
+          "baseline",
+          "triton",
+          "gather_bmm"
+        ],
+        [
+          "triton",
+          "gather_bmm",
+          "baseline"
+        ],
+        [
+          "gather_bmm",
+          "baseline",
+          "triton"
+        ]
+      ],
+      "median_wall_ms": {
+        "baseline": 0.15496949999995735,
+        "triton": 0.030459999999976617,
+        "gather_bmm": 0.06839499999999887
+      },
+      "isolated_speedup": {
+        "triton": 5.087639527251357,
+        "gather_bmm": 2.2658015936831624
+      }
+    },
+    "k2816-n1408-sixteen": {
+      "shape_a": [
+        16,
+        2816
+      ],
+      "shape_b": [
+        128,
+        2816,
+        1408
+      ],
+      "counts": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2
+      ],
+      "warm_seconds_including_jit": 0.007132199999999145,
+      "correctness": {
+        "baseline_vs_fp32_max_abs": 0.010073661804199219,
+        "triton": {
+          "vs_baseline_max_abs": 0.001953125,
+          "vs_baseline_rmse": 1.3038576071267016e-05,
+          "vs_fp32_max_abs": 0.010073661804199219,
+          "bitwise_equal": false,
+          "exact_element_fraction": 0.9997780919075012
+        },
+        "gather_bmm": {
+          "vs_baseline_max_abs": 0.001953125,
+          "vs_baseline_rmse": 1.3038179531577043e-05,
+          "vs_fp32_max_abs": 0.010073661804199219,
+          "bitwise_equal": false,
+          "exact_element_fraction": 0.9998224973678589
+        }
+      },
+      "measurements": {
+        "baseline": [
+          {
+            "wall_ms_per_call": 0.20737849999994395,
+            "peak_allocated_bytes": 1023676928,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.20634099999998767,
+            "peak_allocated_bytes": 1023676928,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.20489750000001195,
+            "peak_allocated_bytes": 1023676928,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "triton": [
+          {
+            "wall_ms_per_call": 0.04873549999997451,
+            "peak_allocated_bytes": 1023676928,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.03664350000001093,
+            "peak_allocated_bytes": 1023676928,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.035783499999997304,
+            "peak_allocated_bytes": 1023676928,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "gather_bmm": [
+          {
+            "wall_ms_per_call": 0.23325050000000402,
+            "peak_allocated_bytes": 1150555648,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.2329344999999705,
+            "peak_allocated_bytes": 1150555648,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.23325249999999187,
+            "peak_allocated_bytes": 1150555648,
+            "peak_reserved_bytes": 2032140288
+          }
+        ]
+      },
+      "measurement_order": [
+        [
+          "baseline",
+          "triton",
+          "gather_bmm"
+        ],
+        [
+          "triton",
+          "gather_bmm",
+          "baseline"
+        ],
+        [
+          "gather_bmm",
+          "baseline",
+          "triton"
+        ]
+      ],
+      "median_wall_ms": {
+        "baseline": 0.20634099999998767,
+        "triton": 0.03664350000001093,
+        "gather_bmm": 0.23325050000000402
+      },
+      "isolated_speedup": {
+        "triton": 5.631039611388817,
+        "gather_bmm": 0.8846326160071859
+      }
+    },
+    "k704-n2816-empty": {
+      "shape_a": [
+        0,
+        704
+      ],
+      "shape_b": [
+        128,
+        704,
+        2816
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warm_seconds_including_jit": 0.0003954299999993083,
+      "correctness": {
+        "baseline_vs_fp32_max_abs": 0.0,
+        "triton": {
+          "vs_baseline_max_abs": 0.0,
+          "vs_baseline_rmse": 0.0,
+          "vs_fp32_max_abs": 0.0,
+          "bitwise_equal": true,
+          "exact_element_fraction": 1.0
+        },
+        "gather_bmm": {
+          "vs_baseline_max_abs": 0.0,
+          "vs_baseline_rmse": 0.0,
+          "vs_fp32_max_abs": 0.0,
+          "bitwise_equal": true,
+          "exact_element_fraction": 1.0
+        }
+      },
+      "measurements": {
+        "baseline": [
+          {
+            "wall_ms_per_call": 0.14261949999996304,
+            "peak_allocated_bytes": 516030976,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.14406200000003366,
+            "peak_allocated_bytes": 516030976,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.1420024999999825,
+            "peak_allocated_bytes": 516030976,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "triton": [
+          {
+            "wall_ms_per_call": 0.006360000000071864,
+            "peak_allocated_bytes": 516030976,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.006559500000058449,
+            "peak_allocated_bytes": 516030976,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.00586700000004825,
+            "peak_allocated_bytes": 516030976,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "gather_bmm": [
+          {
+            "wall_ms_per_call": 0.005755499999970937,
+            "peak_allocated_bytes": 516030976,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.005837500000005491,
+            "peak_allocated_bytes": 516030976,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.006036499999950706,
+            "peak_allocated_bytes": 516030976,
+            "peak_reserved_bytes": 2032140288
+          }
+        ]
+      },
+      "measurement_order": [
+        [
+          "baseline",
+          "triton",
+          "gather_bmm"
+        ],
+        [
+          "triton",
+          "gather_bmm",
+          "baseline"
+        ],
+        [
+          "gather_bmm",
+          "baseline",
+          "triton"
+        ]
+      ],
+      "median_wall_ms": {
+        "baseline": 0.14261949999996304,
+        "triton": 0.006360000000071864,
+        "gather_bmm": 0.005837500000005491
+      },
+      "isolated_speedup": {
+        "triton": 22.4244496852754,
+        "gather_bmm": 24.43160599568803
+      }
+    },
+    "k704-n2816-first": {
+      "shape_a": [
+        1,
+        704
+      ],
+      "shape_b": [
+        128,
+        704,
+        2816
+      ],
+      "counts": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warm_seconds_including_jit": 0.09259555899999938,
+      "correctness": {
+        "baseline_vs_fp32_max_abs": 0.015415668487548828,
+        "triton": {
+          "vs_baseline_max_abs": 7.62939453125e-06,
+          "vs_baseline_rmse": 1.437718140095967e-07,
+          "vs_fp32_max_abs": 0.015415668487548828,
+          "bitwise_equal": false,
+          "exact_element_fraction": 0.999644935131073
+        },
+        "gather_bmm": {
+          "vs_baseline_max_abs": 0.0,
+          "vs_baseline_rmse": 0.0,
+          "vs_fp32_max_abs": 0.015415668487548828,
+          "bitwise_equal": true,
+          "exact_element_fraction": 1.0
+        }
+      },
+      "measurements": {
+        "baseline": [
+          {
+            "wall_ms_per_call": 0.15257800000005872,
+            "peak_allocated_bytes": 516038144,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.15118100000002244,
+            "peak_allocated_bytes": 516038144,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.15089250000004384,
+            "peak_allocated_bytes": 516038144,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "triton": [
+          {
+            "wall_ms_per_call": 0.019763500000014034,
+            "peak_allocated_bytes": 516038144,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.01736050000005207,
+            "peak_allocated_bytes": 516038144,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.01883000000004742,
+            "peak_allocated_bytes": 516038144,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "gather_bmm": [
+          {
+            "wall_ms_per_call": 0.028279500000039093,
+            "peak_allocated_bytes": 520004096,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.025744499999991177,
+            "peak_allocated_bytes": 520004096,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.02680399999999139,
+            "peak_allocated_bytes": 520004096,
+            "peak_reserved_bytes": 2032140288
+          }
+        ]
+      },
+      "measurement_order": [
+        [
+          "baseline",
+          "triton",
+          "gather_bmm"
+        ],
+        [
+          "triton",
+          "gather_bmm",
+          "baseline"
+        ],
+        [
+          "gather_bmm",
+          "baseline",
+          "triton"
+        ]
+      ],
+      "median_wall_ms": {
+        "baseline": 0.15118100000002244,
+        "triton": 0.01883000000004742,
+        "gather_bmm": 0.02680399999999139
+      },
+      "isolated_speedup": {
+        "triton": 8.02873074878607,
+        "gather_bmm": 5.640240262650015
+      }
+    },
+    "k704-n2816-last": {
+      "shape_a": [
+        1,
+        704
+      ],
+      "shape_b": [
+        128,
+        704,
+        2816
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "warm_seconds_including_jit": 0.0005526700000011431,
+      "correctness": {
+        "baseline_vs_fp32_max_abs": 0.007719993591308594,
+        "triton": {
+          "vs_baseline_max_abs": 7.62939453125e-06,
+          "vs_baseline_rmse": 1.437718140095967e-07,
+          "vs_fp32_max_abs": 0.007719993591308594,
+          "bitwise_equal": false,
+          "exact_element_fraction": 0.999644935131073
+        },
+        "gather_bmm": {
+          "vs_baseline_max_abs": 0.0,
+          "vs_baseline_rmse": 0.0,
+          "vs_fp32_max_abs": 0.007719993591308594,
+          "bitwise_equal": true,
+          "exact_element_fraction": 1.0
+        }
+      },
+      "measurements": {
+        "baseline": [
+          {
+            "wall_ms_per_call": 0.1516930000000194,
+            "peak_allocated_bytes": 516038144,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.15500349999992835,
+            "peak_allocated_bytes": 516038144,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.15063250000002526,
+            "peak_allocated_bytes": 516038144,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "triton": [
+          {
+            "wall_ms_per_call": 0.020166500000051713,
+            "peak_allocated_bytes": 516038144,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.018284499999943193,
+            "peak_allocated_bytes": 516038144,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.01906399999995756,
+            "peak_allocated_bytes": 516038144,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "gather_bmm": [
+          {
+            "wall_ms_per_call": 0.027000000000043656,
+            "peak_allocated_bytes": 520004096,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.025550999999968127,
+            "peak_allocated_bytes": 520004096,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.026399500000007237,
+            "peak_allocated_bytes": 520004096,
+            "peak_reserved_bytes": 2032140288
+          }
+        ]
+      },
+      "measurement_order": [
+        [
+          "baseline",
+          "triton",
+          "gather_bmm"
+        ],
+        [
+          "triton",
+          "gather_bmm",
+          "baseline"
+        ],
+        [
+          "gather_bmm",
+          "baseline",
+          "triton"
+        ]
+      ],
+      "median_wall_ms": {
+        "baseline": 0.1516930000000194,
+        "triton": 0.01906399999995756,
+        "gather_bmm": 0.026399500000007237
+      },
+      "isolated_speedup": {
+        "triton": 7.957039446095106,
+        "gather_bmm": 5.746055796510457
+      }
+    },
+    "k704-n2816-eight_spread": {
+      "shape_a": [
+        8,
+        704
+      ],
+      "shape_b": [
+        128,
+        704,
+        2816
+      ],
+      "counts": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "warm_seconds_including_jit": 0.0008255500000000637,
+      "correctness": {
+        "baseline_vs_fp32_max_abs": 0.010208606719970703,
+        "triton": {
+          "vs_baseline_max_abs": 3.814697265625e-06,
+          "vs_baseline_rmse": 2.541550614409971e-08,
+          "vs_fp32_max_abs": 0.010208606719970703,
+          "bitwise_equal": false,
+          "exact_element_fraction": 0.9999556541442871
+        },
+        "gather_bmm": {
+          "vs_baseline_max_abs": 0.0078125,
+          "vs_baseline_rmse": 8.25565803097561e-05,
+          "vs_fp32_max_abs": 0.010208606719970703,
+          "bitwise_equal": false,
+          "exact_element_fraction": 0.9996892809867859
+        }
+      },
+      "measurements": {
+        "baseline": [
+          {
+            "wall_ms_per_call": 0.1832019500000115,
+            "peak_allocated_bytes": 516087296,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.18375000000006025,
+            "peak_allocated_bytes": 516087296,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.18194400000002275,
+            "peak_allocated_bytes": 516087296,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "triton": [
+          {
+            "wall_ms_per_call": 0.019117999999984647,
+            "peak_allocated_bytes": 516087296,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.01797649999994988,
+            "peak_allocated_bytes": 516087296,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.01896449999998495,
+            "peak_allocated_bytes": 516087296,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "gather_bmm": [
+          {
+            "wall_ms_per_call": 0.03988449999994259,
+            "peak_allocated_bytes": 547807744,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.03864299999998266,
+            "peak_allocated_bytes": 547807744,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.03876350000000528,
+            "peak_allocated_bytes": 547807744,
+            "peak_reserved_bytes": 2032140288
+          }
+        ]
+      },
+      "measurement_order": [
+        [
+          "baseline",
+          "triton",
+          "gather_bmm"
+        ],
+        [
+          "triton",
+          "gather_bmm",
+          "baseline"
+        ],
+        [
+          "gather_bmm",
+          "baseline",
+          "triton"
+        ]
+      ],
+      "median_wall_ms": {
+        "baseline": 0.1832019500000115,
+        "triton": 0.01896449999998495,
+        "gather_bmm": 0.03876350000000528
+      },
+      "isolated_speedup": {
+        "triton": 9.660257322901044,
+        "gather_bmm": 4.726145729874406
+      }
+    },
+    "k704-n2816-eight_duplicate": {
+      "shape_a": [
+        8,
+        704
+      ],
+      "shape_b": [
+        128,
+        704,
+        2816
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warm_seconds_including_jit": 0.0014620799999995882,
+      "correctness": {
+        "baseline_vs_fp32_max_abs": 0.007807016372680664,
+        "triton": {
+          "vs_baseline_max_abs": 0.000244140625,
+          "vs_baseline_rmse": 1.6299675280606607e-06,
+          "vs_fp32_max_abs": 0.007807016372680664,
+          "bitwise_equal": false,
+          "exact_element_fraction": 0.9998224973678589
+        },
+        "gather_bmm": {
+          "vs_baseline_max_abs": 0.0078125,
+          "vs_baseline_rmse": 5.856297502759844e-05,
+          "vs_fp32_max_abs": 0.007807016372680664,
+          "bitwise_equal": false,
+          "exact_element_fraction": 0.9997780919075012
+        }
+      },
+      "measurements": {
+        "baseline": [
+          {
+            "wall_ms_per_call": 0.15190149999995128,
+            "peak_allocated_bytes": 516087296,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.15245249999997768,
+            "peak_allocated_bytes": 516087296,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.15092150000004523,
+            "peak_allocated_bytes": 516087296,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "triton": [
+          {
+            "wall_ms_per_call": 0.019242999999935506,
+            "peak_allocated_bytes": 516087296,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.01809500000007347,
+            "peak_allocated_bytes": 516087296,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.018345000000064005,
+            "peak_allocated_bytes": 516087296,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "gather_bmm": [
+          {
+            "wall_ms_per_call": 0.03944850000001665,
+            "peak_allocated_bytes": 547807744,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.0381140000000002,
+            "peak_allocated_bytes": 547807744,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.03837750000004192,
+            "peak_allocated_bytes": 547807744,
+            "peak_reserved_bytes": 2032140288
+          }
+        ]
+      },
+      "measurement_order": [
+        [
+          "baseline",
+          "triton",
+          "gather_bmm"
+        ],
+        [
+          "triton",
+          "gather_bmm",
+          "baseline"
+        ],
+        [
+          "gather_bmm",
+          "baseline",
+          "triton"
+        ]
+      ],
+      "median_wall_ms": {
+        "baseline": 0.15190149999995128,
+        "triton": 0.018345000000064005,
+        "gather_bmm": 0.03837750000004192
+      },
+      "isolated_speedup": {
+        "triton": 8.280267102721249,
+        "gather_bmm": 3.9580874210093246
+      }
+    },
+    "k704-n2816-sixteen": {
+      "shape_a": [
+        16,
+        704
+      ],
+      "shape_b": [
+        128,
+        704,
+        2816
+      ],
+      "counts": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2
+      ],
+      "warm_seconds_including_jit": 0.0015916099999984112,
+      "correctness": {
+        "baseline_vs_fp32_max_abs": 0.012831687927246094,
+        "triton": {
+          "vs_baseline_max_abs": 0.00390625,
+          "vs_baseline_rmse": 2.1114428818691522e-05,
+          "vs_fp32_max_abs": 0.012831687927246094,
+          "bitwise_equal": false,
+          "exact_element_fraction": 0.9998668432235718
+        },
+        "gather_bmm": {
+          "vs_baseline_max_abs": 0.0078125,
+          "vs_baseline_rmse": 4.6240369556471705e-05,
+          "vs_fp32_max_abs": 0.012831687927246094,
+          "bitwise_equal": false,
+          "exact_element_fraction": 0.9996671080589294
+        }
+      },
+      "measurements": {
+        "baseline": [
+          {
+            "wall_ms_per_call": 0.1885739999999636,
+            "peak_allocated_bytes": 516143616,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.18936050000002425,
+            "peak_allocated_bytes": 516143616,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.18628650000005464,
+            "peak_allocated_bytes": 516143616,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "triton": [
+          {
+            "wall_ms_per_call": 0.020343999999994367,
+            "peak_allocated_bytes": 516143616,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.018978000000036133,
+            "peak_allocated_bytes": 516143616,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.020701499999997708,
+            "peak_allocated_bytes": 516143616,
+            "peak_reserved_bytes": 2032140288
+          }
+        ],
+        "gather_bmm": [
+          {
+            "wall_ms_per_call": 0.07028999999993957,
+            "peak_allocated_bytes": 579583488,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.06999099999998037,
+            "peak_allocated_bytes": 579583488,
+            "peak_reserved_bytes": 2032140288
+          },
+          {
+            "wall_ms_per_call": 0.07023549999995993,
+            "peak_allocated_bytes": 579583488,
+            "peak_reserved_bytes": 2032140288
+          }
+        ]
+      },
+      "measurement_order": [
+        [
+          "baseline",
+          "triton",
+          "gather_bmm"
+        ],
+        [
+          "triton",
+          "gather_bmm",
+          "baseline"
+        ],
+        [
+          "gather_bmm",
+          "baseline",
+          "triton"
+        ]
+      ],
+      "median_wall_ms": {
+        "baseline": 0.1885739999999636,
+        "triton": 0.020343999999994367,
+        "gather_bmm": 0.07023549999995993
+      },
+      "isolated_speedup": {
+        "triton": 9.269268580417608,
+        "gather_bmm": 2.6848815769813155
+      }
+    }
+  },
+  "scope": "isolated kernel prototype; no model-level optimization measured",
+  "settings": {
+    "output_dir": "/__modal/volumes/vo-r11gv5ATnpu56z9tXeQlTA/runs/rtx-kernel-001/kernel",
+    "repeats": 3,
+    "iterations": 20,
+    "warmup": 2,
+    "timeout_seconds": 240,
+    "seed": 42,
+    "atol": 0.01,
+    "rtol": 0.02
+  },
+  "source": {
+    "halo": "/submission/halo/__init__.py",
+    "prototype_sha256": "94dd63c9a580f44fcd452a1733d095b3925e509049a8b0fbabc1926cc8d948fd",
+    "halo_grouped_mm_sha256": "ae60c3084be51be828aae030673aa6f74ecb8493e7cffa322737c82ef3668063"
+  },
+  "packages": {
+    "torch": "2.11.0+cu130",
+    "triton": "3.6.0+git5d72932fc5.nv26.3"
+  },
+  "hardware": {
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "capability": [
+      12,
+      0
+    ],
+    "free_gpu_bytes": 101444222976,
+    "total_gpu_bytes": 102038896640,
+    "available_host_bytes": 1095827906560
+  },
+  "elapsed_main_seconds": 5.8729960750000005
+}

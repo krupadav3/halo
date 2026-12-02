@@ -1,0 +1,439 @@
+{
+  "scope": "Terminal FAILED development attempts and one preworker deployment failure; partial evidence, no accepted native timing or model parity.",
+  "collection_status": "complete",
+  "source_commit": "6d252afc2a3f175d60ea501299c23a47aadcc8e2",
+  "volume": "halo-gemma4-inference",
+  "volume_id": "vo-r11gv5ATnpu56z9tXeQlTA",
+  "runs": {
+    "aten-model-c01-001": {
+      "status": "failed",
+      "accepted_native_timed_repeats": 0,
+      "completed_base_timed_repeats": 3,
+      "partial_order": "base-first only; candidate failed before measured repeats",
+      "failure_counter_report": {
+        "method": "aten-sparse",
+        "status": "failed",
+        "eligible_calls": 1920,
+        "original_calls": 120,
+        "total_calls": 2040,
+        "outside_domain": false,
+        "expected_eligible_calls": 1920,
+        "expected_original_calls": 0,
+        "expected_total_calls": 1920,
+        "input_shape": [
+          1,
+          1
+        ],
+        "new_tokens": 32,
+        "ep_layer_count": 30,
+        "top_k_experts": 8,
+        "projections_per_layer": 2
+      },
+      "source_integrity": "unchanged"
+    },
+    "cpu-aten-model-validation-001": {
+      "status": "failed",
+      "reason": "Two resource owner-import convention violations; touching suite passed, full conventions failed",
+      "xml": {
+        "cpu-kernels": {
+          "suite_counts": {
+            "tests": 569,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          "testcase_elements": 245,
+          "failed_testcases": [],
+          "subtest_attributes": [],
+          "pytest_summary": "245 passed, 19 warnings, 324 subtests passed in 47.96s"
+        },
+        "cpu-conventions": {
+          "suite_counts": {
+            "tests": 4882,
+            "failures": 3,
+            "errors": 0,
+            "skipped": 0
+          },
+          "testcase_elements": 767,
+          "failed_testcases": [
+            "test_every_reference_resolves"
+          ],
+          "subtest_attributes": [],
+          "pytest_summary": "3 failed, 766 passed, 38 warnings, 4113 subtests passed in 484.62s (0:08:04)"
+        }
+      },
+      "source_integrity": "unchanged",
+      "xml_representation": "Suite totals include subtests; testcase element counts list parent tests. Three convention failure elements represent two failed subtests and their failed parent."
+    },
+    "cpu-aten-model-validation-002": {
+      "status": "failed_before_worker_creation",
+      "app_id": "ap-hhnuLidPyriuvm9piaehQZ",
+      "orchestration_source_commit": "9378a204a5ba11037e90fea25f6513874c1fb5b7",
+      "runtime_source_commit": null,
+      "reason": "Modal FunctionCreate rejected a 69459-byte serialized closure against its 64KiB limit",
+      "worker_outputs_collected": 0,
+      "volume_artifacts_collected": 0,
+      "qualification": "Only the actual completed client log and terminal app lifecycle were collected; no runner/validation/worker path was probed or invented."
+    }
+  },
+  "verification": {
+    "runtime_python_files_verified": 604,
+    "baseline_source_digest": "33972edd0af62326a311a0fae096221f51c91d31e80d6a8345dd149327283a55",
+    "emitted_cpp_bytes": 2831,
+    "emitted_cpp_sha256": "ac67146ed1a1734fde015166e5c6c3c1460389ea9cb20f08eba78da8a45c4d1d",
+    "targeted_credential_patterns": [
+      "aws_access_key",
+      "huggingface_token",
+      "modal_token",
+      "private_key"
+    ],
+    "qualification": "No .pt/.so loaded or fetched; no unused pilot path probed; CLI/native exact counter failure retained, not reclassified as passed.",
+    "full_source_manifest_digest": "10a605b325e7aeba344cc270408ccc010d2f11488def9c2409608a7a4386f210"
+  },
+  "payloads": {
+    "aten-model-failed-001-app-states.json": {
+      "bytes": 380,
+      "sha256": "85c262691cc819072cf4793f19ddd944db016caacc3d8c141597045b6e136bb0",
+      "source": "Local exact-ID app lifecycle query /tmp/halo-aten-model-001-app-states.json",
+      "source_bytes": 465,
+      "source_sha256": "6a801a85eb1ca2997c0c4c8a19072c94c3bf09263d89c1b8f4980db8a570f19d",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-failed-6d252afc-executed-aten_sparse_native.py.gz": {
+      "bytes": 6200,
+      "sha256": "6f5b71320d3b75da1a9e5ea26a37b929835526b9fc4318b2f59e502b7a931cfb",
+      "source": "git 6d252afc2a3f175d60ea501299c23a47aadcc8e2:scripts/benchmarks/gemma4_inference/aten_sparse_native.py",
+      "source_bytes": 21432,
+      "source_sha256": "a1a1507ab971da8863f618cc280881d71584be36cf1f0e5afef6873ba9708945",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-6d252afc-executed-aten_sparse_probe.py.gz": {
+      "bytes": 8711,
+      "sha256": "970f0360381f3a1221eb3b53016aa2447fdead2dad8d609eb7cc9810dfe62770",
+      "source": "git 6d252afc2a3f175d60ea501299c23a47aadcc8e2:scripts/benchmarks/gemma4_inference/aten_sparse_probe.py",
+      "source_bytes": 33371,
+      "source_sha256": "dda130244b190a59a57d18a39fc989cef2889f53e494c6815cb1e667a6ec34cb",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-6d252afc-executed-baseline.py.gz": {
+      "bytes": 9841,
+      "sha256": "0b61b79fe5785d5ea55207cf357b65dbe6cd7fc457820c50d7f54de64aa4c361",
+      "source": "git 6d252afc2a3f175d60ea501299c23a47aadcc8e2:scripts/benchmarks/gemma4_inference/baseline.py",
+      "source_bytes": 37064,
+      "source_sha256": "7f4c9a37b1bddfd19bec0249c0730245c6a19fded03b24d24d789a9ae3a92b24",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-6d252afc-executed-guarded_sparse_probe.py.gz": {
+      "bytes": 7997,
+      "sha256": "198303a1784fd78d727892a99abc7dea7fc2cb75502a2d7b710b7fc37d1399f1",
+      "source": "git 6d252afc2a3f175d60ea501299c23a47aadcc8e2:scripts/benchmarks/gemma4_inference/guarded_sparse_probe.py",
+      "source_bytes": 28933,
+      "source_sha256": "ac74a059d4c53e73cf3eeb8bb8a7e8eced3559aac33f872ee5dbc138cb28341f",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-6d252afc-executed-modal_runner.py.gz": {
+      "bytes": 17206,
+      "sha256": "5d0297ce77d458c01b2849eb7e3255bc9f019c67dc598c0b4aaa46a2aa7c80a6",
+      "source": "git 6d252afc2a3f175d60ea501299c23a47aadcc8e2:scripts/benchmarks/gemma4_inference/modal_runner.py",
+      "source_bytes": 74225,
+      "source_sha256": "edbe522df505f9de31e9e6ebd97d8f080f7b2a26f83955e2ef8a869a63ac1728",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-6d252afc-executed-observations.py.gz": {
+      "bytes": 2567,
+      "sha256": "461c4c09d9df3ee082121c154806400b462076c26be3e3518a7514676a027596",
+      "source": "git 6d252afc2a3f175d60ea501299c23a47aadcc8e2:scripts/benchmarks/gemma4_inference/observations.py",
+      "source_bytes": 8097,
+      "source_sha256": "38ed626bae30ebc70f37ec42c8e4aafd15fac2e63b38d81032be6df5f02cb161",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-6d252afc-executed-pointer_batched_mm.py.gz": {
+      "bytes": 6956,
+      "sha256": "21c1d11eccf81d9fdf4aede02de511a544a573a9e63a3f53a8f1f4a6aa8caf1f",
+      "source": "git 6d252afc2a3f175d60ea501299c23a47aadcc8e2:scripts/benchmarks/gemma4_inference/pointer_batched_mm.py",
+      "source_bytes": 24992,
+      "source_sha256": "e926263b8012d54b734671f289cbee7ea140fe9c9c07ecc53f9e99e362bc5850",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-6d252afc-executed-prepare_inputs.py.gz": {
+      "bytes": 3428,
+      "sha256": "124286980ae0956b98f2ac0d87edba5ca1c696060bec9bbd07ba5abb6775812a",
+      "source": "git 6d252afc2a3f175d60ea501299c23a47aadcc8e2:scripts/benchmarks/gemma4_inference/prepare_inputs.py",
+      "source_bytes": 10037,
+      "source_sha256": "8b02e3708de4497bfbf140f2433710c5aea762f8a4863d88c674ab6166ef0638",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-6d252afc-executed-resources.py.gz": {
+      "bytes": 511,
+      "sha256": "cfb870842e3d27f60eee3bb32f1b1c97da2b626add95df9afe58d5f042ecb436",
+      "source": "git 6d252afc2a3f175d60ea501299c23a47aadcc8e2:scripts/benchmarks/gemma4_inference/resources.py",
+      "source_bytes": 1141,
+      "source_sha256": "2afe6db83a6375b35f05544f29c2cf6990ca82370fa27668c7f7b2a2619f249b",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-6d252afc-executed-small_ragged_mm.py.gz": {
+      "bytes": 5219,
+      "sha256": "f0dd6b457377287cb4dbc0656e6704b1ce19b4bb4769db17ccdd00de05018a5a",
+      "source": "git 6d252afc2a3f175d60ea501299c23a47aadcc8e2:scripts/benchmarks/gemma4_inference/small_ragged_mm.py",
+      "source_bytes": 16870,
+      "source_sha256": "4e8ee106078214322fff1c889fead5bf4507827346634c9c885ba57a56f41a34",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-6d252afc-executed-sparse_dispatch_probe.py.gz": {
+      "bytes": 3769,
+      "sha256": "c3bdd9719236f61bd4af44be1032bdb27b548ed1dfaba4432b0b2c6285cd2c6b",
+      "source": "git 6d252afc2a3f175d60ea501299c23a47aadcc8e2:scripts/benchmarks/gemma4_inference/sparse_dispatch_probe.py",
+      "source_bytes": 11381,
+      "source_sha256": "581533320adf03a7c98ddf6ea600878a777e8d1fabb812808f4149d84cbcb1f2",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-6d252afc-executed-submission.py.gz": {
+      "bytes": 1721,
+      "sha256": "aba585c0723b777d54b7b659df8c13207119d6ab8b643cdcfca86150e1cac55e",
+      "source": "git 6d252afc2a3f175d60ea501299c23a47aadcc8e2:scripts/benchmarks/gemma4_inference/submission.py",
+      "source_bytes": 5377,
+      "source_sha256": "99d4ba24206519db3faf6ea3daa3cb4b639c65e6657128d6088b3342dda53aca",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-6d252afc-executed-test_gemma4_aten_model.py.gz": {
+      "bytes": 9317,
+      "sha256": "6e90a74d18e09dc4acf69832274ca1cbaaa727d6616e254664b8a1905cf3fd3b",
+      "source": "git 6d252afc2a3f175d60ea501299c23a47aadcc8e2:tests/cpu/benchmarks/test_gemma4_aten_model.py",
+      "source_bytes": 38551,
+      "source_sha256": "93e53440eed29aa552351dccb4756e8a38f75bc9e9f8338060b205e619b7c9d1",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-6d252afc-executed-workloads.py.gz": {
+      "bytes": 3965,
+      "sha256": "c1eff59ff04308b3c40fc2ddf8988e9c2c7c160fcf7ff9e339d3705bc4d7d083",
+      "source": "git 6d252afc2a3f175d60ea501299c23a47aadcc8e2:scripts/benchmarks/gemma4_inference/workloads.py",
+      "source_bytes": 13815,
+      "source_sha256": "7b7d0af07764b8b020ff0b9051d126e022c495397309df3c044f7df3206d14ca",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-aten-model-c01-001-client.log.gz": {
+      "bytes": 1640,
+      "sha256": "88a5457ee74fe491e0ac55b989c25cf7a8d8925ce86bd1bcee05fc1ee2ea874d",
+      "source": "Local completed client log /tmp/halo-inference-client-logs/aten-model-c01-001.log",
+      "source_bytes": 7860,
+      "source_sha256": "048c5b326064390959f48dbf5216a960bb9c14adf1010ffdc23551d6c01f8de6",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-c01-001-order-base-first-base-observations.json.gz": {
+      "bytes": 128518,
+      "sha256": "40fe23b974f48e9a9eae7c3f5084b44cf3ed61ed59e4a3e44ac12ece460fdd66",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-001/order-base-first/base/observations.json.gz",
+      "source_bytes": 128518,
+      "source_sha256": "40fe23b974f48e9a9eae7c3f5084b44cf3ed61ed59e4a3e44ac12ece460fdd66",
+      "storage": "original-gzip-bytes"
+    },
+    "aten-model-failed-c01-001-order-base-first-base-result.json": {
+      "bytes": 206020,
+      "sha256": "7bc9ef65d987567593ad4381ff499d1ea75ff18dcaf00faef036fb07744b6886",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-001/order-base-first/base/result.json",
+      "source_bytes": 339449,
+      "source_sha256": "7839e292dde91aea737f7c2f938f37b28ca10f818dbbb42bf87a73603fb80ba6",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-failed-c01-001-order-base-first-base.log.gz": {
+      "bytes": 2930,
+      "sha256": "95aa1f016a8e3fd5b9d92c2e69e6e412b1618e9c8e2ae58554d9128322894de6",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-001/order-base-first/base.log",
+      "source_bytes": 14968,
+      "source_sha256": "7ca35c68d727606e893a5dfded602b028e4bbcce42e6554dbcd2ad0dd301e4a5",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-c01-001-order-base-first-candidate-cold-native-7a532aa1be3b8ca03ae2ce39c2bb5b84a5b57d09d858e38f9d68523547a4c03d-build.ninja.gz": {
+      "bytes": 500,
+      "sha256": "013c1a36d90c3e932b4302bb03af3c7cba56095e134302e7b21bbfcf4c379ff3",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-001/order-base-first/candidate/cold-native/7a532aa1be3b8ca03ae2ce39c2bb5b84a5b57d09d858e38f9d68523547a4c03d/build.ninja",
+      "source_bytes": 996,
+      "source_sha256": "65495be4916f5b2a983d3d9ac3ead6000a1690ad6b762d5902045e94e6338e53",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-c01-001-order-base-first-candidate-cold-native-build-report.json": {
+      "bytes": 4676,
+      "sha256": "d47c5d0cf182024608de3ecd367f824e4e851326edd79e492e8f69e731c92fd5",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-001/order-base-first/candidate/cold-native/build-report.json",
+      "source_bytes": 5828,
+      "source_sha256": "4559079d9055332b192b47f93cfdd7b775f7f3abf78b042c6f8824cb87b6aced",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-failed-c01-001-order-base-first-candidate-cold-native-build.log.gz": {
+      "bytes": 366,
+      "sha256": "90eeafce4c6df343ad7970fba8c01b795c566e285ec99bb10e77b1bd50d57a36",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-001/order-base-first/candidate/cold-native/build.log",
+      "source_bytes": 696,
+      "source_sha256": "54e862e98b1e0c3edbc43d010a9a7420d6796a2a5d95dfc25aff70f83656d088",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-c01-001-order-base-first-candidate-cold-native-native.cpp.gz": {
+      "bytes": 1041,
+      "sha256": "d9faf42f12984329bba585c544ef1b44f8df067a0b624e52f36f4017a29ac11a",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-001/order-base-first/candidate/cold-native/native.cpp",
+      "source_bytes": 2831,
+      "source_sha256": "ac67146ed1a1734fde015166e5c6c3c1460389ea9cb20f08eba78da8a45c4d1d",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-c01-001-order-base-first-candidate-cold-native-worker-config.json": {
+      "bytes": 189,
+      "sha256": "b590744604b6b52bde9ba6257781629c92633d8cf345c1e359d3fdcc69af71fe",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-001/order-base-first/candidate/cold-native/worker-config.json",
+      "source_bytes": 198,
+      "source_sha256": "9b7415ccbc1829e009bb7f35721bf0930cba09ac0737e2b46152968337706b62",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-failed-c01-001-order-base-first-candidate-cold-native-worker-result.json": {
+      "bytes": 3575,
+      "sha256": "22fc6abb896fcb5a051d40cdc905e9f0fe0d22321124f11c72679e38ba70e238",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-001/order-base-first/candidate/cold-native/worker-result.json",
+      "source_bytes": 4360,
+      "source_sha256": "ce12730d6f81c4523337639f68c7edccd489b3fa2da43e9dc5cf1c4eca08d7cd",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-failed-c01-001-order-base-first-candidate-result.json": {
+      "bytes": 205895,
+      "sha256": "7b101f90b0b6adefc604822bfd8d98a9febfe672b57f88ad5fdfe5307a7004d3",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-001/order-base-first/candidate/result.json",
+      "source_bytes": 336159,
+      "source_sha256": "ef5da0926a4783aaeae5de9c959e2871b7c88934f7c223bb3ce371166d3222ce",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-failed-c01-001-order-base-first-candidate.log.gz": {
+      "bytes": 2950,
+      "sha256": "990e384afaf6b9baaf30e32f1fac30bc992a0bf23ff3445911dda6b0dcfebca9",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-001/order-base-first/candidate.log",
+      "source_bytes": 14407,
+      "source_sha256": "d3c3229ff965ddc7b0dbab87543e342f351eff66d3b1c7e9840a11becf04977c",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-c01-001-order-base-first-comparison.json": {
+      "bytes": 208430,
+      "sha256": "02315a1c3ab0ad6f28197940da101f9015241162942f9a7b7ba50f9ae2b85a78",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-001/order-base-first/comparison.json",
+      "source_bytes": 441834,
+      "source_sha256": "b600eee19e5d97d8c884b23f847ede55ed1f3552c710beb9ccede3f81f972c58",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-failed-c01-001-orders.json": {
+      "bytes": 1458,
+      "sha256": "ec90fd2a9118ab1b23faf75735fc02045aa6019f6875a55d653b9b4c369d99b4",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-001/orders.json",
+      "source_bytes": 1543,
+      "source_sha256": "997bff4d6c617099d03f4c658e87de80af8c8f95d36cc767ba4cec7d1ff8f2cf",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-failed-c01-001-runner.json": {
+      "bytes": 884030,
+      "sha256": "6404f38114a08972d7f553dd7c31ed2693ea25edfd23154dbdaead1153a0de02",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-001/runner.json",
+      "source_bytes": 949785,
+      "source_sha256": "4d2cdef6522931af91ee7d56f9b903c13c7238de701ac5b00772da13b76ac9fa",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-failed-cpu-aten-model-validation-001-client.log.gz": {
+      "bytes": 604,
+      "sha256": "1534c95faa92bc88028852af917830954b01ba7402bd5c79cae7a0364db5cf49",
+      "source": "Local completed client log /tmp/halo-inference-client-logs/cpu-aten-model-validation-001.log",
+      "source_bytes": 1148,
+      "source_sha256": "d323e034e557c0d1f6494987c2bc1f68e0a9d4be6fa1eb83eab36d3abc4bb4d2",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-cpu-validation-001-bootstrap.log.gz": {
+      "bytes": 440,
+      "sha256": "c82029fff9d2e4f2dbab16c0bf327e9ac1c6d39df38c6c26157d50a9ddb6134b",
+      "source": "Modal Volume halo-gemma4-inference/validation-cpu-aten-model-validation-001-bootstrap.log",
+      "source_bytes": 1219,
+      "source_sha256": "6a51669edf93ae8c6c2fb466261fcb1a33bedd8715bf757d7230589a174e8726",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-cpu-validation-001-cpu-conventions.log.gz": {
+      "bytes": 2737,
+      "sha256": "e9a38ab761d1e2b94252d82c27d25bf06a756bb400fd3fd2bfd77636e12580bc",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-aten-model-validation-001/cpu-conventions.log",
+      "source_bytes": 16001,
+      "source_sha256": "c45c20836e1396aee6928e8984dc18c267228d48779612ebc01484c972c1de7a",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-cpu-validation-001-cpu-conventions.xml.gz": {
+      "bytes": 16698,
+      "sha256": "1c2b0790e73dac637aaedf0b77ea5adaf175410a241bbef98a61a1706270feb1",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-aten-model-validation-001/cpu-conventions.xml",
+      "source_bytes": 120934,
+      "source_sha256": "48aadd3de52fe5469cb1a81e3e3d53d1b9a94d003a81933a630641916f7bb323",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-cpu-validation-001-cpu-kernels.log.gz": {
+      "bytes": 1131,
+      "sha256": "d6672d39bfadc738b704075e83c4dfcae53446a4d16903807c9fd0cc7506ef10",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-aten-model-validation-001/cpu-kernels.log",
+      "source_bytes": 3548,
+      "source_sha256": "390a802fb1cc9bb1eed5b662d1f3a10a521b629467ad62cd0fcd14282873e4b1",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-cpu-validation-001-cpu-kernels.xml.gz": {
+      "bytes": 4943,
+      "sha256": "5adc46d2f0148f3335417c1c5b19f0c8eac9287c5022e5066689dbd4e42645ea",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-aten-model-validation-001/cpu-kernels.xml",
+      "source_bytes": 38165,
+      "source_sha256": "f73a55e22469437c265a383e3cbc9181c259fb3f5551d4fc5ea70c766854d820",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-cpu-validation-001-format.log.gz": {
+      "bytes": 49,
+      "sha256": "2c85385daac78af335997ae1c6d6620305d1521a17d3be139edda72b41625243",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-aten-model-validation-001/format.log",
+      "source_bytes": 29,
+      "source_sha256": "e537eedb9c26600de7a6a12f2e9b7ba6d7123b12e2ba271aa6ecd40868cb6d94",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-cpu-validation-001-hub-seed.log.gz": {
+      "bytes": 1029,
+      "sha256": "4c2dc4bf0df5caef56babeea3433cd48c099db3e5f5a990302d7a9df83d5f28e",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-aten-model-validation-001/hub-seed.log",
+      "source_bytes": 10830,
+      "source_sha256": "32b0aecf2bb194c109aac0ae206629b36f0ce5947db5f5c4b505c523ac523047",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-cpu-validation-001-ruff.log.gz": {
+      "bytes": 39,
+      "sha256": "015047cfb42239ae3bda1838a71cda9cd9c9a2193044fdc633e2f0b32574a0cf",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-aten-model-validation-001/ruff.log",
+      "source_bytes": 19,
+      "source_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-failed-cpu-validation-001-runner.json": {
+      "bytes": 442792,
+      "sha256": "60527c7b99a63a7cd6853246dd0a07873c1cba257ff8e53008dd9140b049a065",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-aten-model-validation-001/runner.json",
+      "source_bytes": 472238,
+      "source_sha256": "aa05fc59cb81d548de1ce680a3548308a97c9b2464aeb956fd4e017eecca1aea",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-failed-cpu-validation-001-validation.json": {
+      "bytes": 2229,
+      "sha256": "8d95231e2648e90203479e3949738a93c51e4d577f8c894ccce9229cb731dd16",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-aten-model-validation-001/validation.json",
+      "source_bytes": 3098,
+      "source_sha256": "38a290abbe36a5d6a114276a5e4f748bed687358bc52407b396c2f9b1c0b8d7b",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-failed-cpu-validation-002-app-state.json": {
+      "bytes": 191,
+      "sha256": "c2a60df645effdb9f53a755ab9178ba56f49d0c84f9714fba1cebd5fb8f6bdb1",
+      "source": "Local exact-ID filtered Modal lifecycle query /tmp/halo-aten-model-cpu002-app-state.json",
+      "source_bytes": 234,
+      "source_sha256": "ac1ec5b28040b4c9b1e3e58a3d431aa7ea642e6986ac065fd790386af30c4c42",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-failed-cpu-validation-002-client.log.gz": {
+      "bytes": 988,
+      "sha256": "bc3b23218d53265781b1a911f63949651e9eaf6ac8aebc7b84dbd990f461bbb8",
+      "source": "Local completed client log /tmp/halo-inference-client-logs/cpu-aten-model-validation-002.log",
+      "source_bytes": 3105,
+      "source_sha256": "1ec661f6fa6af4e55323071d86aa95fe8255b955b8eb9014217817ef29aa5796",
+      "storage": "gzip-original-bytes"
+    }
+  }
+}

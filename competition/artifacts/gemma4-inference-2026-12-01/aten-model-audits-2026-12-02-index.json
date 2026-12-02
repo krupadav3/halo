@@ -1,0 +1,139 @@
+{
+  "scope": "Audit reports for frozen development evidence. No official score, production promotion, tensor replay or cold-start gain is certified.",
+  "executed_source_commit": "365ca69ca94ffa72e9c8b1f5d93e58c82f3a98d3",
+  "covered_frozen_indexes": {
+    "aten-model-failures-2026-12-02-index.json": {
+      "sha256": "f9da75627e75d266c3d3acc19f05a5ff26619af745a00313c7710d83f05f5f35",
+      "payloads": 43,
+      "bytes": 23387
+    },
+    "aten-model-success-2026-12-02-index.json": {
+      "sha256": "c1c4b4e04d80d186df974944352c30ccf51d03717461563b037d9313b15b991f",
+      "payloads": 147,
+      "bytes": 69937
+    }
+  },
+  "qualification": "The independent raw-original certification covers the frozen147 success payloads and does not cover later reports. These15 report copies are separately hash/value checked. The intermediate serialization audit predates final guard edits; executed preflight sizes live in the runner reports. The original collection report retains its ledger ownership flag, explained by the separate root reconciliation.",
+  "payloads": {
+    "aten-model-audit-c01-numerical-timing.json": {
+      "bytes": 10291,
+      "sha256": "8e084e345744cdf39901d18275f9477b1e0da0f8c9a73fcd34f10bc0e87ff44f",
+      "source": "Local audit report /tmp/halo-c01-002-numerical-timing-audit.json",
+      "source_bytes": 12987,
+      "source_sha256": "f154e341859b974ff2086ad4f9feef277eb008a6f918b3a6131b1565213376ab",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-audit-f01-numerical-timing.json": {
+      "bytes": 9797,
+      "sha256": "4bff36cfa74ec6a1c6bf24aad4aa6281e12afcc3f696a2ba5393fb161541e597",
+      "source": "Local audit report /tmp/halo-f01-001-numerical-timing-audit.json",
+      "source_bytes": 12437,
+      "source_sha256": "6a4e24b0716dde2b8dd03114f3f51566f4f480d1660f6ee39f29ce376ab3de17",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-audit-f06-numerical-timing.json": {
+      "bytes": 9798,
+      "sha256": "25d7364a4060af017280724da87f0a12eedf5fb05a9067fc706c7e3312b24769",
+      "source": "Local audit report /tmp/halo-f06-001-numerical-timing-audit.json",
+      "source_bytes": 12452,
+      "source_sha256": "93f6b110fd7de994a4d2d3cc6e360e402cbd414ff9a5dd46fc5eb5579b0f4780",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-audit-aa-numerical-timing.json": {
+      "bytes": 8796,
+      "sha256": "adf48328acbdff537a402c20a066187899af6c176b306fe16de29e3be5e705d7",
+      "source": "Local audit report /tmp/halo-f01-aa-001-numerical-timing-audit.json",
+      "source_bytes": 10658,
+      "source_sha256": "f85ce4db85b78926a163d5493e802ebd28db83797b03e04d318e8147a5ae5d3b",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-audit-c01-build-source.json": {
+      "bytes": 21990,
+      "sha256": "61ceeb8b826ed8b60d245ef8e1b0df7fa1d11def03fe5564ba9eb18679e65318",
+      "source": "Local audit report /tmp/halo-c01-002-build-source-audit.json",
+      "source_bytes": 27786,
+      "source_sha256": "7b99bcfa9ba91d60a450b3e235532fca86f8b8f6c1b2311cf8f88f99401243f1",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-audit-f01-build-source.json": {
+      "bytes": 21887,
+      "sha256": "845d05c7182b1be74b8a36a17f1c10268b4c6df2793c76a379d4d7eaf7684ece",
+      "source": "Local audit report /tmp/halo-aten-model-f01-001-build-source-audit.json",
+      "source_bytes": 27643,
+      "source_sha256": "41abae9319bac0002419bba0a17d26f627db25e4758ab3580dc6e29cb1e4487b",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-audit-f06-build-source.json": {
+      "bytes": 21902,
+      "sha256": "4eec2f71ed4cdb31abf1e3391d14e7f31909b7d149308abfecb8c8ceabfb2424",
+      "source": "Local audit report /tmp/halo-aten-model-f06-001-build-source-audit.json",
+      "source_bytes": 27658,
+      "source_sha256": "b55ba1d5027be6fd985f43d0a5eb9b8a95fa6519ce53cf3ed477f17112844a56",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-audit-aa-source-context.json": {
+      "bytes": 9534,
+      "sha256": "c114e7b9087bbe0385811ff29b2952052d578a4e478af770e4c7b208494c85d4",
+      "source": "Local audit report /tmp/halo-f01-aa-001-source-context-audit.json",
+      "source_bytes": 11666,
+      "source_sha256": "d764a256229e88bd10f625dad64b1c15c5bac79658af349a7564956d8eda8ff1",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-audit-serialization-intermediate.json": {
+      "bytes": 1202,
+      "sha256": "ba03d21ce20b8d2af7fb8f5635878485153aecf1063257f21e6a1316be1b4467",
+      "source": "Local audit report /tmp/halo-modal-closure-size-audit.json",
+      "source_bytes": 1359,
+      "source_sha256": "6c250f937bed99d8fa21b79b3d58ce380870346346b89b900ae31246d64a1ab3",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-audit-counter-failure-source.json": {
+      "bytes": 3977,
+      "sha256": "9320e8a56385f86491a9602d7b4f80701ef3caf5116b0450fbda9232dd905943",
+      "source": "Local audit report /tmp/halo-c01-counter-failure-audit.json",
+      "source_bytes": 4767,
+      "source_sha256": "42690b34db2de092798038fa3d5e2c82aeec22022d94e03a9a80328f4e66212e",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-audit-failure-payload-integrity.json": {
+      "bytes": 346,
+      "sha256": "88789b5d103b058a69c5aaaf6594225fe4fc92331c69d7c67f11e2634551aa89",
+      "source": "Local audit report /tmp/halo-aten-model-failures-root-audit.json",
+      "source_bytes": 392,
+      "source_sha256": "37024b49db3ff2df27e9ef2907cf875b163c55774023f303a92e4a754b55cbb2",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-audit-success-payload-integrity.json": {
+      "bytes": 79754,
+      "sha256": "57a88fefc83930690f095f0c521653548932c7ef646e1a01c145e4842e2ece8c",
+      "source": "Local audit report /tmp/halo-aten-model-success-independent-integrity-audit.json",
+      "source_bytes": 91457,
+      "source_sha256": "2d6ce403f6b177c4fd1f5edb08b60f90150035eef5a4176893313ba0ae36c80c",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-audit-original-collection-report.json": {
+      "bytes": 1994,
+      "sha256": "0f35cc368228c281be87f9937020d24d4cf730f1ce61ba016140e975fa9b59c4",
+      "source": "Local audit report /tmp/halo-aten-model-success-collection-report.json",
+      "source_bytes": 2450,
+      "source_sha256": "56338db61799cf16f2c82a731d6d84dadcd51bde4d3720cf2d45afda75196b46",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-audit-ledger-reconciliation.json": {
+      "bytes": 773,
+      "sha256": "d067a13bc6a34704e07c187c10e48d3b14f5dc52e042acf9f777bb414ed8d70a",
+      "source": "Local audit report /tmp/halo-aten-model-ledger-reconciliation.json",
+      "source_bytes": 826,
+      "source_sha256": "e492e9583113b8da11554aa6ce1a20e8654ae1c2243eb067b395a755dd39e277",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-audit-app-lifecycle.json": {
+      "bytes": 1424,
+      "sha256": "af58cc2d61d94bb4bea0d3c0eaceda79d5ab5cf94cdd8023a757cdcc2dcf1455",
+      "source": "Local audit report /tmp/halo-aten-model-success-app-states.json",
+      "source_bytes": 1771,
+      "source_sha256": "b70350f9d6910f1b378129a0ceeed9f6b07ceddac392a6f582e91e24a6b73337",
+      "storage": "parsed-equivalent-compact-json"
+    }
+  }
+}

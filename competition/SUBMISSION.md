@@ -1,45 +1,37 @@
 # Submission
 
-<!-- One page at most. This file says in words what submission.yaml says in fields, so keep the two in step:
-update this file in the same commit as the manifest, and state no number here that the manifest does not hold. -->
-
 ## Track
 
-- Track: <!-- for example opt-gemma or ft-gpt-oss -->
-- Model: <!-- its Hub ID, for example openai/gpt-oss-20b: the same value as extra.model in submission.yaml -->
-- Category (optimization tracks): <!-- data-processing | tokenization | sft-step-time | async-rl | weight-sync | other -->
-- Reference row (optimization tracks): <!-- the row ID, the same value as extra.reference_row in submission.yaml -->
-- Best-use tracks: <!-- modal, baseten, nebius, openrouter, firecrawl, lovable, white-circle, or none -->
-- Team lead: <!-- @github-handle -->
-- Branch of the public fork that holds the final code: <!-- for example work -->
+- Track: opt-gemma
+- Model: google/gemma-4-26B-A4B-it
+- Category: sft-step-time, provisional while CPU preparation candidates are investigated
+- Reference row: gemma4-26b-a4b-sft-ep2
+- Team lead: @krupadav3 (Krupa Dave)
+- Public submission branch: pending
 
 ## What changed and why
 
-<!-- Three to six sentences: what you changed, where in Halo, and why it is better. -->
+Training work starts from the approved official baseline. The investigation covers full BF16 Gemma SFT throughput and memory, with CPU preparation candidates examined in parallel. A training optimization has not yet been implemented or measured. Prior inference work remains on its separate development branches.
 
 ## Result
 
-<!-- The headline number without and with your change, the unit, and the conditions that fix it: GPU type and
-count, model, sequence length, batch size, seed, repeats. Then one line per measured point, slowdowns included. -->
+No training speed or memory improvement is reported. The execution ledger records source/image checks, CPU baselines, failures and remaining validation.
 
 ## How to reproduce
 
-```bash
-# the one command from run.command in submission.yaml
-```
-
-<!-- GPUs it needs, the GPU type you measured on, and how many minutes it takes. -->
+The final command is pending a validated candidate and clean-checkout rehearsal. The official reference row will supply the measured protocol.
 
 ## What it builds on
 
-<!-- Anyone else's published work you reused, with links, or "nothing". The same entries as builds_on. -->
+Published reuse and versions will be recorded with the selected method before final review.
 
 ## Limits
 
-<!-- Where it does not help, what it costs, what you did not test. -->
+Actual GPU topology, fit, training correctness, the complete comparison grid and cold reproduction remain unverified. Source checks and one-sided preparation runs supply diagnostic evidence.
 
 ## Acknowledgment
 
 <!-- Filled once per participant, after reading the Competition Terms and the README of this branch. -->
 
-- Rules read and accepted by: <!-- @github-handle, YYYY-MM-DD -->
+- Rules read and accepted by: @SurjaHead, 2026-12-01. Confirmed acceptance, Terms and competition README, deadline and public submission requirements, team definition, and selected-repository App installation in this session.
+- Rules read and accepted by: @krupadav3, 2026-12-01. Confirmed in chat, line by line: accepted to the competition and read the Terms and the README of this branch; the Dec 10, 11:59 PM CET cutoff; the `halo-competition` App on the private copy under "Only select repositories" and how the work is recorded; the submission is the final code in the public fork with this file and the manifest filled in; the team definition.

@@ -1,0 +1,108 @@
+{
+  "status": "passed",
+  "scope": "gpu",
+  "temporary_root": "/tmp",
+  "temporary_free_bytes": 549755813888,
+  "network": {
+    "ephemeral_range_before": "16000 65535",
+    "ephemeral_range_after": "32768 60999"
+  },
+  "steps": [
+    {
+      "name": "ruff",
+      "status": "passed",
+      "command": [
+        "/usr/bin/python",
+        "-m",
+        "ruff",
+        "check",
+        "."
+      ],
+      "log": "/cache/runs/rtx-validation-003/ruff.log",
+      "returncode": 0,
+      "elapsed_seconds": 0.5991743570000008
+    },
+    {
+      "name": "format",
+      "status": "passed",
+      "command": [
+        "/usr/bin/python",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "."
+      ],
+      "log": "/cache/runs/rtx-validation-003/format.log",
+      "returncode": 0,
+      "elapsed_seconds": 0.3163845089999997
+    },
+    {
+      "name": "gpu-preflight",
+      "status": "passed",
+      "command": [
+        "/usr/bin/python",
+        "/submission/scripts/benchmarks/gemma4_inference/baseline.py",
+        "--stage",
+        "preflight",
+        "--output-dir",
+        "/cache/runs/rtx-validation-003/gpu-preflight",
+        "--source-root",
+        "/submission",
+        "--cache-dir",
+        "/cache/huggingface/hub",
+        "--gpu-name",
+        "RTX PRO 6000",
+        "--timeout-seconds",
+        "120",
+        "--expected-source-digest",
+        "e744950d94bab0d34eb6fcd2424e7d55168094d4911780cec62273e6f7976e8f",
+        "--prompt-tokens",
+        "128",
+        "--new-tokens",
+        "32",
+        "--batch-size",
+        "1",
+        "--repeats",
+        "3",
+        "--seed",
+        "42",
+        "--min-free-ram-gib",
+        "8",
+        "--min-free-disk-gib",
+        "20"
+      ],
+      "log": "/cache/runs/rtx-validation-003/gpu-preflight.log",
+      "returncode": 0,
+      "elapsed_seconds": 17.872266294
+    },
+    {
+      "name": "gpu-empty-groups",
+      "status": "passed",
+      "command": [
+        "/usr/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "-s",
+        "tests/gpu/test_suite.py::test_gpu_script[kernels/test_grouped_mm_empty_groups.py]",
+        "--basetemp",
+        "/tmp/ht-_uf0mvvs/p",
+        "--junitxml",
+        "/cache/runs/rtx-validation-003/gpu-empty-groups.xml",
+        "-o",
+        "cache_dir=/cache/runs/rtx-validation-003/gpu-empty-groups-cache"
+      ],
+      "log": "/cache/runs/rtx-validation-003/gpu-empty-groups.log",
+      "returncode": 0,
+      "elapsed_seconds": 24.254622587,
+      "junit": {
+        "path": "/cache/runs/rtx-validation-003/gpu-empty-groups.xml",
+        "tests": 1,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    }
+  ]
+}

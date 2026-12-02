@@ -1,0 +1,327 @@
+{
+  "kind": "development paired benchmark",
+  "mode": "aa",
+  "order": [
+    "base",
+    "candidate"
+  ],
+  "gpu_uuid": "GPU-d90b9cb5-b304-3b2f-2ebc-e58ba081078d",
+  "harness_sha256": "5d80feff2bb541c59902b5d5a3e293430eb34728fd3d9c4eae58871894885a95",
+  "sides": {
+    "base": {
+      "command": [
+        "/usr/bin/python",
+        "/comparison/base/scripts/benchmarks/gemma4_inference/baseline.py",
+        "--stage",
+        "benchmark",
+        "--output-dir",
+        "/cache/runs/rtx-aa-001/base",
+        "--source-root",
+        "/comparison/base",
+        "--cache-dir",
+        "/cache/huggingface/hub",
+        "--gpu-name",
+        "RTX PRO 6000",
+        "--timeout-seconds",
+        "269",
+        "--expected-source-digest",
+        "921a00af7fb84038c5bbda80af06a4725ffecafebfbed3a7088071100196433a",
+        "--prompt-tokens",
+        "128",
+        "--new-tokens",
+        "32",
+        "--batch-size",
+        "1",
+        "--repeats",
+        "3",
+        "--seed",
+        "42",
+        "--min-free-ram-gib",
+        "32",
+        "--min-free-disk-gib",
+        "100"
+      ],
+      "source_digest": "2522a525a17b16f77855aff174e897253ab3b3605439cc059bd643e5fb0e9125",
+      "result": {
+        "arguments": {
+          "batch_size": 1,
+          "cache_dir": "/cache/huggingface/hub",
+          "expected_source_digest": "921a00af7fb84038c5bbda80af06a4725ffecafebfbed3a7088071100196433a",
+          "gpu_name": "RTX PRO 6000",
+          "min_free_disk_gib": 100.0,
+          "min_free_gpu_gib": 70,
+          "min_free_ram_gib": 32.0,
+          "new_tokens": 32,
+          "no_grouped_gemm": false,
+          "output_dir": "/__modal/volumes/vo-r11gv5ATnpu56z9tXeQlTA/runs/rtx-aa-001/base",
+          "prompt_tokens": 128,
+          "repeats": 3,
+          "seed": 42,
+          "source_root": "/comparison/base",
+          "stage": "benchmark",
+          "timeout_seconds": 269
+        },
+        "attention_implementation": "sdpa_flex_sliding",
+        "correctness": {
+          "comparison": "measured generation equals generation retaining raw logits; no candidate compared",
+          "logit_positions": [
+            0,
+            31
+          ],
+          "logit_shape": [
+            1,
+            262144
+          ],
+          "path": "/__modal/volumes/vo-r11gv5ATnpu56z9tXeQlTA/runs/rtx-aa-001/base/correctness.pt",
+          "sha256": "532a78e1323b1bf5fcdd52acd50353fc80b5eed84494a8e99981cdabf39fa28a"
+        },
+        "finished_at": "2026-12-02T04:43:53.510280+00:00",
+        "kernels": {
+          "fp32_output_matmul": "passed",
+          "grouped_mm": "passed"
+        },
+        "measurements": [
+          {
+            "dynamo_unique_graphs_added": 0,
+            "generated_ids_sha256": "b87bd40d7254da7e711aa89892b612af8b1007b8a32425fb656f1bc08af2807d",
+            "generated_tokens": 32,
+            "peak_allocated_bytes": 51675843072,
+            "peak_reserved_bytes": 54232350720,
+            "tokens_per_second": 22.118431283743007,
+            "wall_seconds": 1.446757212999998
+          },
+          {
+            "dynamo_unique_graphs_added": 0,
+            "generated_ids_sha256": "b87bd40d7254da7e711aa89892b612af8b1007b8a32425fb656f1bc08af2807d",
+            "generated_tokens": 32,
+            "peak_allocated_bytes": 51675843072,
+            "peak_reserved_bytes": 54232350720,
+            "tokens_per_second": 22.07385658148935,
+            "wall_seconds": 1.4496787129999973
+          },
+          {
+            "dynamo_unique_graphs_added": 0,
+            "generated_ids_sha256": "b87bd40d7254da7e711aa89892b612af8b1007b8a32425fb656f1bc08af2807d",
+            "generated_tokens": 32,
+            "peak_allocated_bytes": 51675843072,
+            "peak_reserved_bytes": 54232350720,
+            "tokens_per_second": 22.137994654880867,
+            "wall_seconds": 1.4454787119999963
+          }
+        ],
+        "median_tokens_per_second": 22.118431283743007,
+        "model": "google/gemma-4-26B-A4B-it",
+        "phases_seconds": {
+          "first_generation_including_jit": 11.285350511999997,
+          "load": 15.163816038,
+          "preflight": 1.6409828400000013
+        },
+        "resources": {
+          "capability": [
+            12,
+            0
+          ],
+          "disk_free_bytes": {
+            "/__modal/volumes/vo-r11gv5ATnpu56z9tXeQlTA/huggingface/hub": 409600000000,
+            "/__modal/volumes/vo-r11gv5ATnpu56z9tXeQlTA/runs/rtx-aa-001/base": 409600000000
+          },
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+          "gpu_free_bytes": 101452087296,
+          "gpu_processes": "",
+          "gpu_total_bytes": 102038896640,
+          "host_available_bytes": 1368255680512
+        },
+        "revision": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
+        "source": {
+          "halo_file": "/comparison/base/halo/__init__.py",
+          "hashed_python_files": 592,
+          "packages": {
+            "torch": "2.11.0+cu130",
+            "transformers": "5.24.1",
+            "triton": "3.6.0+git5d72932fc5.nv26.3"
+          },
+          "root": "/comparison/base",
+          "source_sha256": "921a00af7fb84038c5bbda80af06a4725ffecafebfbed3a7088071100196433a"
+        },
+        "stage": "benchmark",
+        "started_at": "2026-12-02T04:43:18.915295+00:00",
+        "status": "passed",
+        "warmup": {
+          "dynamo_unique_graphs_added": 0,
+          "generated_ids_sha256": "b87bd40d7254da7e711aa89892b612af8b1007b8a32425fb656f1bc08af2807d",
+          "generated_tokens": 32,
+          "peak_allocated_bytes": 53510988288,
+          "peak_reserved_bytes": 54232350720,
+          "tokens_per_second": 2.8356185635175377,
+          "wall_seconds": 11.285015696999999
+        },
+        "worker_main_seconds_excluding_imports": 34.594957344
+      }
+    },
+    "candidate": {
+      "command": [
+        "/usr/bin/python",
+        "/comparison/base/scripts/benchmarks/gemma4_inference/baseline.py",
+        "--stage",
+        "benchmark",
+        "--output-dir",
+        "/cache/runs/rtx-aa-001/candidate",
+        "--source-root",
+        "/comparison/base",
+        "--cache-dir",
+        "/cache/huggingface/hub",
+        "--gpu-name",
+        "RTX PRO 6000",
+        "--timeout-seconds",
+        "504",
+        "--expected-source-digest",
+        "921a00af7fb84038c5bbda80af06a4725ffecafebfbed3a7088071100196433a",
+        "--prompt-tokens",
+        "128",
+        "--new-tokens",
+        "32",
+        "--batch-size",
+        "1",
+        "--repeats",
+        "3",
+        "--seed",
+        "42",
+        "--min-free-ram-gib",
+        "32",
+        "--min-free-disk-gib",
+        "100"
+      ],
+      "source_digest": "2522a525a17b16f77855aff174e897253ab3b3605439cc059bd643e5fb0e9125",
+      "result": {
+        "arguments": {
+          "batch_size": 1,
+          "cache_dir": "/cache/huggingface/hub",
+          "expected_source_digest": "921a00af7fb84038c5bbda80af06a4725ffecafebfbed3a7088071100196433a",
+          "gpu_name": "RTX PRO 6000",
+          "min_free_disk_gib": 100.0,
+          "min_free_gpu_gib": 70,
+          "min_free_ram_gib": 32.0,
+          "new_tokens": 32,
+          "no_grouped_gemm": false,
+          "output_dir": "/__modal/volumes/vo-r11gv5ATnpu56z9tXeQlTA/runs/rtx-aa-001/candidate",
+          "prompt_tokens": 128,
+          "repeats": 3,
+          "seed": 42,
+          "source_root": "/comparison/base",
+          "stage": "benchmark",
+          "timeout_seconds": 504
+        },
+        "attention_implementation": "sdpa_flex_sliding",
+        "correctness": {
+          "comparison": "measured generation equals generation retaining raw logits; no candidate compared",
+          "logit_positions": [
+            0,
+            31
+          ],
+          "logit_shape": [
+            1,
+            262144
+          ],
+          "path": "/__modal/volumes/vo-r11gv5ATnpu56z9tXeQlTA/runs/rtx-aa-001/candidate/correctness.pt",
+          "sha256": "532a78e1323b1bf5fcdd52acd50353fc80b5eed84494a8e99981cdabf39fa28a"
+        },
+        "finished_at": "2026-12-02T04:44:23.404832+00:00",
+        "kernels": {
+          "fp32_output_matmul": "passed",
+          "grouped_mm": "passed"
+        },
+        "measurements": [
+          {
+            "dynamo_unique_graphs_added": 0,
+            "generated_ids_sha256": "b87bd40d7254da7e711aa89892b612af8b1007b8a32425fb656f1bc08af2807d",
+            "generated_tokens": 32,
+            "peak_allocated_bytes": 51675843072,
+            "peak_reserved_bytes": 54232350720,
+            "tokens_per_second": 21.28731710760372,
+            "wall_seconds": 1.5032425099999926
+          },
+          {
+            "dynamo_unique_graphs_added": 0,
+            "generated_ids_sha256": "b87bd40d7254da7e711aa89892b612af8b1007b8a32425fb656f1bc08af2807d",
+            "generated_tokens": 32,
+            "peak_allocated_bytes": 51675843072,
+            "peak_reserved_bytes": 54232350720,
+            "tokens_per_second": 21.626719448549782,
+            "wall_seconds": 1.479651136000001
+          },
+          {
+            "dynamo_unique_graphs_added": 0,
+            "generated_ids_sha256": "b87bd40d7254da7e711aa89892b612af8b1007b8a32425fb656f1bc08af2807d",
+            "generated_tokens": 32,
+            "peak_allocated_bytes": 51675843072,
+            "peak_reserved_bytes": 54232350720,
+            "tokens_per_second": 21.60609451858546,
+            "wall_seconds": 1.4810635940000054
+          }
+        ],
+        "median_tokens_per_second": 21.60609451858546,
+        "model": "google/gemma-4-26B-A4B-it",
+        "phases_seconds": {
+          "first_generation_including_jit": 3.394929657000006,
+          "load": 7.364512117000004,
+          "preflight": 0.3952103549999961
+        },
+        "resources": {
+          "capability": [
+            12,
+            0
+          ],
+          "disk_free_bytes": {
+            "/__modal/volumes/vo-r11gv5ATnpu56z9tXeQlTA/huggingface/hub": 409600000000,
+            "/__modal/volumes/vo-r11gv5ATnpu56z9tXeQlTA/runs/rtx-aa-001/candidate": 409600000000
+          },
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+          "gpu_free_bytes": 101452087296,
+          "gpu_processes": "",
+          "gpu_total_bytes": 102038896640,
+          "host_available_bytes": 1368255578112
+        },
+        "revision": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
+        "source": {
+          "halo_file": "/comparison/base/halo/__init__.py",
+          "hashed_python_files": 592,
+          "packages": {
+            "torch": "2.11.0+cu130",
+            "transformers": "5.24.1",
+            "triton": "3.6.0+git5d72932fc5.nv26.3"
+          },
+          "root": "/comparison/base",
+          "source_sha256": "921a00af7fb84038c5bbda80af06a4725ffecafebfbed3a7088071100196433a"
+        },
+        "stage": "benchmark",
+        "started_at": "2026-12-02T04:44:05.621276+00:00",
+        "status": "passed",
+        "warmup": {
+          "dynamo_unique_graphs_added": 0,
+          "generated_ids_sha256": "b87bd40d7254da7e711aa89892b612af8b1007b8a32425fb656f1bc08af2807d",
+          "generated_tokens": 32,
+          "peak_allocated_bytes": 53510988288,
+          "peak_reserved_bytes": 54232350720,
+          "tokens_per_second": 9.426656683035961,
+          "wall_seconds": 3.3946287720000043
+        },
+        "worker_main_seconds_excluding_imports": 17.78352624
+      }
+    }
+  },
+  "correctness": {
+    "input_ids_equal": true,
+    "generated_ids_equal": true,
+    "logits": {
+      "first_logits": {
+        "max_absolute_error": 0.0,
+        "bitwise_equal": true
+      },
+      "last_logits": {
+        "max_absolute_error": 0.0,
+        "bitwise_equal": true
+      }
+    }
+  },
+  "candidate_to_base_throughput_ratio": 0.9768366590476011
+}

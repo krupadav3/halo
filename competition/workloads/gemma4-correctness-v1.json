@@ -1,0 +1,550 @@
+{
+  "manifest_id": "gemma4-correctness-v1",
+  "version": 1,
+  "frozen": true,
+  "freeze_policy": "Never edit in place. A change is a new file with a new manifest_id and version; the sha256 of this file is announced in #halo-team before any run uses it and is recorded in every result.",
+  "scope": "Correctness stress only. Throughput numbers come from a separate FineWeb workload. Report every case; no case or seed may be chosen after seeing results.",
+  "model": {
+    "id": "google/gemma-4-26B-A4B-it",
+    "revision": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52"
+  },
+  "routing": {
+    "experts": 128,
+    "top_k": 8,
+    "dispatch_max_routed_rows": 16
+  },
+  "sliding_window_tokens": 1024,
+  "notation": "T = decoder input tokens in one forward pass (batch x padded length at prefill, batch at decode, pad rows included); M = routed rows = top_k x T. Expected values below are arithmetic to verify against values the harness records, not assumptions about step indices.",
+  "prompt_rule": {
+    "allowed_ids": "All vocabulary ids of the tokenizer at the pinned revision minus every special, added, reserved and media id. The harness resolves the list, records its length and sha256 per run, and fails if two runs disagree.",
+    "position_0": "BOS (prompt_lengths count BOS)",
+    "token": "allowed[int(sha256(f'{manifest_id}:{case_id}:{row}:{position}:{seed}').hexdigest(), 16) % len(allowed)] for row from 0 and position from 1",
+    "distinct_rows": "The harness must assert that no two rows of a case have identical real-token sequences."
+  },
+  "padding": {
+    "side": "left",
+    "pad_token": "tokenizer pad id",
+    "attention_mask": "0 on pad positions, 1 on real tokens"
+  },
+  "generation": {
+    "do_sample": false,
+    "forced_length": "min_new_tokens == max_new_tokens == new_tokens (EOS suppressed)",
+    "use_cache": true
+  },
+  "evidence_required_per_case": [
+    "input_ids sha256 (raw int64 bytes) and attention_mask sha256",
+    "allowed id list length and sha256",
+    "sha256 of raw logits bytes at every step for every row, plus generated ids",
+    "per step: absolute position, sliding-layer cache length and global-layer cache length actually used",
+    "per grouped-GEMM call: T, M, number of non-empty experts, max count, experts 0 and 127 non-empty, sha256 of raw offsets",
+    "base-first and candidate-first runs on one GPU UUID; A/A on C06 and C14",
+    "math flags, torch seed, source digests, GPU UUID"
+  ],
+  "on_generated_id_mismatch": "Teacher-forced replay both ways; report the first differing step and the top-2 logit margin there.",
+  "canonicalization": "sha256 of json.dumps(parsed_file, sort_keys=True, separators=(',', ':'), ensure_ascii=True).encode('ascii')",
+  "cases": [
+    {
+      "id": "C01",
+      "purpose": "prefill T=1; BOS-only prompt",
+      "optional": false,
+      "batch": 1,
+      "prompt_lengths": [
+        1
+      ],
+      "pad_counts": [
+        0
+      ],
+      "padded_length": 1,
+      "new_tokens": 32,
+      "seed": 4201,
+      "expected": {
+        "prefill_decoder_tokens": 1,
+        "prefill_routed_rows": 8,
+        "decode_decoder_tokens": 1,
+        "decode_routed_rows": 8,
+        "decode_routed_rows_within_dispatch_limit": true,
+        "max_experts_nonempty_decode": 8,
+        "padded_length_vs_window": "below",
+        "final_padded_length": 33
+      }
+    },
+    {
+      "id": "C02",
+      "purpose": "prefill T=2 (M=16, at the dispatch limit)",
+      "optional": false,
+      "batch": 1,
+      "prompt_lengths": [
+        2
+      ],
+      "pad_counts": [
+        0
+      ],
+      "padded_length": 2,
+      "new_tokens": 32,
+      "seed": 4202,
+      "expected": {
+        "prefill_decoder_tokens": 2,
+        "prefill_routed_rows": 16,
+        "decode_decoder_tokens": 1,
+        "decode_routed_rows": 8,
+        "decode_routed_rows_within_dispatch_limit": true,
+        "max_experts_nonempty_decode": 8,
+        "padded_length_vs_window": "below",
+        "final_padded_length": 34
+      }
+    },
+    {
+      "id": "C03",
+      "purpose": "prefill T=3 (M=24, just over the dispatch limit)",
+      "optional": false,
+      "batch": 1,
+      "prompt_lengths": [
+        3
+      ],
+      "pad_counts": [
+        0
+      ],
+      "padded_length": 3,
+      "new_tokens": 32,
+      "seed": 4203,
+      "expected": {
+        "prefill_decoder_tokens": 3,
+        "prefill_routed_rows": 24,
+        "decode_decoder_tokens": 1,
+        "decode_routed_rows": 8,
+        "decode_routed_rows_within_dispatch_limit": true,
+        "max_experts_nonempty_decode": 8,
+        "padded_length_vs_window": "below",
+        "final_padded_length": 35
+      }
+    },
+    {
+      "id": "C04",
+      "purpose": "batch 2, distinct rows; decode T=2 (M=16)",
+      "optional": false,
+      "batch": 2,
+      "prompt_lengths": [
+        2,
+        2
+      ],
+      "pad_counts": [
+        0,
+        0
+      ],
+      "padded_length": 2,
+      "new_tokens": 32,
+      "seed": 4204,
+      "expected": {
+        "prefill_decoder_tokens": 4,
+        "prefill_routed_rows": 32,
+        "decode_decoder_tokens": 2,
+        "decode_routed_rows": 16,
+        "decode_routed_rows_within_dispatch_limit": true,
+        "max_experts_nonempty_decode": 16,
+        "padded_length_vs_window": "below",
+        "final_padded_length": 34
+      }
+    },
+    {
+      "id": "C05",
+      "purpose": "batch 3, distinct rows; decode T=3 (M=24, above the limit)",
+      "optional": false,
+      "batch": 3,
+      "prompt_lengths": [
+        2,
+        2,
+        2
+      ],
+      "pad_counts": [
+        0,
+        0,
+        0
+      ],
+      "padded_length": 2,
+      "new_tokens": 32,
+      "seed": 4205,
+      "expected": {
+        "prefill_decoder_tokens": 6,
+        "prefill_routed_rows": 48,
+        "decode_decoder_tokens": 3,
+        "decode_routed_rows": 24,
+        "decode_routed_rows_within_dispatch_limit": false,
+        "max_experts_nonempty_decode": 24,
+        "padded_length_vs_window": "below",
+        "final_padded_length": 34
+      }
+    },
+    {
+      "id": "C06",
+      "purpose": "existing smoke length, batch 1",
+      "optional": false,
+      "batch": 1,
+      "prompt_lengths": [
+        128
+      ],
+      "pad_counts": [
+        0
+      ],
+      "padded_length": 128,
+      "new_tokens": 32,
+      "seed": 4206,
+      "expected": {
+        "prefill_decoder_tokens": 128,
+        "prefill_routed_rows": 1024,
+        "decode_decoder_tokens": 1,
+        "decode_routed_rows": 8,
+        "decode_routed_rows_within_dispatch_limit": true,
+        "max_experts_nonempty_decode": 8,
+        "padded_length_vs_window": "below",
+        "final_padded_length": 160
+      }
+    },
+    {
+      "id": "C07",
+      "purpose": "batch 2, distinct rows, no padding",
+      "optional": false,
+      "batch": 2,
+      "prompt_lengths": [
+        128,
+        128
+      ],
+      "pad_counts": [
+        0,
+        0
+      ],
+      "padded_length": 128,
+      "new_tokens": 32,
+      "seed": 4207,
+      "expected": {
+        "prefill_decoder_tokens": 256,
+        "prefill_routed_rows": 2048,
+        "decode_decoder_tokens": 2,
+        "decode_routed_rows": 16,
+        "decode_routed_rows_within_dispatch_limit": true,
+        "max_experts_nonempty_decode": 16,
+        "padded_length_vs_window": "below",
+        "final_padded_length": 160
+      }
+    },
+    {
+      "id": "C08",
+      "purpose": "batch 3, distinct rows, no padding",
+      "optional": false,
+      "batch": 3,
+      "prompt_lengths": [
+        128,
+        128,
+        128
+      ],
+      "pad_counts": [
+        0,
+        0,
+        0
+      ],
+      "padded_length": 128,
+      "new_tokens": 32,
+      "seed": 4208,
+      "expected": {
+        "prefill_decoder_tokens": 384,
+        "prefill_routed_rows": 3072,
+        "decode_decoder_tokens": 3,
+        "decode_routed_rows": 24,
+        "decode_routed_rows_within_dispatch_limit": false,
+        "max_experts_nonempty_decode": 24,
+        "padded_length_vs_window": "below",
+        "final_padded_length": 160
+      }
+    },
+    {
+      "id": "C09",
+      "purpose": "batch 2, real left padding (31)",
+      "optional": false,
+      "batch": 2,
+      "prompt_lengths": [
+        128,
+        97
+      ],
+      "pad_counts": [
+        0,
+        31
+      ],
+      "padded_length": 128,
+      "new_tokens": 32,
+      "seed": 4209,
+      "expected": {
+        "prefill_decoder_tokens": 256,
+        "prefill_routed_rows": 2048,
+        "decode_decoder_tokens": 2,
+        "decode_routed_rows": 16,
+        "decode_routed_rows_within_dispatch_limit": true,
+        "max_experts_nonempty_decode": 16,
+        "padded_length_vs_window": "below",
+        "final_padded_length": 160
+      }
+    },
+    {
+      "id": "C10",
+      "purpose": "batch 3, mixed left padding (0, 31, 112)",
+      "optional": false,
+      "batch": 3,
+      "prompt_lengths": [
+        128,
+        97,
+        16
+      ],
+      "pad_counts": [
+        0,
+        31,
+        112
+      ],
+      "padded_length": 128,
+      "new_tokens": 32,
+      "seed": 4210,
+      "expected": {
+        "prefill_decoder_tokens": 384,
+        "prefill_routed_rows": 3072,
+        "decode_decoder_tokens": 3,
+        "decode_routed_rows": 24,
+        "decode_routed_rows_within_dispatch_limit": false,
+        "max_experts_nonempty_decode": 24,
+        "padded_length_vs_window": "below",
+        "final_padded_length": 160
+      }
+    },
+    {
+      "id": "C11",
+      "purpose": "batch 2, heavy left padding (112)",
+      "optional": false,
+      "batch": 2,
+      "prompt_lengths": [
+        128,
+        16
+      ],
+      "pad_counts": [
+        0,
+        112
+      ],
+      "padded_length": 128,
+      "new_tokens": 32,
+      "seed": 4211,
+      "expected": {
+        "prefill_decoder_tokens": 256,
+        "prefill_routed_rows": 2048,
+        "decode_decoder_tokens": 2,
+        "decode_routed_rows": 16,
+        "decode_routed_rows_within_dispatch_limit": true,
+        "max_experts_nonempty_decode": 16,
+        "padded_length_vs_window": "below",
+        "final_padded_length": 160
+      }
+    },
+    {
+      "id": "C12",
+      "purpose": "padded length one below the sliding window",
+      "optional": false,
+      "batch": 1,
+      "prompt_lengths": [
+        1023
+      ],
+      "pad_counts": [
+        0
+      ],
+      "padded_length": 1023,
+      "new_tokens": 32,
+      "seed": 4212,
+      "expected": {
+        "prefill_decoder_tokens": 1023,
+        "prefill_routed_rows": 8184,
+        "decode_decoder_tokens": 1,
+        "decode_routed_rows": 8,
+        "decode_routed_rows_within_dispatch_limit": true,
+        "max_experts_nonempty_decode": 8,
+        "padded_length_vs_window": "below",
+        "final_padded_length": 1055
+      }
+    },
+    {
+      "id": "C13",
+      "purpose": "padded length equal to the sliding window",
+      "optional": false,
+      "batch": 1,
+      "prompt_lengths": [
+        1024
+      ],
+      "pad_counts": [
+        0
+      ],
+      "padded_length": 1024,
+      "new_tokens": 32,
+      "seed": 4213,
+      "expected": {
+        "prefill_decoder_tokens": 1024,
+        "prefill_routed_rows": 8192,
+        "decode_decoder_tokens": 1,
+        "decode_routed_rows": 8,
+        "decode_routed_rows_within_dispatch_limit": true,
+        "max_experts_nonempty_decode": 8,
+        "padded_length_vs_window": "equal",
+        "final_padded_length": 1056
+      }
+    },
+    {
+      "id": "C14",
+      "purpose": "padded length one above the sliding window",
+      "optional": false,
+      "batch": 1,
+      "prompt_lengths": [
+        1025
+      ],
+      "pad_counts": [
+        0
+      ],
+      "padded_length": 1025,
+      "new_tokens": 32,
+      "seed": 4214,
+      "expected": {
+        "prefill_decoder_tokens": 1025,
+        "prefill_routed_rows": 8200,
+        "decode_decoder_tokens": 1,
+        "decode_routed_rows": 8,
+        "decode_routed_rows_within_dispatch_limit": true,
+        "max_experts_nonempty_decode": 8,
+        "padded_length_vs_window": "above",
+        "final_padded_length": 1057
+      }
+    },
+    {
+      "id": "C15",
+      "purpose": "padded length below the window, decode grows past it",
+      "optional": false,
+      "batch": 1,
+      "prompt_lengths": [
+        1000
+      ],
+      "pad_counts": [
+        0
+      ],
+      "padded_length": 1000,
+      "new_tokens": 64,
+      "seed": 4215,
+      "expected": {
+        "prefill_decoder_tokens": 1000,
+        "prefill_routed_rows": 8000,
+        "decode_decoder_tokens": 1,
+        "decode_routed_rows": 8,
+        "decode_routed_rows_within_dispatch_limit": true,
+        "max_experts_nonempty_decode": 8,
+        "padded_length_vs_window": "below",
+        "final_padded_length": 1064
+      }
+    },
+    {
+      "id": "C16",
+      "purpose": "batch 2, padding 25, padded length above the window",
+      "optional": false,
+      "batch": 2,
+      "prompt_lengths": [
+        1025,
+        1000
+      ],
+      "pad_counts": [
+        0,
+        25
+      ],
+      "padded_length": 1025,
+      "new_tokens": 64,
+      "seed": 4216,
+      "expected": {
+        "prefill_decoder_tokens": 2050,
+        "prefill_routed_rows": 16400,
+        "decode_decoder_tokens": 2,
+        "decode_routed_rows": 16,
+        "decode_routed_rows_within_dispatch_limit": true,
+        "max_experts_nonempty_decode": 16,
+        "padded_length_vs_window": "above",
+        "final_padded_length": 1089
+      }
+    },
+    {
+      "id": "C17",
+      "purpose": "batch 3, mixed padding (0, 1, 25), all three boundary lengths",
+      "optional": false,
+      "batch": 3,
+      "prompt_lengths": [
+        1025,
+        1024,
+        1000
+      ],
+      "pad_counts": [
+        0,
+        1,
+        25
+      ],
+      "padded_length": 1025,
+      "new_tokens": 64,
+      "seed": 4217,
+      "expected": {
+        "prefill_decoder_tokens": 3075,
+        "prefill_routed_rows": 24600,
+        "decode_decoder_tokens": 3,
+        "decode_routed_rows": 24,
+        "decode_routed_rows_within_dispatch_limit": false,
+        "max_experts_nonempty_decode": 24,
+        "padded_length_vs_window": "above",
+        "final_padded_length": 1089
+      }
+    },
+    {
+      "id": "C18",
+      "purpose": "long context, global-layer cache far past the window",
+      "optional": false,
+      "batch": 1,
+      "prompt_lengths": [
+        4096
+      ],
+      "pad_counts": [
+        0
+      ],
+      "padded_length": 4096,
+      "new_tokens": 32,
+      "seed": 4218,
+      "expected": {
+        "prefill_decoder_tokens": 4096,
+        "prefill_routed_rows": 32768,
+        "decode_decoder_tokens": 1,
+        "decode_routed_rows": 8,
+        "decode_routed_rows_within_dispatch_limit": true,
+        "max_experts_nonempty_decode": 8,
+        "padded_length_vs_window": "above",
+        "final_padded_length": 4128
+      }
+    },
+    {
+      "id": "C19",
+      "purpose": "optional: batch 2 long context with padding 1096",
+      "optional": true,
+      "batch": 2,
+      "prompt_lengths": [
+        4096,
+        3000
+      ],
+      "pad_counts": [
+        0,
+        1096
+      ],
+      "padded_length": 4096,
+      "new_tokens": 32,
+      "seed": 4219,
+      "expected": {
+        "prefill_decoder_tokens": 8192,
+        "prefill_routed_rows": 65536,
+        "decode_decoder_tokens": 2,
+        "decode_routed_rows": 16,
+        "decode_routed_rows_within_dispatch_limit": true,
+        "max_experts_nonempty_decode": 16,
+        "padded_length_vs_window": "above",
+        "final_padded_length": 4128
+      }
+    }
+  ]
+}

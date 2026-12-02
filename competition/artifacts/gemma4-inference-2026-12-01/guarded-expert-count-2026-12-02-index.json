@@ -1,0 +1,125 @@
+{
+  "scope": "Isolated full-call row-cap falsifier; historical failures retained; no model or promoted-method result",
+  "payloads": {
+    "guarded-expert-count-001-executed-probe.py.gz": {
+      "bytes": 7966,
+      "sha256": "2e8b64f0f6aa0bc2efa7c0d94816fd9725dc8e20da5930043ea56264da86cdae",
+      "source": "git 9715e4238e7036d96748b938dd3d719b8302a009:scripts/benchmarks/gemma4_inference/guarded_sparse_probe.py",
+      "source_sha256": "ac74a059d4c53e73cf3eeb8bb8a7e8eced3559aac33f872ee5dbc138cb28341f"
+    },
+    "guarded-expert-count-001-runner.json": {
+      "bytes": 432485,
+      "sha256": "015457ef4e413fb42939b184414d49afcb80ef85d02a043a83cd7213386bf586",
+      "source": "Modal Volume halo-gemma4-inference/runs/guarded-expert-count-001/runner.json",
+      "source_sha256": "03dee2f1ca8f1c4b8e7ffecc57dac3a2ad4a1716f5cf3f24a243a8c1c87ec1cf"
+    },
+    "guarded-expert-count-001-kernel-result.json": {
+      "bytes": 641167,
+      "sha256": "859a90190fa4c5f82e50097c2b68e131453ff8c8f99a71be9d3042019b35d0a6",
+      "source": "Modal Volume halo-gemma4-inference/runs/guarded-expert-count-001/kernel/result.json",
+      "source_sha256": "4827dfe52c6b04a02e7895168ad615d91a1307f48e2a2242d199763f9cba2a9c"
+    },
+    "guarded-expert-count-001-worker.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/guarded-expert-count-001/worker.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "guarded-expert-count-001-client.log.gz": {
+      "bytes": 2197,
+      "sha256": "dcb6ef5af445dd3a8f12daabc0e2fe06df1b4b3facc93adde9375bb511e4591d",
+      "source": "Local completed client log guarded-expert-count-001.log",
+      "source_sha256": "9ad222cbed6d6ccff45a1a3b8bd1fa6ed3c6f0e8a24e3418e6d388f56034ed66"
+    },
+    "cpu-expert-count-validation-001-runner.json": {
+      "bytes": 431803,
+      "sha256": "eb9ac4285c38b3198ac27d06a4029fbd7ed461c074038b11821c6eb8b4949cab",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-expert-count-validation-001/runner.json",
+      "source_sha256": "e0802f6668e70f4911db707c3688febc308c1340c2833ef15442db3baf64bfe9"
+    },
+    "cpu-expert-count-validation-001-validation.json": {
+      "bytes": 2287,
+      "sha256": "ffd354db4c191dcc075e80e122224cc2cb440bb23bee317c77b818d2e205b907",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-expert-count-validation-001/validation.json",
+      "source_sha256": "157ab7c9a40a54853a75534011020eb594e24c79c9ed81a48175bd9264fea213"
+    },
+    "cpu-expert-count-validation-001-ruff.log.gz": {
+      "bytes": 39,
+      "sha256": "7162964741fdb747d7ab27df2d1a1b64fa0636c4b7fe50ea8493de14cb62cbd4",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-expert-count-validation-001/ruff.log",
+      "source_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    "cpu-expert-count-validation-001-format.log.gz": {
+      "bytes": 49,
+      "sha256": "5d0fe3c8e872f09a064ba384921f8129122145654ae927f6f5b702c820aa8587",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-expert-count-validation-001/format.log",
+      "source_sha256": "fbd23f3aaa507712fe2f600eccecf157d64be0e7da9d4ffdcb27dfc54d87703d"
+    },
+    "cpu-expert-count-validation-001-hub-seed.log.gz": {
+      "bytes": 1186,
+      "sha256": "4152aab35a28f03579ef1cc9782bba6f833095917246db139aae8906c1380b50",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-expert-count-validation-001/hub-seed.log",
+      "source_sha256": "7e7668fcfb5c28520423748f03331817c7eb08ed2bb598a83284e227ce56269e"
+    },
+    "cpu-expert-count-validation-001-cpu-kernels.log.gz": {
+      "bytes": 1076,
+      "sha256": "a0ec422ca346643f60547d052d95d1e85343e6c8d5b43dcc3e892fa071a94b89",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-expert-count-validation-001/cpu-kernels.log",
+      "source_sha256": "65119e860fb2adb9f8600b5cdd3c783eee647e592c8032426f7f02ab4092dbc9"
+    },
+    "cpu-expert-count-validation-001-cpu-kernels.xml.gz": {
+      "bytes": 3547,
+      "sha256": "6ed2ceb6e0189bb44df4218bbe4bf18790b4a858ffe56be4a56026726138dc47",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-expert-count-validation-001/cpu-kernels.xml",
+      "source_sha256": "024ba542baa2fca609cd895b6effbe021df86611ec020354055c908c2eb31de4"
+    },
+    "cpu-expert-count-validation-001-cpu-conventions.log.gz": {
+      "bytes": 2132,
+      "sha256": "3f474143becc063c3b99a2e45bcfd4921d6eade3ac368aa2ce9bfe5095f54acd",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-expert-count-validation-001/cpu-conventions.log",
+      "source_sha256": "8b6ac31553f3080ddcc34e66dd55732c41106e22ac067cd82f795ffd6be2374a"
+    },
+    "cpu-expert-count-validation-001-cpu-conventions.xml.gz": {
+      "bytes": 15626,
+      "sha256": "a40a61c67f16544db9829ddfd58ec9fe499b78c296ef62415598411c94a94d01",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-expert-count-validation-001/cpu-conventions.xml",
+      "source_sha256": "5a815a96b4798019e2c0773e512af202f3c6228253f23d7a3f5b222f1e9afaef"
+    },
+    "cpu-expert-count-validation-001-client.log.gz": {
+      "bytes": 1911,
+      "sha256": "04ed82a2445cfa670943e4ca23f020824cb6b7691268382a34224bbb8ef32970",
+      "source": "Local completed client log cpu-expert-count-validation-001.log",
+      "source_sha256": "0fb2fb1ea67dcfa60ceeb0d4fdc0f0f9b66fcbed0aa0d34e1a0904dcf84eca67"
+    },
+    "guarded-expert-count-001-timing-summary.json": {
+      "bytes": 44575,
+      "sha256": "52e5224f0c4be3bb3be3582353754555c5bd7413de389192019b6ae00938726f",
+      "source": "Root full74-cell timing arithmetic from original kernel report; local halo-guarded-expert-count-001-timing-summary.json",
+      "source_sha256": "1979decabeb7b6ae94dd0706a18cab56d63e63e85e85daa07d8c0f3767b7864f"
+    },
+    "guarded-expert-count-001-independent-audit.json": {
+      "bytes": 87289,
+      "sha256": "ab4fb5af5741b533aaf544a11cc7146475ff06c148b87dc56973c2597cdd2676",
+      "source": "Read-only audit/lifecycle report, local halo-guarded-expert-count-001-independent-audit.json",
+      "source_sha256": "6778aa33ad4d95c82ef3fcb1eadfeaf20e0e37bf9e087dccd90fdfba2bc8a5e3"
+    },
+    "guarded-expert-count-001-original-audit.json": {
+      "bytes": 940,
+      "sha256": "ea8e4d4b70f1b647357ac399071eba4e0d4dbc104924488dc6af81e7d2ca8919",
+      "source": "Read-only audit/lifecycle report, local halo-guarded-expert-count-001-original-audit.json",
+      "source_sha256": "3d1d90f1092c535af913aed113457a881cde8f76e03d64abb6028e70f7a750e7"
+    },
+    "guarded-expert-count-001-payload-audit.json": {
+      "bytes": 14127,
+      "sha256": "c20404457c9dff13a16d2beaa18cc0a7c0c65c90dce3c0c4b6539079e64ea606",
+      "source": "Read-only audit/lifecycle report, local halo-competition-expert-count-evidence-audit.json",
+      "source_sha256": "905fa22e1487e99094583a113cacb740078f4d5dffd943853ee8329dbb0034c0"
+    },
+    "guarded-study-app-states.json": {
+      "bytes": 1005,
+      "sha256": "b43bf3e43e01163d6c1d4db0fb6ba28d2895d137561ae9caf1c053988c39dabc",
+      "source": "Read-only audit/lifecycle report, local halo-guarded-study-app-states.json",
+      "source_sha256": "5f50e1d21de2eebd527d6aba953fb07ebd644e1a6bdb6b902290e279ab2abdf1"
+    }
+  }
+}

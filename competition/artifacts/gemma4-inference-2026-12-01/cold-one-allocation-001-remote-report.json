@@ -1,0 +1,124 @@
+{
+  "kind": "development cold one-allocation check",
+  "status": "passed",
+  "wrapper_sha256": "173306c5b56e2ba46f08ac5f6973f65fdf1147a4f0347999d9371dcb68c3ea67",
+  "initial_volume_entries": [],
+  "gpu_uuid": "GPU-4272527d-64cd-0159-939a-db58a5cd9acb",
+  "source_digest": "1ee9e4b757f3cfb6c64653ab3df974e3fd5e4daf1693619940ac2746c2100b4e",
+  "baseline_source_digest": "b35223a841ff7814162e3cfeb02883fb28674fe296d867c61d09cad608a339df",
+  "official_source_digest": "b4d9468167cb8b9042145e7a2599beb654d3d276f918de99eed09b64499513dc",
+  "harness_bundle_sha256": "a1ddc6a4f4d74a2cb737b36e6a31bdfb09fbca19eae32646ed710d57bcf598cb",
+  "image_builder_version": "2025.06",
+  "cpu": 4,
+  "memory_gib": 128,
+  "stages": [
+    {
+      "stage": "prefetch",
+      "budget_seconds": 450,
+      "elapsed_seconds": 62.701668255,
+      "runner": "runs/cold-prefetch/runner.json",
+      "gpu_uuid": "GPU-4272527d-64cd-0159-939a-db58a5cd9acb",
+      "source_digest": "1ee9e4b757f3cfb6c64653ab3df974e3fd5e4daf1693619940ac2746c2100b4e",
+      "baseline_source_digest": "b35223a841ff7814162e3cfeb02883fb28674fe296d867c61d09cad608a339df",
+      "official_source_digest": "b4d9468167cb8b9042145e7a2599beb654d3d276f918de99eed09b64499513dc",
+      "harness_bundle_sha256": "a1ddc6a4f4d74a2cb737b36e6a31bdfb09fbca19eae32646ed710d57bcf598cb"
+    },
+    {
+      "stage": "inputs",
+      "budget_seconds": 180,
+      "elapsed_seconds": 17.493656529000006,
+      "runner": "runs/cold-inputs/runner.json",
+      "gpu_uuid": "GPU-4272527d-64cd-0159-939a-db58a5cd9acb",
+      "source_digest": "1ee9e4b757f3cfb6c64653ab3df974e3fd5e4daf1693619940ac2746c2100b4e",
+      "baseline_source_digest": "b35223a841ff7814162e3cfeb02883fb28674fe296d867c61d09cad608a339df",
+      "official_source_digest": "b4d9468167cb8b9042145e7a2599beb654d3d276f918de99eed09b64499513dc",
+      "harness_bundle_sha256": "a1ddc6a4f4d74a2cb737b36e6a31bdfb09fbca19eae32646ed710d57bcf598cb"
+    },
+    {
+      "stage": "orders",
+      "budget_seconds": 1632,
+      "elapsed_seconds": 165.720527349,
+      "runner": "runs/cold-orders/runner.json",
+      "gpu_uuid": "GPU-4272527d-64cd-0159-939a-db58a5cd9acb",
+      "source_digest": "1ee9e4b757f3cfb6c64653ab3df974e3fd5e4daf1693619940ac2746c2100b4e",
+      "baseline_source_digest": "b35223a841ff7814162e3cfeb02883fb28674fe296d867c61d09cad608a339df",
+      "official_source_digest": "b4d9468167cb8b9042145e7a2599beb654d3d276f918de99eed09b64499513dc",
+      "harness_bundle_sha256": "a1ddc6a4f4d74a2cb737b36e6a31bdfb09fbca19eae32646ed710d57bcf598cb"
+    }
+  ],
+  "prepared_input_sha256": "beb568720d508c2dccdf7b2ed736ff7156138f6ad6a74036294646792928720c",
+  "installed_attention": [
+    {
+      "order": "base-first",
+      "side": "base",
+      "attention": "sdpa_flex_sliding"
+    },
+    {
+      "order": "base-first",
+      "side": "candidate",
+      "attention": "sdpa_flex_sliding"
+    },
+    {
+      "order": "candidate-first",
+      "side": "candidate",
+      "attention": "sdpa_flex_sliding"
+    },
+    {
+      "order": "candidate-first",
+      "side": "base",
+      "attention": "sdpa_flex_sliding"
+    }
+  ],
+  "orders": {
+    "kind": "balanced process-order comparison",
+    "mode": "base-candidate",
+    "protocol": "ABBA",
+    "labels": "A=base side; B=candidate side; aa mode runs official-base source on both sides",
+    "order_sequence": [
+      "base-first",
+      "candidate-first"
+    ],
+    "process_order": [
+      "base",
+      "candidate",
+      "candidate",
+      "base"
+    ],
+    "harness_bundle_sha256": "a1ddc6a4f4d74a2cb737b36e6a31bdfb09fbca19eae32646ed710d57bcf598cb",
+    "comparisons": {
+      "base-first": {
+        "comparison": "/cache/runs/cold-orders/order-base-first/comparison.json",
+        "throughput_ratio": 1.100677553592772
+      },
+      "candidate-first": {
+        "comparison": "/cache/runs/cold-orders/order-candidate-first/comparison.json",
+        "throughput_ratio": 1.0856400295007202
+      }
+    },
+    "process_gpus": [
+      {
+        "order": "base-first",
+        "side": "base",
+        "gpu_uuid": "GPU-4272527d-64cd-0159-939a-db58a5cd9acb"
+      },
+      {
+        "order": "base-first",
+        "side": "candidate",
+        "gpu_uuid": "GPU-4272527d-64cd-0159-939a-db58a5cd9acb"
+      },
+      {
+        "order": "candidate-first",
+        "side": "candidate",
+        "gpu_uuid": "GPU-4272527d-64cd-0159-939a-db58a5cd9acb"
+      },
+      {
+        "order": "candidate-first",
+        "side": "base",
+        "gpu_uuid": "GPU-4272527d-64cd-0159-939a-db58a5cd9acb"
+      }
+    ],
+    "status": "passed",
+    "gpu_uuid": "GPU-4272527d-64cd-0159-939a-db58a5cd9acb"
+  },
+  "allocation_seconds": 247.829252474
+}

@@ -1,0 +1,173 @@
+{
+  "scope": "Isolated full-call row-cap falsifier; historical failures retained; no model or promoted-method result",
+  "payloads": {
+    "guarded-sparse-001-runner.json": {
+      "bytes": 427284,
+      "sha256": "cfb9bc3077a23d318c1bffb4f07792a044bbf8c229cb41b2d4817d6d4a56de8d",
+      "source": "Modal Volume halo-gemma4-inference/runs/guarded-sparse-001/runner.json",
+      "source_sha256": "d65105e0483f9425bd78311ef9e24fad113de821b916df2a16991b54eb82b319"
+    },
+    "guarded-sparse-001-kernel-result.json": {
+      "bytes": 242321,
+      "sha256": "41049a8f5d0d786715a82e4783866f4b307400a57736f9f5584e48fd505f9a11",
+      "source": "Modal Volume halo-gemma4-inference/runs/guarded-sparse-001/kernel/result.json",
+      "source_sha256": "4437f17cfde32e12a21da20cfc763b06ebb35a859d8e30ecc4ecf56e151d0056"
+    },
+    "guarded-sparse-001-worker.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/guarded-sparse-001/worker.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "guarded-sparse-001-client.log.gz": {
+      "bytes": 2073,
+      "sha256": "57b39e530915abee8ba1a25b5bb38200b36da70f0954e70b899a010e65095b8d",
+      "source": "Local completed client log guarded-sparse-001.log",
+      "source_sha256": "364becc48ae3e36a0154b653aa942fb28be432936a1e4ac986b23dc476b85458"
+    },
+    "cpu-guarded-sparse-validation-001-runner.json": {
+      "bytes": 427152,
+      "sha256": "85ba6b1e53b82ebb34970eabbdf601501a5c39ccd621b9bd720bd69757a7e2a9",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-guarded-sparse-validation-001/runner.json",
+      "source_sha256": "5cf22e23b4b651dd840e4af99347b64af69b65b49eb463d9eb7fbd57631ac374"
+    },
+    "cpu-guarded-sparse-validation-001-validation.json": {
+      "bytes": 2169,
+      "sha256": "4e087904ea4280f70a651ca6d5e37e61ed66e51f85141bbd83e85b9c41b7ade1",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-guarded-sparse-validation-001/validation.json",
+      "source_sha256": "6c386c6a2dde3de90702e68208386ae03af4cf7a8a4a3f4fce76e6fa39adaa1d"
+    },
+    "cpu-guarded-sparse-validation-001-ruff.log.gz": {
+      "bytes": 39,
+      "sha256": "7162964741fdb747d7ab27df2d1a1b64fa0636c4b7fe50ea8493de14cb62cbd4",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-guarded-sparse-validation-001/ruff.log",
+      "source_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    "cpu-guarded-sparse-validation-001-format.log.gz": {
+      "bytes": 49,
+      "sha256": "5d0fe3c8e872f09a064ba384921f8129122145654ae927f6f5b702c820aa8587",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-guarded-sparse-validation-001/format.log",
+      "source_sha256": "fbd23f3aaa507712fe2f600eccecf157d64be0e7da9d4ffdcb27dfc54d87703d"
+    },
+    "cpu-guarded-sparse-validation-001-hub-seed.log.gz": {
+      "bytes": 904,
+      "sha256": "40c940f690c5ed199e7d184b64ef94f4400f6032bbb509b7f7455493c9e863a9",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-guarded-sparse-validation-001/hub-seed.log",
+      "source_sha256": "2dd53b2fa167cf660317dd760dd963eb1ae7130681daf0393b3fbfafba6e25c4"
+    },
+    "cpu-guarded-sparse-validation-001-cpu-kernels.log.gz": {
+      "bytes": 1061,
+      "sha256": "1c210cb3424a7636be9282bcdf08dc6c418d640a4159b4a12c94242d5ba4ec3b",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-guarded-sparse-validation-001/cpu-kernels.log",
+      "source_sha256": "d161d511a95e0845deabb76dceeaa1e3c02f418713b2bbb9cb98d6368c215e18"
+    },
+    "cpu-guarded-sparse-validation-001-cpu-kernels.xml.gz": {
+      "bytes": 3248,
+      "sha256": "cd41644960e28ceb024dcf7b0cb856d0a56cfc28d70d3d49a333e782f34b30e2",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-guarded-sparse-validation-001/cpu-kernels.xml",
+      "source_sha256": "b3c33a9c95616ee42f96e6948de4954f42b21b0a02e3d40f7d70bcf6acec56ea"
+    },
+    "cpu-guarded-sparse-validation-001-cpu-conventions.log.gz": {
+      "bytes": 2562,
+      "sha256": "cf3bb093b39f484e413fd6b0dadcb7008c5cb75fe7ec4e3a3a490a459d5a1e48",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-guarded-sparse-validation-001/cpu-conventions.log",
+      "source_sha256": "55418b1d66a96a908c03aabd04c9ff147acbff5b3f3279cb07573989c4cb71b6"
+    },
+    "cpu-guarded-sparse-validation-001-cpu-conventions.xml.gz": {
+      "bytes": 15973,
+      "sha256": "728a0eed8d615b322ac6214d937ead4d8f603c0308b44f244d260f60b41cc120",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-guarded-sparse-validation-001/cpu-conventions.xml",
+      "source_sha256": "c9e92d97478c44198a5d17cab319f2aa3c9b1f50eb4df1f4d9327bbe0b3afd51"
+    },
+    "cpu-guarded-sparse-validation-001-client.log.gz": {
+      "bytes": 608,
+      "sha256": "c282b6b6063a155b06982bf336c160ee38e9db32eb644677d0302d2756e7cc1c",
+      "source": "Local completed client log cpu-guarded-sparse-validation-001.log",
+      "source_sha256": "0628379fd6afe51cf76bf2da52f3d52f106afc58335fac081434c9485d2e025f"
+    },
+    "guarded-sparse-001-executed-probe.py.gz": {
+      "bytes": 5656,
+      "sha256": "dde34d9a16dba06c478b30f5f8782eb071516d284033ae96103f5eef2fcde25a",
+      "source": "git 63972d44bf86dcb786d07e46788d2c1f2e96be09:scripts/benchmarks/gemma4_inference/guarded_sparse_probe.py",
+      "source_sha256": "a4428fcdb0d020d5b4bf6c803f43b0ee1e6aa5f1561e7926e32245ba99343dc1"
+    },
+    "guarded-sparse-001-independent-audit.json": {
+      "bytes": 19788,
+      "sha256": "366702590e5511300c23c0d0cdf6760cc03658675ab34950ca92acdb0f573423",
+      "source": "Independent read-only audit, local halo-guarded-sparse-001-independent-audit.json",
+      "source_sha256": "a670b55ce3ff771dac44448e7fbea40af2a136dc4fb638c4a668b135abd94b25"
+    },
+    "guarded-sparse-001-original-audit.json": {
+      "bytes": 907,
+      "sha256": "810261d0362b9e4685fc89cd755f265a79f0a941c4fb1ccecf113c4bb82c7df6",
+      "source": "Independent read-only audit, local halo-guarded-sparse-001-original-audit.json",
+      "source_sha256": "ec18ad905fe92edacc492afe123da09fac6ebdfcb050c9b4a3c30c48ade1e66c"
+    },
+    "cpu-guarded-sparse-validation-002-runner.json": {
+      "bytes": 426911,
+      "sha256": "fcab21d683f73d0109bca34b00acb786294fe29c4de18409f449360f9bd3e82e",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-guarded-sparse-validation-002/runner.json",
+      "source_sha256": "7c9836bb42c049991c10fefcb043ef16f8feed43a69507efab627fd867dcbdb0"
+    },
+    "cpu-guarded-sparse-validation-002-validation.json": {
+      "bytes": 2304,
+      "sha256": "3b9526361610568c2d3ea62b839289fbc7a3874ead56963d577e5289deab9e82",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-guarded-sparse-validation-002/validation.json",
+      "source_sha256": "f9e6aec71e26930c525e339cbb069c1fc79186e3c04130667d33f5a76d6f3507"
+    },
+    "cpu-guarded-sparse-validation-002-ruff.log.gz": {
+      "bytes": 39,
+      "sha256": "7162964741fdb747d7ab27df2d1a1b64fa0636c4b7fe50ea8493de14cb62cbd4",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-guarded-sparse-validation-002/ruff.log",
+      "source_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    "cpu-guarded-sparse-validation-002-format.log.gz": {
+      "bytes": 49,
+      "sha256": "5d0fe3c8e872f09a064ba384921f8129122145654ae927f6f5b702c820aa8587",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-guarded-sparse-validation-002/format.log",
+      "source_sha256": "fbd23f3aaa507712fe2f600eccecf157d64be0e7da9d4ffdcb27dfc54d87703d"
+    },
+    "cpu-guarded-sparse-validation-002-hub-seed.log.gz": {
+      "bytes": 967,
+      "sha256": "16e964a079f6c17c05b5c818f03277b08b722341a26fb11add91cc8a60706c76",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-guarded-sparse-validation-002/hub-seed.log",
+      "source_sha256": "a6af78238af26357283212a93bd9337b5a7d82c507233f81e7145103ffb4874f"
+    },
+    "cpu-guarded-sparse-validation-002-cpu-kernels.log.gz": {
+      "bytes": 1062,
+      "sha256": "19fbee7d8aa8498ee0cc0a8111bba8cfb6cf0b4c2f5ccff31887d63182e5b201",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-guarded-sparse-validation-002/cpu-kernels.log",
+      "source_sha256": "3708228379d9ad07361a3b9fb94fb4a618cc1762cfd3b3d3b461608d75f8b8cb"
+    },
+    "cpu-guarded-sparse-validation-002-cpu-kernels.xml.gz": {
+      "bytes": 3274,
+      "sha256": "f4cbc4dbe4b6f62a96f803eba9cf983ed31b6cad0a096480e519db5fe07cd1f9",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-guarded-sparse-validation-002/cpu-kernels.xml",
+      "source_sha256": "18ebccb6a427d165edf5c3e2bdce0259d89699233f4db6a083d7a1a311353ff6"
+    },
+    "cpu-guarded-sparse-validation-002-cpu-conventions.log.gz": {
+      "bytes": 2133,
+      "sha256": "3811a0337bd243edec19ad0ed07a673504dd7344da7abaa19281bd9abd94fdbe",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-guarded-sparse-validation-002/cpu-conventions.log",
+      "source_sha256": "3513a63efcbcec95383b63098ab53e7ffcd538d48ba4b08871612cda5ba87b74"
+    },
+    "cpu-guarded-sparse-validation-002-cpu-conventions.xml.gz": {
+      "bytes": 15592,
+      "sha256": "01d57310ca0b1e4e972eafb0b2064415ffa867331fcf11cefeec1105bb72b718",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-guarded-sparse-validation-002/cpu-conventions.xml",
+      "source_sha256": "34a37795f685fb4a5cf03264bb4705119f55e41dc8249a41f584f00af02d2c74"
+    },
+    "cpu-guarded-sparse-validation-002-client.log.gz": {
+      "bytes": 1869,
+      "sha256": "312d6eb0c1eeeddc4f14dbdf7547808dd013d5c6f883dd7ff8baaa83ee97930b",
+      "source": "Local completed client log cpu-guarded-sparse-validation-002.log",
+      "source_sha256": "10adc160e041277542c1c71118020d7fe9e49b576c45cde474510954ee7355fd"
+    },
+    "guarded-sparse-001-payload-audit.json": {
+      "bytes": 21718,
+      "sha256": "1a305270e93eadc11c3cdca942d64b147c03815efc3e2cde2bd9fe98d5d7e399",
+      "source": "Independent original27-payload audit, local halo-competition-guarded-sparse-audit.json",
+      "source_sha256": "7b3dd8e0a1e50ccb67532f73c4acad9f8531257ac5595737c3ade1b452dc6524"
+    }
+  }
+}

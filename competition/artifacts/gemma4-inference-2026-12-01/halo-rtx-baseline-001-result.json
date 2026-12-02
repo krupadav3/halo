@@ -1,0 +1,115 @@
+{
+  "arguments": {
+    "batch_size": 1,
+    "cache_dir": "/cache/huggingface/hub",
+    "expected_source_digest": "921a00af7fb84038c5bbda80af06a4725ffecafebfbed3a7088071100196433a",
+    "gpu_name": "RTX PRO 6000",
+    "min_free_disk_gib": 100.0,
+    "min_free_gpu_gib": 70,
+    "min_free_ram_gib": 32.0,
+    "new_tokens": 128,
+    "no_grouped_gemm": false,
+    "output_dir": "/__modal/volumes/vo-r11gv5ATnpu56z9tXeQlTA/runs/rtx-baseline-001/baseline",
+    "prompt_tokens": 128,
+    "repeats": 3,
+    "seed": 42,
+    "source_root": "/submission",
+    "stage": "benchmark",
+    "timeout_seconds": 540
+  },
+  "attention_implementation": "sdpa_flex_sliding",
+  "correctness": {
+    "comparison": "measured generation equals generation retaining raw logits; no candidate compared",
+    "logit_positions": [
+      0,
+      127
+    ],
+    "logit_shape": [
+      1,
+      262144
+    ],
+    "path": "/__modal/volumes/vo-r11gv5ATnpu56z9tXeQlTA/runs/rtx-baseline-001/baseline/correctness.pt",
+    "sha256": "8e4cf9e802f8e6d38a892b6a4ee54dc06ad3aff85f87531eb343723c7564dd88"
+  },
+  "finished_at": "2026-12-02T04:37:11.936066+00:00",
+  "kernels": {
+    "fp32_output_matmul": "passed",
+    "grouped_mm": "passed"
+  },
+  "measurements": [
+    {
+      "dynamo_unique_graphs_added": 0,
+      "generated_ids_sha256": "32d6bfdbd2110abc483c3c0c1ec2c420587a1f58327f741754656b509e909b53",
+      "generated_tokens": 128,
+      "peak_allocated_bytes": 51694780416,
+      "peak_reserved_bytes": 54257516544,
+      "tokens_per_second": 11.196822215611032,
+      "wall_seconds": 11.431814986000006
+    },
+    {
+      "dynamo_unique_graphs_added": 0,
+      "generated_ids_sha256": "32d6bfdbd2110abc483c3c0c1ec2c420587a1f58327f741754656b509e909b53",
+      "generated_tokens": 128,
+      "peak_allocated_bytes": 51694780416,
+      "peak_reserved_bytes": 54257516544,
+      "tokens_per_second": 11.240260488379134,
+      "wall_seconds": 11.387636446000002
+    },
+    {
+      "dynamo_unique_graphs_added": 0,
+      "generated_ids_sha256": "32d6bfdbd2110abc483c3c0c1ec2c420587a1f58327f741754656b509e909b53",
+      "generated_tokens": 128,
+      "peak_allocated_bytes": 51694780416,
+      "peak_reserved_bytes": 54257516544,
+      "tokens_per_second": 11.208048536360318,
+      "wall_seconds": 11.420364534
+    }
+  ],
+  "median_tokens_per_second": 11.208048536360318,
+  "model": "google/gemma-4-26B-A4B-it",
+  "phases_seconds": {
+    "first_generation_including_jit": 26.876409509,
+    "load": 23.435063329000002,
+    "preflight": 2.130243022000002
+  },
+  "resources": {
+    "capability": [
+      12,
+      0
+    ],
+    "disk_free_bytes": {
+      "/__modal/volumes/vo-r11gv5ATnpu56z9tXeQlTA/huggingface/hub": 409600000000,
+      "/__modal/volumes/vo-r11gv5ATnpu56z9tXeQlTA/runs/rtx-baseline-001/baseline": 409600000000
+    },
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_free_bytes": 101452873728,
+    "gpu_processes": "",
+    "gpu_total_bytes": 102038896640,
+    "host_available_bytes": 1368253931520
+  },
+  "revision": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
+  "source": {
+    "halo_file": "/submission/halo/__init__.py",
+    "hashed_python_files": 592,
+    "packages": {
+      "torch": "2.11.0+cu130",
+      "transformers": "5.24.1",
+      "triton": "3.6.0+git5d72932fc5.nv26.3"
+    },
+    "root": "/submission",
+    "source_sha256": "921a00af7fb84038c5bbda80af06a4725ffecafebfbed3a7088071100196433a"
+  },
+  "stage": "benchmark",
+  "started_at": "2026-12-02T04:35:33.062437+00:00",
+  "status": "passed",
+  "warmup": {
+    "dynamo_unique_graphs_added": 0,
+    "generated_ids_sha256": "32d6bfdbd2110abc483c3c0c1ec2c420587a1f58327f741754656b509e909b53",
+    "generated_tokens": 128,
+    "peak_allocated_bytes": 53510988288,
+    "peak_reserved_bytes": 54257516544,
+    "tokens_per_second": 4.762614725838717,
+    "wall_seconds": 26.875992993000004
+  },
+  "worker_main_seconds_excluding_imports": 98.873600566
+}

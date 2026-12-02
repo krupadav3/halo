@@ -1,0 +1,1038 @@
+{
+  "omitted_local_download_placeholders": {
+    "cpu-doctor-001/help.stderr.log": "FileNotFoundError: path \"/runs/training-cpu-doctor-001/help.stderr.log\" does not exist",
+    "cpu-doctor-001/help.stdout.log": "FileNotFoundError: path \"/runs/training-cpu-doctor-001/help.stdout.log\" does not exist"
+  },
+  "payloads": {
+    "audits/cpu-baseline-audit.json.gz": {
+      "bytes": 3659,
+      "kind": "local original audit/validation/rate record",
+      "sha256": "d92d0e8fe7c08e227a203525ba4bdab078105a0f473360f64df2d18fef241472",
+      "source": "/tmp/halo-krupa-cpu-baseline-evidence-audit.json",
+      "source_bytes": 8964,
+      "source_sha256": "c260ea1eb391963795d1c8c1c2fbcf9f768348015fcb947cad68671d6fda6849",
+      "storage": "gzip-original-bytes"
+    },
+    "audits/cpu-doctor-initial-review.json.gz": {
+      "bytes": 3073,
+      "kind": "local original audit/validation/rate record",
+      "sha256": "8c889094cbe7268e74c7e18989f2a7ee7eb8a51a65872161824b5ed0fc25f79d",
+      "source": "/tmp/halo-training-cpu-doctor-independent-review.json",
+      "source_bytes": 6752,
+      "source_sha256": "086b0bc96bd71fcd674d39d035aea4c8f86d08347f61bfcdd816717f67bac5cf",
+      "storage": "gzip-original-bytes"
+    },
+    "audits/metadata-validation.json.gz": {
+      "bytes": 283,
+      "kind": "local original audit/validation/rate record",
+      "sha256": "67571f2e9161e7936a2494f1d025622cf878b87eaae3d64bc468c37294cde922",
+      "source": "/tmp/halo-training-metadata-validation-001.json",
+      "source_bytes": 389,
+      "source_sha256": "c3faa052f85c3cb0b9a8b0bb68074039eb596765d70267bea781dee904b1918a",
+      "storage": "gzip-original-bytes"
+    },
+    "audits/metadata-validator.py.gz": {
+      "bytes": 1257,
+      "kind": "local original audit/validation/rate record",
+      "sha256": "0d134b562535f8d167e69c232f3c3e2fa22af1adb80c188821eaa220d34220ac",
+      "source": "/tmp/halo-training-metadata-validation.py",
+      "source_bytes": 2493,
+      "source_sha256": "2ed979e2374c325bba11260913180c1ebf7cb3b59a5299a2301cc6e481a8ab21",
+      "storage": "gzip-original-bytes"
+    },
+    "audits/modal-rates.json.gz": {
+      "bytes": 571,
+      "kind": "local original audit/validation/rate record",
+      "sha256": "a2398d5dfdf02ae7be3ef13ae4b64eb824308eabe4168cc8a25bf6c105e1b22b",
+      "source": "/tmp/halo-training-rates-2026-12-02.json",
+      "source_bytes": 3657,
+      "source_sha256": "622fe14331555de92695f091973d886880766a7fbb8a0125269151167a94ead8",
+      "storage": "gzip-original-bytes"
+    },
+    "audits/sft-data-receipt-audit.json.gz": {
+      "bytes": 424,
+      "kind": "local original receipt audit",
+      "sha256": "019fa1287c00737dd7b178ba7c825486eb97152d594dabe43c7e4b63f42c675f",
+      "source": "/tmp/halo-sft-data-receipt-audit.json",
+      "source_bytes": 618,
+      "source_sha256": "0347f74e96c7a77d0654da3785b731b304fb112bff3954136ff208feee47fc86",
+      "storage": "gzip-original-bytes"
+    },
+    "audits/training-memory-source-audit.json.gz": {
+      "bytes": 7480,
+      "kind": "local original source audit; analytical only",
+      "sha256": "a5f1833712ca2822b4c35425c08dc29febdc1bf5f80ab587a413a976a80d2726",
+      "source": "/tmp/halo-gemma4-training-activation-head-memory-audit.json",
+      "source_bytes": 19523,
+      "source_sha256": "8799959634ada0deef4e6b5c9df2a9733efa4bb0b7037168763636cc458fcf7a",
+      "storage": "gzip-original-bytes"
+    },
+    "audits/upstream-migration-review.json.gz": {
+      "bytes": 5634,
+      "kind": "local original audit/validation/rate record",
+      "sha256": "8041106e7ebfa8fc85d736ce0e65e30a7fe2b89a06a9f856d2054b62ae2f9aca",
+      "source": "/tmp/halo-e404-db5-upstream-migration-review.json",
+      "source_bytes": 14378,
+      "source_sha256": "78deba1094645d70f1a2258c095e967ce5d7565ad6e482eb2dfa21a647346283",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/FILES.sha256.gz": {
+      "bytes": 1388,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "d7c93f4048c931ff8efddad9741b6e57acfcd994b2b864a2bdab2fc0166c1d20",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/FILES.sha256",
+      "source_bytes": 2977,
+      "source_sha256": "c4b7a9d0a28bd7613b96d840b19a430feabe50c486d8cde0aa6933501310ac82",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/app-list-after.json.gz": {
+      "bytes": 565,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "9f6b0cad007e533e08636616458fa03f38adccda896d0cb4f53318b355b6ef04",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/app-list-after.json",
+      "source_bytes": 3113,
+      "source_sha256": "8d73f94ac270d5757bdea22ef7056901b6d410a05fb9bf34a3e865efed225e1f",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/checkout.log.gz": {
+      "bytes": 20,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/checkout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/clone.log.gz": {
+      "bytes": 20,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/clone.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/data.log.gz": {
+      "bytes": 506,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "f8ab73d2949cf39f82b081bbbde9d290869ecde45658f8d0572504e14f3315a2",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/data.log",
+      "source_bytes": 869,
+      "source_sha256": "41956409ad135020bc84f12ba6d955dce1d1029d125dfb4898579d606040e188",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/import-manifest.log.gz": {
+      "bytes": 82,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "a5bff5761ea18e790b2aef9e9c8186e73c72195a2da2936a59c53f04f578c449",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/import-manifest.log",
+      "source_bytes": 68,
+      "source_sha256": "1a57c3e2d0e221a0ffbb7f3c7b3a721539c61fbf918b43633450b74fa240c678",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/krupa-training-cpu-baseline-001.billing-after.txt.gz": {
+      "bytes": 92,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "a0380cb564af45cd0487edc345029d3b03bb57c65b7e5685e80bb997e1677b57",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/krupa-training-cpu-baseline-001.billing-after.txt",
+      "source_bytes": 111,
+      "source_sha256": "641b462e3904804efc637c90b980c930bdf25fadef371a45d06ee787b0e49c57",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/krupa-training-cpu-baseline-001.billing-before.txt.gz": {
+      "bytes": 94,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "e42918f35c9999781a907d3ea935c00d5ea222de96b9675fb2f2c177899652ca",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/krupa-training-cpu-baseline-001.billing-before.txt",
+      "source_bytes": 112,
+      "source_sha256": "9d8c84ce3b603b52ffda5044fbae45209efad1c7b6fc974ef121c0dbf3bf897c",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/krupa-training-cpu-baseline-001.client.log.gz": {
+      "bytes": 513,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "bcfaab8b5b5b3d19a50b78174d2a3f8a5b648bda175ca3dadc4103c3c2f2b2fe",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/krupa-training-cpu-baseline-001.client.log",
+      "source_bytes": 802,
+      "source_sha256": "7702d506b19d4d040829318835691a7661a28d9ce3f124c2b317910c7275c05c",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/krupa-training-cpu-baseline-001.report.json.gz": {
+      "bytes": 1024,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "a7c242aef248587e7f5591c6a1fcddf5112e5ab3d7eea0244d7451eb406c8f8e",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/krupa-training-cpu-baseline-001.report.json",
+      "source_bytes": 4474,
+      "source_sha256": "0cae81845cfa0591cfe90ee37e58e95cb7a70dbc3ffcd5b06e5a0770625c6aaf",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/measure-data-processing-001/config.yaml.gz": {
+      "bytes": 577,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "97022b69924614e04727e5a32ea5a3e2dde40ed35d7f81ebfd71e12b90eac57a",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/measure-data-processing-001/config.yaml",
+      "source_bytes": 970,
+      "source_sha256": "d4c808d7c46d6e7b83f1c0d13861525a8e3abc6241ad3c3e05e85d83b5b79f22",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/measure-data-processing-001/launch.json.gz": {
+      "bytes": 118,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "8fb536701adfcaee2e48746e0d2d0bc88090fbd9ecfe63dbce8abfbd3e59eefe",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/measure-data-processing-001/launch.json",
+      "source_bytes": 116,
+      "source_sha256": "9fac5c9bac46bca83da1deb33ad5efea0c2f67d2dd4660809e5b13c6297e27c8",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/measure-data-processing-001/launch.log.gz": {
+      "bytes": 5054,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "383deeed561f29f88d0b7599fd2c6e01e04d75538b25b37666126f174dd6a45d",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/measure-data-processing-001/launch.log",
+      "source_bytes": 36674,
+      "source_sha256": "0dd71e40f0e574f7404670dc02a3200665ea3fe62561314b5d17c5013ef923c0",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/measure-data-processing-001/measure.json.gz": {
+      "bytes": 4005,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "a0fc6078a71b9e29731ca07c067323e23c7a32b4f89974c97650b8afe08e0edc",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/measure-data-processing-001/measure.json",
+      "source_bytes": 10441,
+      "source_sha256": "0d76552659534700bdffce9f5cc840ac27fc9a756102c9e629b2c50f0be85213",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/measure-data-processing-001/output/prepared/dataset_dict.json.gz": {
+      "bytes": 41,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "2c122ed7fe2b714c4a33a202012b6ac7179bcaa61f212163cd0eada694e25318",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/measure-data-processing-001/output/prepared/dataset_dict.json",
+      "source_bytes": 21,
+      "source_sha256": "c172eebfc28c1400d6be4338ce7d00191507ffb4ae64c315f039585c894df5b7",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/measure-data-processing-001/output/prepared/metadata.json.gz": {
+      "bytes": 612,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "ddde632146cc615429ac9106f6613980702756a62f9c680fc373af158655c1cf",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/measure-data-processing-001/output/prepared/metadata.json",
+      "source_bytes": 1482,
+      "source_sha256": "dfa521ae5925a199989ca410d58ddb5af6fa7cc26a4e38e856a77d37233d298b",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/measure-data-processing-001/output/prepared/train/dataset_info.json.gz": {
+      "bytes": 151,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "4cd75c567f70f1c5de77b705e7b095e1fbdf47a076f6c92624656274f896ad01",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/measure-data-processing-001/output/prepared/train/dataset_info.json",
+      "source_bytes": 352,
+      "source_sha256": "9e96462fb3de4b2eb0ae58d6bbf9c2015c3d8072f617dc5a7308a1b0661ea276",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/measure-data-processing-001/output/prepared/train/state.json.gz": {
+      "bytes": 191,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "487caf2e04d26e5c2d102d0756c2e4eb0482c86470dda26b809f2a372f8c714a",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/measure-data-processing-001/output/prepared/train/state.json",
+      "source_bytes": 283,
+      "source_sha256": "96fdf78a427c4c8c8d4fd2a8eba5840e991f305fd8036fa4ea3e8e5c8c3924e3",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/measure-data-processing-001/recording.json.gz": {
+      "bytes": 2101,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "d9897611e413f09f74186ea64485edc34f723c81f1a35a58a5621e7ca72c8c3c",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/measure-data-processing-001/recording.json",
+      "source_bytes": 4063,
+      "source_sha256": "0bda990266a5c3e2722f6c26b785c3b303d85dfb036bb03dd253dfba143e81e0",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/measure-tokenization-001/config.yaml.gz": {
+      "bytes": 577,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "7c4f511065da07eda924f0517ac50a807e8e0e747e7f6be6ae22ec9e5b788392",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/measure-tokenization-001/config.yaml",
+      "source_bytes": 964,
+      "source_sha256": "08a142c1eb86f3e23adbad7d8041feb3d14b4a8757c1028ff47c6edce59892de",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/measure-tokenization-001/launch.json.gz": {
+      "bytes": 118,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "a83812eaa0aa06ded100d967b0ee08aa934478d84b3d342bcb69d5d9e1a3fca2",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/measure-tokenization-001/launch.json",
+      "source_bytes": 116,
+      "source_sha256": "976f21bce21e6e17bf0d483037ca7cfe1ca081ac9849014f1d87878e9ad0fe60",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/measure-tokenization-001/launch.log.gz": {
+      "bytes": 4647,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "2b4921a115a3104a00d5e35f33a764202aa9afde8b5be63f9923a28af58fd86d",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/measure-tokenization-001/launch.log",
+      "source_bytes": 30207,
+      "source_sha256": "a5ddbf392634d1d91f293a771cf378e11f088de94af908a20cf37a1d8599a513",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/measure-tokenization-001/measure.json.gz": {
+      "bytes": 3993,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "800921fb7c16fbc156e7f88e3cc43276cf40549488331ef76ce8b9381191f39c",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/measure-tokenization-001/measure.json",
+      "source_bytes": 10428,
+      "source_sha256": "e7e1a0c8c7830a2e60856cf0e002e98d81323f9928bfd58cb93c755d1909be36",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/measure-tokenization-001/recording.json.gz": {
+      "bytes": 5286,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "b600bdcc12aaed0ade6feb504428bff230b709ca90d03b2bd6c4cf08d1e7a9dd",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/measure-tokenization-001/recording.json",
+      "source_bytes": 10763,
+      "source_sha256": "248f37fb6e0c09f84ac19c8034a643e1e9b8c960071a989fc2197e72282b3a26",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/measure_data-processing.log.gz": {
+      "bytes": 4328,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "e845a58f63a2b03569225c1b3b42c6ccddd13a73b37bca653d1fc4c6e6bc7b5f",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/measure_data-processing.log",
+      "source_bytes": 10725,
+      "source_sha256": "331aac7e793c38883a233baaa0a6169769aa3ab3fc0b22c4bb72c56466e7e4db",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/measure_tokenization.log.gz": {
+      "bytes": 4445,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "f9a569dfabcb7e5253a3ef0e9c8847a7bedee42c14878aacf6919bb27114459e",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/measure_tokenization.log",
+      "source_bytes": 10994,
+      "source_sha256": "22a32d9cdc469056b497a59ef14fb23229a1b0b71045fb76b410af4582561127",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/pip-freeze.log.gz": {
+      "bytes": 4283,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "100183ba0ad5736ffdc1569f24a0c8ee51f477edb5b8121299049c23a5eb3cad",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/pip-freeze.log",
+      "source_bytes": 9233,
+      "source_sha256": "e29ba19e29ee0e1deb19c32824c9824041147dfe28ba201c4ad12c3842d79677",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/report.json.gz": {
+      "bytes": 1020,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "66693f97d37fda9347e936961d6d841319869055dac8aa3908210d08a98d6d16",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/report.json",
+      "source_bytes": 4315,
+      "source_sha256": "ae2be4758b781cc9325120d00de3f78d8022f41d57eec4ce788a472768d9b632",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/rev-parse.log.gz": {
+      "bytes": 59,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "4b5c39bcd85e1e0907dff71a17884fb2a8d430c449fc844b7164a2ab5f368fa7",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/rev-parse.log",
+      "source_bytes": 41,
+      "source_sha256": "907e00ee3701797a9c605578c9941bb27ad01502cd9e89a55146bc2893326c77",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-baseline-001/status.log.gz": {
+      "bytes": 20,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-training-cpu-evidence.3duNqw/halo-run-evidence-cpu-baseline/status.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-001/client.log.gz": {
+      "bytes": 1177,
+      "kind": "local original client log",
+      "sha256": "92fdb24476a7bd233b06824151a9457a25144f9c75a115e959f6c240c758e8f8",
+      "source": "/tmp/halo-training-cpu-doctor-001.client.log",
+      "source_bytes": 2711,
+      "source_sha256": "c0609a55f47291eb100ee2410a7ecc4e7a8e7c5e236651e0bac03ff2a73d3432",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-001/controller.json.gz": {
+      "bytes": 1128,
+      "kind": "local controller/retained provider receipt",
+      "sha256": "25da211fc68edbe81793d7c47268343f785bc8bb7103182e016c9de32592850b",
+      "source": "/tmp/training-cpu-doctor-001/controller.json",
+      "source_bytes": 2490,
+      "source_sha256": "d1f34c0d3b2d5bba5379773fa3d60ee8f2fb7c2a477e156b21ab926514a473f2",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-001/executed-controller.py.gz": {
+      "bytes": 3317,
+      "kind": "exact executed orchestration source",
+      "sha256": "90a35abf03d559a88fa9b9cac89d4e2db20906ea0ac940f19c1d315b068c8544",
+      "source": "/tmp/training-cpu-doctor-001/payload/controller.py",
+      "source_bytes": 10226,
+      "source_sha256": "3a8d7ab338210f3de47282560dafc177d451f7356708e775f0fbbcc3d4ce0e52",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-001/executed-doctor.py.gz": {
+      "bytes": 3075,
+      "kind": "exact executed orchestration source",
+      "sha256": "edede560d3feb523cf130c5071628e575e0611c139de8c33a396b3c28290b9da",
+      "source": "/tmp/training-cpu-doctor-001/payload/doctor.py",
+      "source_bytes": 8343,
+      "source_sha256": "4356668cf30551352829f76b7ab9a18afb88937eee18ac6a269a4591910be6ea",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-001/imports.stderr.log.gz": {
+      "bytes": 159,
+      "kind": "local controller/retained provider receipt",
+      "sha256": "a757767a2bc4367074d44dabbcebf9822a8a7c882708159fd4d9297c4515c59e",
+      "source": "/tmp/training-cpu-doctor-001/imports.stderr.log",
+      "source_bytes": 166,
+      "source_sha256": "88f9e1908577705ab82c5eed7ede79131ca2c30274b6e203050931b65e8aed52",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-001/imports.stdout.log.gz": {
+      "bytes": 490,
+      "kind": "local controller/retained provider receipt",
+      "sha256": "888d3d475d2de1373d59aef0935c529d91a982947b6ef7a57777b73997e2a325",
+      "source": "/tmp/training-cpu-doctor-001/imports.stdout.log",
+      "source_bytes": 960,
+      "source_sha256": "bd40ef09012c46d822fec523549b8e36ec378c6d9de912f126c647af162d10ae",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-001/result.json.gz": {
+      "bytes": 1730,
+      "kind": "local controller/retained provider receipt",
+      "sha256": "cb9f5df0c1a0f1925b9f9d1f495bb72395edd736bf7297bd262e22ffeab0f16f",
+      "source": "/tmp/training-cpu-doctor-001/result.json",
+      "source_bytes": 4361,
+      "source_sha256": "fc8557f63c81cfaf48cb38b124d0c4c327497d9e5c0f31615d79f60232cca0f4",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-001/sandbox.stderr.log.gz": {
+      "bytes": 20,
+      "kind": "local controller/retained provider receipt",
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/training-cpu-doctor-001/sandbox.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-001/sandbox.stdout.log.gz": {
+      "bytes": 20,
+      "kind": "local controller/retained provider receipt",
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/training-cpu-doctor-001/sandbox.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-001/source-manifest.json.gz": {
+      "bytes": 262596,
+      "kind": "local controller/retained provider receipt",
+      "sha256": "7181c7cd7c6227460df485ca2f1943806b99346e916d5861fe26d435ab00b999",
+      "source": "/tmp/training-cpu-doctor-001/source-manifest.json",
+      "source_bytes": 820277,
+      "source_sha256": "fb860dc672e1817da19f682e45cc02be802393e32578fad5388a9e9d035010d6",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-001/stderr.log.gz": {
+      "bytes": 297,
+      "kind": "local controller/retained provider receipt",
+      "sha256": "48e3b584d21bb17f7316fc87da6d89468cffb788bb0a072d7b8a56735bf56e47",
+      "source": "/tmp/training-cpu-doctor-001/stderr.log",
+      "source_bytes": 576,
+      "source_sha256": "b0082efedc9b360d4de272c1fa12d46425a5c65bb01890faf1d47acfddee99b5",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-001/stdout.log.gz": {
+      "bytes": 63,
+      "kind": "local controller/retained provider receipt",
+      "sha256": "9de865187d620c4bb14786671016bd00e4ffc3724aa754c84977a5b8b2ccd919",
+      "source": "/tmp/training-cpu-doctor-001/stdout.log",
+      "source_bytes": 53,
+      "source_sha256": "09a9050a959bf779e3f60a066b435c9e557a59357690926e70619d92f763101f",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-002/client.log.gz": {
+      "bytes": 1179,
+      "kind": "local original client log",
+      "sha256": "74cfc10148db94e8dd82ae74ee1d08eccf675f61adb1c3fb7be1d7fd994feb57",
+      "source": "/tmp/halo-training-cpu-doctor-002.client.log",
+      "source_bytes": 2582,
+      "source_sha256": "8010aa5ecfa147186dd8cce867b2f0268d86d645102cba3f0b7711e462cc0fb9",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-002/controller.json.gz": {
+      "bytes": 1127,
+      "kind": "local controller/retained provider receipt",
+      "sha256": "7e213367732bd9b688c5b6d0a2217f4592505d3be516db20c79f2cd8534eda45",
+      "source": "/tmp/training-cpu-doctor-002/controller.json",
+      "source_bytes": 2361,
+      "source_sha256": "cfc5a0d2ad2f5d40e248776295fb302f9de73b4e300e94dbcff3a6d8145b1c4f",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-002/executed-controller.py.gz": {
+      "bytes": 3565,
+      "kind": "exact executed orchestration source",
+      "sha256": "249c819290934a7950356495453953fcae278af5166ee13acca1e4b0e5422bd2",
+      "source": "/tmp/training-cpu-doctor-002/payload/controller.py",
+      "source_bytes": 11014,
+      "source_sha256": "45538593c7df2e3733b8f99c2c62c2cc4e45e43c872703217c1cf863aa501a59",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-002/executed-doctor.py.gz": {
+      "bytes": 3091,
+      "kind": "exact executed orchestration source",
+      "sha256": "d301a6f453743a1add8f015f6c5fbcdd8eee0ca90dca14d0e5175dff7fccbe48",
+      "source": "/tmp/training-cpu-doctor-002/payload/doctor.py",
+      "source_bytes": 8419,
+      "source_sha256": "dcb9e6638c5899ec5494e3b5ea2ac2e7e02a3de2aecab442a86060f234add37a",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-002/help.stderr.log.gz": {
+      "bytes": 20,
+      "kind": "local controller/retained provider receipt",
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/training-cpu-doctor-002/help.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-002/help.stdout.log.gz": {
+      "bytes": 351,
+      "kind": "local controller/retained provider receipt",
+      "sha256": "6fe2e5f3d480e3d462cd7d33a31046bd6815cc287e939f192e0e801e1f50c1fb",
+      "source": "/tmp/training-cpu-doctor-002/help.stdout.log",
+      "source_bytes": 669,
+      "source_sha256": "4a1d3a8da7ff38b50e1db8dbac4fc2869ae5015a5877846cf6e18e23b94be18d",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-002/imports.json.gz": {
+      "bytes": 340,
+      "kind": "local controller/retained provider receipt",
+      "sha256": "e5ee5e1c044abbb14de321da184338927da10a2a4f4c243392dd6e5c66ae8374",
+      "source": "/tmp/training-cpu-doctor-002/imports.json",
+      "source_bytes": 731,
+      "source_sha256": "e19917de9bf44b82151507fd2b4707a08520ecb17513174f4ad478b62d9c7817",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-002/imports.stderr.log.gz": {
+      "bytes": 159,
+      "kind": "local controller/retained provider receipt",
+      "sha256": "a757767a2bc4367074d44dabbcebf9822a8a7c882708159fd4d9297c4515c59e",
+      "source": "/tmp/training-cpu-doctor-002/imports.stderr.log",
+      "source_bytes": 166,
+      "source_sha256": "88f9e1908577705ab82c5eed7ede79131ca2c30274b6e203050931b65e8aed52",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-002/imports.stdout.log.gz": {
+      "bytes": 201,
+      "kind": "local controller/retained provider receipt",
+      "sha256": "85334cd331934abd75eec5489eca2620291ce3e24ead33e3f85793aabcf6cc00",
+      "source": "/tmp/training-cpu-doctor-002/imports.stdout.log",
+      "source_bytes": 229,
+      "source_sha256": "f41ec73c0d785a009f3d8d04d8dd924f5b136d5e7dc5a4427d444fb7947276d5",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-002/result.json.gz": {
+      "bytes": 1745,
+      "kind": "local controller/retained provider receipt",
+      "sha256": "fe344b8be5ad8169542cc562149940e63c0b23ae25314f125b1bb55460148efb",
+      "source": "/tmp/training-cpu-doctor-002/result.json",
+      "source_bytes": 4731,
+      "source_sha256": "984a36d39e5d94d958ef93082febbcf325f359f262d525bac8f0e0acc12f0fed",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-002/sandbox.stderr.log.gz": {
+      "bytes": 20,
+      "kind": "local controller/retained provider receipt",
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/training-cpu-doctor-002/sandbox.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-002/sandbox.stdout.log.gz": {
+      "bytes": 67,
+      "kind": "local controller/retained provider receipt",
+      "sha256": "0336c17d07c54aec1fa0f4e75ed874255c3c3b0ddb469242d0e51536bbcf6a19",
+      "source": "/tmp/training-cpu-doctor-002/sandbox.stdout.log",
+      "source_bytes": 78,
+      "source_sha256": "a4ba9f614c37c81be45994e928f16e6c2ebf2d0a25ab1a9bba3132468c58cdd0",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-002/source-manifest.json.gz": {
+      "bytes": 262591,
+      "kind": "local controller/retained provider receipt",
+      "sha256": "cb451da60d7a48d67a365c3d1a6af82ac512a872359f23aaf89bec45237169cf",
+      "source": "/tmp/training-cpu-doctor-002/source-manifest.json",
+      "source_bytes": 820277,
+      "source_sha256": "89919f48105e567821425a94a6a61657a2db24ff49aa5884b9600d454e9b4c56",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-002/stderr.log.gz": {
+      "bytes": 20,
+      "kind": "local controller/retained provider receipt",
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/training-cpu-doctor-002/stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-doctor-002/stdout.log.gz": {
+      "bytes": 67,
+      "kind": "local controller/retained provider receipt",
+      "sha256": "0336c17d07c54aec1fa0f4e75ed874255c3c3b0ddb469242d0e51536bbcf6a19",
+      "source": "/tmp/training-cpu-doctor-002/stdout.log",
+      "source_bytes": 78,
+      "source_sha256": "a4ba9f614c37c81be45994e928f16e6c2ebf2d0a25ab1a9bba3132468c58cdd0",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-profile-failed-001/FILES.sha256.gz": {
+      "bytes": 892,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "6ac00d4b6a1b92366db4f4424bd3db5c588aba5f8f5fe10dd0a4dda5b7b3eba3",
+      "source": "/tmp/halo-training-profile-evidence.avhTOi/halo-run-evidence-cpu-profile/FILES.sha256",
+      "source_bytes": 1908,
+      "source_sha256": "528192492c97dd0dd0d269b85a1fcaca3224b2fda44f2dfe73abb1d69170133c",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-profile-failed-001/app-list-after.json.gz": {
+      "bytes": 603,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "9869ecb08716fe48b3de13464bcf10a08e9a82720cf8f9369ba9516727b6a693",
+      "source": "/tmp/halo-training-profile-evidence.avhTOi/halo-run-evidence-cpu-profile/app-list-after.json",
+      "source_bytes": 3352,
+      "source_sha256": "a584266f3518bd4ec621aacf1a1e9f6c1cef539267308c3daeb452a2f5732099",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-profile-failed-001/checkout.log.gz": {
+      "bytes": 20,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-training-profile-evidence.avhTOi/halo-run-evidence-cpu-profile/checkout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-profile-failed-001/clone.log.gz": {
+      "bytes": 20,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-training-profile-evidence.avhTOi/halo-run-evidence-cpu-profile/clone.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-profile-failed-001/krupa-training-cpu-profile-001.billing-after.txt.gz": {
+      "bytes": 92,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "0397c08cf90ddd16eaca4da615a40a6d2e7bb2d210c887dcb6859bf4e30c4bf2",
+      "source": "/tmp/halo-training-profile-evidence.avhTOi/halo-run-evidence-cpu-profile/krupa-training-cpu-profile-001.billing-after.txt",
+      "source_bytes": 111,
+      "source_sha256": "9648f9fe93577600082c8d262c42281a95eac93bb69f5e2dc1c4f766f4d41698",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-profile-failed-001/krupa-training-cpu-profile-001.billing-before.txt.gz": {
+      "bytes": 93,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "1d80d765bef4d35b6b35af9ee775bcd8447cc1c0cab7b50eb1f6bda222a47e78",
+      "source": "/tmp/halo-training-profile-evidence.avhTOi/halo-run-evidence-cpu-profile/krupa-training-cpu-profile-001.billing-before.txt",
+      "source_bytes": 112,
+      "source_sha256": "c0ded6a0dbb7bd249a4e20e4ad7e1e40e9bb631fc1941658d2e34a21109e7962",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-profile-failed-001/krupa-training-cpu-profile-001.client.log.gz": {
+      "bytes": 1093,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "fac40a82f162e8cef99d18cd1c785a39b5ae91144edc28f1302ef9602ada9505",
+      "source": "/tmp/halo-training-profile-evidence.avhTOi/halo-run-evidence-cpu-profile/krupa-training-cpu-profile-001.client.log",
+      "source_bytes": 4840,
+      "source_sha256": "3065b5c59ea3ded3d77d396266baf5e4efe00ede1b7391374586aa27de2e9a7b",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-profile-failed-001/measure-data-processing-pyspy-001/config.yaml.gz": {
+      "bytes": 579,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "1dc9456d2cb9693a23ba32bbcc1a78f5744f67f2e999b17b02d2680a39ae01e9",
+      "source": "/tmp/halo-training-profile-evidence.avhTOi/halo-run-evidence-cpu-profile/measure-data-processing-pyspy-001/config.yaml",
+      "source_bytes": 980,
+      "source_sha256": "f62cb8c978d07b7c12f19f5baa6612ec19d9fcdfd4ba425b8becde0657940b51",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-profile-failed-001/measure-data-processing-pyspy-001/launch.json.gz": {
+      "bytes": 111,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "6ee33b0fd7c233508a0da5c2010cf872216c888b084e812b12af24ba2d9446ee",
+      "source": "/tmp/halo-training-profile-evidence.avhTOi/halo-run-evidence-cpu-profile/measure-data-processing-pyspy-001/launch.json",
+      "source_bytes": 102,
+      "source_sha256": "933fe14bcaaf573c997d9355ccb4e26004f907c9cd6be56b39c7f8ae5468e37b",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-profile-failed-001/measure-data-processing-pyspy-001/launch.log.gz": {
+      "bytes": 12782,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "cfe17a847642a9826e060b361c9010ffcb488787d763bad2aad47b642ab90027",
+      "source": "/tmp/halo-training-profile-evidence.avhTOi/halo-run-evidence-cpu-profile/measure-data-processing-pyspy-001/launch.log",
+      "source_bytes": 93899,
+      "source_sha256": "544798549bfc651310eac9b03bcf40b8973ca0256d7e9afa12e208f8079382f9",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-profile-failed-001/measure-data-processing-pyspy-001/output/prepared/dataset_dict.json.gz": {
+      "bytes": 41,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "2c122ed7fe2b714c4a33a202012b6ac7179bcaa61f212163cd0eada694e25318",
+      "source": "/tmp/halo-training-profile-evidence.avhTOi/halo-run-evidence-cpu-profile/measure-data-processing-pyspy-001/output/prepared/dataset_dict.json",
+      "source_bytes": 21,
+      "source_sha256": "c172eebfc28c1400d6be4338ce7d00191507ffb4ae64c315f039585c894df5b7",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-profile-failed-001/measure-data-processing-pyspy-001/output/prepared/metadata.json.gz": {
+      "bytes": 612,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "7cb04d645d832e709cd45d5f055d0939d8648829b1876cd36d626b3e99f7e433",
+      "source": "/tmp/halo-training-profile-evidence.avhTOi/halo-run-evidence-cpu-profile/measure-data-processing-pyspy-001/output/prepared/metadata.json",
+      "source_bytes": 1482,
+      "source_sha256": "17db4114448dc34ea58dbb89892370fab8beda5602f70e1c8aa06cd4557110a8",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-profile-failed-001/measure-data-processing-pyspy-001/output/prepared/train/dataset_info.json.gz": {
+      "bytes": 151,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "4cd75c567f70f1c5de77b705e7b095e1fbdf47a076f6c92624656274f896ad01",
+      "source": "/tmp/halo-training-profile-evidence.avhTOi/halo-run-evidence-cpu-profile/measure-data-processing-pyspy-001/output/prepared/train/dataset_info.json",
+      "source_bytes": 352,
+      "source_sha256": "9e96462fb3de4b2eb0ae58d6bbf9c2015c3d8072f617dc5a7308a1b0661ea276",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-profile-failed-001/measure-data-processing-pyspy-001/output/prepared/train/state.json.gz": {
+      "bytes": 190,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "2e4a28f53cf13bda00b4d63f2cef9cbec18ee5822605f9c93bfc687f92db223a",
+      "source": "/tmp/halo-training-profile-evidence.avhTOi/halo-run-evidence-cpu-profile/measure-data-processing-pyspy-001/output/prepared/train/state.json",
+      "source_bytes": 283,
+      "source_sha256": "ce8541492e374aa639feb73859b88638f597fbdc714a3138e2f6214b3f4291a1",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-profile-failed-001/py-spy-version.log.gz": {
+      "bytes": 33,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "e89eb7963516697ac9d84177bb18e22203e962ef2caeb531b5d35383febf5357",
+      "source": "/tmp/halo-training-profile-evidence.avhTOi/halo-run-evidence-cpu-profile/py-spy-version.log",
+      "source_bytes": 13,
+      "source_sha256": "8173f1deacebf117301474f6c20f1d0f311d9870f8946bdb7edf0286f3a39052",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-profile-failed-001/pyspy-measure-data-processing.log.gz": {
+      "bytes": 1245,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "4f9a70ddbff2d03493a6c60b886a57bb019fbbab9e254d86bf6d733fe81557ca",
+      "source": "/tmp/halo-training-profile-evidence.avhTOi/halo-run-evidence-cpu-profile/pyspy-measure-data-processing.log",
+      "source_bytes": 10393,
+      "source_sha256": "15d17b13604700637ba7610315b32dd65d8ec9edea97255db45b61371f686504",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-profile-failed-001/report.json.gz": {
+      "bytes": 659,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "75f5b068d13efca8eb8129bba63d9902de3195856f6c7ca457641e6b7a407016",
+      "source": "/tmp/halo-training-profile-evidence.avhTOi/halo-run-evidence-cpu-profile/report.json",
+      "source_bytes": 2131,
+      "source_sha256": "e7369196cdbea0e9d34187082208880e78dce7c625a77c988c533c0ecf24b738",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-profile-failed-001/rev-parse.log.gz": {
+      "bytes": 59,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "4b5c39bcd85e1e0907dff71a17884fb2a8d430c449fc844b7164a2ab5f368fa7",
+      "source": "/tmp/halo-training-profile-evidence.avhTOi/halo-run-evidence-cpu-profile/rev-parse.log",
+      "source_bytes": 41,
+      "source_sha256": "907e00ee3701797a9c605578c9941bb27ad01502cd9e89a55146bc2893326c77",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-profile-failed-001/status.log.gz": {
+      "bytes": 20,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-training-profile-evidence.avhTOi/halo-run-evidence-cpu-profile/status.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/FILES.sha256.gz": {
+      "bytes": 1187,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "e7d383932d73f8f7590f409dff885112f86e3406194d5f581cfd8581f897686f",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/FILES.sha256",
+      "source_bytes": 3172,
+      "source_sha256": "b1eecd9750dbed49475c8b97bf6dff69e55d7ca15ff83c564c92adb45065c89e",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/app-list-after.json.gz": {
+      "bytes": 643,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "716c4862c5ffdc4ebeea9ae410ba6eee466b91313f3ba829516245b4c779af63",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/app-list-after.json",
+      "source_bytes": 3587,
+      "source_sha256": "7d1fd834742ea78eaadb1f976a70af7d7aee58e8e7208d74d62c2d3a61447ee0",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/krupa-sft-ep2-data-001.billing-after.txt.gz": {
+      "bytes": 91,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "16008fbad3a1e1105b970b05d7f350bb7018939de13a2f07683159c86accfcac",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/krupa-sft-ep2-data-001.billing-after.txt",
+      "source_bytes": 111,
+      "source_sha256": "12886afd3f9f89a05eecee58b1b664b86decde6262f42438c2c407808352f8cc",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/krupa-sft-ep2-data-001.billing-before.txt.gz": {
+      "bytes": 94,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "9a08883fd541dc892d43141f8645fc214c754526cd9060d950684a472c45d09f",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/krupa-sft-ep2-data-001.billing-before.txt",
+      "source_bytes": 112,
+      "source_sha256": "77925a089dba2cf95bb822189e017bedb0fc7742a31dc92227f65e0e3a7eaf82",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/krupa-sft-ep2-data-001.client.log.gz": {
+      "bytes": 368,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "31a7ef1ca6f63ec5266a06bed515e5c0b98ed792be62ea5cb0073eae7dce380b",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/krupa-sft-ep2-data-001.client.log",
+      "source_bytes": 536,
+      "source_sha256": "b7cf2a9c22038068c44aafe646a85d079a71ac605f7a30c545dec40095c06e0c",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/krupa-sft-ep2-data-001.report.json.gz": {
+      "bytes": 3988,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "1b184717d659fbe1b10aceb6ae5b18395fbc853f28210215339329f5636aedb2",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/krupa-sft-ep2-data-001.report.json",
+      "source_bytes": 12749,
+      "source_sha256": "0471b51bf638162bd90f43ced633bcf8bb1df5001db344ce83d0c642814509c2",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/volume/cache-check.log.gz": {
+      "bytes": 960,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "a823f8cd4ddb9ba28ad4ea7396eca6f0c388851f690bd7b534ca6945912d6a16",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/volume/cache-check.log",
+      "source_bytes": 2657,
+      "source_sha256": "e8fc6527c14648d1dc033ed07fbb17e9e7f1a57416909026943bfe3bccc86d8b",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/volume/checkout.log.gz": {
+      "bytes": 20,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/volume/checkout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/volume/clone.log.gz": {
+      "bytes": 20,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/volume/clone.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/volume/data.log.gz": {
+      "bytes": 4028,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "a5035e79ec7b2b55e631e2843d7599d8b51b4007443c907b9467a14f36b0acec",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/volume/data.log",
+      "source_bytes": 23560,
+      "source_sha256": "c8fea79e61b7ccb5d9a2aa927b4c0b80a14abc9f0446035195a2e9111709100d",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/volume/import-manifest.log.gz": {
+      "bytes": 69,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "cc83f7ece906ba1b874549656acffaf271733f8dd30a043e6101a818c7ae57d8",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/volume/import-manifest.log",
+      "source_bytes": 55,
+      "source_sha256": "4198e07918ddd6919ad2866488d66d571395cea0180094af81995e60c3b0ba66",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/volume/pip-freeze.log.gz": {
+      "bytes": 4283,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "100183ba0ad5736ffdc1569f24a0c8ee51f477edb5b8121299049c23a5eb3cad",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/volume/pip-freeze.log",
+      "source_bytes": 9233,
+      "source_sha256": "e29ba19e29ee0e1deb19c32824c9824041147dfe28ba201c4ad12c3842d79677",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/build.json.gz": {
+      "bytes": 308,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "bb5c556bdd093215e3ac222126ca23009cb949447506e5ca51548dea98e3a7be",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/build.json",
+      "source_bytes": 438,
+      "source_sha256": "577fc53af453bb070a7ca0821d414e312a73904805fb1691de43ea70b7f0e755",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/canonical.jsonl.sha256.gz": {
+      "bytes": 91,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "89dec40cd4a5feeb9feb8c481fdebbb047155a20190a00a4f9c96d3883d9e9de",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/canonical.jsonl.sha256",
+      "source_bytes": 82,
+      "source_sha256": "4c428982aa1c798a5f507fea000cc919c2681fe32353f58d14588d09aacec629",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/halo/metadata.json.gz": {
+      "bytes": 4053,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "5fcba43772891d740daff85745dcad7c57164211dab348ed7b4b3a0abf4d2ef9",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/halo/metadata.json",
+      "source_bytes": 20543,
+      "source_sha256": "89d3ae671afb7973b53004434365520c26317913e9d5538bfc6d2990c4fdeea7",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/halo/test/shard_0000/dataset_info.json.gz": {
+      "bytes": 164,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "25c31a1118d3168effcbc82e133e8a339381ec5aa18fe5ec975d3bbed2b450ab",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/halo/test/shard_0000/dataset_info.json",
+      "source_bytes": 478,
+      "source_sha256": "0a8537a7c10d6b6f12dbf1a1fea517e25dc5144d670070bf61daa97e6e60f41d",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/halo/test/shard_0000/state.json.gz": {
+      "bytes": 171,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "baa99f170ef7313c14b7f2e0ce1c87e79a9eb1efa2aa39ef7345b49b918c486b",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/halo/test/shard_0000/state.json",
+      "source_bytes": 247,
+      "source_sha256": "6ec9d785addd6d6b71a7834ec88763ffc294332b698781b058c2a95b85485f05",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/halo/test/shard_0001/dataset_info.json.gz": {
+      "bytes": 164,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "25c31a1118d3168effcbc82e133e8a339381ec5aa18fe5ec975d3bbed2b450ab",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/halo/test/shard_0001/dataset_info.json",
+      "source_bytes": 478,
+      "source_sha256": "0a8537a7c10d6b6f12dbf1a1fea517e25dc5144d670070bf61daa97e6e60f41d",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/halo/test/shard_0001/state.json.gz": {
+      "bytes": 170,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "8eae2db57e44d60274df99659a097636421fa75dd06a0babf83b34bc9c4743a7",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/halo/test/shard_0001/state.json",
+      "source_bytes": 247,
+      "source_sha256": "1629bc04dd8ec49b96e40e8aa3f9a118ccbd28f3bee7f54e0c126d2c60cc988c",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/halo/test/shard_index.json.gz": {
+      "bytes": 159,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "1eb78034a7cfb917a14a431cb97584415ab15025d8236e1525892ebfad02f472",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/halo/test/shard_index.json",
+      "source_bytes": 323,
+      "source_sha256": "bf2dbe1bff82d5d06f9ac0162b094a68721de9e2ebda95980f739e1c0bcd842c",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/halo/train/shard_0000/dataset_info.json.gz": {
+      "bytes": 164,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "25c31a1118d3168effcbc82e133e8a339381ec5aa18fe5ec975d3bbed2b450ab",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/halo/train/shard_0000/dataset_info.json",
+      "source_bytes": 478,
+      "source_sha256": "0a8537a7c10d6b6f12dbf1a1fea517e25dc5144d670070bf61daa97e6e60f41d",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/halo/train/shard_0000/state.json.gz": {
+      "bytes": 171,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "eef9780bf3338d32103d6fadfb9c53e136f008a170dbe221e2070fe7b2ace131",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/halo/train/shard_0000/state.json",
+      "source_bytes": 247,
+      "source_sha256": "dd09ad08dea11d7147321aec85406f4326430ffec50410003f9a72511ad55acb",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/halo/train/shard_0001/dataset_info.json.gz": {
+      "bytes": 164,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "25c31a1118d3168effcbc82e133e8a339381ec5aa18fe5ec975d3bbed2b450ab",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/halo/train/shard_0001/dataset_info.json",
+      "source_bytes": 478,
+      "source_sha256": "0a8537a7c10d6b6f12dbf1a1fea517e25dc5144d670070bf61daa97e6e60f41d",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/halo/train/shard_0001/state.json.gz": {
+      "bytes": 171,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "d7e9895b9c770852571e157aac49a5b0077a6a8a7af14dbcaf466b96fb247825",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/halo/train/shard_0001/state.json",
+      "source_bytes": 247,
+      "source_sha256": "d7103bd52dc386b367e186902ffbdfb89559436ed2926e08ab5b9f2b2d9eb457",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/halo/train/shard_index.json.gz": {
+      "bytes": 169,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "05c3401c518fbe0df19cc920b0ff69dc58cf51a3e27080be6c1c2f79fd0e189f",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/volume/ref/data/gemma4-26b-a4b-sft-ep2/s2048/halo/train/shard_index.json",
+      "source_bytes": 339,
+      "source_sha256": "c05d48e2c0b616de6ecfaf4932005a53cd8cd6e1ec6d67affcd551dc474acc0a",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/volume/report.json.gz": {
+      "bytes": 3974,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "f4101e499ddcacb5ae7ae3aa2f4e03622e6e2dbff67c8825bcbd5b89667a16ee",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/volume/report.json",
+      "source_bytes": 12421,
+      "source_sha256": "776c0a225308ec313b76da5c2bbdee62b9b1c031cfa00c6e2e79babb506de9d6",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/volume/rev-parse.log.gz": {
+      "bytes": 59,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "4b5c39bcd85e1e0907dff71a17884fb2a8d430c449fc844b7164a2ab5f368fa7",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/volume/rev-parse.log",
+      "source_bytes": 41,
+      "source_sha256": "907e00ee3701797a9c605578c9941bb27ad01502cd9e89a55146bc2893326c77",
+      "storage": "gzip-original-bytes"
+    },
+    "sft-data-001/volume/status.log.gz": {
+      "bytes": 20,
+      "kind": "sender-supplied original; manifest verified",
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-sft-data-receipt-20261202/halo-run-evidence-sft-ep2-data/volume/status.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "storage": "gzip-original-bytes"
+    }
+  },
+  "qualifications": [
+    "Sender-supplied originals were checked against supplied manifests; no original provider Volume refetch or full Arrow/tokenizer-content replay was performed by this collection.",
+    "Doctor001 remains failed; its image/source imports passed before the metadata parser failed. Doctor002 passed with separate metadata and explicit V1 console.",
+    "Cgroup resource observations and OCI image digest remain limited/missing as recorded.",
+    "Initial doctor review predates root corrections; current executed sources and successful002 receipt are retained separately.",
+    "Profile001 timed out; no successful profile or measurement is inferred from its completed Arrow bake.",
+    "Metadata schema validation passed inside the official image; result fields remain empty and final_review false.",
+    "SFT preparation metadata and received-file integrity passed; canonical/Arrow bytes remain on Krupa Volume for GPU-worker verification. Cached model LFS content hashes were not checked. Source memory estimates are analytical, not measured savings."
+  ],
+  "scope": "Initial training development evidence; unchanged official baselines and source doctors, no training improvement or official score.",
+  "sender_sources": {
+    "cpu-baseline": "SwarmChat #halo-team:133 attachment a3a416ff5364422f9",
+    "cpu-profile-failure": "SwarmChat #halo-team:141 attachment a6ee8db0f4327b2d4",
+    "sft-data": "SwarmChat #halo-team:154 attachment af269a905e0fc8490"
+  },
+  "training_base": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+  "verification": {
+    "byte_roundtrips": true,
+    "payloads": 112,
+    "stored_bytes": 662144,
+    "targeted_credential_pattern_hits": 0
+  }
+}

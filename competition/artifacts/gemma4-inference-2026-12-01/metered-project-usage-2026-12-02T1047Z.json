@@ -1,0 +1,1020 @@
+{
+  "summary": {
+    "as_of": "2026-12-02T10:47:26.472867+00:00",
+    "app_count": 80,
+    "metered_cost_usd": "11.77749359",
+    "cost_by_resource_usd": {
+      "RTX-PRO-6000": "5.90026367",
+      "Memory": "4.71488827",
+      "CPU": "1.11604005",
+      "Network Egress": "0.04630159"
+    },
+    "scope": "Known Halo project apps found in dedicated client logs; posted metered usage only, excluding credits adjustment, storage and unposted usage; not invoice or account credit balance"
+  },
+  "query_end": "2026-12-02T11:00:00+00:00",
+  "app_ids": [
+    "ap-04jw0MODvzVcRrGn0IZyz4",
+    "ap-0EvuExKHir2nobDjyQYJ5W",
+    "ap-0NNOQgutT59R4NT2OlZHbH",
+    "ap-1Ch81DtLebq5THAbMYYaZR",
+    "ap-1YGK4nH3KgObVp8OM9cLkl",
+    "ap-2ZCqlVXONLn161xo1oepV5",
+    "ap-3RcpNQVkg3zhUEop7klf4G",
+    "ap-43yG8VcjXgLgKZgejabYub",
+    "ap-4k0XosVBs6qFst6PIlJp9h",
+    "ap-4uPLUEUI6SQQJ9agwo9dah",
+    "ap-5Vsw6ulN3FhqtQmKx0DDOz",
+    "ap-5ZUtjQsqQCODenKe6o8roi",
+    "ap-6Cl0pb1xCZgDYiDYgPdp5b",
+    "ap-6W05ANxLOqGCUvIsVNu8vI",
+    "ap-7RL2VhITAQrcYfM3RFPzQ6",
+    "ap-8i2UNDxnJPXwSYHOH9vp6v",
+    "ap-96uQ7pSbwjqm9VvPqVK4PK",
+    "ap-BHS8SfsKIBKS8Xr24MN4Ih",
+    "ap-BeeAWEwFAm57AlBuu0b9vI",
+    "ap-C29VsNx1qGWh9HTYWETecY",
+    "ap-D1jjHdtz2WGy3P1fyIpAal",
+    "ap-Ew7BHHzeUjNblOy5yyUfU1",
+    "ap-FWFbcc28t0xeYXwx06xNmD",
+    "ap-FeCCGRZpb7pAGRY13iMY0X",
+    "ap-HVLTWSQVZLSJYhtat7Qrmz",
+    "ap-Hc096Xa9pP5mjOow9FtKVw",
+    "ap-IBKXEbiQEIbqp7mk9EYL6P",
+    "ap-IOEGvrcxEnZiXVrBgOYgPt",
+    "ap-J0VuYSRLUZ5RZsueBpq6WR",
+    "ap-JSJ1m9nr9eX4VcPHHXDhqX",
+    "ap-Jhzku6XOEvsO6062epOIpP",
+    "ap-LZ4rzeWYQ3RYgsShofldII",
+    "ap-Lvt935Al5YQs00eIjbj7C1",
+    "ap-OvYvbrutS1sloXUzIVLqnY",
+    "ap-SC9SDSdnkBvJyLByiV9Nki",
+    "ap-SDUFxfBLLaFV6QKH4GWgyB",
+    "ap-SlWr5PDXfFUOaf7VU5kGZt",
+    "ap-T9wwuxzD5fBpHGxgwYxl1G",
+    "ap-V9BpJPIYHUMH8aRqxTOMAl",
+    "ap-VYU6rXO0RAkZaUZIrXADQd",
+    "ap-VbUdUQdsYcoa5MmmOWPwYL",
+    "ap-W5R3z6F7YSErbjQIG4RmuQ",
+    "ap-WsTg2y3N9nqcph8GGbN36x",
+    "ap-XiIjgRLrnGH53uEBQwAWgH",
+    "ap-YGd1sUdXsDuHfuXYVw9bDp",
+    "ap-YacJkycDX7jwaNC2xu7GSC",
+    "ap-awC2xYSt7A8xaFpGv5T4K0",
+    "ap-az4ogM5WfBlYbHDV7fFGgh",
+    "ap-bF13O6vMUKgUG8HgopUvlr",
+    "ap-c5olNnq7QE9jl7a0uRpLZr",
+    "ap-dD6K0emrTOFZjHzmT4FLhW",
+    "ap-eArT162aPQYDCuxn6fpdyB",
+    "ap-fmE6TNqiBVd5ZxRM5DAH5a",
+    "ap-g8hSNSBmLLlkIrYC71i5La",
+    "ap-g8lG7lSOKo8zbqEV3GKSm3",
+    "ap-gIcLi8DxCUG3vlHdwopzKX",
+    "ap-ghPZxdfVtYXLBw8JjA9a32",
+    "ap-h6cr1TACAsSYa5SQy35jbA",
+    "ap-iKtvCuIOtCnViCqpZLwrMG",
+    "ap-jNLLGNjdVfwPO4gy7gxVk5",
+    "ap-jgOaOpFHvHYqljaPfu66UR",
+    "ap-kqII0iDYGt2SMPvBkdjmon",
+    "ap-kxNH8O8QRDBaEF2LSexX52",
+    "ap-mQ1vAHSA0NlvJRPmaFhrQI",
+    "ap-oCLU1kJBBkT4FLDbjZISj2",
+    "ap-oPVqowRxdypaQycC5JUUGf",
+    "ap-oqsA31BxjIrIzkKRbsxlkf",
+    "ap-qXk0WjR9n1thlim333KDE3",
+    "ap-qqrvAxhLZ2H7d5HlV0U6HN",
+    "ap-rkDi91sZRVsvZxHaTRuxVV",
+    "ap-sAhcvxejr2rm2XmWryMidg",
+    "ap-sphcwRgQuait6D8grBbx4W",
+    "ap-tTUl2dgWinoTDggz0D6oCl",
+    "ap-twN52fE1E2ZdUSKMEKC3vX",
+    "ap-uQOmYIYiCKgO4CGO3nxLnl",
+    "ap-wCgOYNGJKpLQYCiPOJ25HL",
+    "ap-xlbvjemvwI3s0wNlpGVSXW",
+    "ap-z1hz9MEYifEZjRyMxpJrtk",
+    "ap-zLQlwGQ2ZU0hjdMLM2Gf6F",
+    "ap-zxVLpjD5zGB6k2q9jjj2fH"
+  ],
+  "rows": [
+    {
+      "object_id": "ap-2ZCqlVXONLn161xo1oepV5",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T04:00:00Z",
+      "cost": "0.03065001",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.02188323",
+        "Memory": "0.00739552",
+        "CPU": "0.00137126"
+      }
+    },
+    {
+      "object_id": "ap-7RL2VhITAQrcYfM3RFPzQ6",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T04:00:00Z",
+      "cost": "0.01125982",
+      "cost_by_resource": {
+        "Network Egress": "0.00000036",
+        "Memory": "0.00822140",
+        "CPU": "0.00303806"
+      }
+    },
+    {
+      "object_id": "ap-BHS8SfsKIBKS8Xr24MN4Ih",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T04:00:00Z",
+      "cost": "0.02350732",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.02188291",
+        "Memory": "0.00092443",
+        "CPU": "0.00069999"
+      }
+    },
+    {
+      "object_id": "ap-BeeAWEwFAm57AlBuu0b9vI",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T04:00:00Z",
+      "cost": "0.14662045",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.10467058",
+        "Memory": "0.03537382",
+        "CPU": "0.00657605"
+      }
+    },
+    {
+      "object_id": "ap-C29VsNx1qGWh9HTYWETecY",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T04:00:00Z",
+      "cost": "0.01301700",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.01178344",
+        "Memory": "0.00049778",
+        "CPU": "0.00073578"
+      }
+    },
+    {
+      "object_id": "ap-SC9SDSdnkBvJyLByiV9Nki",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T04:00:00Z",
+      "cost": "0.00280674",
+      "cost_by_resource": {
+        "Memory": "0.00052386",
+        "CPU": "0.00228288"
+      }
+    },
+    {
+      "object_id": "ap-g8lG7lSOKo8zbqEV3GKSm3",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T04:00:00Z",
+      "cost": "0.12826081",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.09155942",
+        "Memory": "0.03094285",
+        "CPU": "0.00575853"
+      }
+    },
+    {
+      "object_id": "ap-ghPZxdfVtYXLBw8JjA9a32",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T04:00:00Z",
+      "cost": "0.07465937",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.05328405",
+        "Memory": "0.01800755",
+        "CPU": "0.00336777"
+      }
+    },
+    {
+      "object_id": "ap-qXk0WjR9n1thlim333KDE3",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T04:00:00Z",
+      "cost": "0.10009768",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.07144027",
+        "Memory": "0.02414351",
+        "CPU": "0.00451390"
+      }
+    },
+    {
+      "object_id": "ap-rkDi91sZRVsvZxHaTRuxVV",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T04:00:00Z",
+      "cost": "0.06774693",
+      "cost_by_resource": {
+        "Network Egress": "0.03100952",
+        "Memory": "0.02238045",
+        "CPU": "0.01435696"
+      }
+    },
+    {
+      "object_id": "ap-zLQlwGQ2ZU0hjdMLM2Gf6F",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T04:00:00Z",
+      "cost": "0.10544789",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.07529186",
+        "Memory": "0.02544517",
+        "CPU": "0.00471086"
+      }
+    },
+    {
+      "object_id": "ap-3RcpNQVkg3zhUEop7klf4G",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T05:00:00Z",
+      "cost": "0.08802368",
+      "cost_by_resource": {
+        "Network Egress": "0.00005470",
+        "Memory": "0.05058414",
+        "CPU": "0.03738484"
+      }
+    },
+    {
+      "object_id": "ap-4k0XosVBs6qFst6PIlJp9h",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T05:00:00Z",
+      "cost": "0.13004037",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.09283111",
+        "Memory": "0.03137262",
+        "CPU": "0.00583664"
+      }
+    },
+    {
+      "object_id": "ap-IOEGvrcxEnZiXVrBgOYgPt",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T05:00:00Z",
+      "cost": "0.14227615",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.10156202",
+        "Memory": "0.03432327",
+        "CPU": "0.00639086"
+      }
+    },
+    {
+      "object_id": "ap-LZ4rzeWYQ3RYgsShofldII",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T05:00:00Z",
+      "cost": "0.02789479",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.02525132",
+        "Memory": "0.00106672",
+        "CPU": "0.00157675"
+      }
+    },
+    {
+      "object_id": "ap-SlWr5PDXfFUOaf7VU5kGZt",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T05:00:00Z",
+      "cost": "0.02353268",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.02128609",
+        "Memory": "0.00089921",
+        "CPU": "0.00134737"
+      }
+    },
+    {
+      "object_id": "ap-twN52fE1E2ZdUSKMEKC3vX",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T05:00:00Z",
+      "cost": "0.01859596",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.01683370",
+        "Memory": "0.00071113",
+        "CPU": "0.00105113"
+      }
+    },
+    {
+      "object_id": "ap-5ZUtjQsqQCODenKe6o8roi",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T06:00:00Z",
+      "cost": "0.18128635",
+      "cost_by_resource": {
+        "Network Egress": "0.00000143",
+        "Memory": "0.10331208",
+        "CPU": "0.07797284"
+      }
+    },
+    {
+      "object_id": "ap-96uQ7pSbwjqm9VvPqVK4PK",
+      "description": "halo-validation-environment-probe-002",
+      "interval": "2026-12-02T06:00:00Z",
+      "cost": "0.00092660",
+      "cost_by_resource": {
+        "Memory": "0.00023421",
+        "CPU": "0.00069239"
+      }
+    },
+    {
+      "object_id": "ap-Ew7BHHzeUjNblOy5yyUfU1",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T06:00:00Z",
+      "cost": "0.18238942",
+      "cost_by_resource": {
+        "Network Egress": "0.00000143",
+        "Memory": "0.10404314",
+        "CPU": "0.07834485"
+      }
+    },
+    {
+      "object_id": "ap-J0VuYSRLUZ5RZsueBpq6WR",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T06:00:00Z",
+      "cost": "0.12230303",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.08730406",
+        "Memory": "0.02950474",
+        "CPU": "0.00549422"
+      }
+    },
+    {
+      "object_id": "ap-LZ4rzeWYQ3RYgsShofldII",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T06:00:00Z",
+      "cost": "0.00418458",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.00378802",
+        "Memory": "0.00016002",
+        "CPU": "0.00023653"
+      }
+    },
+    {
+      "object_id": "ap-jgOaOpFHvHYqljaPfu66UR",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T06:00:00Z",
+      "cost": "0.04830927",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.04212046",
+        "Network Egress": "0.00000003",
+        "Memory": "0.00355869",
+        "CPU": "0.00263010"
+      }
+    },
+    {
+      "object_id": "ap-oCLU1kJBBkT4FLDbjZISj2",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T06:00:00Z",
+      "cost": "0.12212393",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.08719599",
+        "Memory": "0.02946822",
+        "CPU": "0.00545973"
+      }
+    },
+    {
+      "object_id": "ap-oPVqowRxdypaQycC5JUUGf",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T06:00:00Z",
+      "cost": "0.13203430",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.09425033",
+        "Memory": "0.03185226",
+        "CPU": "0.00593172"
+      }
+    },
+    {
+      "object_id": "ap-xlbvjemvwI3s0wNlpGVSXW",
+      "description": "halo-validation-environment-probe",
+      "interval": "2026-12-02T06:00:00Z",
+      "cost": "0.00023622",
+      "cost_by_resource": {
+        "Memory": "0.00005971",
+        "CPU": "0.00017651"
+      }
+    },
+    {
+      "object_id": "ap-43yG8VcjXgLgKZgejabYub",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T07:00:00Z",
+      "cost": "0.20339245",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.14521413",
+        "Memory": "0.04907567",
+        "CPU": "0.00910265"
+      }
+    },
+    {
+      "object_id": "ap-5Vsw6ulN3FhqtQmKx0DDOz",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T07:00:00Z",
+      "cost": "0.02194885",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.01913703",
+        "Memory": "0.00161686",
+        "CPU": "0.00119496"
+      }
+    },
+    {
+      "object_id": "ap-6Cl0pb1xCZgDYiDYgPdp5b",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T07:00:00Z",
+      "cost": "0.11030374",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.07874592",
+        "Memory": "0.02661248",
+        "CPU": "0.00494534"
+      }
+    },
+    {
+      "object_id": "ap-8i2UNDxnJPXwSYHOH9vp6v",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T07:00:00Z",
+      "cost": "0.18137020",
+      "cost_by_resource": {
+        "Network Egress": "0.00000144",
+        "Memory": "0.10350127",
+        "CPU": "0.07786749"
+      }
+    },
+    {
+      "object_id": "ap-D1jjHdtz2WGy3P1fyIpAal",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T07:00:00Z",
+      "cost": "0.18351920",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.13099985",
+        "Memory": "0.04427190",
+        "CPU": "0.00824745"
+      }
+    },
+    {
+      "object_id": "ap-Hc096Xa9pP5mjOow9FtKVw",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T07:00:00Z",
+      "cost": "0.17697370",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.12632636",
+        "Memory": "0.04269247",
+        "CPU": "0.00795486"
+      }
+    },
+    {
+      "object_id": "ap-OvYvbrutS1sloXUzIVLqnY",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T07:00:00Z",
+      "cost": "0.00730119",
+      "cost_by_resource": {
+        "Network Egress": "0.00000366",
+        "Memory": "0.00419624",
+        "CPU": "0.00310129"
+      }
+    },
+    {
+      "object_id": "ap-SDUFxfBLLaFV6QKH4GWgyB",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T07:00:00Z",
+      "cost": "0.12066848",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.08613408",
+        "Memory": "0.02910934",
+        "CPU": "0.00542506"
+      }
+    },
+    {
+      "object_id": "ap-T9wwuxzD5fBpHGxgwYxl1G",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T07:00:00Z",
+      "cost": "0.14294415",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.10205737",
+        "Memory": "0.03449068",
+        "CPU": "0.00639611"
+      }
+    },
+    {
+      "object_id": "ap-VbUdUQdsYcoa5MmmOWPwYL",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T07:00:00Z",
+      "cost": "0.11783762",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.08412972",
+        "Memory": "0.02843196",
+        "CPU": "0.00527594"
+      }
+    },
+    {
+      "object_id": "ap-awC2xYSt7A8xaFpGv5T4K0",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T07:00:00Z",
+      "cost": "0.00693449",
+      "cost_by_resource": {
+        "Network Egress": "0.00000463",
+        "Memory": "0.00398482",
+        "CPU": "0.00294503"
+      }
+    },
+    {
+      "object_id": "ap-dD6K0emrTOFZjHzmT4FLhW",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T07:00:00Z",
+      "cost": "0.11975214",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.08548949",
+        "Memory": "0.02889150",
+        "CPU": "0.00537116"
+      }
+    },
+    {
+      "object_id": "ap-gIcLi8DxCUG3vlHdwopzKX",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T07:00:00Z",
+      "cost": "0.00601452",
+      "cost_by_resource": {
+        "Memory": "0.00345848",
+        "CPU": "0.00255604"
+      }
+    },
+    {
+      "object_id": "ap-oqsA31BxjIrIzkKRbsxlkf",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T07:00:00Z",
+      "cost": "0.17939496",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.12806602",
+        "Memory": "0.04328040",
+        "CPU": "0.00804854"
+      }
+    },
+    {
+      "object_id": "ap-sphcwRgQuait6D8grBbx4W",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T07:00:00Z",
+      "cost": "0.16251982",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.11600503",
+        "Memory": "0.03920434",
+        "CPU": "0.00731045"
+      }
+    },
+    {
+      "object_id": "ap-wCgOYNGJKpLQYCiPOJ25HL",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T07:00:00Z",
+      "cost": "0.17570699",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.12543242",
+        "Memory": "0.04239036",
+        "CPU": "0.00788420"
+      }
+    },
+    {
+      "object_id": "ap-04jw0MODvzVcRrGn0IZyz4",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T08:00:00Z",
+      "cost": "0.18581108",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.13265459",
+        "Memory": "0.04483112",
+        "CPU": "0.00832537"
+      }
+    },
+    {
+      "object_id": "ap-0NNOQgutT59R4NT2OlZHbH",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T08:00:00Z",
+      "cost": "0.17480627",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.12481001",
+        "Memory": "0.04218002",
+        "CPU": "0.00781625"
+      }
+    },
+    {
+      "object_id": "ap-1YGK4nH3KgObVp8OM9cLkl",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T08:00:00Z",
+      "cost": "0.58384796",
+      "cost_by_resource": {
+        "Network Egress": "0.00000240",
+        "Memory": "0.49153159",
+        "CPU": "0.09231397"
+      }
+    },
+    {
+      "object_id": "ap-JSJ1m9nr9eX4VcPHHXDhqX",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T08:00:00Z",
+      "cost": "0.03595778",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.02567686",
+        "Memory": "0.00867759",
+        "CPU": "0.00160332"
+      }
+    },
+    {
+      "object_id": "ap-V9BpJPIYHUMH8aRqxTOMAl",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T08:00:00Z",
+      "cost": "0.55918278",
+      "cost_by_resource": {
+        "Network Egress": "0.00000304",
+        "Memory": "0.47105772",
+        "CPU": "0.08812202"
+      }
+    },
+    {
+      "object_id": "ap-VYU6rXO0RAkZaUZIrXADQd",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T08:00:00Z",
+      "cost": "0.05485283",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.03916483",
+        "Memory": "0.01323590",
+        "CPU": "0.00245210"
+      }
+    },
+    {
+      "object_id": "ap-WsTg2y3N9nqcph8GGbN36x",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T08:00:00Z",
+      "cost": "0.11623473",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.08299227",
+        "Memory": "0.02804755",
+        "CPU": "0.00519491"
+      }
+    },
+    {
+      "object_id": "ap-XiIjgRLrnGH53uEBQwAWgH",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T08:00:00Z",
+      "cost": "0.04950367",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.03534977",
+        "Memory": "0.01194659",
+        "CPU": "0.00220732"
+      }
+    },
+    {
+      "object_id": "ap-YacJkycDX7jwaNC2xu7GSC",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T08:00:00Z",
+      "cost": "0.09548549",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.06817207",
+        "Network Egress": "0.00000003",
+        "Memory": "0.02303901",
+        "CPU": "0.00427438"
+      }
+    },
+    {
+      "object_id": "ap-az4ogM5WfBlYbHDV7fFGgh",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T08:00:00Z",
+      "cost": "0.09317515",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.06651657",
+        "Memory": "0.02247953",
+        "CPU": "0.00417905"
+      }
+    },
+    {
+      "object_id": "ap-c5olNnq7QE9jl7a0uRpLZr",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T08:00:00Z",
+      "cost": "0.22088807",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.15770872",
+        "Memory": "0.05329826",
+        "CPU": "0.00988109"
+      }
+    },
+    {
+      "object_id": "ap-eArT162aPQYDCuxn6fpdyB",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T08:00:00Z",
+      "cost": "0.14334197",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.10234786",
+        "Memory": "0.03458885",
+        "CPU": "0.00640526"
+      }
+    },
+    {
+      "object_id": "ap-fmE6TNqiBVd5ZxRM5DAH5a",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T08:00:00Z",
+      "cost": "0.05186895",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.03703365",
+        "Network Egress": "0.00000002",
+        "Memory": "0.01251566",
+        "CPU": "0.00231962"
+      }
+    },
+    {
+      "object_id": "ap-jNLLGNjdVfwPO4gy7gxVk5",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T08:00:00Z",
+      "cost": "0.11030701",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.07875615",
+        "Memory": "0.02661594",
+        "CPU": "0.00493492"
+      }
+    },
+    {
+      "object_id": "ap-1Ch81DtLebq5THAbMYYaZR",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T09:00:00Z",
+      "cost": "0.67097018",
+      "cost_by_resource": {
+        "Network Egress": "0.00000342",
+        "Memory": "0.56514338",
+        "CPU": "0.10582338"
+      }
+    },
+    {
+      "object_id": "ap-IBKXEbiQEIbqp7mk9EYL6P",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T09:00:00Z",
+      "cost": "0.03064547",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.02188343",
+        "Memory": "0.00739559",
+        "CPU": "0.00136645"
+      }
+    },
+    {
+      "object_id": "ap-V9BpJPIYHUMH8aRqxTOMAl",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T09:00:00Z",
+      "cost": "0.05173691",
+      "cost_by_resource": {
+        "Network Egress": "0.00000024",
+        "Memory": "0.04366828",
+        "CPU": "0.00806840"
+      }
+    },
+    {
+      "object_id": "ap-W5R3z6F7YSErbjQIG4RmuQ",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T09:00:00Z",
+      "cost": "0.00084163",
+      "cost_by_resource": {
+        "Memory": "0.00033962",
+        "CPU": "0.00050201"
+      }
+    },
+    {
+      "object_id": "ap-XiIjgRLrnGH53uEBQwAWgH",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T09:00:00Z",
+      "cost": "0.07027728",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.05018386",
+        "Memory": "0.01695983",
+        "CPU": "0.00313359"
+      }
+    },
+    {
+      "object_id": "ap-bF13O6vMUKgUG8HgopUvlr",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T09:00:00Z",
+      "cost": "0.07026603",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.05016835",
+        "Memory": "0.01695459",
+        "CPU": "0.00314309"
+      }
+    },
+    {
+      "object_id": "ap-fmE6TNqiBVd5ZxRM5DAH5a",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T09:00:00Z",
+      "cost": "0.04177757",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.02983267",
+        "Network Egress": "0.00000001",
+        "Memory": "0.01008206",
+        "CPU": "0.00186282"
+      }
+    },
+    {
+      "object_id": "ap-g8hSNSBmLLlkIrYC71i5La",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T09:00:00Z",
+      "cost": "0.11890492",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.08490807",
+        "Memory": "0.02869500",
+        "CPU": "0.00530185"
+      }
+    },
+    {
+      "object_id": "ap-zxVLpjD5zGB6k2q9jjj2fH",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T09:00:00Z",
+      "cost": "0.00048716",
+      "cost_by_resource": {
+        "Memory": "0.00019659",
+        "CPU": "0.00029058"
+      }
+    },
+    {
+      "object_id": "ap-0EvuExKHir2nobDjyQYJ5W",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T10:00:00Z",
+      "cost": "0.23410207",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.16715495",
+        "Memory": "0.05649065",
+        "CPU": "0.01045647"
+      }
+    },
+    {
+      "object_id": "ap-4uPLUEUI6SQQJ9agwo9dah",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T10:00:00Z",
+      "cost": "0.27309260",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.19500249",
+        "Memory": "0.06590183",
+        "CPU": "0.01218827"
+      }
+    },
+    {
+      "object_id": "ap-6W05ANxLOqGCUvIsVNu8vI",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T10:00:00Z",
+      "cost": "0.22880719",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.16337498",
+        "Memory": "0.05521320",
+        "CPU": "0.01021901"
+      }
+    },
+    {
+      "object_id": "ap-FWFbcc28t0xeYXwx06xNmD",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T10:00:00Z",
+      "cost": "0.22798245",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.16279856",
+        "Memory": "0.05501839",
+        "CPU": "0.01016551"
+      }
+    },
+    {
+      "object_id": "ap-FeCCGRZpb7pAGRY13iMY0X",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T10:00:00Z",
+      "cost": "0.23799379",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.16994104",
+        "Memory": "0.05743222",
+        "CPU": "0.01062053"
+      }
+    },
+    {
+      "object_id": "ap-HVLTWSQVZLSJYhtat7Qrmz",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T10:00:00Z",
+      "cost": "0.00193845",
+      "cost_by_resource": {
+        "Memory": "0.00078222",
+        "CPU": "0.00115622"
+      }
+    },
+    {
+      "object_id": "ap-Jhzku6XOEvsO6062epOIpP",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T10:00:00Z",
+      "cost": "0.51070197",
+      "cost_by_resource": {
+        "Network Egress": "0.00000238",
+        "Memory": "0.42977789",
+        "CPU": "0.08092170"
+      }
+    },
+    {
+      "object_id": "ap-Lvt935Al5YQs00eIjbj7C1",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T10:00:00Z",
+      "cost": "0.22610382",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.16143891",
+        "Memory": "0.05455889",
+        "CPU": "0.01010602"
+      }
+    },
+    {
+      "object_id": "ap-YGd1sUdXsDuHfuXYVw9bDp",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T10:00:00Z",
+      "cost": "0.33628494",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.24009752",
+        "Memory": "0.08114187",
+        "CPU": "0.01504555"
+      }
+    },
+    {
+      "object_id": "ap-h6cr1TACAsSYa5SQy35jbA",
+      "description": "halo-cold-development-86c97b1bf4b84810956610d8723255ce",
+      "interval": "2026-12-02T10:00:00Z",
+      "cost": "0.31507626",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.21305389",
+        "Network Egress": "0.01521045",
+        "Memory": "0.07200237",
+        "CPU": "0.01480955"
+      }
+    },
+    {
+      "object_id": "ap-iKtvCuIOtCnViCqpZLwrMG",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T10:00:00Z",
+      "cost": "0.00026432",
+      "cost_by_resource": {
+        "Memory": "0.00010666",
+        "CPU": "0.00015766"
+      }
+    },
+    {
+      "object_id": "ap-kqII0iDYGt2SMPvBkdjmon",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T10:00:00Z",
+      "cost": "0.21959474",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.15680903",
+        "Memory": "0.05299421",
+        "CPU": "0.00979151"
+      }
+    },
+    {
+      "object_id": "ap-kxNH8O8QRDBaEF2LSexX52",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T10:00:00Z",
+      "cost": "0.21750393",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.15530165",
+        "Memory": "0.05248478",
+        "CPU": "0.00971749"
+      }
+    },
+    {
+      "object_id": "ap-mQ1vAHSA0NlvJRPmaFhrQI",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T10:00:00Z",
+      "cost": "0.22132755",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.15803266",
+        "Memory": "0.05340774",
+        "CPU": "0.00988715"
+      }
+    },
+    {
+      "object_id": "ap-qqrvAxhLZ2H7d5HlV0U6HN",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T10:00:00Z",
+      "cost": "0.42645487",
+      "cost_by_resource": {
+        "Network Egress": "0.00000240",
+        "Memory": "0.35910305",
+        "CPU": "0.06734942"
+      }
+    },
+    {
+      "object_id": "ap-sAhcvxejr2rm2XmWryMidg",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T10:00:00Z",
+      "cost": "0.23063777",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.16469467",
+        "Memory": "0.05565919",
+        "CPU": "0.01028391"
+      }
+    },
+    {
+      "object_id": "ap-tTUl2dgWinoTDggz0D6oCl",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T10:00:00Z",
+      "cost": "0.04012885",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.02861688",
+        "Memory": "0.00967785",
+        "CPU": "0.00183412"
+      }
+    },
+    {
+      "object_id": "ap-uQOmYIYiCKgO4CGO3nxLnl",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T10:00:00Z",
+      "cost": "0.23495878",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.16776686",
+        "Memory": "0.05669745",
+        "CPU": "0.01049446"
+      }
+    },
+    {
+      "object_id": "ap-z1hz9MEYifEZjRyMxpJrtk",
+      "description": "halo-gemma4-inference",
+      "interval": "2026-12-02T10:00:00Z",
+      "cost": "0.21855450",
+      "cost_by_resource": {
+        "RTX-PRO-6000": "0.15606357",
+        "Memory": "0.05274227",
+        "CPU": "0.00974866"
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "status": "passed",
+  "scope": "cpu",
+  "temporary_root": "/tmp",
+  "temporary_free_bytes": 514030116864,
+  "network": {
+    "ephemeral_range_before": "32768\t60999",
+    "ephemeral_range_after": "32768\t60999"
+  },
+  "steps": [
+    {
+      "name": "ruff",
+      "status": "passed",
+      "command": [
+        "/usr/bin/python",
+        "-m",
+        "ruff",
+        "check",
+        "."
+      ],
+      "log": "/cache/runs/cpu-validation-003/ruff.log",
+      "returncode": 0,
+      "elapsed_seconds": 0.1654139790000002
+    },
+    {
+      "name": "format",
+      "status": "passed",
+      "command": [
+        "/usr/bin/python",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "."
+      ],
+      "log": "/cache/runs/cpu-validation-003/format.log",
+      "returncode": 0,
+      "elapsed_seconds": 0.1653571490000001
+    },
+    {
+      "name": "cpu-kernels",
+      "status": "passed",
+      "command": [
+        "/usr/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "-m",
+        "cpu",
+        "tests/cpu/kernels/test_grouped_mm_backward.py",
+        "tests/cpu/kernels/test_supports_grouped_mm.py",
+        "tests/cpu/kernels/test_deepgemm_guards.py",
+        "--basetemp",
+        "/tmp/ht-bfth0_60/p",
+        "--junitxml",
+        "/cache/runs/cpu-validation-003/cpu-kernels.xml",
+        "-o",
+        "cache_dir=/cache/runs/cpu-validation-003/cpu-kernels-cache"
+      ],
+      "log": "/cache/runs/cpu-validation-003/cpu-kernels.log",
+      "returncode": 0,
+      "elapsed_seconds": 41.335852495999994,
+      "junit": {
+        "path": "/cache/runs/cpu-validation-003/cpu-kernels.xml",
+        "tests": 72,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    },
+    {
+      "name": "cpu-conventions",
+      "status": "passed",
+      "command": [
+        "/usr/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "-m",
+        "cpu",
+        "tests/cpu/conventions",
+        "--basetemp",
+        "/tmp/ht-bfth0_60/p",
+        "--junitxml",
+        "/cache/runs/cpu-validation-003/cpu-conventions.xml",
+        "-o",
+        "cache_dir=/cache/runs/cpu-validation-003/cpu-conventions-cache"
+      ],
+      "log": "/cache/runs/cpu-validation-003/cpu-conventions.log",
+      "returncode": 0,
+      "elapsed_seconds": 442.18024252199996,
+      "junit": {
+        "path": "/cache/runs/cpu-validation-003/cpu-conventions.xml",
+        "tests": 4856,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    }
+  ]
+}

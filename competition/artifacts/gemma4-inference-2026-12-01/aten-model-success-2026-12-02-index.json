@@ -1,0 +1,1216 @@
+{
+  "scope": "Development current-source controls versus ATen prototype; retained full generation proof; no official score or production promotion",
+  "payloads": {
+    "cpu-aten-model-validation-004-runner.json": {
+      "bytes": 442884,
+      "sha256": "5c3a89d6f0b3c6001ced4b6896c5c565395479a9b2abe62306ca47002a826d00",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-aten-model-validation-004/runner.json",
+      "source_bytes": 472384,
+      "source_sha256": "cfa74abac3010d4f98c1eee52df27490d154c5df73398e9f4e85bf2e91d7ab76",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "cpu-aten-model-validation-004-validation.json": {
+      "bytes": 2360,
+      "sha256": "d00d0517820bfe56d51e3df1fb7e5a18c12764a07ab446a7a29e131a75c3c096",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-aten-model-validation-004/validation.json",
+      "source_bytes": 3294,
+      "source_sha256": "ad854cd4cae33c4e3a1a8a67a22c347be9bb80e7b7633cf481d47c228baec564",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "cpu-aten-model-validation-004-ruff.log.gz": {
+      "bytes": 39,
+      "sha256": "7162964741fdb747d7ab27df2d1a1b64fa0636c4b7fe50ea8493de14cb62cbd4",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-aten-model-validation-004/ruff.log",
+      "source_bytes": 19,
+      "source_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-aten-model-validation-004-format.log.gz": {
+      "bytes": 49,
+      "sha256": "8260aea4c278cc76462b2384dd10b593c7d9bcce63bf735dcb1320d4de1d59cf",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-aten-model-validation-004/format.log",
+      "source_bytes": 29,
+      "source_sha256": "2829dab9f768a624a2ff0c40e1488813712f02e6f9159c23350caba5dcf082c4",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-aten-model-validation-004-hub-seed.log.gz": {
+      "bytes": 940,
+      "sha256": "764b0d0aeff23595851d572b8e703386166c620ed8fabfafcf59fb3b1bb163bb",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-aten-model-validation-004/hub-seed.log",
+      "source_bytes": 10900,
+      "source_sha256": "b523c8ccfd3d97bfb1090f83c9a462585480b8b2d404a657adc87ab4c601311e",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-aten-model-validation-004-cpu-kernels.log.gz": {
+      "bytes": 1139,
+      "sha256": "faaef374f36f1d782523dad5dcb033c4f4081d08382ad0cb70cbcf6d6f3a7327",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-aten-model-validation-004/cpu-kernels.log",
+      "source_bytes": 3628,
+      "source_sha256": "dee9ac8a68435310763f81c023d143f25da89c8d778f0aa4b2cdb9046fe530b5",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-aten-model-validation-004-cpu-kernels.xml.gz": {
+      "bytes": 4992,
+      "sha256": "9bd333559efdeaeeee723978ecbc29159e24f4c610f4b335960901056ab96ee1",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-aten-model-validation-004/cpu-kernels.xml",
+      "source_bytes": 38964,
+      "source_sha256": "25446edf616b149a72bbb610911165424f3722cf091947f55ac99eb4c4da6903",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-aten-model-validation-004-cpu-conventions.log.gz": {
+      "bytes": 2129,
+      "sha256": "13c6557e9cbd76afab2ce8980538d38e09f4f98e1f562de652ad4dff9d9935b2",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-aten-model-validation-004/cpu-conventions.log",
+      "source_bytes": 12647,
+      "source_sha256": "d377726f7e0e7f5d9c3fbb390eadc27b663f8929fa065181aaaf962ed2fcc0db",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-aten-model-validation-004-cpu-conventions.xml.gz": {
+      "bytes": 15666,
+      "sha256": "0e1d72a6ef7b322bdfb1d56fdd1ca4362c159c89f4fbc1aea2f09fff5022ddc6",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-aten-model-validation-004/cpu-conventions.xml",
+      "source_bytes": 117151,
+      "source_sha256": "6d698b11cd90f6dc581e5036da93e38ab0ca7578f09169f8f4c93c5f6d95fae0",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-aten-model-validation-004-bootstrap.log.gz": {
+      "bytes": 102,
+      "sha256": "73745a518253d90a0326449202d37f1eb051612e7068b326de8e8a5236dcad87",
+      "source": "Modal Volume halo-gemma4-inference/validation-cpu-aten-model-validation-004-bootstrap.log",
+      "source_bytes": 94,
+      "source_sha256": "354bc28c03307f0ed2fb0f56ef857829fd6b505f336fbb3367a9f32397022792",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-aten-model-validation-004-client.log.gz": {
+      "bytes": 2278,
+      "sha256": "94c0cf10b986c59542c1549b9f2cc0f048ede7f69a94e0ae9f66e658e63d931c",
+      "source": "Local completed client log cpu-aten-model-validation-004.log",
+      "source_bytes": 4978,
+      "source_sha256": "4acace1c03c0d68590dd0d31e2c2d16b8e4e027f46ac5efc0345d1711939be75",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-365ca69c-executed-aten_sparse_native.py.gz": {
+      "bytes": 6182,
+      "sha256": "844bdaa14dedc49619aee8179a26817b2f793a25cab4895a045932a510e094a5",
+      "source": "git 365ca69ca94ffa72e9c8b1f5d93e58c82f3a98d3:scripts/benchmarks/gemma4_inference/aten_sparse_native.py",
+      "source_bytes": 21432,
+      "source_sha256": "a1a1507ab971da8863f618cc280881d71584be36cf1f0e5afef6873ba9708945",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-365ca69c-executed-aten_sparse_probe.py.gz": {
+      "bytes": 8683,
+      "sha256": "0c4891e7b19d56d3c99f1c2b413895330871eb83a963bd9e33dd27edecb42111",
+      "source": "git 365ca69ca94ffa72e9c8b1f5d93e58c82f3a98d3:scripts/benchmarks/gemma4_inference/aten_sparse_probe.py",
+      "source_bytes": 33371,
+      "source_sha256": "dda130244b190a59a57d18a39fc989cef2889f53e494c6815cb1e667a6ec34cb",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-365ca69c-executed-baseline.py.gz": {
+      "bytes": 10701,
+      "sha256": "6183ca49e22bda9a1c930112e9be0eba1aabc511f13fe04e37224e0c777abbbb",
+      "source": "git 365ca69ca94ffa72e9c8b1f5d93e58c82f3a98d3:scripts/benchmarks/gemma4_inference/baseline.py",
+      "source_bytes": 41258,
+      "source_sha256": "f531f03c4b4c5884101d9f881938f8ca67686090ccb72db4b0bf39a0957ab91d",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-365ca69c-executed-guarded_sparse_probe.py.gz": {
+      "bytes": 7966,
+      "sha256": "2e8b64f0f6aa0bc2efa7c0d94816fd9725dc8e20da5930043ea56264da86cdae",
+      "source": "git 365ca69ca94ffa72e9c8b1f5d93e58c82f3a98d3:scripts/benchmarks/gemma4_inference/guarded_sparse_probe.py",
+      "source_bytes": 28933,
+      "source_sha256": "ac74a059d4c53e73cf3eeb8bb8a7e8eced3559aac33f872ee5dbc138cb28341f",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-365ca69c-executed-modal_runner.py.gz": {
+      "bytes": 16132,
+      "sha256": "863e2629ac8af99053e18608d2a0929edca77a69ad536063e0a359e487e43540",
+      "source": "git 365ca69ca94ffa72e9c8b1f5d93e58c82f3a98d3:scripts/benchmarks/gemma4_inference/modal_runner.py",
+      "source_bytes": 70196,
+      "source_sha256": "c31dec7c37f4965a3c926c43caf317ff8b39583d392cdcf14da6e3714e4a9862",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-365ca69c-executed-model_evidence.py.gz": {
+      "bytes": 2564,
+      "sha256": "40d71ae18f0c32acfd3973ce9df3e8a91b6865fb39f81bc08fa5ed1bef9f1c81",
+      "source": "git 365ca69ca94ffa72e9c8b1f5d93e58c82f3a98d3:scripts/benchmarks/gemma4_inference/model_evidence.py",
+      "source_bytes": 9439,
+      "source_sha256": "fb25a432d4c4d0af2da1cc80e2790d9761af7c90763e5d37c67bbf16e431c083",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-365ca69c-executed-observations.py.gz": {
+      "bytes": 2566,
+      "sha256": "a870e43037392802dd0deff534fef5b7b751ddfa2408dd6fdd0f830b48eb34b9",
+      "source": "git 365ca69ca94ffa72e9c8b1f5d93e58c82f3a98d3:scripts/benchmarks/gemma4_inference/observations.py",
+      "source_bytes": 8097,
+      "source_sha256": "38ed626bae30ebc70f37ec42c8e4aafd15fac2e63b38d81032be6df5f02cb161",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-365ca69c-executed-pointer_batched_mm.py.gz": {
+      "bytes": 6906,
+      "sha256": "f2087ba2d2a208cfe7f9cbd9423e97fc96592ab0af255848795dd332be676e17",
+      "source": "git 365ca69ca94ffa72e9c8b1f5d93e58c82f3a98d3:scripts/benchmarks/gemma4_inference/pointer_batched_mm.py",
+      "source_bytes": 24992,
+      "source_sha256": "e926263b8012d54b734671f289cbee7ea140fe9c9c07ecc53f9e99e362bc5850",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-365ca69c-executed-prepare_inputs.py.gz": {
+      "bytes": 3419,
+      "sha256": "2622d9931ce596aa858c30b27675110bedf483b2c132f1b9b6e8f4381d5e9943",
+      "source": "git 365ca69ca94ffa72e9c8b1f5d93e58c82f3a98d3:scripts/benchmarks/gemma4_inference/prepare_inputs.py",
+      "source_bytes": 10038,
+      "source_sha256": "8c767527e71edf2a562eef64a73850bb9094eeeb5c25b368310653047a89425a",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-365ca69c-executed-resources.py.gz": {
+      "bytes": 511,
+      "sha256": "345365b3adbd69091ee3db5deaeb47edae8cd07460271d08958ce5ea5e8896cb",
+      "source": "git 365ca69ca94ffa72e9c8b1f5d93e58c82f3a98d3:scripts/benchmarks/gemma4_inference/resources.py",
+      "source_bytes": 1141,
+      "source_sha256": "2afe6db83a6375b35f05544f29c2cf6990ca82370fa27668c7f7b2a2619f249b",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-365ca69c-executed-small_ragged_mm.py.gz": {
+      "bytes": 5213,
+      "sha256": "d7c450410d5fcb9cf687f74cf00c85fa29af280dea37dfb1f1dd4cf2d87e139d",
+      "source": "git 365ca69ca94ffa72e9c8b1f5d93e58c82f3a98d3:scripts/benchmarks/gemma4_inference/small_ragged_mm.py",
+      "source_bytes": 16870,
+      "source_sha256": "4e8ee106078214322fff1c889fead5bf4507827346634c9c885ba57a56f41a34",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-365ca69c-executed-sparse_dispatch_probe.py.gz": {
+      "bytes": 3754,
+      "sha256": "00c71a623a64999cd038b3bef69997ce0bccae1458c8841b2db3217e894cf5f0",
+      "source": "git 365ca69ca94ffa72e9c8b1f5d93e58c82f3a98d3:scripts/benchmarks/gemma4_inference/sparse_dispatch_probe.py",
+      "source_bytes": 11382,
+      "source_sha256": "ab45f673f990868745fb5e1d231cbc2896bf5dd9949df017e1509197c43e3720",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-365ca69c-executed-submission.py.gz": {
+      "bytes": 1721,
+      "sha256": "e2e5de9e7e2042ac2dcc0e66b678dfa0bf67256030428ef066dce152e61636b3",
+      "source": "git 365ca69ca94ffa72e9c8b1f5d93e58c82f3a98d3:scripts/benchmarks/gemma4_inference/submission.py",
+      "source_bytes": 5377,
+      "source_sha256": "99d4ba24206519db3faf6ea3daa3cb4b639c65e6657128d6088b3342dda53aca",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-365ca69c-executed-workloads.py.gz": {
+      "bytes": 3952,
+      "sha256": "e2ec0116d0d0bace0ed54b08a23d2218502bc2fc78da6d9da793db819da21418",
+      "source": "git 365ca69ca94ffa72e9c8b1f5d93e58c82f3a98d3:scripts/benchmarks/gemma4_inference/workloads.py",
+      "source_bytes": 13815,
+      "source_sha256": "7b7d0af07764b8b020ff0b9051d126e022c495397309df3c044f7df3206d14ca",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-365ca69c-executed-test_gemma4_aten_model.py.gz": {
+      "bytes": 11907,
+      "sha256": "713ac38118b16f54a96e12281824632280dc4cf5e8130693e8cca97f1cb00aa3",
+      "source": "git 365ca69ca94ffa72e9c8b1f5d93e58c82f3a98d3:tests/cpu/benchmarks/test_gemma4_aten_model.py",
+      "source_bytes": 52337,
+      "source_sha256": "48cf4f03216bdc3c71cf8b0a7c1b7b7beb5b7b663e5aa6b6c531f0845d71afcf",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-c01-002-runner.json": {
+      "bytes": 885173,
+      "sha256": "83c5f1c7c1836a93fe0d11aaea17a6d9b34bf6d6391c6e74e7c4210017befef6",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/runner.json",
+      "source_bytes": 951475,
+      "source_sha256": "758020ea3a7fabc5143b5486bda19193b178d6064b2575b02ca75080a1c75a9a",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-c01-002-orders.json": {
+      "bytes": 1692,
+      "sha256": "283a6005b9c6c45f80260e2b52484e93523ebb32f265726df619db6562359de5",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/orders.json",
+      "source_bytes": 2066,
+      "source_sha256": "5eb8f0c6444734d54fc9f9fc5300c2453a859a319f7accb20a7f6dc91bfb1fc3",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-c01-002-order-base-first-comparison.json": {
+      "bytes": 449107,
+      "sha256": "2c83ee20f02b24a9980c904aa84f507d1ed0442c9ceb6be15b5c8beef9781c8d",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-base-first/comparison.json",
+      "source_bytes": 948552,
+      "source_sha256": "83256746da0329c28e2ecab5177553d74a916d4d0db72025101c32d18f7b95ba",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-c01-002-order-base-first-correctness_comparison.json": {
+      "bytes": 533,
+      "sha256": "a129b7aead8fcafb2123e3804f2f7aa230946369a50edc15d79ef49c6fe63035",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-base-first/correctness_comparison.json",
+      "source_bytes": 662,
+      "source_sha256": "0642c12ca877158873e328c8235b7b89dd66bbf5ce269a62baa8e085b05892e8",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-c01-002-order-base-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-base-first/comparison.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-c01-002-order-base-first-base.log.gz": {
+      "bytes": 2945,
+      "sha256": "8a1cbf06582e340e68d19331606b143ded35af107eebb8690a767c970206396c",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-base-first/base.log",
+      "source_bytes": 15127,
+      "source_sha256": "3d0882b81324a08dac87ddae16b82efd181bda73a55ad0b429fd9ffc89b73635",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-c01-002-order-base-first-candidate.log.gz": {
+      "bytes": 2547,
+      "sha256": "e26838872af45b2b0f83ca66dba8687534b3d118b4c309b7a7afd31bea320dcd",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-base-first/candidate.log",
+      "source_bytes": 13191,
+      "source_sha256": "bcc9970b340b69517ad83b7b688154de834fbdd21927eec6e4419ec7389378b6",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-c01-002-order-base-first-base-result.json": {
+      "bytes": 206140,
+      "sha256": "f981cd9c527413533f50d5cae8faddeaab46743e98a851cb37c3072d626f9cb6",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-base-first/base/result.json",
+      "source_bytes": 339577,
+      "source_sha256": "d8a1f7066f33a2611fb9de946735167be7e00cfb00cf4572b96b2586bb68e4fb",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-c01-002-order-base-first-base-observations.json.gz": {
+      "bytes": 128518,
+      "sha256": "40fe23b974f48e9a9eae7c3f5084b44cf3ed61ed59e4a3e44ac12ece460fdd66",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-base-first/base/observations.json.gz",
+      "source_bytes": 128518,
+      "source_sha256": "40fe23b974f48e9a9eae7c3f5084b44cf3ed61ed59e4a3e44ac12ece460fdd66",
+      "storage": "original-gzip-bytes"
+    },
+    "aten-model-c01-002-order-base-first-candidate-result.json": {
+      "bytes": 238252,
+      "sha256": "01d90a57b7a050d67cb8aa1be4e9b21df26651106ad096ce47e0cb607044bfe4",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-base-first/candidate/result.json",
+      "source_bytes": 393620,
+      "source_sha256": "4ab5b2a9d5399111b9beac3a930f3ac41b370984dc5e057dcb937ffbc639695f",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-c01-002-order-base-first-candidate-observations.json.gz": {
+      "bytes": 128518,
+      "sha256": "40fe23b974f48e9a9eae7c3f5084b44cf3ed61ed59e4a3e44ac12ece460fdd66",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-base-first/candidate/observations.json.gz",
+      "source_bytes": 128518,
+      "source_sha256": "40fe23b974f48e9a9eae7c3f5084b44cf3ed61ed59e4a3e44ac12ece460fdd66",
+      "storage": "original-gzip-bytes"
+    },
+    "aten-model-c01-002-order-base-first-candidate-cold-native-build-report.json": {
+      "bytes": 4684,
+      "sha256": "3c1ca7bc4c24b0f8144ca34cd4cabed73d0af01d014ca7f9497202cf5da69b46",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-base-first/candidate/cold-native/build-report.json",
+      "source_bytes": 5836,
+      "source_sha256": "8375e33a2e8ff46c1f8710a8488b7dfdc39056c0bf3097b6196a17482cd3d391",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-c01-002-order-base-first-candidate-cold-native-worker-result.json": {
+      "bytes": 3577,
+      "sha256": "ef244069c13726309ad8c3799bb94324e3ced55f51df82cc2c261fd2b6cba218",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-base-first/candidate/cold-native/worker-result.json",
+      "source_bytes": 4362,
+      "source_sha256": "3f79cab9000b6e9dce60cd5559f067e496243ad2f8cdccbf28be4dcec563d69c",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-c01-002-order-base-first-candidate-cold-native-worker-config.json": {
+      "bytes": 189,
+      "sha256": "47967280c6bf3357128ce69e1a2428d3c82c5d0c9e3c764c592656cd79636528",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-base-first/candidate/cold-native/worker-config.json",
+      "source_bytes": 198,
+      "source_sha256": "e4cd699aa522cf0fc4db9aa8f2764d329a75d3724d6affc978cc410a8c57e62f",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-c01-002-order-base-first-candidate-cold-native-build.log.gz": {
+      "bytes": 366,
+      "sha256": "db234ace475e23b1929f95282c349ee26fb337403ce5979cc71c2b5c3c1bbccc",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-base-first/candidate/cold-native/build.log",
+      "source_bytes": 696,
+      "source_sha256": "36291356a4efd96a8329176325583e71ee3a5e00ffdceab9763ffa9fc64805d0",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-c01-002-order-base-first-candidate-cold-native-native.cpp.gz": {
+      "bytes": 1041,
+      "sha256": "da49679c8b65aea9ec0193f4a4e7e72846637f6a3c51588349c8914716061211",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-base-first/candidate/cold-native/native.cpp",
+      "source_bytes": 2831,
+      "source_sha256": "ac67146ed1a1734fde015166e5c6c3c1460389ea9cb20f08eba78da8a45c4d1d",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-c01-002-order-base-first-candidate-cold-native-7a532aa1be3b8ca03ae2ce39c2bb5b84a5b57d09d858e38f9d68523547a4c03d-build.ninja.gz": {
+      "bytes": 500,
+      "sha256": "f8fccb8ff1ebf16aae81e0df53216dc9da4b6cb6d0881685ff1bf653c802f466",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-base-first/candidate/cold-native/7a532aa1be3b8ca03ae2ce39c2bb5b84a5b57d09d858e38f9d68523547a4c03d/build.ninja",
+      "source_bytes": 996,
+      "source_sha256": "e1deccbb5f2c5a9cbd5bb626973cca0352d0089af0e30e3fc7cc05b2fcfccea8",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-c01-002-order-candidate-first-comparison.json": {
+      "bytes": 449245,
+      "sha256": "1e06362a0607e5009a0881df964037cdc0e335dad69473d1a20a0208578e3162",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-candidate-first/comparison.json",
+      "source_bytes": 948690,
+      "source_sha256": "142f9d79231ff379d23e3d975c094bedd9f1399e10942adf451cff997ea3b594",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-c01-002-order-candidate-first-correctness_comparison.json": {
+      "bytes": 533,
+      "sha256": "a129b7aead8fcafb2123e3804f2f7aa230946369a50edc15d79ef49c6fe63035",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-candidate-first/correctness_comparison.json",
+      "source_bytes": 662,
+      "source_sha256": "0642c12ca877158873e328c8235b7b89dd66bbf5ce269a62baa8e085b05892e8",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-c01-002-order-candidate-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-candidate-first/comparison.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-c01-002-order-candidate-first-base.log.gz": {
+      "bytes": 2540,
+      "sha256": "7445ec791ff8adc5bd8067b881536d6b501e8387068a23d73fa7796729278289",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-candidate-first/base.log",
+      "source_bytes": 13121,
+      "source_sha256": "33eb9d0ca77c900f67621d5696c89ee0e4d4696611cf41f27f076e54aaed4b82",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-c01-002-order-candidate-first-candidate.log.gz": {
+      "bytes": 2543,
+      "sha256": "8b2edaf21f3d71cc588a934a4a63fc0236a5928cb0e60d2bda05582c8fbf7577",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-candidate-first/candidate.log",
+      "source_bytes": 13118,
+      "source_sha256": "5d965f15ed49c894dee865535285d94a64ecd4b4644a6626d56bd6723f3b0662",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-c01-002-order-candidate-first-base-result.json": {
+      "bytes": 206182,
+      "sha256": "2ee67c2f9ca8c6b3dd6885a10f49dec4b955b87ce29783e5c979513a5fd5f363",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-candidate-first/base/result.json",
+      "source_bytes": 339619,
+      "source_sha256": "571edfbaf11b6bda492f91aec92d66ebb719a492939c7efba3ea7e161ebd5019",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-c01-002-order-candidate-first-base-observations.json.gz": {
+      "bytes": 128518,
+      "sha256": "40fe23b974f48e9a9eae7c3f5084b44cf3ed61ed59e4a3e44ac12ece460fdd66",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-candidate-first/base/observations.json.gz",
+      "source_bytes": 128518,
+      "source_sha256": "40fe23b974f48e9a9eae7c3f5084b44cf3ed61ed59e4a3e44ac12ece460fdd66",
+      "storage": "original-gzip-bytes"
+    },
+    "aten-model-c01-002-order-candidate-first-candidate-result.json": {
+      "bytes": 238308,
+      "sha256": "e3e8c47b4c96dbeb8dcb4cbc2a5797a6d06b82ac002ca120ff8332954bbd4feb",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-candidate-first/candidate/result.json",
+      "source_bytes": 393676,
+      "source_sha256": "bdbf16c81392e48a42d3b10dc3ccb65aba2feb0a7fcded197feafc54a8da4c25",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-c01-002-order-candidate-first-candidate-observations.json.gz": {
+      "bytes": 128518,
+      "sha256": "40fe23b974f48e9a9eae7c3f5084b44cf3ed61ed59e4a3e44ac12ece460fdd66",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-candidate-first/candidate/observations.json.gz",
+      "source_bytes": 128518,
+      "source_sha256": "40fe23b974f48e9a9eae7c3f5084b44cf3ed61ed59e4a3e44ac12ece460fdd66",
+      "storage": "original-gzip-bytes"
+    },
+    "aten-model-c01-002-order-candidate-first-candidate-cold-native-build-report.json": {
+      "bytes": 4715,
+      "sha256": "e41b800af43ad62e4db574fd2ea02647c443f3b1e3097c91c64e9c0a2432e411",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-candidate-first/candidate/cold-native/build-report.json",
+      "source_bytes": 5867,
+      "source_sha256": "04fb5c3a1ad6b29d9a840096046dd8dd5225851cd2f95811c02f10b5bb6b6039",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-c01-002-order-candidate-first-candidate-cold-native-worker-result.json": {
+      "bytes": 3587,
+      "sha256": "8408d8b916afce4463707d47b2cafe9e4cd4d0a9d5c6cc7bf81b9bbc97239e90",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-candidate-first/candidate/cold-native/worker-result.json",
+      "source_bytes": 4372,
+      "source_sha256": "dd5b92c4e795e7e304ad415baac570c8760a40621a465cbd4f1662af18891b11",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-c01-002-order-candidate-first-candidate-cold-native-worker-config.json": {
+      "bytes": 194,
+      "sha256": "358400ff0878a1528c97712b8d6a1372f4320b27ce53b436dcca57f2eb45af70",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-candidate-first/candidate/cold-native/worker-config.json",
+      "source_bytes": 203,
+      "source_sha256": "91ba3c1cb7acc8d0381b983882f3e31b568ff90dc92bdeefb0960417d970c618",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-c01-002-order-candidate-first-candidate-cold-native-build.log.gz": {
+      "bytes": 365,
+      "sha256": "50022f5c6c70df5384ac9341eedab8176bd21d69b2377f59600b22aef61823c1",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-candidate-first/candidate/cold-native/build.log",
+      "source_bytes": 701,
+      "source_sha256": "02ea328cfa839e9241c857843358b0ea3b98afc7400f2a89ff2d12b721c29651",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-c01-002-order-candidate-first-candidate-cold-native-native.cpp.gz": {
+      "bytes": 1041,
+      "sha256": "da49679c8b65aea9ec0193f4a4e7e72846637f6a3c51588349c8914716061211",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-candidate-first/candidate/cold-native/native.cpp",
+      "source_bytes": 2831,
+      "source_sha256": "ac67146ed1a1734fde015166e5c6c3c1460389ea9cb20f08eba78da8a45c4d1d",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-c01-002-order-candidate-first-candidate-cold-native-7a532aa1be3b8ca03ae2ce39c2bb5b84a5b57d09d858e38f9d68523547a4c03d-build.ninja.gz": {
+      "bytes": 498,
+      "sha256": "202455374ca24f408949fa7bdba3ed01c4c146c95dfcd54486bb5ecb9e9f856a",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-c01-002/order-candidate-first/candidate/cold-native/7a532aa1be3b8ca03ae2ce39c2bb5b84a5b57d09d858e38f9d68523547a4c03d/build.ninja",
+      "source_bytes": 1001,
+      "source_sha256": "8b8bf7d68120c551a72e01b4c9665e00835d4dd31272a9963b60cf988f1eec68",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-c01-002-client.log.gz": {
+      "bytes": 2575,
+      "sha256": "ac446f223dc616dc3c6e6009bc17794395b706cdf4873932b2757d4326242607",
+      "source": "Local completed client log aten-model-c01-002.log",
+      "source_bytes": 7744,
+      "source_sha256": "617e02bcdaf56991ea7e75776604c6eea978ac8a5b743f53367c68ac03d13001",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f01-001-runner.json": {
+      "bytes": 885158,
+      "sha256": "3e8f8ca8b28204ff595673b20e3a45c78620bd06eee44b6419535b28c67d88d8",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/runner.json",
+      "source_bytes": 951460,
+      "source_sha256": "c1c9488a7e40876d89e3e66fbbf24007a26875b7e623d439b56d887caf9024ba",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-001-orders.json": {
+      "bytes": 1692,
+      "sha256": "f7f80c31e066a50128ffc70c8de7885f10c5659220cf7897bbce7a31d7f8eb5e",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/orders.json",
+      "source_bytes": 2066,
+      "source_sha256": "5838abbd214328ab8a137d324e2dcf1c0c4c3770f36e7b8984134bb383ef87e0",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-001-order-base-first-comparison.json": {
+      "bytes": 449107,
+      "sha256": "b5d886bed30a0a4611a59dd876f8625692c481f89a9335a83e5c88451b2ccc8f",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-base-first/comparison.json",
+      "source_bytes": 940134,
+      "source_sha256": "bc9297d2645815bd9b64e30aa79f78666b3ad431c0b5a1f9d0520a0916eea7bd",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-001-order-base-first-correctness_comparison.json": {
+      "bytes": 533,
+      "sha256": "a129b7aead8fcafb2123e3804f2f7aa230946369a50edc15d79ef49c6fe63035",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-base-first/correctness_comparison.json",
+      "source_bytes": 662,
+      "source_sha256": "0642c12ca877158873e328c8235b7b89dd66bbf5ce269a62baa8e085b05892e8",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-001-order-base-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-base-first/comparison.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f01-001-order-base-first-base.log.gz": {
+      "bytes": 2499,
+      "sha256": "ac2651bb7231dc7b3dc844c475cb75ac0fb84cf58e9d8f3aedd69426138bb3ca",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-base-first/base.log",
+      "source_bytes": 12949,
+      "source_sha256": "02c7928a4aa863dfcdaa5d978c33a977c2f38ad181125c18503a30a4eac1696a",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f01-001-order-base-first-candidate.log.gz": {
+      "bytes": 2523,
+      "sha256": "145effa15bda79aa73bd326a0a4c3b3954ad5da41d39cb7052d3668c8de722f0",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-base-first/candidate.log",
+      "source_bytes": 13046,
+      "source_sha256": "b2f3bdcce87516290df3e2e4da8b6b4d985c9bf8a3aca3258aa673fe6a94036c",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f01-001-order-base-first-base-result.json": {
+      "bytes": 206136,
+      "sha256": "b9f838b0232995724bd15e9d9d7e17d8dfbbc5b496cb9d8880213498a7e18fda",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-base-first/base/result.json",
+      "source_bytes": 336240,
+      "source_sha256": "515d97503096710a546ee300f71360b8e3423565e5429a2abbe80fd6359ec18a",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-001-order-base-first-base-observations.json.gz": {
+      "bytes": 129656,
+      "sha256": "9fc9b4ec2fdcf51d5888259d9c5230d80c3660b8768cd07a2043a654759531be",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-base-first/base/observations.json.gz",
+      "source_bytes": 129656,
+      "source_sha256": "9fc9b4ec2fdcf51d5888259d9c5230d80c3660b8768cd07a2043a654759531be",
+      "storage": "original-gzip-bytes"
+    },
+    "aten-model-f01-001-order-base-first-candidate-result.json": {
+      "bytes": 238264,
+      "sha256": "1c9e621b25c6e1935558939604b0a98b74bb51017356dc6cefc138efd3446e65",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-base-first/candidate/result.json",
+      "source_bytes": 390299,
+      "source_sha256": "d1602446cd64fd42d04a7df781db31bfadf7bc9cd0d8e5d99b2abefa61bade40",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-001-order-base-first-candidate-observations.json.gz": {
+      "bytes": 129656,
+      "sha256": "9fc9b4ec2fdcf51d5888259d9c5230d80c3660b8768cd07a2043a654759531be",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-base-first/candidate/observations.json.gz",
+      "source_bytes": 129656,
+      "source_sha256": "9fc9b4ec2fdcf51d5888259d9c5230d80c3660b8768cd07a2043a654759531be",
+      "storage": "original-gzip-bytes"
+    },
+    "aten-model-f01-001-order-base-first-candidate-cold-native-build-report.json": {
+      "bytes": 4688,
+      "sha256": "502520a32b8ca462627fe87cda37b7edc00e6021899549f878acc12bd98a1ae4",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-base-first/candidate/cold-native/build-report.json",
+      "source_bytes": 5840,
+      "source_sha256": "32d2f6aebff7660e72d72ec15b2d364a473eaf0e63f3acdb60f874149b5db0d4",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-001-order-base-first-candidate-cold-native-worker-result.json": {
+      "bytes": 3579,
+      "sha256": "0379b24bb668660abf73315aaea420373d916ee72997b6b2513db862753130a2",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-base-first/candidate/cold-native/worker-result.json",
+      "source_bytes": 4364,
+      "source_sha256": "7d1df5e68c493bd8972631685f6def6ec0e1aadadb68176024f4d00914f50519",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-001-order-base-first-candidate-cold-native-worker-config.json": {
+      "bytes": 189,
+      "sha256": "9b5007b4c6fc8b65e60c8179e70d43068684a541f3c0eca68455390bee1c4b85",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-base-first/candidate/cold-native/worker-config.json",
+      "source_bytes": 198,
+      "source_sha256": "e36a3c57921f25dddd723f2c316f69aa5a8487f76d4d4f051602cfdd24e01ef8",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-001-order-base-first-candidate-cold-native-build.log.gz": {
+      "bytes": 367,
+      "sha256": "99f029987274d91a61cb0e6d12c0e34170353bb0695bd0fa1306265aeed62549",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-base-first/candidate/cold-native/build.log",
+      "source_bytes": 696,
+      "source_sha256": "325333136f73a0ddcf3132f8e2b0117bf329071707e8db6aef8e2f537168f3c9",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f01-001-order-base-first-candidate-cold-native-native.cpp.gz": {
+      "bytes": 1041,
+      "sha256": "da49679c8b65aea9ec0193f4a4e7e72846637f6a3c51588349c8914716061211",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-base-first/candidate/cold-native/native.cpp",
+      "source_bytes": 2831,
+      "source_sha256": "ac67146ed1a1734fde015166e5c6c3c1460389ea9cb20f08eba78da8a45c4d1d",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f01-001-order-base-first-candidate-cold-native-7a532aa1be3b8ca03ae2ce39c2bb5b84a5b57d09d858e38f9d68523547a4c03d-build.ninja.gz": {
+      "bytes": 500,
+      "sha256": "80370a47029e44b4291f585e89e6223f400d55f70315501f86a658cf1ec86de8",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-base-first/candidate/cold-native/7a532aa1be3b8ca03ae2ce39c2bb5b84a5b57d09d858e38f9d68523547a4c03d/build.ninja",
+      "source_bytes": 996,
+      "source_sha256": "3d40cb7815237698bd279fc977d73da0a4c305442e0b76e6e1390b195ad89ad3",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f01-001-order-candidate-first-comparison.json": {
+      "bytes": 449179,
+      "sha256": "2bdcd7be4bcb5f682fde8af1473ecfcfe10a70c7c50b6529798d884ee0c030b4",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-candidate-first/comparison.json",
+      "source_bytes": 940206,
+      "source_sha256": "a06e496b4d232c31c7df1f4d086a15d7ee7102ada383d51efc931d39648809c3",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-001-order-candidate-first-correctness_comparison.json": {
+      "bytes": 533,
+      "sha256": "a129b7aead8fcafb2123e3804f2f7aa230946369a50edc15d79ef49c6fe63035",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-candidate-first/correctness_comparison.json",
+      "source_bytes": 662,
+      "source_sha256": "0642c12ca877158873e328c8235b7b89dd66bbf5ce269a62baa8e085b05892e8",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-001-order-candidate-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-candidate-first/comparison.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f01-001-order-candidate-first-base.log.gz": {
+      "bytes": 2507,
+      "sha256": "0e6975fc3cb8940e09a17fe1f7d9a93e07cf9cb4bb244716a312e2a6c4d90fd3",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-candidate-first/base.log",
+      "source_bytes": 12953,
+      "source_sha256": "d281480d710da930bc90bd572f6249cb16e3171e5a9b98bf689f511f6a8e7b76",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f01-001-order-candidate-first-candidate.log.gz": {
+      "bytes": 2824,
+      "sha256": "fd7755cafd902c5e883b571ee04e11d6aacb3afbf68a5127e20faf008a6e158a",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-candidate-first/candidate.log",
+      "source_bytes": 14546,
+      "source_sha256": "320303bac247c75c1132bc686f4960990ec7bfe8d4978232623c44e4d3ee3d3c",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f01-001-order-candidate-first-base-result.json": {
+      "bytes": 206152,
+      "sha256": "61159d97e6e9aad44b64a1434cc4230860dbb3492fe3f7a59b11ce1fbf973370",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-candidate-first/base/result.json",
+      "source_bytes": 336256,
+      "source_sha256": "2bcb7e9e70f0bcdfe9aaec049cfefd67845465b281520228df4ed0cca616dacc",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-001-order-candidate-first-base-observations.json.gz": {
+      "bytes": 129656,
+      "sha256": "9fc9b4ec2fdcf51d5888259d9c5230d80c3660b8768cd07a2043a654759531be",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-candidate-first/base/observations.json.gz",
+      "source_bytes": 129656,
+      "source_sha256": "9fc9b4ec2fdcf51d5888259d9c5230d80c3660b8768cd07a2043a654759531be",
+      "storage": "original-gzip-bytes"
+    },
+    "aten-model-f01-001-order-candidate-first-candidate-result.json": {
+      "bytes": 238280,
+      "sha256": "693e508a8934feff9f0eee80e02fb5160fe56c4043c1b72fd4d7d9e4bcc81a8b",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-candidate-first/candidate/result.json",
+      "source_bytes": 390315,
+      "source_sha256": "75462b96add785629cac2a2bb10c4790ac2f4c00f6bec3db1e4fd3c7b3a431d5",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-001-order-candidate-first-candidate-observations.json.gz": {
+      "bytes": 129656,
+      "sha256": "9fc9b4ec2fdcf51d5888259d9c5230d80c3660b8768cd07a2043a654759531be",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-candidate-first/candidate/observations.json.gz",
+      "source_bytes": 129656,
+      "source_sha256": "9fc9b4ec2fdcf51d5888259d9c5230d80c3660b8768cd07a2043a654759531be",
+      "storage": "original-gzip-bytes"
+    },
+    "aten-model-f01-001-order-candidate-first-candidate-cold-native-build-report.json": {
+      "bytes": 4709,
+      "sha256": "d2153029f3ffffeee048f877da0a955e02f6f1a89eb529c52c61c7f064345c3d",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-candidate-first/candidate/cold-native/build-report.json",
+      "source_bytes": 5861,
+      "source_sha256": "94d0cf164664a787fa60c01b6e528ecc925e7ff333fc90a44c626cf6bbeff31b",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-001-order-candidate-first-candidate-cold-native-worker-result.json": {
+      "bytes": 3587,
+      "sha256": "bc89686b720620ebbd5d8a0dc8dad4a8136c489b4d05b186456ec81f61380808",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-candidate-first/candidate/cold-native/worker-result.json",
+      "source_bytes": 4372,
+      "source_sha256": "c55f83b3d5626145b791de2d41e99e48474847a955f0b9d5fb7db5d328198137",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-001-order-candidate-first-candidate-cold-native-worker-config.json": {
+      "bytes": 194,
+      "sha256": "b0a1c164b0dcc7b1a26641d8de4206afa096d3bcb70505b422cc8fbb28fcd4d7",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-candidate-first/candidate/cold-native/worker-config.json",
+      "source_bytes": 203,
+      "source_sha256": "964cd58200238c4fbcaf99765f9bd1e69813d484692c298ef19b6ea1e8b188c2",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-001-order-candidate-first-candidate-cold-native-build.log.gz": {
+      "bytes": 364,
+      "sha256": "96c0784d7cd1d996c77bc414ebbdfa52d3924face6ec7c0d17541e920e88a261",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-candidate-first/candidate/cold-native/build.log",
+      "source_bytes": 701,
+      "source_sha256": "e688ebe527fa0209e56e95892c6e35d124bc1ae5cb2488510b2537b0e05de0bf",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f01-001-order-candidate-first-candidate-cold-native-native.cpp.gz": {
+      "bytes": 1041,
+      "sha256": "da49679c8b65aea9ec0193f4a4e7e72846637f6a3c51588349c8914716061211",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-candidate-first/candidate/cold-native/native.cpp",
+      "source_bytes": 2831,
+      "source_sha256": "ac67146ed1a1734fde015166e5c6c3c1460389ea9cb20f08eba78da8a45c4d1d",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f01-001-order-candidate-first-candidate-cold-native-7a532aa1be3b8ca03ae2ce39c2bb5b84a5b57d09d858e38f9d68523547a4c03d-build.ninja.gz": {
+      "bytes": 499,
+      "sha256": "661071ea68ce8cd4af8ccc1d3ccb3bca3a26c97d5a41d91bfdee90567f68b2c9",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-001/order-candidate-first/candidate/cold-native/7a532aa1be3b8ca03ae2ce39c2bb5b84a5b57d09d858e38f9d68523547a4c03d/build.ninja",
+      "source_bytes": 1001,
+      "source_sha256": "b8690484c08a8309894457f63fc2f688967c79299d8ee179b4d887e797e24e9c",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f01-001-client.log.gz": {
+      "bytes": 2599,
+      "sha256": "4c67976bc70b74d4767f2c13715b561fe29a8d5ca872027292a510667ae6e508",
+      "source": "Local completed client log aten-model-f01-001.log",
+      "source_bytes": 7747,
+      "source_sha256": "64daea0b00bb15896ad1d55152f7a6b4e6dde973b9e7c2b7a698d69d81093270",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f06-001-runner.json": {
+      "bytes": 885152,
+      "sha256": "7ecf757433836df8bc604fdda64647cfc92c82aa7af76a38f3b7f7d9244576fb",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/runner.json",
+      "source_bytes": 951454,
+      "source_sha256": "80323fc1eec6584108c17f0a3576be2c8258152f3336c55a85ae8bc765577669",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f06-001-orders.json": {
+      "bytes": 1691,
+      "sha256": "51c9c4d5d94c2a1373f3d8d175cdfb243236d2a43a588ca153222f7981005d13",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/orders.json",
+      "source_bytes": 2065,
+      "source_sha256": "1585b0ef06208ce87ac1cb4d6d480a8907dfbd8f2ab19fc31d24fb07be961d24",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f06-001-order-base-first-comparison.json": {
+      "bytes": 457886,
+      "sha256": "b93496ea4b38a47cfa04341e91bf273ef421bb38caab7ec3e5ecba90bd5d63a6",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-base-first/comparison.json",
+      "source_bytes": 954989,
+      "source_sha256": "d337751e246548f9876f8bb5f4f65b0cf5fe354bb6b303bd75e0c44998ece46d",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f06-001-order-base-first-correctness_comparison.json": {
+      "bytes": 533,
+      "sha256": "a129b7aead8fcafb2123e3804f2f7aa230946369a50edc15d79ef49c6fe63035",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-base-first/correctness_comparison.json",
+      "source_bytes": 662,
+      "source_sha256": "0642c12ca877158873e328c8235b7b89dd66bbf5ce269a62baa8e085b05892e8",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f06-001-order-base-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-base-first/comparison.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f06-001-order-base-first-base.log.gz": {
+      "bytes": 2926,
+      "sha256": "c9db04e0609cf6a8d3b628cbbf9fa1a4d9c45edb037de890718ac518ff68cf90",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-base-first/base.log",
+      "source_bytes": 15056,
+      "source_sha256": "a5c5c4aba62e04e0b3da8470449373147ae24653116aa593fdc39e50a570f5c8",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f06-001-order-base-first-candidate.log.gz": {
+      "bytes": 2531,
+      "sha256": "daf12d5fccd79e1f121b8ba3387c0687ef1400f0d00351c3dc04d224aecd147b",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-base-first/candidate.log",
+      "source_bytes": 13122,
+      "source_sha256": "4ca249775d4b390c425b1f9918e83e8dc7c636c318c3263cb13755cebd233184",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f06-001-order-base-first-base-result.json": {
+      "bytes": 210525,
+      "sha256": "05bbf78aa01725ea82f4d1e48142ac5fedc3acd3a83232935fc6030c44eeba81",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-base-first/base/result.json",
+      "source_bytes": 342695,
+      "source_sha256": "9eeea02d4c200dffba24df5fe0e8d21fb524455b9b969508f3e19ea718c09fa4",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f06-001-order-base-first-base-observations.json.gz": {
+      "bytes": 151853,
+      "sha256": "dd72faaeda8fb2e9eafe823daf866e683de117bd9f59ca9255812ef58ec5f5f7",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-base-first/base/observations.json.gz",
+      "source_bytes": 151853,
+      "source_sha256": "dd72faaeda8fb2e9eafe823daf866e683de117bd9f59ca9255812ef58ec5f5f7",
+      "storage": "original-gzip-bytes"
+    },
+    "aten-model-f06-001-order-base-first-candidate-result.json": {
+      "bytes": 242655,
+      "sha256": "897da728c7bd9350bcaac72d46af92579d12c515abb3802e20ae71b02cbc49e2",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-base-first/candidate/result.json",
+      "source_bytes": 396756,
+      "source_sha256": "12a304f5b6c4f40d9d23a863c03c6b766a294698df7f8768796176bc58a49898",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f06-001-order-base-first-candidate-observations.json.gz": {
+      "bytes": 151853,
+      "sha256": "dd72faaeda8fb2e9eafe823daf866e683de117bd9f59ca9255812ef58ec5f5f7",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-base-first/candidate/observations.json.gz",
+      "source_bytes": 151853,
+      "source_sha256": "dd72faaeda8fb2e9eafe823daf866e683de117bd9f59ca9255812ef58ec5f5f7",
+      "storage": "original-gzip-bytes"
+    },
+    "aten-model-f06-001-order-base-first-candidate-cold-native-build-report.json": {
+      "bytes": 4685,
+      "sha256": "19a2cf48d195cb371d37b6843f5008e269a73b15b2b4fd236ba43809f8fb41f4",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-base-first/candidate/cold-native/build-report.json",
+      "source_bytes": 5837,
+      "source_sha256": "94dda567b593d3ff1d70bcfc42b57dd90a1490bc91980a4533b6d97a7b4527e0",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f06-001-order-base-first-candidate-cold-native-worker-result.json": {
+      "bytes": 3577,
+      "sha256": "ef1be534bc5df0fabfec8bd410adc6cd63379ba42ec16ebd9ba1373474530398",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-base-first/candidate/cold-native/worker-result.json",
+      "source_bytes": 4362,
+      "source_sha256": "bcd14da38445f82fd396928132ca4f03d29123f1fd5375bf2aff9e8345c15a16",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f06-001-order-base-first-candidate-cold-native-worker-config.json": {
+      "bytes": 189,
+      "sha256": "dba716dbb830b394ac06ab29c270cdbcbbf19f0f32a3cf185e061da0ab9c3e29",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-base-first/candidate/cold-native/worker-config.json",
+      "source_bytes": 198,
+      "source_sha256": "45cdd9b49dc8740806afcb90f5d03c969a5e0fc833167020380ec52080c5d039",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f06-001-order-base-first-candidate-cold-native-build.log.gz": {
+      "bytes": 367,
+      "sha256": "089aa41e067287314d232d36befa077d52d9171d398fbc7bad625a288bfc9bdd",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-base-first/candidate/cold-native/build.log",
+      "source_bytes": 696,
+      "source_sha256": "9d563d53a9ea558827d51e09c5bc93bd1279de854a1eb18359bed57da9194034",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f06-001-order-base-first-candidate-cold-native-native.cpp.gz": {
+      "bytes": 1041,
+      "sha256": "da49679c8b65aea9ec0193f4a4e7e72846637f6a3c51588349c8914716061211",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-base-first/candidate/cold-native/native.cpp",
+      "source_bytes": 2831,
+      "source_sha256": "ac67146ed1a1734fde015166e5c6c3c1460389ea9cb20f08eba78da8a45c4d1d",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f06-001-order-base-first-candidate-cold-native-7a532aa1be3b8ca03ae2ce39c2bb5b84a5b57d09d858e38f9d68523547a4c03d-build.ninja.gz": {
+      "bytes": 501,
+      "sha256": "c37b4a09a76ccf6a60982b833448310b857d1eec1e0b4e46a2e9346d94f38825",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-base-first/candidate/cold-native/7a532aa1be3b8ca03ae2ce39c2bb5b84a5b57d09d858e38f9d68523547a4c03d/build.ninja",
+      "source_bytes": 996,
+      "source_sha256": "1d8221ccc61cab73ab3cd6c8fdd3aa64e4bf36bda48d4f54ef6b3723943ff233",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f06-001-order-candidate-first-comparison.json": {
+      "bytes": 457985,
+      "sha256": "414cb57fb9424244ae6cb9ed9b5f8c11d3d1f3998745720019b7eb8f39f4b58f",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-candidate-first/comparison.json",
+      "source_bytes": 955088,
+      "source_sha256": "b575f3c146d1deb4525876f41b18fc74f5df54a759444484a01212f46faf25ab",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f06-001-order-candidate-first-correctness_comparison.json": {
+      "bytes": 533,
+      "sha256": "a129b7aead8fcafb2123e3804f2f7aa230946369a50edc15d79ef49c6fe63035",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-candidate-first/correctness_comparison.json",
+      "source_bytes": 662,
+      "source_sha256": "0642c12ca877158873e328c8235b7b89dd66bbf5ce269a62baa8e085b05892e8",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f06-001-order-candidate-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-candidate-first/comparison.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f06-001-order-candidate-first-base.log.gz": {
+      "bytes": 2528,
+      "sha256": "d85ce1a58cd974f812f7cc3c317ef5438c0cb327572ae40d94dc7b948f09e264",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-candidate-first/base.log",
+      "source_bytes": 13123,
+      "source_sha256": "1b7788a1f5c9064d105db613381a61baba8ceb2459edab40b82a01534c7be241",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f06-001-order-candidate-first-candidate.log.gz": {
+      "bytes": 2533,
+      "sha256": "a58bb6beae5029bf168a418eab9725897761fd24b93f565194a84b050d1b558b",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-candidate-first/candidate.log",
+      "source_bytes": 13126,
+      "source_sha256": "fb857c29c861471cf33d695afa269af276fce6b15ed9b0b586f89e273dac0c28",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f06-001-order-candidate-first-base-result.json": {
+      "bytes": 210546,
+      "sha256": "5bf329088f37a9faf631d561199975cbdf31b1dc7f2dac10eb64dadd89cf35ef",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-candidate-first/base/result.json",
+      "source_bytes": 342716,
+      "source_sha256": "9809f95c88b4c2aea50a1e3f2db2cb6bb8c3510bd7756c244401e95066709ec6",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f06-001-order-candidate-first-base-observations.json.gz": {
+      "bytes": 151853,
+      "sha256": "dd72faaeda8fb2e9eafe823daf866e683de117bd9f59ca9255812ef58ec5f5f7",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-candidate-first/base/observations.json.gz",
+      "source_bytes": 151853,
+      "source_sha256": "dd72faaeda8fb2e9eafe823daf866e683de117bd9f59ca9255812ef58ec5f5f7",
+      "storage": "original-gzip-bytes"
+    },
+    "aten-model-f06-001-order-candidate-first-candidate-result.json": {
+      "bytes": 242692,
+      "sha256": "4453395b63e0133251b1d5ed2fa33ec4277309950f35e8a106447362b8c45e7f",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-candidate-first/candidate/result.json",
+      "source_bytes": 396793,
+      "source_sha256": "a485e264f819fc804cbb9b3b98e8defee0a42980daa23a3bf4249c1ef78eb05c",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f06-001-order-candidate-first-candidate-observations.json.gz": {
+      "bytes": 151853,
+      "sha256": "dd72faaeda8fb2e9eafe823daf866e683de117bd9f59ca9255812ef58ec5f5f7",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-candidate-first/candidate/observations.json.gz",
+      "source_bytes": 151853,
+      "source_sha256": "dd72faaeda8fb2e9eafe823daf866e683de117bd9f59ca9255812ef58ec5f5f7",
+      "storage": "original-gzip-bytes"
+    },
+    "aten-model-f06-001-order-candidate-first-candidate-cold-native-build-report.json": {
+      "bytes": 4714,
+      "sha256": "c89ec32f531596e9c7b812d6a112677dc70cb8d6ae9ec2d2c411095346149b87",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-candidate-first/candidate/cold-native/build-report.json",
+      "source_bytes": 5866,
+      "source_sha256": "a61418e67370b28bbba99f9a77a9e971b51c4f9f2a4ff9998020b1c735ff1e7d",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f06-001-order-candidate-first-candidate-cold-native-worker-result.json": {
+      "bytes": 3587,
+      "sha256": "6f47b45cbc52ac3cfaf3328ea8120566647969042ce8cc9a7a6f6c100e9d2076",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-candidate-first/candidate/cold-native/worker-result.json",
+      "source_bytes": 4372,
+      "source_sha256": "5129adfdcf42ba840f8d43b645fd8351f3ee3719c3eb11d3f123d5a9ec1023e2",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f06-001-order-candidate-first-candidate-cold-native-worker-config.json": {
+      "bytes": 194,
+      "sha256": "4adff627c96bdccbd6fae738789840d4367cbd936ecf65f9a600793233d636d8",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-candidate-first/candidate/cold-native/worker-config.json",
+      "source_bytes": 203,
+      "source_sha256": "aa397058bc8ca71bc01e2f111de28de0e8fe86b6f0888eb732600bebeb246cd2",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f06-001-order-candidate-first-candidate-cold-native-build.log.gz": {
+      "bytes": 365,
+      "sha256": "fda54fc8d28679e45d3e2fc0f04568156ffb5456babcc1f5a847c62b5616f112",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-candidate-first/candidate/cold-native/build.log",
+      "source_bytes": 701,
+      "source_sha256": "e42b3d18315d3fb04a4f7e01f01522972106fb0373e7ef04407f7a7ff3e91249",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f06-001-order-candidate-first-candidate-cold-native-native.cpp.gz": {
+      "bytes": 1041,
+      "sha256": "da49679c8b65aea9ec0193f4a4e7e72846637f6a3c51588349c8914716061211",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-candidate-first/candidate/cold-native/native.cpp",
+      "source_bytes": 2831,
+      "source_sha256": "ac67146ed1a1734fde015166e5c6c3c1460389ea9cb20f08eba78da8a45c4d1d",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f06-001-order-candidate-first-candidate-cold-native-7a532aa1be3b8ca03ae2ce39c2bb5b84a5b57d09d858e38f9d68523547a4c03d-build.ninja.gz": {
+      "bytes": 499,
+      "sha256": "06c7813f224e46c454c933ec66866d83a060cc6eeda2c0bb376d2abcd19aa73a",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f06-001/order-candidate-first/candidate/cold-native/7a532aa1be3b8ca03ae2ce39c2bb5b84a5b57d09d858e38f9d68523547a4c03d/build.ninja",
+      "source_bytes": 1001,
+      "source_sha256": "3b53ff1761bd7072b3397473d73a3c29f5c9b954ddde6b5a576cfa9a48194bfe",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f06-001-client.log.gz": {
+      "bytes": 2583,
+      "sha256": "18800014f6cb31c1b309ec410381ee6996f4214610dc36afaffa0b7900234077",
+      "source": "Local completed client log aten-model-f06-001.log",
+      "source_bytes": 7742,
+      "source_sha256": "5c400e994b6ac7e4109c566d69909dae84ccc12ca7b4194869a3b913296f0456",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f01-aa-001-runner.json": {
+      "bytes": 885144,
+      "sha256": "0ea19bf3a37f365c23366b16c72ba85ab466f4f4866b72e762d3e6b85f2a8e6a",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-aa-001/runner.json",
+      "source_bytes": 951446,
+      "source_sha256": "ab8daebe67e587a1077bccd8e42aa16e6a260ddc699adb84f807b38daced2ea4",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-aa-001-orders.json": {
+      "bytes": 1686,
+      "sha256": "036fce9e9bb8fdc32287451c1360044a0cb15caec0cd71c04b83b3522ee78f8f",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-aa-001/orders.json",
+      "source_bytes": 2060,
+      "source_sha256": "52e9262e166956cb09a719a422ee492eb7a4226f827084ec119518f4a534cf82",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-aa-001-order-base-first-comparison.json": {
+      "bytes": 416879,
+      "sha256": "b12b88c14f2ff7225e94842b9bf7505d68c39a1497e7a9a9d27b1c3610650d89",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-aa-001/order-base-first/comparison.json",
+      "source_bytes": 875346,
+      "source_sha256": "dbb2da686e23f1913ed959ef4c60dbab980792fac5164d8d6c085bf5da86b74b",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-aa-001-order-base-first-correctness_comparison.json": {
+      "bytes": 533,
+      "sha256": "a129b7aead8fcafb2123e3804f2f7aa230946369a50edc15d79ef49c6fe63035",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-aa-001/order-base-first/correctness_comparison.json",
+      "source_bytes": 662,
+      "source_sha256": "0642c12ca877158873e328c8235b7b89dd66bbf5ce269a62baa8e085b05892e8",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-aa-001-order-base-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-aa-001/order-base-first/comparison.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f01-aa-001-order-base-first-base.log.gz": {
+      "bytes": 2549,
+      "sha256": "5d4365ce2b27760259c2facafd66201021fb0fdd00701bc8c246c6f0b0b7a970",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-aa-001/order-base-first/base.log",
+      "source_bytes": 13186,
+      "source_sha256": "d01f4a0d18a07e1608848709f2fff93dc51c5537308a12c72e2b1f0a5d91d6a2",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f01-aa-001-order-base-first-candidate.log.gz": {
+      "bytes": 2528,
+      "sha256": "c477a0027d4158936b2f05c1cedbb19d88209440996e5c2a2dd24d630cc81472",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-aa-001/order-base-first/candidate.log",
+      "source_bytes": 13128,
+      "source_sha256": "af352a9c2e174e3ddf2a821d894cdf4265819b252fd48431689a2d490659ed24",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f01-aa-001-order-base-first-base-result.json": {
+      "bytes": 206146,
+      "sha256": "84ad368d2884a370d90506935dae3a5ec921c36fc6eac4da6890e91f93f91490",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-aa-001/order-base-first/base/result.json",
+      "source_bytes": 336250,
+      "source_sha256": "2fc0e15bc30340d8e57fa53fd0ecc9c9a0778191afbbf6e782105f9b4c268825",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-aa-001-order-base-first-base-observations.json.gz": {
+      "bytes": 129656,
+      "sha256": "9fc9b4ec2fdcf51d5888259d9c5230d80c3660b8768cd07a2043a654759531be",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-aa-001/order-base-first/base/observations.json.gz",
+      "source_bytes": 129656,
+      "source_sha256": "9fc9b4ec2fdcf51d5888259d9c5230d80c3660b8768cd07a2043a654759531be",
+      "storage": "original-gzip-bytes"
+    },
+    "aten-model-f01-aa-001-order-base-first-candidate-result.json": {
+      "bytes": 206167,
+      "sha256": "94c4781d5c6e055ab4ac89e3ddb8efb98f18ae1ec2b44af97dd846dfe748273f",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-aa-001/order-base-first/candidate/result.json",
+      "source_bytes": 336271,
+      "source_sha256": "8051d396ab8a0fe294f63da3bd0eba7cbf839540110083fd20f9a2cc2f76609c",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-aa-001-order-base-first-candidate-observations.json.gz": {
+      "bytes": 129656,
+      "sha256": "9fc9b4ec2fdcf51d5888259d9c5230d80c3660b8768cd07a2043a654759531be",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-aa-001/order-base-first/candidate/observations.json.gz",
+      "source_bytes": 129656,
+      "source_sha256": "9fc9b4ec2fdcf51d5888259d9c5230d80c3660b8768cd07a2043a654759531be",
+      "storage": "original-gzip-bytes"
+    },
+    "aten-model-f01-aa-001-order-candidate-first-comparison.json": {
+      "bytes": 416940,
+      "sha256": "10c08635b43263dbb748a5ab5e1d636fb0843df2671140adbc7cff64823cccb7",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-aa-001/order-candidate-first/comparison.json",
+      "source_bytes": 875407,
+      "source_sha256": "63afb737465327ccaa4228187c34dd486f07fdd664a9fa737ac5a689b7a59dcb",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-aa-001-order-candidate-first-correctness_comparison.json": {
+      "bytes": 533,
+      "sha256": "a129b7aead8fcafb2123e3804f2f7aa230946369a50edc15d79ef49c6fe63035",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-aa-001/order-candidate-first/correctness_comparison.json",
+      "source_bytes": 662,
+      "source_sha256": "0642c12ca877158873e328c8235b7b89dd66bbf5ce269a62baa8e085b05892e8",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-aa-001-order-candidate-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-aa-001/order-candidate-first/comparison.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f01-aa-001-order-candidate-first-base.log.gz": {
+      "bytes": 2540,
+      "sha256": "df0c651b6f7fd76c8ad4a4427be639dc2ea0b49cf8d19a2feda83a9770f1433d",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-aa-001/order-candidate-first/base.log",
+      "source_bytes": 13125,
+      "source_sha256": "ab83d117523bde4c0c4cae7b6ec67a1da5ae6bb5fecb80a343b71a43276f991a",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f01-aa-001-order-candidate-first-candidate.log.gz": {
+      "bytes": 2830,
+      "sha256": "9803de31e676b6b97bcabe525782895e3675b41b67822578c6021a90b5d964d1",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-aa-001/order-candidate-first/candidate.log",
+      "source_bytes": 14511,
+      "source_sha256": "31f8c7a0f8ef0035b71d27f989ffc6d9ad720ca3a1422c2578eeca4012d88787",
+      "storage": "gzip-original-bytes"
+    },
+    "aten-model-f01-aa-001-order-candidate-first-base-result.json": {
+      "bytes": 206157,
+      "sha256": "194431966cf1cf6d4322e4025aacddf1585e7f5c98b6a2ef652690f8eddf25ce",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-aa-001/order-candidate-first/base/result.json",
+      "source_bytes": 336261,
+      "source_sha256": "cb82d4c0be1ae59f239b961aa32ca68dd2a1a60553cd2d71bc0dd3dff59a2046",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-aa-001-order-candidate-first-base-observations.json.gz": {
+      "bytes": 129656,
+      "sha256": "9fc9b4ec2fdcf51d5888259d9c5230d80c3660b8768cd07a2043a654759531be",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-aa-001/order-candidate-first/base/observations.json.gz",
+      "source_bytes": 129656,
+      "source_sha256": "9fc9b4ec2fdcf51d5888259d9c5230d80c3660b8768cd07a2043a654759531be",
+      "storage": "original-gzip-bytes"
+    },
+    "aten-model-f01-aa-001-order-candidate-first-candidate-result.json": {
+      "bytes": 206177,
+      "sha256": "1315844e4ee5b693e87f29f01d5a153a94a0dfb211496f3d303b1141b6b6cd3a",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-aa-001/order-candidate-first/candidate/result.json",
+      "source_bytes": 336281,
+      "source_sha256": "627f6f5c21d11d55562e05f650cdcbbb7529b63c32f7fe9ca0842672bc3b3802",
+      "storage": "parsed-equivalent-compact-json"
+    },
+    "aten-model-f01-aa-001-order-candidate-first-candidate-observations.json.gz": {
+      "bytes": 129656,
+      "sha256": "9fc9b4ec2fdcf51d5888259d9c5230d80c3660b8768cd07a2043a654759531be",
+      "source": "Modal Volume halo-gemma4-inference/runs/aten-model-f01-aa-001/order-candidate-first/candidate/observations.json.gz",
+      "source_bytes": 129656,
+      "source_sha256": "9fc9b4ec2fdcf51d5888259d9c5230d80c3660b8768cd07a2043a654759531be",
+      "storage": "original-gzip-bytes"
+    },
+    "aten-model-f01-aa-001-client.log.gz": {
+      "bytes": 2587,
+      "sha256": "727e2012c01ba8f14774fc9303e178293cfd654bb8a3c3ec4abad31db7634932",
+      "source": "Local completed client log aten-model-f01-aa-001.log",
+      "source_bytes": 7721,
+      "source_sha256": "65df2c20ffb4f27d79dac8fe919804483dd7816e56169158f38256a93020a930",
+      "storage": "gzip-original-bytes"
+    },
+    "cpu-aten-model-validation-003-client.log.gz": {
+      "bytes": 210,
+      "sha256": "87980c54d073173c5d5d0c58e2c3312d2a1a94e126e718b9864fd8b14756b777",
+      "source": "Local completed client log cpu-aten-model-validation-003.log",
+      "source_bytes": 271,
+      "source_sha256": "b2281e87909a226e5b6674dcf9c0cf2721020cb195f194760755ff3fa28972d2",
+      "storage": "gzip-original-bytes"
+    }
+  },
+  "runs": {
+    "cpu-aten-model-validation-004": {
+      "status": "passed",
+      "commit": "365ca69ca94ffa72e9c8b1f5d93e58c82f3a98d3",
+      "source_integrity": "unchanged"
+    },
+    "aten-model-c01-002": {
+      "status": "passed",
+      "commit": "365ca69ca94ffa72e9c8b1f5d93e58c82f3a98d3",
+      "source_integrity": "unchanged"
+    },
+    "aten-model-f01-001": {
+      "status": "passed",
+      "commit": "365ca69ca94ffa72e9c8b1f5d93e58c82f3a98d3",
+      "source_integrity": "unchanged"
+    },
+    "aten-model-f06-001": {
+      "status": "passed",
+      "commit": "365ca69ca94ffa72e9c8b1f5d93e58c82f3a98d3",
+      "source_integrity": "unchanged"
+    },
+    "aten-model-f01-aa-001": {
+      "status": "passed",
+      "commit": "365ca69ca94ffa72e9c8b1f5d93e58c82f3a98d3",
+      "source_integrity": "unchanged"
+    },
+    "cpu-aten-model-validation-003": {
+      "status": "failed",
+      "phase": "local-module-import",
+      "checkout_commit": "f4d4c3d1138241a34f3dce38b7efcb6c726f760c",
+      "provider_app_created": false,
+      "worker_started": false,
+      "volume_artifacts": []
+    }
+  }
+}

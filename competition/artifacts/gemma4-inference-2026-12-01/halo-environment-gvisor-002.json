@@ -1,0 +1,1 @@
+{"kernel": "4.19.0-gvisor", "uid": 0, "range_before": "16000 65535", "disk": {"total": 549755813888, "used": 4096, "free": 549755809792}, "range_write": "passed", "range_after": "32768 60999", "clear_refs": {"type": "FileNotFoundError", "errno": 2, "message": "[Errno 2] No such file or directory: '/proc/self/clear_refs'"}, "bind_test_port": 22000}

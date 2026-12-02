@@ -1,0 +1,1 @@
+{"status":"passed","payloads":43,"source_counts":{"local":5,"git":14,"volume":24},"stored_bytes":2213876,"index_sha256":"f9da75627e75d266c3d3acc19f05a5ff26619af745a00313c7710d83f05f5f35","comparison":"All43 stored hashes and original bytes/parsed values independently checked;24Volume re-fetches,14Git reads,5local originals. No tensor replay."}

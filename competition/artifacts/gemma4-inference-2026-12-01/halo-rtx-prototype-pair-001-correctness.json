@@ -1,0 +1,14 @@
+{
+  "input_ids_equal": true,
+  "generated_ids_equal": false,
+  "logits": {
+    "first_logits": {
+      "max_absolute_error": 0.0,
+      "bitwise_equal": true
+    },
+    "last_logits": {
+      "max_absolute_error": 33.125,
+      "bitwise_equal": false
+    }
+  }
+}

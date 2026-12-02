@@ -1,0 +1,71 @@
+{
+  "status": "failed",
+  "scope": "cpu",
+  "steps": [
+    {
+      "name": "ruff",
+      "status": "passed",
+      "command": [
+        "/usr/bin/python",
+        "-m",
+        "ruff",
+        "check",
+        "."
+      ],
+      "log": "/cache/runs/cpu-validation-001/ruff.log",
+      "returncode": 0,
+      "elapsed_seconds": 6.408384494000003
+    },
+    {
+      "name": "format",
+      "status": "passed",
+      "command": [
+        "/usr/bin/python",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "."
+      ],
+      "log": "/cache/runs/cpu-validation-001/format.log",
+      "returncode": 0,
+      "elapsed_seconds": 0.829465190999997
+    },
+    {
+      "name": "hub-seed",
+      "status": "passed",
+      "command": [
+        "/usr/bin/python",
+        "-m",
+        "tests.common.hub_seed"
+      ],
+      "log": "/cache/runs/cpu-validation-001/hub-seed.log",
+      "returncode": 0,
+      "elapsed_seconds": 63.485539188999994
+    },
+    {
+      "name": "cpu-conventions",
+      "status": "failed",
+      "command": [
+        "/usr/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "-m",
+        "cpu",
+        "tests/cpu/conventions",
+        "--junitxml",
+        "/cache/runs/cpu-validation-001/cpu-conventions.xml",
+        "-o",
+        "cache_dir=/cache/runs/cpu-validation-001/cpu-conventions-cache"
+      ],
+      "log": "/cache/runs/cpu-validation-001/cpu-conventions.log",
+      "returncode": 1,
+      "elapsed_seconds": 611.5600751540001
+    },
+    {
+      "name": "cpu-kernels",
+      "status": "pending"
+    }
+  ]
+}

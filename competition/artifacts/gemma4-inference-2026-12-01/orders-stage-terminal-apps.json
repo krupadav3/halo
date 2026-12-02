@@ -1,0 +1,178 @@
+{
+  "observed_at": "2026-12-02T10:49:09.628112+00:00",
+  "scope": "These19 stage apps only; background SwarmChat listener remains active",
+  "all_stopped_zero_tasks": true,
+  "apps": [
+    {
+      "run_id": "correctness-C01-orders-001",
+      "app_id": "ap-sAhcvxejr2rm2XmWryMidg",
+      "description": "halo-gemma4-inference",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-02 05:05:16-05:00",
+      "stopped_at": "2026-12-02 05:08:45-05:00"
+    },
+    {
+      "run_id": "correctness-C02-orders-001",
+      "app_id": "ap-FeCCGRZpb7pAGRY13iMY0X",
+      "description": "halo-gemma4-inference",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-02 05:09:42-05:00",
+      "stopped_at": "2026-12-02 05:13:20-05:00"
+    },
+    {
+      "run_id": "correctness-C03-orders-001",
+      "app_id": "ap-Lvt935Al5YQs00eIjbj7C1",
+      "description": "halo-gemma4-inference",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-02 05:09:42-05:00",
+      "stopped_at": "2026-12-02 05:13:07-05:00"
+    },
+    {
+      "run_id": "correctness-C04-orders-001",
+      "app_id": "ap-YGd1sUdXsDuHfuXYVw9bDp",
+      "description": "halo-gemma4-inference",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-02 05:13:12-05:00",
+      "stopped_at": "2026-12-02 05:18:11-05:00"
+    },
+    {
+      "run_id": "correctness-C09-orders-001",
+      "app_id": "ap-uQOmYIYiCKgO4CGO3nxLnl",
+      "description": "halo-gemma4-inference",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-02 05:13:27-05:00",
+      "stopped_at": "2026-12-02 05:16:59-05:00"
+    },
+    {
+      "run_id": "correctness-C13-orders-001",
+      "app_id": "ap-mQ1vAHSA0NlvJRPmaFhrQI",
+      "description": "halo-gemma4-inference",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-02 05:18:35-05:00",
+      "stopped_at": "2026-12-02 05:21:56-05:00"
+    },
+    {
+      "run_id": "correctness-C15-orders-001",
+      "app_id": "ap-4uPLUEUI6SQQJ9agwo9dah",
+      "description": "halo-gemma4-inference",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-02 05:18:35-05:00",
+      "stopped_at": "2026-12-02 05:22:49-05:00"
+    },
+    {
+      "run_id": "correctness-C18-orders-001",
+      "app_id": "ap-FWFbcc28t0xeYXwx06xNmD",
+      "description": "halo-gemma4-inference",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-02 05:22:00-05:00",
+      "stopped_at": "2026-12-02 05:25:26-05:00"
+    },
+    {
+      "run_id": "correctness-C19-orders-001",
+      "app_id": "ap-0EvuExKHir2nobDjyQYJ5W",
+      "description": "halo-gemma4-inference",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-02 05:22:55-05:00",
+      "stopped_at": "2026-12-02 05:26:27-05:00"
+    },
+    {
+      "run_id": "fineweb-F01-orders-001",
+      "app_id": "ap-6W05ANxLOqGCUvIsVNu8vI",
+      "description": "halo-gemma4-inference",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-02 05:25:31-05:00",
+      "stopped_at": "2026-12-02 05:28:57-05:00"
+    },
+    {
+      "run_id": "fineweb-F04-orders-001",
+      "app_id": "ap-z1hz9MEYifEZjRyMxpJrtk",
+      "description": "halo-gemma4-inference",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-02 05:26:30-05:00",
+      "stopped_at": "2026-12-02 05:29:52-05:00"
+    },
+    {
+      "run_id": "fineweb-F06-orders-001",
+      "app_id": "ap-kxNH8O8QRDBaEF2LSexX52",
+      "description": "halo-gemma4-inference",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-02 05:29:06-05:00",
+      "stopped_at": "2026-12-02 05:32:25-05:00"
+    },
+    {
+      "run_id": "fineweb-F01-aa-orders-001",
+      "app_id": "ap-kqII0iDYGt2SMPvBkdjmon",
+      "description": "halo-gemma4-inference",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-02 05:07:52-05:00",
+      "stopped_at": "2026-12-02 05:11:21-05:00"
+    },
+    {
+      "run_id": "pointer-singletons-001",
+      "app_id": "ap-tTUl2dgWinoTDggz0D6oCl",
+      "description": "halo-gemma4-inference",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-02 05:02:31-05:00",
+      "stopped_at": "2026-12-02 05:03:33-05:00"
+    },
+    {
+      "run_id": "cpu-orders-preflight-001",
+      "app_id": "ap-iKtvCuIOtCnViCqpZLwrMG",
+      "description": "halo-gemma4-inference",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-02 05:05:15-05:00",
+      "stopped_at": "2026-12-02 05:05:34-05:00"
+    },
+    {
+      "run_id": "cpu-orders-validation-001",
+      "app_id": "ap-Jhzku6XOEvsO6062epOIpP",
+      "description": "halo-gemma4-inference",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-02 05:05:25-05:00",
+      "stopped_at": "2026-12-02 05:14:04-05:00"
+    },
+    {
+      "run_id": "cpu-orders-validation-002",
+      "app_id": "ap-qqrvAxhLZ2H7d5HlV0U6HN",
+      "description": "halo-gemma4-inference",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-02 05:16:31-05:00",
+      "stopped_at": "2026-12-02 05:23:46-05:00"
+    },
+    {
+      "run_id": "inputs-correctness-002",
+      "app_id": "ap-HVLTWSQVZLSJYhtat7Qrmz",
+      "description": "halo-gemma4-inference",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-02 05:06:49-05:00",
+      "stopped_at": "2026-12-02 05:07:46-05:00"
+    },
+    {
+      "run_id": "cold-one-allocation-001",
+      "app_id": "ap-h6cr1TACAsSYa5SQy35jbA",
+      "description": "halo-cold-development-86c97b1bf4b84810956610d8723255ce",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-02 05:30:36-05:00",
+      "stopped_at": "2026-12-02 05:35:02-05:00"
+    }
+  ]
+}

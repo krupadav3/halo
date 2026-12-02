@@ -1,0 +1,1 @@
+{"kernel": "7.3.4", "uid": 0, "range_before": "32768\t60999", "disk": {"total": 541125697536, "used": 27021565952, "free": 514087354368}, "range_after": "32768\t60999", "clear_refs": "passed", "bind_test_port": 22000}

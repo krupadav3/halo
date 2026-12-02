@@ -1,0 +1,1380 @@
+{
+  "scope": "Balanced-order development comparisons and retained failures; not a complete final submission",
+  "payloads": {
+    "pointer-singletons-001-runner.json": {
+      "bytes": 387112,
+      "sha256": "b4665b7e37d2208b3d53574eec6b7a0ae97264f11592d9cb6a117db484ab0c40",
+      "source": "Modal Volume halo-gemma4-inference/runs/pointer-singletons-001/runner.json",
+      "source_sha256": "0f39f5d5344f07968113609879539aab904f2bb7fb1eff30f74f3d2761e0dfac"
+    },
+    "pointer-singletons-001-kernel-result.json": {
+      "bytes": 5610,
+      "sha256": "694f2b0d76d0603a1582a85f193012025b4f5b2a182f6fef0bad7741b33ba182",
+      "source": "Modal Volume halo-gemma4-inference/runs/pointer-singletons-001/kernel/result.json",
+      "source_sha256": "fdaf13fafd36d16812996413c750ba5a22e953dd17e0093c3e8e9f63b60be927"
+    },
+    "pointer-singletons-001-kernel-k2816-n1408-seed0-random-failure.json": {
+      "bytes": 480,
+      "sha256": "0011ad10821a73dba36130a54b2d9cc3a5fc7a540676e3f04ba94918225552ca",
+      "source": "Modal Volume halo-gemma4-inference/runs/pointer-singletons-001/kernel/k2816-n1408-seed0-random-failure.json",
+      "source_sha256": "7ba5bacddd9f6b7772f4b61b86e0e659d7b06fd9f2f567f8b0bee6285dc2c787"
+    },
+    "pointer-singletons-001-worker.log.gz": {
+      "bytes": 378,
+      "sha256": "a10b8d174facd06620493e8d1705ae2d7182e1e753a6cfdf993a5dfce87d2b43",
+      "source": "Modal Volume halo-gemma4-inference/runs/pointer-singletons-001/worker.log",
+      "source_sha256": "c170f8c93fc5596a3249f12da54e216454100f4e79cadca421d211532f19348d"
+    },
+    "pointer-singletons-001-client.log.gz": {
+      "bytes": 1396,
+      "sha256": "2af347ee2ca34d2398e0a39ed051bb261ebade502f4afe849a3fedde0f56a419",
+      "source": "Local client log pointer-singletons-001.log",
+      "source_sha256": "209ee89f419c018432c76999245306c805047d419481afdc3731a573cf859a29"
+    },
+    "cpu-orders-preflight-001-runner.json": {
+      "bytes": 386671,
+      "sha256": "5c8be5ae18fdf6848b885167cad03bf265105c8126b941ec4a7eb2b29ebd3095",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-orders-preflight-001/runner.json",
+      "source_sha256": "bd4322bb2005a4aea074f7c29bb500e1f6554cc669dec31a7915b052f7196592"
+    },
+    "cpu-orders-preflight-001-checks.log.gz": {
+      "bytes": 103,
+      "sha256": "82d27740ea1e8776f2661d92e79d33579a917f1f11da7e259e3dbdfea80d35e2",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-orders-preflight-001/checks.log",
+      "source_sha256": "e070b442f6b490a5a5506c8540fced8155a2d27aa8e8097204933f261649b13a"
+    },
+    "cpu-orders-preflight-001-client.log.gz": {
+      "bytes": 1850,
+      "sha256": "41503a68b21981039ecef75b6f078d8cdbdea9010e71ea6fd3e127813774964b",
+      "source": "Local client log cpu-orders-preflight-001.log",
+      "source_sha256": "8890f2c8b945a4263bedb843b57986a3901f0596da38f9f81911dc5a3faa389f"
+    },
+    "inputs-correctness-002-runner.json": {
+      "bytes": 387345,
+      "sha256": "b5ebb0a07aeb3ec190408b692cca7799c1bf6c53ac7b1e4c02704863133bcb50",
+      "source": "Modal Volume halo-gemma4-inference/runs/inputs-correctness-002/runner.json",
+      "source_sha256": "872740d952e57813508321706749ecc996424658d253ff78813c6af7f2c43974"
+    },
+    "inputs-correctness-002-worker.log.gz": {
+      "bytes": 1432,
+      "sha256": "1a0244d1d73c6042d71adf4b776246c560897e51435ecfb07225cb92ee723840",
+      "source": "Modal Volume halo-gemma4-inference/runs/inputs-correctness-002/worker.log",
+      "source_sha256": "01c97255c6b47e554233f5ec9f91d4d422f0932da527cb8e2a34d37a8dcb5195"
+    },
+    "inputs-correctness-002-client.log.gz": {
+      "bytes": 2142,
+      "sha256": "3bd14d9b87ee4396681b435a7ec4200812b2d88e35b286608a95b9b195b4aac2",
+      "source": "Local client log inputs-correctness-002.log",
+      "source_sha256": "e02c67deb09f417b0ca96b69cf6ad48f1e5d2696180b4150eac4f2c3e35bc092"
+    },
+    "correctness-C01-orders-001-runner.json": {
+      "bytes": 753495,
+      "sha256": "90196c4361bcc2cc566e5b884b11e190866bf7ebdeb1a00919bf06a074934fef",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C01-orders-001/runner.json",
+      "source_sha256": "360d3b4864703ba6ad32505b56a9645163e1373063557d00d85b99353bd26e25"
+    },
+    "correctness-C01-orders-001-orders.json": {
+      "bytes": 1153,
+      "sha256": "b15049f39c785127acd723cf1b60ace1d1a3c7fd95227e648754b9f15ec5a701",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C01-orders-001/orders.json",
+      "source_sha256": "a8d3ebc358ab631bbb28839eec42c3354d28f3122960f8e016cbdda6a3ac3014"
+    },
+    "correctness-C01-orders-001-order-base-first-comparison.json": {
+      "bytes": 414441,
+      "sha256": "c8d08bfdd10b50c6ddf261183e5093cea592a91a18182720b1e521d8af254232",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C01-orders-001/order-base-first/comparison.json",
+      "source_sha256": "fe1ff784b653e111db6568df1557f5fd34a8d8262d4f104ace56c713d3eb957d"
+    },
+    "correctness-C01-orders-001-order-base-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C01-orders-001/order-base-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "correctness-C01-orders-001-order-base-first-base.log.gz": {
+      "bytes": 3008,
+      "sha256": "3a87215162d7f97d16717edb62b5c963b407c952af6bcd46042da156caf7b347",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C01-orders-001/order-base-first/base.log",
+      "source_sha256": "644ce621457c5acb549b030bcd7bbb658ae2cbc67dbb7b4303fcfbc3c7812c74"
+    },
+    "correctness-C01-orders-001-order-base-first-candidate.log.gz": {
+      "bytes": 2531,
+      "sha256": "80e015144da8f379cf9136ee6d2b26bac4b6b040613ecbb9955b12b54a219282",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C01-orders-001/order-base-first/candidate.log",
+      "source_sha256": "7644ba09ae7b32478b6620768a94c20a220fb3153052eb4967fbfca0d022c51d"
+    },
+    "correctness-C01-orders-001-order-base-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C01-orders-001/order-base-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "correctness-C01-orders-001-order-candidate-first-comparison.json": {
+      "bytes": 414528,
+      "sha256": "e577c3bbe31ec9ecb78680527b7a2f308aad1bc14c04578d8b672402cd2aeb1c",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C01-orders-001/order-candidate-first/comparison.json",
+      "source_sha256": "489f8c8a204a7a0735cb1bc0309d681f5070a4a3221f1cbafca2289d7c4dfc43"
+    },
+    "correctness-C01-orders-001-order-candidate-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C01-orders-001/order-candidate-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "correctness-C01-orders-001-order-candidate-first-base.log.gz": {
+      "bytes": 2545,
+      "sha256": "e2922df288aab8539f2db6affc5f20cb6b8055e882daea103ad833a92aad19bd",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C01-orders-001/order-candidate-first/base.log",
+      "source_sha256": "efde627dc8a37765e72967e535106a13b88b6e66fcc3e5efb27b63fca30cfb9c"
+    },
+    "correctness-C01-orders-001-order-candidate-first-candidate.log.gz": {
+      "bytes": 2545,
+      "sha256": "608369a8101fc44587a166246c267395e9b44953a28ebe2ff070b0ae26fed7c3",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C01-orders-001/order-candidate-first/candidate.log",
+      "source_sha256": "7d8b690d9f0e6e2f989a8c8a406d9959a6f15580e085e67a7116aa6907bb3d09"
+    },
+    "correctness-C01-orders-001-order-candidate-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C01-orders-001/order-candidate-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "correctness-C01-orders-001-client.log.gz": {
+      "bytes": 2458,
+      "sha256": "d6eafec46051b31c157dccdd2013ff3e4b91bf13e839137c154c1dc108d9389e",
+      "source": "Local client log correctness-C01-orders-001.log",
+      "source_sha256": "6bc7e1e33041311da12d62619450480d2483319361df982abb12067b94ce3e46"
+    },
+    "fineweb-F01-aa-orders-001-runner.json": {
+      "bytes": 753467,
+      "sha256": "936b5f1f367042e1671a1e7685cad2da05a79e2a88e1ef7d5995369d788cd491",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-aa-orders-001/runner.json",
+      "source_sha256": "6cf56b56159e32f1566b3935ef422795b4c440153933213965d86ab0d250403a"
+    },
+    "fineweb-F01-aa-orders-001-orders.json": {
+      "bytes": 1137,
+      "sha256": "5ed1bf0752e96351f6f767313866ffb8c6ffb9a1b9669f6be483bbaa963304a9",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-aa-orders-001/orders.json",
+      "source_sha256": "53fbd3d562954b959f6cd940dba539440d9d3fa2444e752084cd0bfa6be61fa9"
+    },
+    "fineweb-F01-aa-orders-001-order-base-first-comparison.json": {
+      "bytes": 414385,
+      "sha256": "28bd6b12f6740f9f4a60b2020a10a59589738c96b5bc28d283209657a1e5b019",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-aa-orders-001/order-base-first/comparison.json",
+      "source_sha256": "7ca83bec9be1ee20b30523dbd6898a91be084a56b98e225b93ab9847c7ea3f4a"
+    },
+    "fineweb-F01-aa-orders-001-order-base-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-aa-orders-001/order-base-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "fineweb-F01-aa-orders-001-order-base-first-base.log.gz": {
+      "bytes": 2529,
+      "sha256": "ae48090ce2ec94b18340d8bee25a4d3c732bfd56983fac925705cb56ddf9992a",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-aa-orders-001/order-base-first/base.log",
+      "source_sha256": "428186502fa68fa6d25262559fa75a43b69c8f81a02bea540a70b00ee9ec2413"
+    },
+    "fineweb-F01-aa-orders-001-order-base-first-candidate.log.gz": {
+      "bytes": 2556,
+      "sha256": "0de66a33e03d301072cf5243ccd5e9f6e0e688d582c321e7c164d14a262b08c3",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-aa-orders-001/order-base-first/candidate.log",
+      "source_sha256": "610eea6cb255046a109f3fb515716deceb71bdd4733f15b3e46061cc42c60686"
+    },
+    "fineweb-F01-aa-orders-001-order-base-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-aa-orders-001/order-base-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fineweb-F01-aa-orders-001-order-candidate-first-comparison.json": {
+      "bytes": 414446,
+      "sha256": "372dc6d49b662ffc7453676d4c8556ced3930f1174ed5a2e7104e122875309ea",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-aa-orders-001/order-candidate-first/comparison.json",
+      "source_sha256": "1ff2e1f275a34de59a1e3699dcd729943f989694b5868af3e804ebb8704a5ca7"
+    },
+    "fineweb-F01-aa-orders-001-order-candidate-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-aa-orders-001/order-candidate-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "fineweb-F01-aa-orders-001-order-candidate-first-base.log.gz": {
+      "bytes": 2535,
+      "sha256": "1bf8be97fa9836c6abc814c1a7f6699200212feae325b40123ab73083d0cc51c",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-aa-orders-001/order-candidate-first/base.log",
+      "source_sha256": "504f17b3e044aa7969a7a225ecc6808b163cc9a7900b145f9819bf6fdbef8afe"
+    },
+    "fineweb-F01-aa-orders-001-order-candidate-first-candidate.log.gz": {
+      "bytes": 2982,
+      "sha256": "c014c70364bf6224a323e4fcf8209b2512613cf7652168a575da68c6d686f497",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-aa-orders-001/order-candidate-first/candidate.log",
+      "source_sha256": "993cbfdb4786f613b0a98e6f6c7b1bec68c7b444fc4c841765eb3807707cd38a"
+    },
+    "fineweb-F01-aa-orders-001-order-candidate-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-aa-orders-001/order-candidate-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fineweb-F01-aa-orders-001-client.log.gz": {
+      "bytes": 2523,
+      "sha256": "b3dddaa5779b6a7b94bea38bd27405b747a16719f6dde26ddc78aa18240257d7",
+      "source": "Local client log fineweb-F01-aa-orders-001.log",
+      "source_sha256": "fe9b4d887a05e27036982fdd3e4a3060f6738e25e02d2421f0b8f7081e59b812"
+    },
+    "correctness-C02-orders-001-runner.json": {
+      "bytes": 753493,
+      "sha256": "1e81278f2fd76ffb90280eaa891e77ea87be8b959b4dbbb52e1d5a47c33e2660",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C02-orders-001/runner.json",
+      "source_sha256": "fbca2683a1c32b913965e76145c58ff13d0cf27bbddbbd40745c7823e226c706"
+    },
+    "correctness-C02-orders-001-orders.json": {
+      "bytes": 1151,
+      "sha256": "8251beb0902a7c3681cb9130b2c2312cf5e346f32c6635acd9f92e0bac8caae5",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C02-orders-001/orders.json",
+      "source_sha256": "8b9aa8c4fb5c90ac504deb5d1ffc887b7c43d8c1c7bb44cee94c9cbf57b657be"
+    },
+    "correctness-C02-orders-001-order-base-first-comparison.json": {
+      "bytes": 414589,
+      "sha256": "bcd89cd6d300252791cb63589afecda7a37f382e2fa3426daeaccfc29be37fb8",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C02-orders-001/order-base-first/comparison.json",
+      "source_sha256": "6b310a528e4c035234a9ad81be15e61455127b522035775ec7e13f3686f40dc0"
+    },
+    "correctness-C02-orders-001-order-base-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C02-orders-001/order-base-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "correctness-C02-orders-001-order-base-first-base.log.gz": {
+      "bytes": 2969,
+      "sha256": "507303b3d93f928e82a94f3dde75b32fc997bad35c259976e756f7b104d00ab6",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C02-orders-001/order-base-first/base.log",
+      "source_sha256": "7b074168c3ce672e363fac605a33804abbd3f6deeb7bb3d7b79d615d4ed7607c"
+    },
+    "correctness-C02-orders-001-order-base-first-candidate.log.gz": {
+      "bytes": 2557,
+      "sha256": "569c3ad9668ca2f0f9d4bf7a6057436106942a2e2a2ec6fb436da70885605df6",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C02-orders-001/order-base-first/candidate.log",
+      "source_sha256": "86cbab778097ccba7d95e14afd20083cec2250abc875779a62dd1c4d7792ad77"
+    },
+    "correctness-C02-orders-001-order-base-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C02-orders-001/order-base-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "correctness-C02-orders-001-order-candidate-first-comparison.json": {
+      "bytes": 414668,
+      "sha256": "d3ccf8a9c9ddb41ddaf842b9edd5368eccf06b048db96e484709417551bd9d81",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C02-orders-001/order-candidate-first/comparison.json",
+      "source_sha256": "f8492feec5ddcec7a98aed183261bef72aea1abac2c0631f70992184e81ef8d1"
+    },
+    "correctness-C02-orders-001-order-candidate-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C02-orders-001/order-candidate-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "correctness-C02-orders-001-order-candidate-first-base.log.gz": {
+      "bytes": 2552,
+      "sha256": "64ca006aba016199eacc6a110397ae3de13f36a05bfdbec7d6b63bd343c78686",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C02-orders-001/order-candidate-first/base.log",
+      "source_sha256": "12b2aff140129e0f5572199376fcc2eaeec50a38c5804c91683f7319767de225"
+    },
+    "correctness-C02-orders-001-order-candidate-first-candidate.log.gz": {
+      "bytes": 2544,
+      "sha256": "7d6d3a034adfc881b933199c34ae6f6ff511ffa8493fda9034e50d6fb5c556f3",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C02-orders-001/order-candidate-first/candidate.log",
+      "source_sha256": "4ba79b45f015d066d56f90713662a36ab2704c62e54ca7af1d3586cc22909737"
+    },
+    "correctness-C02-orders-001-order-candidate-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C02-orders-001/order-candidate-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "correctness-C02-orders-001-client.log.gz": {
+      "bytes": 2457,
+      "sha256": "830da3294e093174188f110ba206a59ba2402304a51ef9c9f00a3917ae7dad7e",
+      "source": "Local client log correctness-C02-orders-001.log",
+      "source_sha256": "d5aec02213927bf30706888c39a7cb872b37a3b3178a6aab81ffbc3499b460d5"
+    },
+    "correctness-C03-orders-001-runner.json": {
+      "bytes": 753499,
+      "sha256": "06c48125fec89949ebf315f68ffc436fbb00c63e4aa99e6b13434904220dc15d",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C03-orders-001/runner.json",
+      "source_sha256": "68d9229f204d5c3bd4bafd41cb842468858788ef7866987e3a0c70deff18043c"
+    },
+    "correctness-C03-orders-001-orders.json": {
+      "bytes": 1152,
+      "sha256": "b4b918e3385d834d797af3b8f2be5e2d8f5156bd0377c9cc768663312c8167c3",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C03-orders-001/orders.json",
+      "source_sha256": "c95c703717c6c4e467ea2183bb68945213c8e5a07573619debe439cd9cf3970c"
+    },
+    "correctness-C03-orders-001-order-base-first-comparison.json": {
+      "bytes": 414525,
+      "sha256": "0b44c51e52d70fbfbfda41c2646e79a76d35fbf70e994a4136ce37000d6147fe",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C03-orders-001/order-base-first/comparison.json",
+      "source_sha256": "1fd047be5369584baf6bb87a67cafd0f800397d90763e4c4af3b666ddfd38d28"
+    },
+    "correctness-C03-orders-001-order-base-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C03-orders-001/order-base-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "correctness-C03-orders-001-order-base-first-base.log.gz": {
+      "bytes": 2537,
+      "sha256": "ddaf7c5041c0de45c30069a911f7f0588c1013cc5ebca2fbaf719092134b3acd",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C03-orders-001/order-base-first/base.log",
+      "source_sha256": "721ebace28560bdb4ce273bf1f45d2f227ef2148cb66b8bc58c27f4eaf006700"
+    },
+    "correctness-C03-orders-001-order-base-first-candidate.log.gz": {
+      "bytes": 2556,
+      "sha256": "7d41d4eb792295deafc0daf68d552665723fb22a30ed00b42bd55edbcb35b1f1",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C03-orders-001/order-base-first/candidate.log",
+      "source_sha256": "7f04aa0e922a7f189e6c4fa732e70a1b23ef276e8915d1367260cf6713a3c13b"
+    },
+    "correctness-C03-orders-001-order-base-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C03-orders-001/order-base-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "correctness-C03-orders-001-order-candidate-first-comparison.json": {
+      "bytes": 414607,
+      "sha256": "4c7995e969cfe3903fca3869adc3f9d69d68697e98afa33d2179717752010c15",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C03-orders-001/order-candidate-first/comparison.json",
+      "source_sha256": "f1b532c32aa6742356010ce90109c32c34ab4034c8e8e0e1ccd300f8bc1c9885"
+    },
+    "correctness-C03-orders-001-order-candidate-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C03-orders-001/order-candidate-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "correctness-C03-orders-001-order-candidate-first-base.log.gz": {
+      "bytes": 2538,
+      "sha256": "964fc502114e7f8d863bb1e1fbe3ff3f93b20d6f9ceb7eeb05058c9ce55410e1",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C03-orders-001/order-candidate-first/base.log",
+      "source_sha256": "e359e817cec0dee84acae55d2e80e09c07d5e9be91a87ed52aed3c3ba5dd6248"
+    },
+    "correctness-C03-orders-001-order-candidate-first-candidate.log.gz": {
+      "bytes": 2908,
+      "sha256": "52ebf399b249510bc99da6731507793bb3a4f806bf723db3b905bcd23fd53e04",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C03-orders-001/order-candidate-first/candidate.log",
+      "source_sha256": "5ff5734f963f4150047af35a2766fcf6d58b41a0c1e9e9dbbebb0bb45ae96b49"
+    },
+    "correctness-C03-orders-001-order-candidate-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C03-orders-001/order-candidate-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "correctness-C03-orders-001-client.log.gz": {
+      "bytes": 2461,
+      "sha256": "b4ca8443419794c2f1bdd2ea064ba0105532c7a8cee3138eb5f685c0d76d8ec4",
+      "source": "Local client log correctness-C03-orders-001.log",
+      "source_sha256": "b0dc9056f2581caa63f78ceab4593851f5926571e062505dc0021eb9679e007e"
+    },
+    "cpu-orders-validation-001-runner.json": {
+      "bytes": 386968,
+      "sha256": "930484809eadb0bafa17740cc32998373bef9e640dbcef6be7a0cabebc80703a",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-orders-validation-001/runner.json",
+      "source_sha256": "fd2fc7414d1a6ca342574fb6ddba85fe86a1c4e39cfbcf4e8369dd8fa062d876"
+    },
+    "cpu-orders-validation-001-validation.json": {
+      "bytes": 2044,
+      "sha256": "ef70de8af1217a76890e770e462d125ea6448e2fd036a565ae9b5be80956ff32",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-orders-validation-001/validation.json",
+      "source_sha256": "8954e4bdfe10560950f98fb4e2e6eb44efa0d2488c6a1701809b6469cc91f810"
+    },
+    "cpu-orders-validation-001-ruff.log.gz": {
+      "bytes": 39,
+      "sha256": "7162964741fdb747d7ab27df2d1a1b64fa0636c4b7fe50ea8493de14cb62cbd4",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-orders-validation-001/ruff.log",
+      "source_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    "cpu-orders-validation-001-format.log.gz": {
+      "bytes": 49,
+      "sha256": "e609365f6761fa120dd13bd9078bce70d373855ce8949db2c2a3c074b0425787",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-orders-validation-001/format.log",
+      "source_sha256": "92c9ffdb1c78f69c08c0331d0cc9fbab9bd9e7a975f362ac5c2b0da8927a0eb6"
+    },
+    "cpu-orders-validation-001-hub-seed.log.gz": {
+      "bytes": 1185,
+      "sha256": "fd158071a2912ca63e602b699f082ce3b6dd19afdbec8147c07ed97ebfe1ec06",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-orders-validation-001/hub-seed.log",
+      "source_sha256": "d828683aea21ecbcc7362429203acf8fcd7987515e2115422e3f2f8c45fcb2dc"
+    },
+    "cpu-orders-validation-001-cpu-kernels.log.gz": {
+      "bytes": 679,
+      "sha256": "800b813fa03c205b473faf74a820b1c74ba3f8ff5c585cb18349a34652f7eeca",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-orders-validation-001/cpu-kernels.log",
+      "source_sha256": "064bccb5c589cd39aa577a534741a7e5040f5522c33bc04d9daaf2d11e7e76ae"
+    },
+    "cpu-orders-validation-001-cpu-kernels.xml.gz": {
+      "bytes": 2949,
+      "sha256": "7f05804b479b096df0959a9306b535ffec1cee472c33617cf41dd0bc11a63373",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-orders-validation-001/cpu-kernels.xml",
+      "source_sha256": "d8902f9e9d6147f038075adaf6b72468160f092f98273b709c38ef6ba9690bf3"
+    },
+    "cpu-orders-validation-001-cpu-conventions.log.gz": {
+      "bytes": 2701,
+      "sha256": "041fa71ffd2638e3cf16c5c9406af535a06991bef7e88bfcafeeb80fcf3a21a5",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-orders-validation-001/cpu-conventions.log",
+      "source_sha256": "d5465680d65ea6d440e470442ebd38456eeb19d9f511664896a4e9805a447139"
+    },
+    "cpu-orders-validation-001-client.log.gz": {
+      "bytes": 599,
+      "sha256": "673cb3a1bbb64eb8a3c88d930b845b62a94b6f96363934d52091fc14d85068ff",
+      "source": "Local client log cpu-orders-validation-001.log",
+      "source_sha256": "66fd8770ac1ce3e8d76c39bfc7fe3de0e9063548b611885d7e4c312172d59804"
+    },
+    "cpu-orders-validation-001-cpu-conventions.xml.gz": {
+      "bytes": 16192,
+      "sha256": "73beba57bc146ffddfdb6eb078a1ee654739a89d5743633f234ccd25dfc0fa8e",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-orders-validation-001/cpu-conventions.xml",
+      "source_sha256": "0cd443b9cd5743f42b3382e4300b2341f34fc7be1319b445db3cc484926105d0"
+    },
+    "correctness-C09-orders-001-runner.json": {
+      "bytes": 753499,
+      "sha256": "4308f12d09ba07995dc68b7543bd841d3bbbae28634802e20535286a8eb11ae1",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C09-orders-001/runner.json",
+      "source_sha256": "9d6d7c4a3b0f0d85f796d28ace381d5f637994a48d511d9bb108abb155bc9838"
+    },
+    "correctness-C09-orders-001-orders.json": {
+      "bytes": 1152,
+      "sha256": "7b8e0a1f8e93dde09303beda1335e66c68e7226cce43c199df51f5a2c2f0b232",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C09-orders-001/orders.json",
+      "source_sha256": "8564629f44d0ff6d2c7bd039c10e3bb952f878a87638b28ae3269923451a1253"
+    },
+    "correctness-C09-orders-001-order-base-first-comparison.json": {
+      "bytes": 423211,
+      "sha256": "c0261b08c3941c1a3643fe67bd311b8f13b718b4eb4e70ae8ed2cf3e4f89d66c",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C09-orders-001/order-base-first/comparison.json",
+      "source_sha256": "57b5094aaa422bbf35464b55e5215769361621acaebb19c5021f657bf8115c4e"
+    },
+    "correctness-C09-orders-001-order-base-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C09-orders-001/order-base-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "correctness-C09-orders-001-order-base-first-base.log.gz": {
+      "bytes": 2542,
+      "sha256": "7426aacc0ca4691af808716c7419f00b3f2709a400eb72b20098659516aa560e",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C09-orders-001/order-base-first/base.log",
+      "source_sha256": "0ca77f1b62f41aae1b58c451b98bb07df7edaa048b9d5874a8ae61bb635651a0"
+    },
+    "correctness-C09-orders-001-order-base-first-candidate.log.gz": {
+      "bytes": 2533,
+      "sha256": "b8ef11460edeb625f684904df658a5f2a39bab40b6a7694aff9a455d0b42bbd8",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C09-orders-001/order-base-first/candidate.log",
+      "source_sha256": "0c9299e6f3f951a09a6970f105b718b0beb487a18718d6132f2b4c15856d373b"
+    },
+    "correctness-C09-orders-001-order-base-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C09-orders-001/order-base-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "correctness-C09-orders-001-order-candidate-first-comparison.json": {
+      "bytes": 423270,
+      "sha256": "ce1904931a86b61ebfa81a4bb58539da97ec0b0f523d7e1797edd08b04698e86",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C09-orders-001/order-candidate-first/comparison.json",
+      "source_sha256": "bdaa3a306f45a4e5e9fd4e45a505f21ddd67f7138fed05b0d726d9502620b1fc"
+    },
+    "correctness-C09-orders-001-order-candidate-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C09-orders-001/order-candidate-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "correctness-C09-orders-001-order-candidate-first-base.log.gz": {
+      "bytes": 2568,
+      "sha256": "375dc5997a266010074a4f83a02fd05e51c7d05e53d2a970e833cfb3b36da44f",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C09-orders-001/order-candidate-first/base.log",
+      "source_sha256": "fbc8ee4de9d16a4a02e592536b26c33c52b23831236822e47a0638cf67b30cb9"
+    },
+    "correctness-C09-orders-001-order-candidate-first-candidate.log.gz": {
+      "bytes": 2957,
+      "sha256": "33b82969dd1bd49ae6f676b101f6cfa29c5031f80779a99105cf8acd7cd6918f",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C09-orders-001/order-candidate-first/candidate.log",
+      "source_sha256": "a863ef1a1a21efdf9b16437ef019898185a920309783bace3e33a32a57e0fe42"
+    },
+    "correctness-C09-orders-001-order-candidate-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C09-orders-001/order-candidate-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "correctness-C09-orders-001-client.log.gz": {
+      "bytes": 2465,
+      "sha256": "e639990f715eda572adaead24643ca9357aa08a1d100e55d6539aa1cfef0d94d",
+      "source": "Local client log correctness-C09-orders-001.log",
+      "source_sha256": "fce8bd85edf18125c306ca7afce057629fc82f55fc4e9d4e3baf07c688615401"
+    },
+    "correctness-C04-orders-001-runner.json": {
+      "bytes": 753499,
+      "sha256": "42514146a392332e53cd9705b8fbcf4869226fa7823086f4533feb2d138c63e5",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C04-orders-001/runner.json",
+      "source_sha256": "833cffdf478e641b75e99c42dcf059f39402fe3ef873d5699437f4a6455ee0b4"
+    },
+    "correctness-C04-orders-001-orders.json": {
+      "bytes": 1152,
+      "sha256": "56fe87fde60e5b24486e505e3ed6389c947e8d852e4c03e6a65cf7fb3e6f95cd",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C04-orders-001/orders.json",
+      "source_sha256": "24403de2c3d73fc2a5eaa88862180b7dae3698042d6896041fc3b5b465f990d0"
+    },
+    "correctness-C04-orders-001-order-base-first-comparison.json": {
+      "bytes": 423130,
+      "sha256": "4df5d26f23fc7c48c87eb70a1af681976a9642caa1b9d18003cdb641d512c2f1",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C04-orders-001/order-base-first/comparison.json",
+      "source_sha256": "90905902f3d3e8fdc00f416e7019bda4625a05a9c9b6092261ca3858c12bb965"
+    },
+    "correctness-C04-orders-001-order-base-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C04-orders-001/order-base-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "correctness-C04-orders-001-order-base-first-base.log.gz": {
+      "bytes": 2958,
+      "sha256": "6cdca75943a2f054c35a7ef50ea3ed7d2e7e3045f93d107fd48c58f1eabba771",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C04-orders-001/order-base-first/base.log",
+      "source_sha256": "3a2a1040c9a827f6fa26df1450bd22d62b8bcc5691baab07dbd573f304301405"
+    },
+    "correctness-C04-orders-001-order-base-first-candidate.log.gz": {
+      "bytes": 2741,
+      "sha256": "27cac6c6994c46cf69b09f0da53fafcc2083073a035e8b78e9757e47ab1cd7eb",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C04-orders-001/order-base-first/candidate.log",
+      "source_sha256": "ba57c9d29c86323902e070d8df89e881c3b37fa20a09b58b7bf405fe1aef145a"
+    },
+    "correctness-C04-orders-001-order-base-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C04-orders-001/order-base-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "correctness-C04-orders-001-order-candidate-first-comparison.json": {
+      "bytes": 423225,
+      "sha256": "d3aff0804b1024a6847ad5502825e45475eae667f6ac7c29eba5ec1effbf156d",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C04-orders-001/order-candidate-first/comparison.json",
+      "source_sha256": "ef897d6586832720bd80772bf93a069b7971d423488f5adb6728dea4788cc982"
+    },
+    "correctness-C04-orders-001-order-candidate-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C04-orders-001/order-candidate-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "correctness-C04-orders-001-order-candidate-first-base.log.gz": {
+      "bytes": 2764,
+      "sha256": "46eb3588bab64c9c620103c832d4409e9bb0442bb91970ca8ad2cda2f4c25e9d",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C04-orders-001/order-candidate-first/base.log",
+      "source_sha256": "6372390756b69825be4d1238aa8c615648ad7630a7f5488f66e8e4c8f26816a9"
+    },
+    "correctness-C04-orders-001-order-candidate-first-candidate.log.gz": {
+      "bytes": 2737,
+      "sha256": "bc8678044732ca0e274c7f2c942a0ee25e99d933774db7d93bf06f67df1ae30b",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C04-orders-001/order-candidate-first/candidate.log",
+      "source_sha256": "df652b26ed9f3404d2e7ac8b0b0681725817bd79f07ff542852e13633ad3b424"
+    },
+    "correctness-C04-orders-001-order-candidate-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C04-orders-001/order-candidate-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "correctness-C04-orders-001-client.log.gz": {
+      "bytes": 2468,
+      "sha256": "69e92dbcac597e6386beeee22451ffe84c48ad0f287eb156ddf438a12fd654f7",
+      "source": "Local client log correctness-C04-orders-001.log",
+      "source_sha256": "ea0eb5f73948204e396824d727eefb24794c8b2eee738a3e8b6911aae710da03"
+    },
+    "inputs-correctness-002-comparison.json": {
+      "bytes": 437,
+      "sha256": "30fc209101508224b23538caa60f77611d7e583707841d572d95172f4ee0e0eb",
+      "source": "Independent full raw001/raw002 JSON comparison; originals retained on Modal Volume"
+    },
+    "correctness-C13-orders-001-runner.json": {
+      "bytes": 753504,
+      "sha256": "13317b850811bae5ee3e056988b63c7651d27e2b378808393344b09d338610e8",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C13-orders-001/runner.json",
+      "source_sha256": "d436d9cd6e6c6ee217198cdf1694e0ed4fb8a9c3a59f7fc6fed8d498b43452a7"
+    },
+    "correctness-C13-orders-001-orders.json": {
+      "bytes": 1152,
+      "sha256": "3666cef322987fc981cf47b308fa33a025b13af999d949758b2d8db6a3fde5ea",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C13-orders-001/orders.json",
+      "source_sha256": "ae48556149e911f126fc0de0904604210cc52d0aae9787a21e2fbb1dc70f880a"
+    },
+    "correctness-C13-orders-001-order-base-first-comparison.json": {
+      "bytes": 414470,
+      "sha256": "071459c7a976b89b716b2084559b25cafacf15b159ac4192b4894ca43a71a668",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C13-orders-001/order-base-first/comparison.json",
+      "source_sha256": "14ac13fa8e235011c975002ccf400c36967b2c2d6b886755afb24ac61c018f0b"
+    },
+    "correctness-C13-orders-001-order-base-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C13-orders-001/order-base-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "correctness-C13-orders-001-order-base-first-base.log.gz": {
+      "bytes": 2549,
+      "sha256": "e7c4f5256135c92f1c5b9832f3dafd7f3fc33a27a20a596f72ab5c817614ff8f",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C13-orders-001/order-base-first/base.log",
+      "source_sha256": "02149ab72aa58a49569055beda81e9a6ba3601e9d32668b6fcd709fe668d6793"
+    },
+    "correctness-C13-orders-001-order-base-first-candidate.log.gz": {
+      "bytes": 2562,
+      "sha256": "12102c3c2d9499ee602552e1ab2208d579a7ac44def809b10fac739df4d0684b",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C13-orders-001/order-base-first/candidate.log",
+      "source_sha256": "0520bcf8088d94d3f97397ea9dd755dec4b6305c023bd37fa7bc587ba1d77121"
+    },
+    "correctness-C13-orders-001-order-base-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C13-orders-001/order-base-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "correctness-C13-orders-001-order-candidate-first-comparison.json": {
+      "bytes": 414553,
+      "sha256": "8fcc408b017612535b5abab75a692e0e81148a6ee2c0626ddfb75da7243edbed",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C13-orders-001/order-candidate-first/comparison.json",
+      "source_sha256": "c18720d28f76173f21fd278b04bd79e078ea230af98a4d7c6ddd62eb5ccb474b"
+    },
+    "correctness-C13-orders-001-order-candidate-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C13-orders-001/order-candidate-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "correctness-C13-orders-001-order-candidate-first-base.log.gz": {
+      "bytes": 2548,
+      "sha256": "06e2b76a9f05c63a6437b0af834d12acfc89ac7b586ab6ad094151092d1fc331",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C13-orders-001/order-candidate-first/base.log",
+      "source_sha256": "bab5910d4b0fe531a15033b00e55c435e13af564230721433ce17a828355efe1"
+    },
+    "correctness-C13-orders-001-order-candidate-first-candidate.log.gz": {
+      "bytes": 2871,
+      "sha256": "425f36e5aeec4346abba524fd863698fe0cba52d1238af9415d152ee90bcf73e",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C13-orders-001/order-candidate-first/candidate.log",
+      "source_sha256": "8e3cd1b0f286d1d1c201a4b59e46836e483fb7efc9d9767ab09365c85bbc157f"
+    },
+    "correctness-C13-orders-001-order-candidate-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C13-orders-001/order-candidate-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "correctness-C13-orders-001-client.log.gz": {
+      "bytes": 2461,
+      "sha256": "55bd2e3d2e18ae6a32716d8cbb2a1eac4faa85685e596295741d7f0f3415ab79",
+      "source": "Local client log correctness-C13-orders-001.log",
+      "source_sha256": "5901ebc599e15eaebcc128343e0aaa08979cf9cd4120ede21f50cbc63ab7ff02"
+    },
+    "correctness-C15-orders-001-runner.json": {
+      "bytes": 753500,
+      "sha256": "73216a7e9295164233df38397074ddc337532a4486736f5ed25d751cd5794e6f",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C15-orders-001/runner.json",
+      "source_sha256": "6d890b6f659f699961374ba04e060a5cda63d17030feb6c707ca2d17d8ef5558"
+    },
+    "correctness-C15-orders-001-orders.json": {
+      "bytes": 1153,
+      "sha256": "61b674ba58f311b924c38a10ca33825d4d1e3b11b1b3080400fd34281f0dbaed",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C15-orders-001/orders.json",
+      "source_sha256": "d5d3b5198e66de0659bec2f9c4d0157d266fddb19c553f3193f9584170023050"
+    },
+    "correctness-C15-orders-001-order-base-first-comparison.json": {
+      "bytes": 432415,
+      "sha256": "2a6bb32cedd142d3861701cdaa65c8287a60da8a1adf4fd1646e11257a6f8225",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C15-orders-001/order-base-first/comparison.json",
+      "source_sha256": "cfd9314779ca50b26a2a5d0eb0a9576f07b959930ddaeb423252bfcd6dcae09e"
+    },
+    "correctness-C15-orders-001-order-base-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "37d9b20feb52ba2ed48ae54014352b78f039e1fc6d835370cad0069eee8345e3",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C15-orders-001/order-base-first/correctness_comparison.json",
+      "source_sha256": "80a6061318923ff440d8687d0a7586e39e5a3f52784bbc011d69d96ab10cadbb"
+    },
+    "correctness-C15-orders-001-order-base-first-base.log.gz": {
+      "bytes": 2534,
+      "sha256": "de88e9f07890581091947f9e46bca7169fb099bcfd021e847d070185aa9f0ac0",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C15-orders-001/order-base-first/base.log",
+      "source_sha256": "9da1539033e209e7fecb1a827f3c77b968b9ead5fd7900ddec93d417fec7e99f"
+    },
+    "correctness-C15-orders-001-order-base-first-candidate.log.gz": {
+      "bytes": 2528,
+      "sha256": "a70e57a71e6f3bf0942c839ba3db633324481edc03c2e9040a4344455b144709",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C15-orders-001/order-base-first/candidate.log",
+      "source_sha256": "ab45f4818418a4008daf787c3673b47003a295d30a7bd37425c065523ec628ab"
+    },
+    "correctness-C15-orders-001-order-base-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C15-orders-001/order-base-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "correctness-C15-orders-001-order-candidate-first-comparison.json": {
+      "bytes": 432514,
+      "sha256": "0714bb413b682a7a270957d0a788e0599cba1406b282353bbf690fa276ddcb0e",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C15-orders-001/order-candidate-first/comparison.json",
+      "source_sha256": "8bfe1db726243b56a14b9e54ce2e8352043b3c6cfea35c83afb5e7f892e684b9"
+    },
+    "correctness-C15-orders-001-order-candidate-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "37d9b20feb52ba2ed48ae54014352b78f039e1fc6d835370cad0069eee8345e3",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C15-orders-001/order-candidate-first/correctness_comparison.json",
+      "source_sha256": "80a6061318923ff440d8687d0a7586e39e5a3f52784bbc011d69d96ab10cadbb"
+    },
+    "correctness-C15-orders-001-order-candidate-first-base.log.gz": {
+      "bytes": 2539,
+      "sha256": "87dbc670db7ca7d92f78e74914ac9e66748d9d225c25cee00a42a12ba4befb22",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C15-orders-001/order-candidate-first/base.log",
+      "source_sha256": "a1e523e21c9b5b9bf568256ec4acc0f1c685e1b8d4aeb483aa1146d208c0c127"
+    },
+    "correctness-C15-orders-001-order-candidate-first-candidate.log.gz": {
+      "bytes": 2936,
+      "sha256": "a698cdf8e4f8ce76069e7747f521e89a08513d122a9e93e3da4f3232b268e36b",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C15-orders-001/order-candidate-first/candidate.log",
+      "source_sha256": "b0a5ed4b7b30c0d6c15bce81207e49bec871df3f5a2e6ddff880cd67cb3b2911"
+    },
+    "correctness-C15-orders-001-order-candidate-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C15-orders-001/order-candidate-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "correctness-C15-orders-001-client.log.gz": {
+      "bytes": 2509,
+      "sha256": "469e3634a6291125dc9b65a3f56e4ab2b5771232175ef88c7dca975f5c020d42",
+      "source": "Local client log correctness-C15-orders-001.log",
+      "source_sha256": "19ed7ba2d481063e73786d1d8eb8ff650ed3faddb851eee3d58a27c66dbc83cc"
+    },
+    "cpu-orders-validation-002-runner.json": {
+      "bytes": 386735,
+      "sha256": "d493035e1f8ef116357c510209ffd17758445754b7170a4b85294d4398bea2e9",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-orders-validation-002/runner.json",
+      "source_sha256": "dba55e543bc43eb22c064aa0ca4129b8306e6cd2ebc71aef43ea3ba9c677815f"
+    },
+    "cpu-orders-validation-002-validation.json": {
+      "bytes": 2170,
+      "sha256": "94f96dcbf5ab1c6432a169a032ff8a667d9278a112f6bb3c189d89dec7c33633",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-orders-validation-002/validation.json",
+      "source_sha256": "8780afe1df7fa00c889ff632f4bbe3e19541a1e1628d045807a97bfe120d6313"
+    },
+    "cpu-orders-validation-002-ruff.log.gz": {
+      "bytes": 39,
+      "sha256": "7162964741fdb747d7ab27df2d1a1b64fa0636c4b7fe50ea8493de14cb62cbd4",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-orders-validation-002/ruff.log",
+      "source_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    "cpu-orders-validation-002-format.log.gz": {
+      "bytes": 49,
+      "sha256": "e609365f6761fa120dd13bd9078bce70d373855ce8949db2c2a3c074b0425787",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-orders-validation-002/format.log",
+      "source_sha256": "92c9ffdb1c78f69c08c0331d0cc9fbab9bd9e7a975f362ac5c2b0da8927a0eb6"
+    },
+    "cpu-orders-validation-002-hub-seed.log.gz": {
+      "bytes": 908,
+      "sha256": "59afd96897d2a49bcac325e1f7e8c3a8e295ceb8537c960c3088f81c34a2d52a",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-orders-validation-002/hub-seed.log",
+      "source_sha256": "60c71fb4d76de95ada06a4f2b1e48514255fe9953e70ed2b3f47e7666c14d92d"
+    },
+    "cpu-orders-validation-002-cpu-kernels.log.gz": {
+      "bytes": 679,
+      "sha256": "bc1acde211bb886a2c9e54d57bcdf9b51f50d0d267fcfed1c240abb43c0580d7",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-orders-validation-002/cpu-kernels.log",
+      "source_sha256": "87e55a0a4de37ee4cb9b02654debc8abdd0419f0b7948edade3762aef928ffa3"
+    },
+    "cpu-orders-validation-002-cpu-kernels.xml.gz": {
+      "bytes": 2925,
+      "sha256": "261d3d0ec7214527eeb914b536cf33fd95ae4ccfd1599c11950a570603300a5d",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-orders-validation-002/cpu-kernels.xml",
+      "source_sha256": "283d1b9c3a03194e0724f66e081c23726237e0436ca78d99c1c36322419a11e9"
+    },
+    "cpu-orders-validation-002-cpu-conventions.log.gz": {
+      "bytes": 2132,
+      "sha256": "aa1e4a2fa1b88e7b62c170b1201ba54bbbed43e037c9db190e0129b678da694c",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-orders-validation-002/cpu-conventions.log",
+      "source_sha256": "3a4106477e700d377a7faaf97f8eda8f1c79a7574f5a97a1043811c034f14036"
+    },
+    "cpu-orders-validation-002-cpu-conventions.xml.gz": {
+      "bytes": 15561,
+      "sha256": "261842eb14e2f6a27bd4363536d7dabc0ee5a9320426b998f995e1bf66e3804b",
+      "source": "Modal Volume halo-gemma4-inference/runs/cpu-orders-validation-002/cpu-conventions.xml",
+      "source_sha256": "2d3a7fe3343c0af3f493ab5d757fdfe3cc9969bc32216d7f5e293cc60f19edd6"
+    },
+    "cpu-orders-validation-002-client.log.gz": {
+      "bytes": 1863,
+      "sha256": "d70a5104de3634ad194302ce2b7663498a2062aea55b197bda1cfd43b2b4610e",
+      "source": "Local client log cpu-orders-validation-002.log",
+      "source_sha256": "dda75f77246ad873ba525385e808a9ecc234d8f89ba8c6ac31367e70766c0e61"
+    },
+    "orders-independent-audit-100-payloads.json": {
+      "bytes": 11116,
+      "sha256": "f3a2aa57fd321f4fdb5cf86a4b961e6122b584a51e71f0ad37075dfb78312d9a",
+      "source": "Independent read-only artifact and runtime-source audit, SwarmChat467; scope fixed at100 payloads"
+    },
+    "correctness-C18-orders-001-runner.json": {
+      "bytes": 753494,
+      "sha256": "7a1f15de7e1b892fc94b5c3b6a75b02507cfe12e1ded8368c3767b139fb4624d",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C18-orders-001/runner.json",
+      "source_sha256": "9069df41307b6a88b0116b3877afdf946b4048f074bce93ee312439fbd81b9d7"
+    },
+    "correctness-C18-orders-001-orders.json": {
+      "bytes": 1153,
+      "sha256": "e254347923414879d96b83fb47a2ed35de5d4e4970d3616b8cbec0dd5b79658e",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C18-orders-001/orders.json",
+      "source_sha256": "bf6886f37302e6ea08a0a3c72a7af824db3048a746687a55950af9e1a8b2282f"
+    },
+    "correctness-C18-orders-001-order-base-first-comparison.json": {
+      "bytes": 414433,
+      "sha256": "e2158198d624d33391fc643a184181c3b416a24b6c38867335232ea62446eabf",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C18-orders-001/order-base-first/comparison.json",
+      "source_sha256": "cebdd9008a3e40fa4e41ac22449d6827d1f0513210c039941746d9c2263be631"
+    },
+    "correctness-C18-orders-001-order-base-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C18-orders-001/order-base-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "correctness-C18-orders-001-order-base-first-base.log.gz": {
+      "bytes": 2874,
+      "sha256": "46ac95801e97c1f07032e5c043d8a5ebb7445d812b6f427c0abc24b2321a47fa",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C18-orders-001/order-base-first/base.log",
+      "source_sha256": "d35ebdd64fc9338b43e140cc00c9d0afa9d49fbbf14ff125265d8e4c43e6e2eb"
+    },
+    "correctness-C18-orders-001-order-base-first-candidate.log.gz": {
+      "bytes": 2537,
+      "sha256": "0933ea665876afa3d1d5926f07a292e33f5699eb8060af59d24c2f2cfb7d2406",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C18-orders-001/order-base-first/candidate.log",
+      "source_sha256": "5a7b95d55c501eb497b00ccf849b807d70e3423ac9d653bd8503badf88ce6935"
+    },
+    "correctness-C18-orders-001-order-base-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C18-orders-001/order-base-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "correctness-C18-orders-001-order-candidate-first-comparison.json": {
+      "bytes": 414518,
+      "sha256": "ce53b4baaf916bfb67ab12256230d3fccdb41944d647ec16b0ce3700a7f35fb1",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C18-orders-001/order-candidate-first/comparison.json",
+      "source_sha256": "a19283bd91f07199c2737fc6f079c09ef101fe83277167669f7e001fe288b172"
+    },
+    "correctness-C18-orders-001-order-candidate-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C18-orders-001/order-candidate-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "correctness-C18-orders-001-order-candidate-first-base.log.gz": {
+      "bytes": 2528,
+      "sha256": "ecd08c2965688c26c9498b9c76db23d17a6beb6a5ff58f800431b3432c874a0c",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C18-orders-001/order-candidate-first/base.log",
+      "source_sha256": "c5ee186a4297287ed0ea6f73a5a12e8c90a538269e6be72d687149117ebd0a85"
+    },
+    "correctness-C18-orders-001-order-candidate-first-candidate.log.gz": {
+      "bytes": 2546,
+      "sha256": "100b63ce7461603cf0751c1f9277e9b22e177359d9f6c98d6105f98e9f3d7aed",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C18-orders-001/order-candidate-first/candidate.log",
+      "source_sha256": "e56694287982b257f6d87d0ca09439288eb68c284e7ba1252554f9e4eae54f18"
+    },
+    "correctness-C18-orders-001-order-candidate-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C18-orders-001/order-candidate-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "correctness-C18-orders-001-client.log.gz": {
+      "bytes": 2456,
+      "sha256": "69f3072b9cb938fad323f1e84888ba5abe11c6f96115124d0a92736f57139d42",
+      "source": "Local client log correctness-C18-orders-001.log",
+      "source_sha256": "c3bc8b498fea4916fb9664fba56151670f8cbd0a5cd8aa2389e94f961c48746b"
+    },
+    "correctness-C19-orders-001-runner.json": {
+      "bytes": 753499,
+      "sha256": "b9fda520c8f70fa698eded58e084c02607de1a1518b227188239d8cde2da8948",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C19-orders-001/runner.json",
+      "source_sha256": "48ff6cd30e964b27fae866fa1b11e0196653f23d273272f1a0c24026af16f29f"
+    },
+    "correctness-C19-orders-001-orders.json": {
+      "bytes": 1153,
+      "sha256": "89aad8c21f25efe5d6ed8916db2d7b80af1274d594927706f9b5f0055dba9bb3",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C19-orders-001/orders.json",
+      "source_sha256": "e56510bfd2fee68a93bff515f1c1d06d803f8afddcf465f66884e1e6f74953fc"
+    },
+    "correctness-C19-orders-001-order-base-first-comparison.json": {
+      "bytes": 423273,
+      "sha256": "112b02deb15f749fc2cda1ccd65e3243f1caa898762c0ecd37922aa32fe7a8ab",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C19-orders-001/order-base-first/comparison.json",
+      "source_sha256": "1a33b087c3c568a7623ca13c534bd4f01ad8f842fcd09dd5a18cebb12cc1671a"
+    },
+    "correctness-C19-orders-001-order-base-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C19-orders-001/order-base-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "correctness-C19-orders-001-order-base-first-base.log.gz": {
+      "bytes": 2524,
+      "sha256": "79f6faeb6854b17682a7c3fc935222c2043397a0f61c54c34dc2926637f7ba9e",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C19-orders-001/order-base-first/base.log",
+      "source_sha256": "5654b2ccb6a53faad8cdfd0003e0a035b2763c0f1f75a0ef6c7e1f9c278873f5"
+    },
+    "correctness-C19-orders-001-order-base-first-candidate.log.gz": {
+      "bytes": 2526,
+      "sha256": "b15b8c1b183a170476018908892d35883e3bb86133557ed8a9a0d1a369b3ed0d",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C19-orders-001/order-base-first/candidate.log",
+      "source_sha256": "558ddeca4028ce62af18d140223535f34e0a234c6ee50a7b48fcccdd612e34d2"
+    },
+    "correctness-C19-orders-001-order-base-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C19-orders-001/order-base-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "correctness-C19-orders-001-order-candidate-first-comparison.json": {
+      "bytes": 423363,
+      "sha256": "09cd8a33c0833f4b2f727e293b709e42e4f0b3072791bc67f384af332347fa12",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C19-orders-001/order-candidate-first/comparison.json",
+      "source_sha256": "e2e466cdccbcaf4ab0be19b54acdf9fda08e60b432c49086273b6cab51311d6e"
+    },
+    "correctness-C19-orders-001-order-candidate-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C19-orders-001/order-candidate-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "correctness-C19-orders-001-order-candidate-first-base.log.gz": {
+      "bytes": 2535,
+      "sha256": "5fc3d2cc9de294d8a9981351a89fe78795ac034b21f2317a351a80fd472bf98c",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C19-orders-001/order-candidate-first/base.log",
+      "source_sha256": "465822d2c83a703b0bb9b36ffced7897d74a6438fc98b1d2194b9fd67ca7f995"
+    },
+    "correctness-C19-orders-001-order-candidate-first-candidate.log.gz": {
+      "bytes": 2781,
+      "sha256": "a6d02659b3f2d47f5818b38052c3c60fc092984dcb2f926f4de109fb17e7ebd3",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C19-orders-001/order-candidate-first/candidate.log",
+      "source_sha256": "715a238f6db071f54472cf33b08a2f067a41043b3b84f02da72c74cadfe1b397"
+    },
+    "correctness-C19-orders-001-order-candidate-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/correctness-C19-orders-001/order-candidate-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "correctness-C19-orders-001-client.log.gz": {
+      "bytes": 2466,
+      "sha256": "8b9e05924804c59860c7f0948dd28ec05e21327257dfaa17c1d73364aabf21ec",
+      "source": "Local client log correctness-C19-orders-001.log",
+      "source_sha256": "571a6520b26cd1c2c848f715b91dbdcc7f16a3e3c49571002eae34791b1894a5"
+    },
+    "fineweb-F01-orders-001-runner.json": {
+      "bytes": 753489,
+      "sha256": "607502c457e5d387126ab0e5c287955dfdb57577d3dc3b15b8fbdc902691c891",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-orders-001/runner.json",
+      "source_sha256": "90c1fd0c418a1c61143f72305e29440129d684e652bdfee99062a16fdf30c350"
+    },
+    "fineweb-F01-orders-001-orders.json": {
+      "bytes": 1145,
+      "sha256": "ba5ab77d91b81f5e3a0a9d1e93101c65a209a8b1187cef558c71981fcd8d6654",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-orders-001/orders.json",
+      "source_sha256": "747c85313e25490e19e120b13bb6af2f46d608a156669d83c70a5311b027b67c"
+    },
+    "fineweb-F01-orders-001-order-base-first-comparison.json": {
+      "bytes": 414320,
+      "sha256": "9a983ca5a46d2746c00dfff1e12b6939b3213e4b965508c67d03862ae4999d81",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-orders-001/order-base-first/comparison.json",
+      "source_sha256": "357e9c6c028f82282b6ca61d56edb039e69b6686051f89f42e35aa153096b3ff"
+    },
+    "fineweb-F01-orders-001-order-base-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-orders-001/order-base-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "fineweb-F01-orders-001-order-base-first-base.log.gz": {
+      "bytes": 2513,
+      "sha256": "dce14bdc87fcdc2d3485a7e9da92f93a81de8a0d203d8d4e4d6afc20bb1f823b",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-orders-001/order-base-first/base.log",
+      "source_sha256": "5c5e462d51b1ad264bd7b3bc66d5c09b83ae2b81af6498b0a0d27abc0325b87b"
+    },
+    "fineweb-F01-orders-001-order-base-first-candidate.log.gz": {
+      "bytes": 2531,
+      "sha256": "431b0f6a2923b74c1f23c7fa67611ff32e134d0f6e7e11842e9634ec3361c9b1",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-orders-001/order-base-first/candidate.log",
+      "source_sha256": "7bdea82e9a00d907a0c5e52004bfecf215092eca41bd9a26c4ff79c72c62ff56"
+    },
+    "fineweb-F01-orders-001-order-base-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-orders-001/order-base-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fineweb-F01-orders-001-order-candidate-first-comparison.json": {
+      "bytes": 414396,
+      "sha256": "6c15259064d0a116911e2a6de39666bd34a227aa03409640bdd330908f1add16",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-orders-001/order-candidate-first/comparison.json",
+      "source_sha256": "055a932fc2250b7f72d5902e75cef0965bd99b8c1df4905ec535f8de09086757"
+    },
+    "fineweb-F01-orders-001-order-candidate-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-orders-001/order-candidate-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "fineweb-F01-orders-001-order-candidate-first-base.log.gz": {
+      "bytes": 2534,
+      "sha256": "8bd79b0949aa2a55c39bf5eace79b9433088757fe6779c9a69fae62e68e3caf0",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-orders-001/order-candidate-first/base.log",
+      "source_sha256": "032fcceb083f3bd5559b6e3737a802d5665c2c9ac5c5837b72067e7f8a526df3"
+    },
+    "fineweb-F01-orders-001-order-candidate-first-candidate.log.gz": {
+      "bytes": 2907,
+      "sha256": "0e019420d5aa7f90b2635645bb96b761a51226f11e46c9b6356ebdd3eaf7c7bb",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-orders-001/order-candidate-first/candidate.log",
+      "source_sha256": "c380e3095b763b3756101f18393fa0b458e7d5e88326ce1268f7e2587a56979a"
+    },
+    "fineweb-F01-orders-001-order-candidate-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F01-orders-001/order-candidate-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fineweb-F01-orders-001-client.log.gz": {
+      "bytes": 2476,
+      "sha256": "378e9d211a47c3e1aa81b5f57d0ce4ce1c57c26014b5194a5a60b5b851bcaece",
+      "source": "Local client log fineweb-F01-orders-001.log",
+      "source_sha256": "af1ca3abdc3284ed5e0bddb1eb7910913c12c13c1059b810e4568d62f2dd671f"
+    },
+    "fineweb-F04-orders-001-runner.json": {
+      "bytes": 777426,
+      "sha256": "5ec7e91b256105ab5885d76468743c1571583abcda9cea087ea89d5edec43c30",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F04-orders-001/runner.json",
+      "source_sha256": "17ab08a87f7c984af422bfe0ce8203d3c44c48fdabcc2d747373b1c341450a3f"
+    },
+    "fineweb-F04-orders-001-orders.json": {
+      "bytes": 1145,
+      "sha256": "d073ed6d819ae59ded1f2966dd4fdef6759e2252fbb930eced7efbe68bda0980",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F04-orders-001/orders.json",
+      "source_sha256": "0cd4fc0e63fa54b5b53d97c2d87a62ea7630d45520164063de493c7835f81072"
+    },
+    "fineweb-F04-orders-001-order-base-first-comparison.json": {
+      "bytes": 414493,
+      "sha256": "faa2982094802b5588000c2d75765576a46a010d0113fb656f9bc29d03f39ebc",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F04-orders-001/order-base-first/comparison.json",
+      "source_sha256": "91b0faee8b03e3ed7723d8461a201f4c9c7d978f5e841b1bde4685849c23f731"
+    },
+    "fineweb-F04-orders-001-order-base-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F04-orders-001/order-base-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "fineweb-F04-orders-001-order-base-first-base.log.gz": {
+      "bytes": 2870,
+      "sha256": "129894e2d1423d66849bf5b9dbc84bed44ddf0b83252919f35c187f40c564665",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F04-orders-001/order-base-first/base.log",
+      "source_sha256": "d5723915513600fae16d063f7a9927960911e087d72cdc1a8394534e21f85f00"
+    },
+    "fineweb-F04-orders-001-order-base-first-candidate.log.gz": {
+      "bytes": 2555,
+      "sha256": "48dd9c6cce296481553645263d2b7e0c7bca26c56ef8280aba52fc1b0880a12a",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F04-orders-001/order-base-first/candidate.log",
+      "source_sha256": "c81f2dc8a5053c12d5c8fa23807a2f4ef4b494a60406ee96ab335ba2ebaa6a1b"
+    },
+    "fineweb-F04-orders-001-order-base-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F04-orders-001/order-base-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fineweb-F04-orders-001-order-candidate-first-comparison.json": {
+      "bytes": 414600,
+      "sha256": "e6863565509b4bfea7aa04f3b0181d6a944dacda06042cdc84f0e88d1037cbde",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F04-orders-001/order-candidate-first/comparison.json",
+      "source_sha256": "cf823f32ddbc60d60fd50da0de1c4009e0ced387310f5fbd241f1aa549c0155a"
+    },
+    "fineweb-F04-orders-001-order-candidate-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F04-orders-001/order-candidate-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "fineweb-F04-orders-001-order-candidate-first-base.log.gz": {
+      "bytes": 2523,
+      "sha256": "eaa610e7cf3eaac571e2f88f9a48a50bceedec32fc97c7321fe95ffd73f0c635",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F04-orders-001/order-candidate-first/base.log",
+      "source_sha256": "c6749c5577457f93071f6734dbefac9d83601587a296e14e2abc37d5621d5f7e"
+    },
+    "fineweb-F04-orders-001-order-candidate-first-candidate.log.gz": {
+      "bytes": 2545,
+      "sha256": "3f6b83dac42eef4c31b11c27318a1aa699bf23c94bbc3ed94045f7d83f1e3ffa",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F04-orders-001/order-candidate-first/candidate.log",
+      "source_sha256": "e8f2e7631f0af316374b3f9c936aed600b9f8584e0404224e868a4ed40b0c58e"
+    },
+    "fineweb-F04-orders-001-order-candidate-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F04-orders-001/order-candidate-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fineweb-F04-orders-001-client.log.gz": {
+      "bytes": 2462,
+      "sha256": "ea071629dd8bf34307836bc6b0eebb59393a216b2699a498423955f80d9c5a21",
+      "source": "Local client log fineweb-F04-orders-001.log",
+      "source_sha256": "f572eb62b6111ff045b14561db1184cc21d47d807c564cd4a1c6eb3ec367de1a"
+    },
+    "fineweb-F06-orders-001-runner.json": {
+      "bytes": 777431,
+      "sha256": "ef5a18229640e3516117c0b38556d931997d60e61d47bfd3f167f8170d25775e",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F06-orders-001/runner.json",
+      "source_sha256": "913b2bce4fd3b5ea6f637ecb8ab37c0c0604a4fff31bbea16c17f7779ade6441"
+    },
+    "fineweb-F06-orders-001-orders.json": {
+      "bytes": 1145,
+      "sha256": "634bb20273b4eac97f675681589248f569fa365f01af66f84c226ee324915a44",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F06-orders-001/orders.json",
+      "source_sha256": "786bc3f4d46c00c281d08ac41412a81dadd9c6b8c8499731bcaf2f34312d917f"
+    },
+    "fineweb-F06-orders-001-order-base-first-comparison.json": {
+      "bytes": 423091,
+      "sha256": "5698abec14f776506de9d49e02d763c7d2d0c841f14e6a47ebb374e49ccc7190",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F06-orders-001/order-base-first/comparison.json",
+      "source_sha256": "5b05cd7b62457396838ab43646ab2a6bd40b133f89e1fcabdcbffc8462b5b5ef"
+    },
+    "fineweb-F06-orders-001-order-base-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F06-orders-001/order-base-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "fineweb-F06-orders-001-order-base-first-base.log.gz": {
+      "bytes": 2857,
+      "sha256": "c23a86a506f6c451c064c3f1829fcb4b5f0201c3047c716cf5a57803ee21db19",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F06-orders-001/order-base-first/base.log",
+      "source_sha256": "efa988e2496eb9a7ed726a7e28bb11d27113dcf607602e8e365fe853ef08e15c"
+    },
+    "fineweb-F06-orders-001-order-base-first-candidate.log.gz": {
+      "bytes": 2534,
+      "sha256": "b2af8d5ca3d61fb82d67af923517c65647b97dcca36451d7d19ce3060037ad3c",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F06-orders-001/order-base-first/candidate.log",
+      "source_sha256": "659f0920f9489f7ad1cad51ca1e626da96d6a68a9de9ac5a545c33a46ae64509"
+    },
+    "fineweb-F06-orders-001-order-base-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F06-orders-001/order-base-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fineweb-F06-orders-001-order-candidate-first-comparison.json": {
+      "bytes": 423185,
+      "sha256": "840b76ed25a54c1a467df9dbfef24464ffc45676cddd00177c709cad9880c188",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F06-orders-001/order-candidate-first/comparison.json",
+      "source_sha256": "b09f6e4865d3c9616d83200022b02d57026c136ad0939823854eadb4a31038b6"
+    },
+    "fineweb-F06-orders-001-order-candidate-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F06-orders-001/order-candidate-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "fineweb-F06-orders-001-order-candidate-first-base.log.gz": {
+      "bytes": 2531,
+      "sha256": "42d0df30ceecbe59f3cbabca6bda941e54105786d566d65c9adab424c5a00b24",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F06-orders-001/order-candidate-first/base.log",
+      "source_sha256": "1ca92043f999a3f0292d615b76c9e710c0c3a52f8648a57c2467f407ac3a0598"
+    },
+    "fineweb-F06-orders-001-order-candidate-first-candidate.log.gz": {
+      "bytes": 2557,
+      "sha256": "5bb1642c7fae3d28fc2e3d15ace3fed15f1e36705e2d5a1dcdadc75426bead56",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F06-orders-001/order-candidate-first/candidate.log",
+      "source_sha256": "8d02bde322df802a5024742f51dd880bc8614963de3596ac679b8d8212f6e6fb"
+    },
+    "fineweb-F06-orders-001-order-candidate-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-gemma4-inference/runs/fineweb-F06-orders-001/order-candidate-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fineweb-F06-orders-001-client.log.gz": {
+      "bytes": 2461,
+      "sha256": "86d9349e11c94037b38685bbb1b35ef21d725e31d14abce6df151595f606faa5",
+      "source": "Local client log fineweb-F06-orders-001.log",
+      "source_sha256": "aff7f0a54663e76007008929aea2c7e72d8dbf2bfd323573239ccf3bdc8b2045"
+    },
+    "root-orders-grid-summary.json": {
+      "bytes": 77332,
+      "sha256": "d75366130144317e75912c7764003889a0db72fbe2fd67cf4253943ed471a2d7",
+      "source": "Derived12-case JSON/source acceptance audit; full originals indexed and on Volume"
+    },
+    "root-orders-grid-client-queue.json": {
+      "bytes": 12093,
+      "sha256": "d09ffc5341343c72fa1b50714d169b6a6d34791dea25426e791595b64b17138c",
+      "source": "Local terminal zero-retry queue record; all11 client exits zero, C01 separate"
+    },
+    "cold-prefetch-runner.json": {
+      "bytes": 776467,
+      "sha256": "92bc98456efeaddfa5b1c1d3e3c0405fb7c323d87ddffd038e064be2c6f9b188",
+      "source": "Modal Volume halo-cold-86c97b1bf4b84810956610d8723255ce/runs/cold-prefetch/runner.json",
+      "source_sha256": "ab8d566ee796fa3950bf6b19f4a21bea276e845d99c65aa1eeec4a27d32257d3"
+    },
+    "cold-prefetch-worker.log.gz": {
+      "bytes": 471,
+      "sha256": "bd65ab0968a449dd6fdd7946621dbf03e5545d315c9eef63cce046d40534653b",
+      "source": "Modal Volume halo-cold-86c97b1bf4b84810956610d8723255ce/runs/cold-prefetch/worker.log",
+      "source_sha256": "3bae22a901f6273f84aaa815086175d22d6a09271e48effe072f877be4c7df62"
+    },
+    "cold-inputs-runner.json": {
+      "bytes": 776212,
+      "sha256": "f08305ce3411024a05372f9b761d59a9fa4495567de6cb0d182abc2a664e3bf8",
+      "source": "Modal Volume halo-cold-86c97b1bf4b84810956610d8723255ce/runs/cold-inputs/runner.json",
+      "source_sha256": "185f75b785341617a3cf7fdcd43d6108248c81302c50023ac0e2fee6694de231"
+    },
+    "cold-inputs-worker.log.gz": {
+      "bytes": 1313,
+      "sha256": "64908b3f649552bb99924b0538748e8ef551924dc65572ab06e4356e18127c6b",
+      "source": "Modal Volume halo-cold-86c97b1bf4b84810956610d8723255ce/runs/cold-inputs/worker.log",
+      "source_sha256": "aab7bace4880610486a24846809cad52ad75fed8193ba93e573aebd990cb828a"
+    },
+    "cold-orders-runner.json": {
+      "bytes": 777160,
+      "sha256": "b2bda1a8138ddcfd30879cd4ddb2126992782e3da719804d2cd22857d2bf512f",
+      "source": "Modal Volume halo-cold-86c97b1bf4b84810956610d8723255ce/runs/cold-orders/runner.json",
+      "source_sha256": "8da531c9194e2103b6771548356d1dac36b282705b2b7c2b864c3f612f48c7a6"
+    },
+    "cold-orders-orders.json": {
+      "bytes": 1122,
+      "sha256": "d7f15545e87e25179b8524d6a5e43a33e3efd96ee1cd0fd6f2f98cabceae163a",
+      "source": "Modal Volume halo-cold-86c97b1bf4b84810956610d8723255ce/runs/cold-orders/orders.json",
+      "source_sha256": "dc6dbcf6841d32a805297e851dfa847a314b2015c83301ab2494a42d09a8f57b"
+    },
+    "cold-orders-order-base-first-comparison.json": {
+      "bytes": 414114,
+      "sha256": "e375fe707619cdf04e463ab0e17ca39f8ec24758952e3b91d1966ea135011e0a",
+      "source": "Modal Volume halo-cold-86c97b1bf4b84810956610d8723255ce/runs/cold-orders/order-base-first/comparison.json",
+      "source_sha256": "1e200bee9cf798e1700bbe1749629daa38783f05d046e1f5905be06d58d82eeb"
+    },
+    "cold-orders-order-base-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-cold-86c97b1bf4b84810956610d8723255ce/runs/cold-orders/order-base-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "cold-orders-order-base-first-base.log.gz": {
+      "bytes": 2533,
+      "sha256": "43666e0080c0e931dde70b6ee83e0de8478ec64c2d1ccf6618097aa7968f1120",
+      "source": "Modal Volume halo-cold-86c97b1bf4b84810956610d8723255ce/runs/cold-orders/order-base-first/base.log",
+      "source_sha256": "63801bebbe3ace4ffa1d8470ea832b0c73424f3ea52894d000dbe5d7f9268b68"
+    },
+    "cold-orders-order-base-first-candidate.log.gz": {
+      "bytes": 2516,
+      "sha256": "c2d30b9425374f023b33ac10ce9f3217b6ed4fb70dbf52e4eb7574c8509b50e3",
+      "source": "Modal Volume halo-cold-86c97b1bf4b84810956610d8723255ce/runs/cold-orders/order-base-first/candidate.log",
+      "source_sha256": "bae6e4261e77d3a29a5b28d91a9248e61585da48f733a9ba5c9119176951d2d2"
+    },
+    "cold-orders-order-base-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-cold-86c97b1bf4b84810956610d8723255ce/runs/cold-orders/order-base-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cold-orders-order-candidate-first-comparison.json": {
+      "bytes": 414188,
+      "sha256": "b5261baf133087b4b6b03c1a1e8154db15304827aaa11fc95cf0a8e5384ef866",
+      "source": "Modal Volume halo-cold-86c97b1bf4b84810956610d8723255ce/runs/cold-orders/order-candidate-first/comparison.json",
+      "source_sha256": "e50bd8de8f7bce1dd07857a86238ad862ef75b89dde0e2b508c2a5f8faff1c0a"
+    },
+    "cold-orders-order-candidate-first-correctness_comparison.json": {
+      "bytes": 503,
+      "sha256": "002e6ec07d977efaf081a3cd4ac3662c9b8b2e5c1bfca0950df820cfe66ef475",
+      "source": "Modal Volume halo-cold-86c97b1bf4b84810956610d8723255ce/runs/cold-orders/order-candidate-first/correctness_comparison.json",
+      "source_sha256": "945405586afc470633eac1e3b7044fe22baf91ce4186a561b5eb575a138033db"
+    },
+    "cold-orders-order-candidate-first-base.log.gz": {
+      "bytes": 2518,
+      "sha256": "ea7258d89730ba918b300f7cb70e0352587a6518fbcd0a256c7e175191574017",
+      "source": "Modal Volume halo-cold-86c97b1bf4b84810956610d8723255ce/runs/cold-orders/order-candidate-first/base.log",
+      "source_sha256": "8981bd23911b451741dd53dd882efaa0f0827dea35c86eae0543985a04f22e2a"
+    },
+    "cold-orders-order-candidate-first-candidate.log.gz": {
+      "bytes": 2515,
+      "sha256": "48da43889d26bd0c0655171d7bc84ea5c22bbcf8f6e19c7527b427eae27e4453",
+      "source": "Modal Volume halo-cold-86c97b1bf4b84810956610d8723255ce/runs/cold-orders/order-candidate-first/candidate.log",
+      "source_sha256": "ed2ede819b60bab176a87f6a11b194c4775e20c86cd8b217c17ade9bf691a41e"
+    },
+    "cold-orders-order-candidate-first-comparison.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "Modal Volume halo-cold-86c97b1bf4b84810956610d8723255ce/runs/cold-orders/order-candidate-first/comparison.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cold-one-allocation-001-host-report.json": {
+      "bytes": 5963,
+      "sha256": "00f34b484fdbdccfce0c1757009ac94eee5a3d3af3d8b3585505343739a3e8f6",
+      "source": "/tmp/halo-cold-one-allocation-001.json",
+      "source_sha256": "00f34b484fdbdccfce0c1757009ac94eee5a3d3af3d8b3585505343739a3e8f6"
+    },
+    "cold-one-allocation-001-reconciliation.json": {
+      "bytes": 1357,
+      "sha256": "c877e4771c3532a85dc62896134e9d40d3303c91dcce631665ca2d98a028be4a",
+      "source": "/tmp/halo-cold-one-allocation-001-reconciliation.json",
+      "source_sha256": "c877e4771c3532a85dc62896134e9d40d3303c91dcce631665ca2d98a028be4a"
+    },
+    "cold-one-allocation-001-client.log.gz": {
+      "bytes": 733,
+      "sha256": "647a26a7b38118fd3b51b610cc89065bab80334e99538668a65540f75ae6a18b",
+      "source": "/tmp/halo-inference-client-logs/cold-one-allocation-001.log",
+      "source_sha256": "77b83e03cd878bcfcf8d797d50e063e8a32c52d187358ce445f31bae1c9e0be7"
+    },
+    "cold-one-allocation-001-remote-report.json": {
+      "bytes": 4653,
+      "sha256": "14f6cee3187a91b50364bb8a516a96b3f31f878cda57c98fc7f932a1031a9492",
+      "source": "Modal Volume vo-fKNdtJWkSUXSyEoxRDdkv9/cold-one-allocation.json",
+      "source_sha256": "14f6cee3187a91b50364bb8a516a96b3f31f878cda57c98fc7f932a1031a9492"
+    },
+    "cold-already-stopped-stop.log.gz": {
+      "bytes": 82,
+      "sha256": "30dc1771f129bc00fff2b7f22f515d2c5f4a2aac34447445a3d998761e6c9d5a",
+      "source": "Separate post-hoc exact-ID CLI diagnosis; exited1 because app already stopped, not original missing stderr",
+      "source_sha256": "41d30a294a63f169431ad76b848415d7194344cbf0d513a4897f8a7f501c1ea2"
+    },
+    "cold-one-allocation-001-wrapper.py.gz": {
+      "bytes": 5120,
+      "sha256": "01fe6fb4f6b81856180a9c3822de59255b10649f8aecd89dd0251a6400a97a16",
+      "source": "/tmp/halo-cold-one-allocation.py",
+      "source_sha256": "173306c5b56e2ba46f08ac5f6973f65fdf1147a4f0347999d9371dcb68c3ea67",
+      "scope": "Original executed wrapper; its host cleanup failed, remote execution passed"
+    },
+    "cold-one-allocation-future-wrapper-v2.py.gz": {
+      "bytes": 5493,
+      "sha256": "57526a8ee3858e83bb02499750e6c90a765ab80410e79e3a7566a0783caa99c9",
+      "source": "/tmp/halo-cold-one-allocation-v2.py",
+      "source_sha256": "28f274a4e97f2429e5a5a69e46a2d54711e9b6eb96353bf2c006a278d1d5611d",
+      "scope": "Future bookkeeping fix; only stub and live read-only cleanup validation, no full cold rerun"
+    },
+    "orders-independent-audit-final227.json": {
+      "bytes": 66203,
+      "sha256": "3430f01e4a945d08ef119aec47fd713983f852596551c650e28a3bf225f49ed5",
+      "source": "Independent read-only final227 payload audit, scope fixed before this derived report was added"
+    },
+    "metered-project-usage-2026-12-02T1047Z.json": {
+      "bytes": 29321,
+      "sha256": "be7ed9e8d8da554a7614b6b0fac4d951660bbea854b6ab7493d3a9118f9e91ad",
+      "source": "One authenticated billing query of known project app IDs; posted usage, not credits-adjusted invoice or balance"
+    },
+    "orders-stage-terminal-apps.json": {
+      "bytes": 5762,
+      "sha256": "fc101335f215c1bde9233a292dc4829b1e032c24ca8d1952740d3f267afb985a",
+      "source": "Authenticated current app-list query filtered to exact19 stage app IDs; all stopped/tasks0"
+    }
+  }
+}
