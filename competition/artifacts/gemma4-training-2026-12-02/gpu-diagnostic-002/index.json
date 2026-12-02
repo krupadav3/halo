@@ -1,0 +1,255 @@
+{
+  "attachment": "afdbc6aa5f05e6d5a",
+  "manifest_payloads_verified": 34,
+  "outcome": "Offlineimports/GPUinventory/idle passed; topologyCLI255UnknownError; source3246unchanged; terminal1 with complete retention.",
+  "payloads": {
+    "FILES.sha256.gz": {
+      "bytes": 1435,
+      "sha256": "c3c2e6a2ee5a4c213e91660b34bdbb00f08fd7c877b17e43b1358d9c9ef9d8a0",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/FILES.sha256",
+      "source_bytes": 3128,
+      "source_sha256": "a1d5b685768ea4affd30f98a31e2c566331c2cd72ae2fffb16e327b3bc2cef3a"
+    },
+    "artifacts.json.gz": {
+      "bytes": 981,
+      "sha256": "51109494a55fbde48729b99959643bda2b3fa0423e906c2cb845e44200e66365",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/artifacts.json",
+      "source_bytes": 2806,
+      "source_sha256": "67cbc31c8acaed33f64a3bd39d5d67adb518e0bfe994b14becd9c25a1cf06edc"
+    },
+    "controller.json.gz": {
+      "bytes": 1756,
+      "sha256": "038123b10db3a5c6cf92da96ef5eb6332b2dc06499e7e91f60fb1526f23bfda2",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/controller.json",
+      "source_bytes": 3869,
+      "source_sha256": "646ec8ff8b05cfdd922a67ea033d8c6c4ff79aa8099b7c91a434a4cc1b0a2c53"
+    },
+    "data-receipt.json.gz": {
+      "bytes": 3974,
+      "sha256": "f4101e499ddcacb5ae7ae3aa2f4e03622e6e2dbff67c8825bcbd5b89667a16ee",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/data-receipt.json",
+      "source_bytes": 12421,
+      "source_sha256": "776c0a225308ec313b76da5c2bbdee62b9b1c031cfa00c6e2e79babb506de9d6"
+    },
+    "gpu-idle-before.stderr.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/gpu-idle-before.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "gpu-idle-before.stdout.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/gpu-idle-before.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "gpu-idle-before.supervision.json.gz": {
+      "bytes": 240,
+      "sha256": "9e6f4df89be2576c06f8bcc11898fe75c5e2e81d5f91cda972d405fae3b9d2b4",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/gpu-idle-before.supervision.json",
+      "source_bytes": 350,
+      "source_sha256": "b6b405218803d5adf014986d88e562a705bb53a60e4053b79eeb058189386e1d"
+    },
+    "gpu-info.stderr.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/gpu-info.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "gpu-info.stdout.log.gz": {
+      "bytes": 137,
+      "sha256": "07dff0b49fdfb5365b5c405e89eefe37e16cc2d9f6d29c40ed015f23d8ded6a4",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/gpu-info.stdout.log",
+      "source_bytes": 190,
+      "source_sha256": "ad8fcd6158b0587c46fe2ab148dd91fffe608cfe2f5ca8cdfc695c1d1ed7db45"
+    },
+    "gpu-info.supervision.json.gz": {
+      "bytes": 273,
+      "sha256": "3022077a7ac276513ac480fe6fa7995f1d7258c6e22c3443cb069282fdca4519",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/gpu-info.supervision.json",
+      "source_bytes": 406,
+      "source_sha256": "ac14a2499691bc95a1bbe4f7a9e72bc63fb671b223dc94814b1228e25b4d6565"
+    },
+    "imports-offline.stderr.log.gz": {
+      "bytes": 159,
+      "sha256": "a757767a2bc4367074d44dabbcebf9822a8a7c882708159fd4d9297c4515c59e",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/imports-offline.stderr.log",
+      "source_bytes": 166,
+      "source_sha256": "88f9e1908577705ab82c5eed7ede79131ca2c30274b6e203050931b65e8aed52"
+    },
+    "imports-offline.stdout.log.gz": {
+      "bytes": 202,
+      "sha256": "a2841855db4c274e5c8586fcaba8052f76c488726b0302987d1855caa3e0a3ed",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/imports-offline.stdout.log",
+      "source_bytes": 229,
+      "source_sha256": "c47c71116e2d67d85a9dbe9a49d73fe0d013bf311ed7272c574fe5f7783608b9"
+    },
+    "imports-offline.supervision.json.gz": {
+      "bytes": 938,
+      "sha256": "f50773f1ac501e97b7f3e10e80b43b2fe3313d544b764be9ae973ebea93a4231",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/imports-offline.supervision.json",
+      "source_bytes": 2017,
+      "source_sha256": "c64a92c6a77d89229e83177e157a54306b0a94316b45faa90688e5c9d4252f18"
+    },
+    "imports.json.gz": {
+      "bytes": 479,
+      "sha256": "38ef56963c72b3cace89b136f0d96a3f4156eb98d6951b119f88a0df6019ec43",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/imports.json",
+      "source_bytes": 895,
+      "source_sha256": "d19dafa8d5dc0726e674e8c9e9604185955e77b129856931ef9406c876cf8bf9"
+    },
+    "input-identities.json.gz": {
+      "bytes": 4827,
+      "sha256": "3b26ca6a65f10837a6cdc78d77a69e0e87999984b07ca8bcc16e639626e1d7a3",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/input-identities.json",
+      "source_bytes": 17859,
+      "source_sha256": "34e8b7e1e607d2f5e2a4a6e7f0924edbe9892d429fa58fa9ce448bb949dcb90a"
+    },
+    "interpreter-after.json.gz": {
+      "bytes": 813199,
+      "sha256": "c7e26064ee81ea04c8cba32540e25ab717b84495e1c03eee976448145c82eac5",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/interpreter-after.json",
+      "source_bytes": 11856524,
+      "source_sha256": "131f6aafa97bef20518906e6909bfebd3858237b19b16d42ff1555ba657e8ba1"
+    },
+    "interpreter-before.json.gz": {
+      "bytes": 813199,
+      "sha256": "c7e26064ee81ea04c8cba32540e25ab717b84495e1c03eee976448145c82eac5",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/interpreter-before.json",
+      "source_bytes": 11856524,
+      "source_sha256": "131f6aafa97bef20518906e6909bfebd3858237b19b16d42ff1555ba657e8ba1"
+    },
+    "payload-source-tar.sha256.gz": {
+      "bytes": 95,
+      "sha256": "52c08d3c50290a2e7f967305a4a6fd238f947209fad54a0473bb26fb66e98e36",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/payload-source-tar.sha256",
+      "source_bytes": 85,
+      "source_sha256": "be80df15faf7db590ad49a82444e4f9f0fefa92d017491be4799191720ffde1c"
+    },
+    "payload/controller.py.gz": {
+      "bytes": 5078,
+      "sha256": "72420aa98377a7c9900be8a17731d955821ede270fafed5f9b0a22a86e875931",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/payload/controller.py",
+      "source_bytes": 16106,
+      "source_sha256": "6aa753aeb9bafce61c1bdc2a1615eb570221719327d035c0f45eb685a00ba1d6"
+    },
+    "payload/data-receipt.json.gz": {
+      "bytes": 3974,
+      "sha256": "f4101e499ddcacb5ae7ae3aa2f4e03622e6e2dbff67c8825bcbd5b89667a16ee",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/payload/data-receipt.json",
+      "source_bytes": 12421,
+      "source_sha256": "776c0a225308ec313b76da5c2bbdee62b9b1c031cfa00c6e2e79babb506de9d6"
+    },
+    "payload/source-manifest.json.gz": {
+      "bytes": 263114,
+      "sha256": "53a71cbe6c8b3a96dea0bbc3e3fcccd25f4b2c4ed77c8be2833369258dcab715",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/payload/source-manifest.json",
+      "source_bytes": 840143,
+      "source_sha256": "0ad3ad0a09e72fd91b49e9f2595d7790369857cd9a7545a1a5438307a90a14e3"
+    },
+    "payload/worker.py.gz": {
+      "bytes": 9624,
+      "sha256": "4243309582c50de7f117cdc2dcc5b5b9265caee8d771be3c3746531508e8daf5",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/payload/worker.py",
+      "source_bytes": 31264,
+      "source_sha256": "e72f326e6f0d8e6cb77892bbb3d4b5e53b304f1a7549dfa37eb99728a533fb68"
+    },
+    "result.json.gz": {
+      "bytes": 1752,
+      "sha256": "2306c797fc499dd2ee4299a5cb5b0ab1d2ffec7bbca7ee8f5eae0f1a8064355f",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/result.json",
+      "source_bytes": 4218,
+      "source_sha256": "d69d7651078356f8fab2f85517494942a51b191408be66b6c9339cc4a59aba31"
+    },
+    "sandbox.stderr.log.gz": {
+      "bytes": 272,
+      "sha256": "49cced40ca6436b4d5752cca9eeb5bbd0a6a403d7c4b6f0536ae6ed700e54f09",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/sandbox.stderr.log",
+      "source_bytes": 511,
+      "source_sha256": "324f0704836a701cff2700d02bad12f652196d0f92a6c19a82f6d61ed6b42e8d"
+    },
+    "sandbox.stdout.log.gz": {
+      "bytes": 115,
+      "sha256": "5ac5ffb0cbd2cddd21d698be44048aace39b0f4280aee3c0540d4e4337a06f51",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/sandbox.stdout.log",
+      "source_bytes": 182,
+      "source_sha256": "38809c7fcd0f5b527f9241d815e015b0f010887bc2b6a92ed163bbbcfd732062"
+    },
+    "source-manifest.json.gz": {
+      "bytes": 263114,
+      "sha256": "53a71cbe6c8b3a96dea0bbc3e3fcccd25f4b2c4ed77c8be2833369258dcab715",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/source-manifest.json",
+      "source_bytes": 840143,
+      "source_sha256": "0ad3ad0a09e72fd91b49e9f2595d7790369857cd9a7545a1a5438307a90a14e3"
+    },
+    "stderr.log.gz": {
+      "bytes": 266,
+      "sha256": "aaca9c4d46188001059ae0419aa2043aa7f6c4173df79a2dfd8bc1df649110ac",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/stderr.log",
+      "source_bytes": 501,
+      "source_sha256": "b1142ea0265c6092c7b33263ddd4684070973af630da396623c60d6aafea62c7"
+    },
+    "stdout.log.gz": {
+      "bytes": 114,
+      "sha256": "ee652755be5223203a24e228ee8308578cb049cd2453db10c8765d9ea530f54d",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/stdout.log",
+      "source_bytes": 174,
+      "source_sha256": "47482d87b5603f63a6e5499f62091d9b8127cc5a9b7bb1da3a7c7e2a0ef41d7f"
+    },
+    "topology.stderr.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/topology.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "topology.stdout.log.gz": {
+      "bytes": 108,
+      "sha256": "a52f58ceff8c3a3a6c0d6c89de737d6fc24c428673af6a15d9aad8980d3cc373",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/topology.stdout.log",
+      "source_bytes": 104,
+      "source_sha256": "a48d843eb924c8fa31695486d4d9427152b7ae420fdb91739dccc04b6e6145bd"
+    },
+    "topology.supervision.json.gz": {
+      "bytes": 196,
+      "sha256": "d701d97c1fac0863d906c212ff2632012bc5b13b47578db244663e5e624fabbe",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/topology.supervision.json",
+      "source_bytes": 280,
+      "source_sha256": "940ac8a7b2df5649404293b54e1235c6cb1b1deaf9a37f93c1edd7abff195774"
+    },
+    "training-gemma4-ep2-002.billing-after.txt.gz": {
+      "bytes": 92,
+      "sha256": "13a5204350516f45a308ccd47761fad93bc8e6f80cc76997065171683ddbd4f2",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/training-gemma4-ep2-002.billing-after.txt",
+      "source_bytes": 111,
+      "source_sha256": "fddf0e851fc88a096c8132a93319c70f0eaef10bca6def872f179478e7df94e4"
+    },
+    "training-gemma4-ep2-002.billing-before.txt.gz": {
+      "bytes": 94,
+      "sha256": "9ba509a3a23d808a6ca0797a4e2c20207870982c0a7076825289a5e0c0276ef0",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/training-gemma4-ep2-002.billing-before.txt",
+      "source_bytes": 112,
+      "source_sha256": "1b54fa9223b862961f06c042786109db86870f81d84bf34a4debc3cd61252287"
+    },
+    "training-gemma4-ep2-002.client.log.gz": {
+      "bytes": 1835,
+      "sha256": "b768d3965182b2dd90ca08ebb0f53abbb159ea9de406de9c02a8fc6170c97998",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/training-gemma4-ep2-002.client.log",
+      "source_bytes": 4120,
+      "source_sha256": "3f6dcefb55d3627873f5ee0ee7ee5eefdc5ce5d1afc46d8a177ce4eb8b340cb9"
+    },
+    "training-gemma4-ep2-002.remaining-budget.txt.gz": {
+      "bytes": 26,
+      "sha256": "7d49c4ea6a9da5fef3c39cf77073eb33a5063a4c988b1696b3c5b079d91cf4ba",
+      "source": "/tmp/halo-training-gpu002-evidence/halo-run-evidence-gpu-002/training-gemma4-ep2-002.remaining-budget.txt",
+      "source_bytes": 6,
+      "source_sha256": "07b97c8cd31a862fdabbe7576f610334e20fd49b99d29d80c3cd6140a72b12b8"
+    }
+  },
+  "qualification": "Two idle B300s and free VRAM do not establish NVLink health or domain.",
+  "scope": "Failed GPU diagnostic before model load/training; topology query unavailable",
+  "source_commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32"
+}

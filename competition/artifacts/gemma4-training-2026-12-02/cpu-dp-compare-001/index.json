@@ -1,0 +1,407 @@
+{
+  "attachment": "a74fff0d6eb19b7e4",
+  "base_commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+  "manifest_payloads_verified": 51,
+  "payloads": {
+    "FILES.sha256.gz": {
+      "bytes": 2248,
+      "sha256": "387e7edf67c8de007bd04b4bf1b6317008111841d8b82ec9f62d3112a40973ea",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/FILES.sha256",
+      "source_bytes": 6375,
+      "source_sha256": "9cb850e1c09b9101d8113b5a31ec251e688e036c85aaefc417737d068d55d647"
+    },
+    "app-list-after.json.gz": {
+      "bytes": 473,
+      "sha256": "af46782aac7815a21373499a8c8e4642f106dce5c54f97c0f2513ea304669e14",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/app-list-after.json",
+      "source_bytes": 1913,
+      "source_sha256": "d9b3a603390c07d0ae83b5f1ece8f5c1db044cd1eb951264fc762f438a0744e3"
+    },
+    "audit-and-source/RECEIPT-NOTES.txt.gz": {
+      "bytes": 758,
+      "sha256": "2b4dc031971ef88a2d66c8a571a16917c5e3e9e4414e35a577aa8a8592ed4cd5",
+      "source": "/tmp/halo-cpu-dp-compare002-packet/halo-cpu-dp-compare-002-packet/original-compare-001/RECEIPT-NOTES.txt",
+      "source_bytes": 1182,
+      "source_sha256": "50fce98530f7801daaf77c5f3db29da562f4c2a3db0325a6bbc28e529155af2a"
+    },
+    "audit-and-source/cpu_dp_compare.py.gz": {
+      "bytes": 888,
+      "sha256": "7d9756e8504c472934dfa4e0bd6df7c8116eb2fd6c7fbad86a0ff498ad76aba4",
+      "source": "/tmp/halo-cpu-dp-compare002-packet/halo-cpu-dp-compare-002-packet/original-compare-001/cpu_dp_compare.py",
+      "source_bytes": 1778,
+      "source_sha256": "04e9bb3ab2d9c82df237306c933c3b84bed3a8641ef0c1e41079787daf6403dd"
+    },
+    "audit-and-source/cpu_dp_compare_job.py.gz": {
+      "bytes": 2380,
+      "sha256": "3efe90dff79f729e5c953a064a16b27b338937a1e264be7339b59361884e2029",
+      "source": "/tmp/halo-cpu-dp-compare002-packet/halo-cpu-dp-compare-002-packet/original-compare-001/cpu_dp_compare_job.py",
+      "source_bytes": 6474,
+      "source_sha256": "9b2d6b1e5a8f53f3550d2ee2c76e7b5f0ab9b7c4d6d0b345e1c95ad9cb4164fd"
+    },
+    "audit-and-source/halo-cpu-dp-compare001-independent-audit.json.gz": {
+      "bytes": 14777,
+      "sha256": "201ab8b5ccdd1eb5f78b16235d47f9212aac881b0c8c5adfe6566264776f9f17",
+      "source": "/tmp/halo-cpu-dp-compare001-independent-audit.json",
+      "source_bytes": 108015,
+      "source_sha256": "de6aa73f525f69873c294cbda911f5bb8fa1a23f30f8d564262a9545bb52854b"
+    },
+    "checkout-base.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/checkout-base.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "checkout-head.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/checkout-head.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "clone.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/clone.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "compare-report.log.gz": {
+      "bytes": 763,
+      "sha256": "776de106cd9673aa04c938eac1a004f9089909da5d4a4946978115ce6c3f961f",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/compare-report.log",
+      "source_bytes": 1628,
+      "source_sha256": "9d23292f29b9c8806a106cc3125b50964cdc6b5fe9927f36860bcb1bf0a8a810"
+    },
+    "compare-run.log.gz": {
+      "bytes": 1030,
+      "sha256": "eaca7b62dcb3f4ad56c2681d4c9896fadb85c8756ed6831a7405cb850c73e2d5",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/compare-run.log",
+      "source_bytes": 3100,
+      "source_sha256": "8fc68a9a70b3b747ff3a5caa04faa80cef6ec024f4ac70927865316cf9a16fbb"
+    },
+    "fetch-bundle.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/fetch-bundle.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "halo-diff.log.gz": {
+      "bytes": 143,
+      "sha256": "de1e0423b459d859e4279d82693eced3d1668d3606ed34a90bec8fa014e50cf6",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/halo-diff.log",
+      "source_bytes": 201,
+      "source_sha256": "9d245c4af6a3a850934deb85dd72a06970826cd46f5d3ad3a5a6a74087601c35"
+    },
+    "kit-diff.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/kit-diff.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "krupa-cpu-dp-compare-001.billing-after.txt.gz": {
+      "bytes": 91,
+      "sha256": "7fafe1d6f2490783d0e284b111d7336d898faa5d9263fb7e9886ee8b82bd7801",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/krupa-cpu-dp-compare-001.billing-after.txt",
+      "source_bytes": 111,
+      "source_sha256": "838e4c45c87ae9f55c4f9771188d4278607312ac4665e7135225a78129b58f4e"
+    },
+    "krupa-cpu-dp-compare-001.billing-before.txt.gz": {
+      "bytes": 94,
+      "sha256": "6040e4e673a30b83d1d244160dd890012f49bbad224a17758e659f3e5760bf4c",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/krupa-cpu-dp-compare-001.billing-before.txt",
+      "source_bytes": 112,
+      "source_sha256": "c55633d0ab64686dfaea15564a2706143f752f9cab01317073fc991f5def81a8"
+    },
+    "krupa-cpu-dp-compare-001.client.log.gz": {
+      "bytes": 159,
+      "sha256": "77e95f2c0607ba781996ff6a355243507419147295e03cc355ee2ed2799e8df5",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/krupa-cpu-dp-compare-001.client.log",
+      "source_bytes": 159,
+      "source_sha256": "cd708c7fae6f1c22dbc222c79568fd05a4e03a2c3f01303e7214f2b8abb3a9f1"
+    },
+    "krupa-cpu-dp-compare-001.report.json.gz": {
+      "bytes": 14023,
+      "sha256": "a55ce4c4d586d4cbfa73fb34da01950377f092f534059712baec6c9583249ca2",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/krupa-cpu-dp-compare-001.report.json",
+      "source_bytes": 35421,
+      "source_sha256": "b842236668aea4026146ba2d95d7446b740b31fe0358e5b0b2bde4095e3bb35c"
+    },
+    "pip-freeze.log.gz": {
+      "bytes": 4283,
+      "sha256": "100183ba0ad5736ffdc1569f24a0c8ee51f477edb5b8121299049c23a5eb3cad",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/pip-freeze.log",
+      "source_bytes": 9233,
+      "source_sha256": "e29ba19e29ee0e1deb19c32824c9824041147dfe28ba201c4ad12c3842d79677"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/result.json.gz": {
+      "bytes": 5624,
+      "sha256": "dcdc4c4c3a2f7c02c53e6f9091e0c1684071a0be7f13191c180c03f635793a3c",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/result.json",
+      "source_bytes": 21950,
+      "source_sha256": "105dfff54210148d653945d13267789ce6966252139fca9a50d1c6057f74f04d"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-1/config.yaml.gz": {
+      "bytes": 595,
+      "sha256": "ef8c9ae3f1bf03e490c7c616c4fd118726a43d875b3e307802b1967ecc8194fa",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-1/config.yaml",
+      "source_bytes": 1026,
+      "source_sha256": "9330a8461a4156bcc882bf858de8c8fc36ff798ea621a63d8e1679d68551db20"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-1/launch.json.gz": {
+      "bytes": 118,
+      "sha256": "2b861c8d57813a55f3d8a4cfb7bf4f3b9dc4a14e4fbc4b7af8f7e010b87d5ade",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-1/launch.json",
+      "source_bytes": 116,
+      "source_sha256": "3e5bfef4fd8689b32256cd5ff96ff62812aab73344cec49b21ae297773a419ef"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-1/launch.log.gz": {
+      "bytes": 4040,
+      "sha256": "7220da2ff36392c5b9f9991012dd1800d712918f2464a0f3b7448c00084bc626",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-1/launch.log",
+      "source_bytes": 28425,
+      "source_sha256": "8182a6dcab09b1dc44b7a9af045d29668aad6ecf3b199ed1fdc60e036cadc018"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-1/recording.json.gz": {
+      "bytes": 2536,
+      "sha256": "a559a141b86e19a723bdcf0fbc0da9b089dff46b470acfd71bf5a7ef4274bb36",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-1/recording.json",
+      "source_bytes": 5272,
+      "source_sha256": "91189357dd1d9bf4040d02ebfff1923e78a76378f089211235c6f7d0afb41105"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-2/config.yaml.gz": {
+      "bytes": 595,
+      "sha256": "0dd8288d41d54c141363e045fb4a85790b6c3c4edf6a461510ed9e6ea2d1e011",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-2/config.yaml",
+      "source_bytes": 1026,
+      "source_sha256": "9ad9aaa3b36e0627c5408e79360303a6647e54319f40ec543bc6c6eb22d2efeb"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-2/launch.json.gz": {
+      "bytes": 117,
+      "sha256": "c6647cb8ffd3dc02f30ee33c03c50430738cfe1664632c9af50728312d1518d1",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-2/launch.json",
+      "source_bytes": 116,
+      "source_sha256": "b703671e94992635846d688019cf86405c4cfac69bb146444694d42cf1998911"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-2/launch.log.gz": {
+      "bytes": 4300,
+      "sha256": "aa3658da44e99092365fa8e938ea8f24a5ad93393df300be3b2c1a987bf9efba",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-2/launch.log",
+      "source_bytes": 30342,
+      "source_sha256": "edf4b61a4fe4debdea869cfcd42dc529ff1cfed3e44028a64c83aad392517e59"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-2/recording.json.gz": {
+      "bytes": 2516,
+      "sha256": "3cd34a2e35536be0c603c74ae67c6a0e3dfff243d76e749071ddf90f766df81d",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-2/recording.json",
+      "source_bytes": 5206,
+      "source_sha256": "f8c25ccd8d4b2ef182398eb18beeddd57778a8d7c7870676fc6a1d434e76909f"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-3/config.yaml.gz": {
+      "bytes": 595,
+      "sha256": "80f7376d20e77c03efbd4f9c39b8885584e70392e0f3ae5658fb264cd0fc6f86",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-3/config.yaml",
+      "source_bytes": 1026,
+      "source_sha256": "d140845003ce8198a21e9ed6e396fb22b1a783b42ada4d050744f27063d33376"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-3/launch.json.gz": {
+      "bytes": 118,
+      "sha256": "071e30c02aa30a3741a261201bba90914efbacd4de236e4ee1a0aadd0e075dcb",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-3/launch.json",
+      "source_bytes": 116,
+      "source_sha256": "732ab178f38fedd1e5ff0c517260f4e159ed74905da25f325616d0646f3a1165"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-3/launch.log.gz": {
+      "bytes": 4370,
+      "sha256": "f2863788679cfd967d70cb2538e2a4f251d780bcc7ea606318c8fc55f295943e",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-3/launch.log",
+      "source_bytes": 30748,
+      "source_sha256": "05a338fb7af845189291b38ca88048fb187bcb5c2ce9e2e0b54867dbd18c325e"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-3/recording.json.gz": {
+      "bytes": 2521,
+      "sha256": "5f0b81b1d1c9fc666e65ddf0a4d973b0600566afb48501ad763ef08225e480b9",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-3/recording.json",
+      "source_bytes": 5212,
+      "source_sha256": "50e5d056fe91b274a4e8a3e81123592a3676fb38e96095112f80e5c701f40b11"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-1/config.yaml.gz": {
+      "bytes": 595,
+      "sha256": "2d7797efde4f8460fe9ea69cc482911c7cb229076aba4816a1d7740accd6bbe9",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-1/config.yaml",
+      "source_bytes": 1026,
+      "source_sha256": "94bb1a413291ea8feb3a3ab9ac0ee9af4beebc4d3457629a854ff85745525350"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-1/launch.json.gz": {
+      "bytes": 118,
+      "sha256": "00f6aa8b29e66f8a11037ed4d8311f554b50f83a9fdfd3ad47b93ccb3d9e9d92",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-1/launch.json",
+      "source_bytes": 116,
+      "source_sha256": "b6e02d587568524701af2e66241b39a5d158d2f231117c3cb7301f54d08e35c8"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-1/launch.log.gz": {
+      "bytes": 3093,
+      "sha256": "aa9c7ba4e1b9a86b7e04ce1416437e4be8baa627ddbc0e206c9b41f2040779de",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-1/launch.log",
+      "source_bytes": 22089,
+      "source_sha256": "8c905122eabcacaf11e76f82f0787bd986cba85cba8319180259bd56b4496a72"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-1/recording.json.gz": {
+      "bytes": 2555,
+      "sha256": "150ba73206c88f17aea7fa5e8ee46d60246b2c4938839f91eb4503eb29500741",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-1/recording.json",
+      "source_bytes": 5276,
+      "source_sha256": "098ad8e929cbc4f4119fa62e8851df299e0e6ed191961f0c4975fa38bb5ad92a"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-2/config.yaml.gz": {
+      "bytes": 595,
+      "sha256": "6be1b22ac71991a7b61ddb7451ddb6f1a1856167641ec44d271920ff78e91854",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-2/config.yaml",
+      "source_bytes": 1026,
+      "source_sha256": "8b782afa7b9f715133cae2263401dd296b36645711b75ff8b4fb658d0e7d7074"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-2/launch.json.gz": {
+      "bytes": 119,
+      "sha256": "818a0a5427dcbae831f003913e629e079dcb4cb2a3f514f5607f7d13f48af3cd",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-2/launch.json",
+      "source_bytes": 116,
+      "source_sha256": "d2b41bd2f0c0fc6a4ad7ac4736d3127be593439edeb1c96419b333ec8831e5f0"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-2/launch.log.gz": {
+      "bytes": 3088,
+      "sha256": "f4ebfc61c802ca0b7d3035d30856b70a42b29cf757b0d2d82fd40556d4af66ca",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-2/launch.log",
+      "source_bytes": 22054,
+      "source_sha256": "6a53285df1f9742ef324aa0fb62fe3f0c553b03b30fe41e95507d3c220e0b5bf"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-2/recording.json.gz": {
+      "bytes": 2556,
+      "sha256": "1acb7545cae519b59f5d13d340754a855b7f969770683653bc063dfc697b6574",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-2/recording.json",
+      "source_bytes": 5280,
+      "source_sha256": "449344012b5a6fc6cca7520aae489274fab4e837a3cbfa3f9c8d22832588834a"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-3/config.yaml.gz": {
+      "bytes": 595,
+      "sha256": "32de7411e42207f54d6c010a8d99b5fa5327254c9ade2a9708e1e4a954f1afb0",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-3/config.yaml",
+      "source_bytes": 1026,
+      "source_sha256": "7b273783f4f281c629341a65df4666ac88786de8fcfba2697caf4a37a5c4f83d"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-3/launch.json.gz": {
+      "bytes": 118,
+      "sha256": "eeed7c0615d3431bea6c93295c0eabce60769ba1972a84e812fc1710fd3db0c0",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-3/launch.json",
+      "source_bytes": 116,
+      "source_sha256": "30a327cc618cd4134dee71ea9b3c0c2cf0c615c7875adb956b2108d5c9133f7d"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-3/launch.log.gz": {
+      "bytes": 3139,
+      "sha256": "3c9c88ca7d60bfdf71d31b74a928c84dcf6dd19c2426f10b2762133422c39fc1",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-3/launch.log",
+      "source_bytes": 22426,
+      "source_sha256": "7889c84a6f5a9c0d2fbb4f2a13ef0ce4e0b4303117cc62c274aa61fe6727e47f"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-3/recording.json.gz": {
+      "bytes": 2532,
+      "sha256": "6ff5a8a884fa98ac993804139a1f65835ec0b0432fc4c70a895bfce70b275cc0",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-3/recording.json",
+      "source_bytes": 5199,
+      "source_sha256": "accc8d214e26071bca50afef54eccb2ee57037c1a2f39d2aec3608e9e747f393"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-base/config.yaml.gz": {
+      "bytes": 601,
+      "sha256": "4ca8b93c7ca01de120a759151ce5d503bcf048ce2ebd134fdfc5be25cab7e036",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-base/config.yaml",
+      "source_bytes": 1038,
+      "source_sha256": "01564192bd38dff7c7482e5122199057fa23c53471b304ddc5501060f0561415"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-base/launch.json.gz": {
+      "bytes": 119,
+      "sha256": "b4c632dc9fbb52a86c2a102496604084ee27b1167e088c3686c8c813779935e4",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-base/launch.json",
+      "source_bytes": 116,
+      "source_sha256": "06069de49171a9244ba6e7d0fda22665809c7cb9a7aa90b212cb86aab63491c0"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-base/launch.log.gz": {
+      "bytes": 4062,
+      "sha256": "d8046eaedf7477315f667fde21142811db0420fcda58bddfd05c1fe64cb8e38a",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-base/launch.log",
+      "source_bytes": 28570,
+      "source_sha256": "0ed3efbec8273b38457d97aae8d4cd856f899a221cd064f96947c59c5b87982f"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-base/recording.json.gz": {
+      "bytes": 2544,
+      "sha256": "58023f1e791be8eacd63fc067c9afd09aa4ce34ba2cf54efab57ddfa4f59dd88",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-base/recording.json",
+      "source_bytes": 5278,
+      "source_sha256": "6dbb06563dac44937cd828aa8f4242d7383767d1628b67a6e9acf809e9e6319d"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-head/config.yaml.gz": {
+      "bytes": 602,
+      "sha256": "393f086d43b29ecaefa6b4b77f9ff6a840c908a07f053ca158dac46f11bee0a8",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-head/config.yaml",
+      "source_bytes": 1038,
+      "source_sha256": "1f36aed8ccde0b44ecd92b2a3274502e6f27baae983e4de9b1ea32663761e39a"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-head/launch.json.gz": {
+      "bytes": 119,
+      "sha256": "12646a32f513093888cafd5060d2ce84d07fd900463caeffaff33e5064a10171",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-head/launch.json",
+      "source_bytes": 116,
+      "source_sha256": "f102212b4cf5ebde58f2e18fa6c32688395d97b2dda8c35c1ef0d374d8da8367"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-head/launch.log.gz": {
+      "bytes": 3177,
+      "sha256": "52b927987a26c9ad7559a2baaccba4028a03f2d2ef3921307b19b516d8b25110",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-head/launch.log",
+      "source_bytes": 22766,
+      "source_sha256": "6dc55e05bcc4b9f900954467f1f0b7cb0f9ec92b20d461e76adefa54dc7e196d"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-head/recording.json.gz": {
+      "bytes": 2547,
+      "sha256": "eb9ed6b9d1c7aeef0eb666aa5f958ddb08ee65ea94bd7e33b29d0b305fbdb7dd",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-head/recording.json",
+      "source_bytes": 5254,
+      "source_sha256": "5bb3d519b6b54db14ff23a12df94221fb5eb58d00d85ac65d685b835bbe34e21"
+    },
+    "report.json.gz": {
+      "bytes": 13950,
+      "sha256": "7713d26a2e9ae70cd4097ef6ec135a796db3c8742e2c8231b112ae6898c051a6",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/report.json",
+      "source_bytes": 34834,
+      "source_sha256": "f169add456e4ef370aff0d08b267dad88cc88273e6cc485eb76ec1370b412c3c"
+    },
+    "rev-parse.log.gz": {
+      "bytes": 59,
+      "sha256": "926eae636c1d657d78a3baf6cf2580386b1f13a35635af510990261bbf836287",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/rev-parse.log",
+      "source_bytes": 41,
+      "source_sha256": "763e078e300f5579f6e5c1b2464f6a1e18950d4303780b09f67070ed50d9c7c3"
+    },
+    "status-before.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/status-before.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "verify-bundle.log.gz": {
+      "bytes": 199,
+      "sha256": "225e57c4690a9df992c442115294e69349d34c62c172c6b214722ea3593490d4",
+      "source": "/tmp/halo-cpu-dp-compare001/halo-run-evidence-cpu-dp-compare-001/verify-bundle.log",
+      "source_bytes": 264,
+      "source_sha256": "799685933156be605edc51a005dbd6e2836ce9b0f5660cfe38bce5a49f4fc4e4"
+    }
+  },
+  "qualifications": [
+    "First packet omits resolved image ID/OCI digest/executed-controller hash; separately collected local originals corroborate the requested tag but were not hashed at execution.",
+    "Arrow payloads remain on provider Volume; received digests checked against unchanged kit, no independent full output replay.",
+    "Rates drifted across3repeats; no final claim or promotion.",
+    "Rounded account usage is not precise isolated job cost."
+  ],
+  "scope": "Audited first development A/B comparison; five-repeat confirmation and final cold reproduction pending",
+  "source_commit": "21f486dd96fb5ccf833d2f3d27476765192aebb6"
+}

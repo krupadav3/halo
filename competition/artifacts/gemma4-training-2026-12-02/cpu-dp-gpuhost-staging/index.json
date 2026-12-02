@@ -1,0 +1,30 @@
+{
+  "scope": "Frozen reviewed cold-cache CPU rehearsal on one RTX PRO 6000 host with GPU unused. Not final public-clone reproduction.",
+  "source_commit": "21f486dd96fb5ccf833d2f3d27476765192aebb6",
+  "base_commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+  "payloads": {
+    "cpu_dp_compare_gpuhost.py.gz": {
+      "bytes": 1729,
+      "sha256": "0cb82f44eb0ae5874e3e47594d4ac69a3627b4279e4855e58bcfeafff43402b3",
+      "source_bytes": 4794,
+      "source_sha256": "8cad3d3725a9622e92bc8e096eef450011d39e39dc395074b0f6e9269f64d3be"
+    },
+    "cpu_dp_compare_gpuhost_job.py.gz": {
+      "bytes": 4097,
+      "sha256": "b989ee7ad5c0ef5699a086c02341ba418ffc579217f9a7e4e5eb1441ed76e3d5",
+      "source_bytes": 11710,
+      "source_sha256": "c7ab3d1e0553a1abc8f660454a9ecd971686eee93a7c426b085ce0b6b59121b0"
+    },
+    "FILES.sha256.gz": {
+      "bytes": 206,
+      "sha256": "18763b84a3ce8caae58e5f011ab9fd0bc3c00ee6ed04445ccb37b28402d576fc",
+      "source_bytes": 276,
+      "source_sha256": "f85aa0d3053a9680c8acdda05163351536a51d854af7265d7876d34d4d244ea7"
+    }
+  },
+  "omitted_bundle": {
+    "file": "krupa-cpu-rows.bundle",
+    "sha256": "80777c0bb1011d685a8b385ead0676b5217f5cb8404f716f8f9ab17c3de32e3d",
+    "reason": "Code and history already retained in Git; packet manifest preserves its identity."
+  }
+}

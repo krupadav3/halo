@@ -1,0 +1,13 @@
+{
+  "scope": "Design only; no implementation, cloud test, or speedup claim",
+  "baseline_commit": "21f486dd96fb5ccf833d2f3d27476765192aebb6",
+  "hypothesis": "Batch deterministic native HF tokenizer API calls as a separate ablation; preserve EOS/truncation/filter/order and bound memory. Custom/gigatoken/stochastic contracts need explicit policy.",
+  "payload": {
+    "path": "halo-tokenizer-batching-second-ablation-design.json.gz",
+    "bytes": 8933,
+    "sha256": "405896f680a6e8acf4d8571e759bf22880e1ec5dc6a4830d30b92c09e393c169",
+    "source_bytes": 22722,
+    "source_sha256": "a1c5117e93061f1374372066179a4713be4fa812e8a372089003280d8f58183f",
+    "source": "/tmp/halo-tokenizer-batching-second-ablation-design.json"
+  }
+}

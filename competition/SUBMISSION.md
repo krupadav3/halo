@@ -4,30 +4,36 @@
 
 - Track: opt-gemma
 - Model: google/gemma-4-26B-A4B-it
-- Category: sft-step-time, provisional while CPU preparation candidates are investigated
-- Reference row: gemma4-26b-a4b-sft-ep2
+- Category: data-processing
+- Reference row: gemma4-26b-a4b-data-processing-cpu16
 - Team lead: @krupadav3 (Krupa Dave)
 - Public submission branch: pending
 
 ## What changed and why
 
-Training work starts from the approved official baseline. The investigation covers full BF16 Gemma SFT throughput and memory, with CPU preparation candidates examined in parallel. A training optimization has not yet been implemented or measured. Prior inference work remains on its separate development branches.
+Raw-text tokenization now drops rejected rows inside its mapping pass, removing a separate full-corpus filter. Per-document tokenizer calls, EOS handling, rejection behavior, Arrow schema and packed row order are preserved. Chat and image preparation retain their existing path.
 
 ## Result
 
-No training speed or memory improvement is reported. The execution ledger records source/image checks, CPU baselines, failures and remaining validation.
+The official five-repeat comparison measured 3,629.9 baseline and 4,341.4 candidate input rows/s, a 19.6% gain. Both commits ran in one job on 16 pinned CPUs of an RTX PRO 6000 host; the GPU was unused. Every repeat passed the input, output-digest, cold-launch and whole-launch checks. The execution ledger retains the two earlier CPU VM development comparisons and failed diagnostics.
 
 ## How to reproduce
 
-The final command is pending a validated candidate and clean-checkout rehearsal. The official reference row will supply the measured protocol.
+On the official Halo image, from each clean checkout:
+
+```bash
+python scripts/benchmarks/reference/compare.py measure gemma4-26b-a4b-data-processing-cpu16
+```
+
+The paired cold-cache rehearsal used a verified candidate Git bundle. Exact one-sided command timing and final public-clone reproduction remain pending; run.minutes is unset.
 
 ## What it builds on
 
-Published reuse and versions will be recorded with the selected method before final review.
+The baseline is official Halo db5cca3f. Its reference kit, fixed FineWeb-Edu sample and pinned Gemma tokenizer are unchanged. Published reuse and exact agent-model disclosures still need final review.
 
 ## Limits
 
-Actual GPU topology, fit, training correctness, the complete comparison grid and cold reproduction remain unverified. Source checks and one-sided preparation runs supply diagnostic evidence.
+This result concerns CPU preparation. No SFT step-time or GPU-memory gain is claimed. Cgroup CPU accounting and an OCI image digest were unavailable. The public branch, writeup and sanitized trajectories are pending; final_review is false.
 
 ## Acknowledgment
 

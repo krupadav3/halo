@@ -1,0 +1,35 @@
+{
+  "scope": "Official-image CPU-category draft metadata validation; no model/data/code execution and no final release approval. Exact measure timing/public-clone reproduction remain pending.",
+  "payloads": {
+    "app-after-filtered.json.gz": {
+      "bytes": 187,
+      "sha256": "910df05781dc28ae6d5eabc53e5011c911559008f4211787e0b6d6c36e9db05c",
+      "source_bytes": 250,
+      "source_sha256": "846d4ef333cbbb7ad6461e2ec39b1bb1bffc38c5aeb2a48a24de9a67ae210656"
+    },
+    "input.json.gz": {
+      "bytes": 31697,
+      "sha256": "e9f8879fc91cc043658fb0e465e0e4829ae34fedcd018ff31065b4112b1ca649",
+      "source_bytes": 102624,
+      "source_sha256": "0b681f6a60f49504fd0b322dbdb8c989ec8c49a9d9bbe74f511266e7e4f14e8f"
+    },
+    "receipt.json.gz": {
+      "bytes": 974,
+      "sha256": "73fc2f73dac22b8c0a28070205a3ccd0e9167443c3f95d89c183b9c3a10f620f",
+      "source_bytes": 1615,
+      "source_sha256": "3d29054069af43f3d24ac366967f122b5cb0973e01f5084266c3c54599f9aa3c"
+    },
+    "result.json.gz": {
+      "bytes": 929,
+      "sha256": "d2a94e9208a28d55968dc6038ac91db1bfccac4be580a43abe26977d472baaf1",
+      "source_bytes": 1522,
+      "source_sha256": "a11647248113837d51433c1b51d998482cbd755abe32820bc3ef18e7ca8d60e1"
+    },
+    "halo-cpu-category-metadata-validation.py.gz": {
+      "bytes": 6401,
+      "sha256": "6184dcaced49c16cfd0161297d988924ac8a7a246816a5cff651e1696ad09214",
+      "source_bytes": 18306,
+      "source_sha256": "2878ae2585b98abf1a5d08dd69882e86abf9a657c3f05d25ba0709ff14f49a2e"
+    }
+  }
+}

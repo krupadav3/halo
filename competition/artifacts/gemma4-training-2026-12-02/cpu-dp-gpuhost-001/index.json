@@ -1,0 +1,471 @@
+{
+  "scope": "Five-repeat official CPU data-processing comparison on one actual RTX PRO 6000 host. GPU unused. Empty driver HF caches; verified Git bundle rehearsal, not final public-clone reproduction.",
+  "base_commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+  "source_commit": "21f486dd96fb5ccf833d2f3d27476765192aebb6",
+  "manifest_payloads_verified": 74,
+  "payloads": {
+    "FILES.sha256.gz": {
+      "bytes": 3176,
+      "sha256": "32741776c3fe773b2dd67cf8198465efe2fc9cc9279a183961b4d2496bd26560",
+      "source_bytes": 9391,
+      "source_sha256": "bcb7b0c2fe44eff236a3b14b2647d7d433241bda289a80cc8ed539ce3a28cc3f"
+    },
+    "app-list-after.json.gz": {
+      "bytes": 445,
+      "sha256": "ab13607fa3086bac29466c04d287daf70f104230fb31a3de79681ba494fa3295",
+      "source_bytes": 1681,
+      "source_sha256": "d9c41cc7ca59e324b0168698365dd5eff629af7754384588ba311f113ef3459b"
+    },
+    "checkout-base.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "checkout-head.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "clone.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "compare-report.log.gz": {
+      "bytes": 759,
+      "sha256": "e4605511470a9ae16a3dfc88f95036dc1f6faa5c0d998e269c9a1d046cfa47af",
+      "source_bytes": 1628,
+      "source_sha256": "7b19dd3a1c05f225c7f0951b4154e7ab629cf16a52acb647ee31b2978dc0e4a0"
+    },
+    "compare-run.log.gz": {
+      "bytes": 1066,
+      "sha256": "b880e109616b3509bb1365ba31c01b10fc93a0eb08668af3219f735adfa1fd06",
+      "source_bytes": 3955,
+      "source_sha256": "91a3cb611ed8d0ee96b19ba4dbe915c7275234871c432976a683f09921e382ad"
+    },
+    "fetch-bundle.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "frozen-sources/FILES.sha256.gz": {
+      "bytes": 206,
+      "sha256": "18763b84a3ce8caae58e5f011ab9fd0bc3c00ee6ed04445ccb37b28402d576fc",
+      "source_bytes": 276,
+      "source_sha256": "f85aa0d3053a9680c8acdda05163351536a51d854af7265d7876d34d4d244ea7"
+    },
+    "frozen-sources/cpu_dp_compare_gpuhost.py.gz": {
+      "bytes": 1729,
+      "sha256": "0cb82f44eb0ae5874e3e47594d4ac69a3627b4279e4855e58bcfeafff43402b3",
+      "source_bytes": 4794,
+      "source_sha256": "8cad3d3725a9622e92bc8e096eef450011d39e39dc395074b0f6e9269f64d3be"
+    },
+    "frozen-sources/cpu_dp_compare_gpuhost_job.py.gz": {
+      "bytes": 4097,
+      "sha256": "b989ee7ad5c0ef5699a086c02341ba418ffc579217f9a7e4e5eb1441ed76e3d5",
+      "source_bytes": 11710,
+      "source_sha256": "c7ab3d1e0553a1abc8f660454a9ecd971686eee93a7c426b085ce0b6b59121b0"
+    },
+    "gpu-after.log.gz": {
+      "bytes": 138,
+      "sha256": "539fdf9f2c22c17aaca9d3d2e919807f4328946b636abe8625f808f793caf77d",
+      "source_bytes": 127,
+      "source_sha256": "6d29ef00e48eb25f7ab3597ee55a16a3fc72f28f9ba43c05d3b590dd8fb3cccc"
+    },
+    "gpu-apps-after.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "gpu-apps-before.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "gpu-before.log.gz": {
+      "bytes": 138,
+      "sha256": "539fdf9f2c22c17aaca9d3d2e919807f4328946b636abe8625f808f793caf77d",
+      "source_bytes": 127,
+      "source_sha256": "6d29ef00e48eb25f7ab3597ee55a16a3fc72f28f9ba43c05d3b590dd8fb3cccc"
+    },
+    "halo-diff.log.gz": {
+      "bytes": 143,
+      "sha256": "de1e0423b459d859e4279d82693eced3d1668d3606ed34a90bec8fa014e50cf6",
+      "source_bytes": 201,
+      "source_sha256": "9d245c4af6a3a850934deb85dd72a06970826cd46f5d3ad3a5a6a74087601c35"
+    },
+    "kit-diff.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "krupa-cpu-dp-compare-gpuhost-001.billing-after.txt.gz": {
+      "bytes": 92,
+      "sha256": "2d89257f910badc223102b3d8b592ac6ce499844b890653f6b3ccd1017f30407",
+      "source_bytes": 111,
+      "source_sha256": "3e9a04916c8ac33bd6aeb221b8db4c01525b8c06cac26688ef5fef140712b689"
+    },
+    "krupa-cpu-dp-compare-gpuhost-001.billing-before.txt.gz": {
+      "bytes": 94,
+      "sha256": "8ca13e35f7e5555295951202682045436351e57abe68e4da10315747b5468b09",
+      "source_bytes": 112,
+      "source_sha256": "0ab06e316752769cc8fe1e75225144709eb1ea6d1dc7cd193877cb8775d7ead4"
+    },
+    "krupa-cpu-dp-compare-gpuhost-001.client.log.gz": {
+      "bytes": 195,
+      "sha256": "c4bbad80dfae6bfdd6caebdda5862dc74fca6bff1c38fb5b083d24b6cd8f1752",
+      "source_bytes": 213,
+      "source_sha256": "5cb471ddb282c298a9a86d3affbd71cdb65bb6730ad7f5cfbfe76f031e518b89"
+    },
+    "krupa-cpu-dp-compare-gpuhost-001.report.json.gz": {
+      "bytes": 15616,
+      "sha256": "8fc98b4ebc61c7d1565caeddb32efbb7cc411496f402a8115882792cbeb47c17",
+      "source_bytes": 41665,
+      "source_sha256": "7c7e2a90e96aaaf9a54454c9064a12c7625b25048d6ab3eb627fb1431d2c7799"
+    },
+    "krupa-cpu-dp-compare-gpuhost-001.report.json.receipt.json.gz": {
+      "bytes": 646,
+      "sha256": "2f21784c754766f2c91b8d2a8614c4a77235c37437a030ef2f6747510a7efab7",
+      "source_bytes": 1031,
+      "source_sha256": "ce880fe82ee3dfeb012e0715811b21ad351c186a0c2c650bc65ab4490f3babe1"
+    },
+    "pip-freeze.log.gz": {
+      "bytes": 4283,
+      "sha256": "100183ba0ad5736ffdc1569f24a0c8ee51f477edb5b8121299049c23a5eb3cad",
+      "source_bytes": 9233,
+      "source_sha256": "e29ba19e29ee0e1deb19c32824c9824041147dfe28ba201c4ad12c3842d79677"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/result.json.gz": {
+      "bytes": 5772,
+      "sha256": "155640dcad93b0839508e4ad9fa82fe6d37a42a17482ced48c226dfb50d9301f",
+      "source_bytes": 23278,
+      "source_sha256": "f3b8baea4b44a94515840c79556b8679f0f4d7b5ba5e24495c10c47c91a57d4f"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-1/config.yaml.gz": {
+      "bytes": 630,
+      "sha256": "6a078d948306d4b33c4e2d53d9a5e826e62cec0799742c07688a512c8f43e63a",
+      "source_bytes": 1101,
+      "source_sha256": "e5bbee3b91e3d9ba00176199e9b9b3e57d8c5b3f7d4b0c11dacf20b34fddc60a"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-1/launch.json.gz": {
+      "bytes": 118,
+      "sha256": "c54f02eb34b455e35ac5f84ac9b7c20a6b90a3d115f91202d95d832aff7b888e",
+      "source_bytes": 116,
+      "source_sha256": "a3e9b8360280c3a6153be3ad24dc14d6b59123f6615ba86fbaea1b5846a247c5"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-1/launch.log.gz": {
+      "bytes": 4143,
+      "sha256": "55f56b999d7fbfdfcc75c9f0f100f67169dfb1ca9990312e841690aef53664f3",
+      "source_bytes": 29182,
+      "source_sha256": "58b853e8c90e2dce6c7931b379725b94308c6f301ddafece63e8a93fbdf0e5bb"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-1/recording.json.gz": {
+      "bytes": 2122,
+      "sha256": "872fb54695bf3e8517d2ad004bcc62fadac262592f5bbfe6025e316858d4200b",
+      "source_bytes": 4120,
+      "source_sha256": "02cea359e2d60ac38bb0a2bd347d0e6e7017da96ff364775bf04e51c808bb43e"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-2/config.yaml.gz": {
+      "bytes": 630,
+      "sha256": "0d38f82da3877c6abe76a85abadfa6bb33e8f47f8e3a6d09ad152ab9414b0638",
+      "source_bytes": 1101,
+      "source_sha256": "9fea5ab8e46fea88e4e5428de2b1130311c5700949a2f91845094f67da03e4c7"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-2/launch.json.gz": {
+      "bytes": 118,
+      "sha256": "b8c2008a7e71319353023ef132feff6c07a0da8d0600c7fcf4243daf6353aa74",
+      "source_bytes": 116,
+      "source_sha256": "e5745b4b27784eba876a34837b587455c99efa34a8fe199d23c43ccfa59189c2"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-2/launch.log.gz": {
+      "bytes": 4099,
+      "sha256": "283f12315327d7b2b59d36d2f32eb2e03d83c363d0d2d3212abc4535f7f8d306",
+      "source_bytes": 28834,
+      "source_sha256": "68a5df24fed8fddd37688866d22b724b30ffe0164d57c84946b014a66006f042"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-2/recording.json.gz": {
+      "bytes": 2123,
+      "sha256": "b2a8db24f7ffcace114523b298d09ef405de2232a99cae6c716019bee4dbe2ed",
+      "source_bytes": 4118,
+      "source_sha256": "f962175ab6e654f8eae22ac00336ecb21a119b3c4082573d5251251d8bc921ee"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-3/config.yaml.gz": {
+      "bytes": 630,
+      "sha256": "4e7cf5ce859259bed2a72b6c4ef3793623e0ed6fab184049b1ad2312e0666a84",
+      "source_bytes": 1101,
+      "source_sha256": "a0ce4db97b33bf015fb910beb2f1937f2ff71460a6a08d6f68a72491b57fda84"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-3/launch.json.gz": {
+      "bytes": 118,
+      "sha256": "01a327a6f21afd10637897bee0c4a29468be9969b997b2d83288f2178333c6d3",
+      "source_bytes": 116,
+      "source_sha256": "79babfd11c4abb735334362d8914b4849ea84f2c8356f302f09287dcdc6e7af2"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-3/launch.log.gz": {
+      "bytes": 4160,
+      "sha256": "bb01f627b0f68f1c0e434551ed1f9461ced93c2f7e1659bf56ea9e57236dd7d0",
+      "source_bytes": 29035,
+      "source_sha256": "efe0d8f6cb6c79cab0597de7b094cb3275bd3fe6ea62ebfc9bbaf8cb9914e9be"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-3/recording.json.gz": {
+      "bytes": 2127,
+      "sha256": "052f1b90112dd0afce68d3bdc6af69cd0bb5ee20fa09031ba2a453c7b6f1fe98",
+      "source_bytes": 4121,
+      "source_sha256": "630d4d782ed233a1547058efcc4ab8db3021eb5d09b18f0aed1d063d40557e3d"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-4/config.yaml.gz": {
+      "bytes": 630,
+      "sha256": "f09339954c679b6e4bef89fdd9d5bf4049e2cd917f1aee57f2313b5e26791491",
+      "source_bytes": 1101,
+      "source_sha256": "641fba6242651952f15e9895946cdafd4c09ca23352ad4c3b3df66d6300c2550"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-4/launch.json.gz": {
+      "bytes": 118,
+      "sha256": "e58e247e8d5149b5c5d20fa7659e9723acbf62127e814b0751da686216d18b44",
+      "source_bytes": 116,
+      "source_sha256": "85ba197c8256601cb040b7f7da10f7fa700bbb2c9f4ec53aa057d5dc09dde9df"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-4/launch.log.gz": {
+      "bytes": 4111,
+      "sha256": "6a11355ad29e5acaeba9611994041e162170660d0172f3bb1d9d28623a6a7737",
+      "source_bytes": 29046,
+      "source_sha256": "1858956a0807d014d3e4a073c57eda6cb7b8bd1f54e4c5aeb6517ff60aa7cc62"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-4/recording.json.gz": {
+      "bytes": 2123,
+      "sha256": "1f0567d878545abf2afca5923a4ad946f8bee37fa1e7b22de4820b57171a609a",
+      "source_bytes": 4122,
+      "source_sha256": "f3832bea6d7d15f9d45fa5b3d5f3ac8232642fbfa8e519504447220d57fe1e73"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-5/config.yaml.gz": {
+      "bytes": 630,
+      "sha256": "4c7193342d3378f2c368a07c21f86881782fe00fc72071eca1c0a8305a88bbeb",
+      "source_bytes": 1101,
+      "source_sha256": "29a5d0686a286c5684cd822512d99fb0201709fc1a2d5ce892940f6b5b55e35b"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-5/launch.json.gz": {
+      "bytes": 118,
+      "sha256": "a3ac8ff0c1a9e584a78c5f7f1a6745c5c981933586db9c2d4d3f622607697661",
+      "source_bytes": 116,
+      "source_sha256": "7f67f54967e70e2add08399feb05897b3106d917ddef985be92cfc9bb8b9e290"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-5/launch.log.gz": {
+      "bytes": 4124,
+      "sha256": "830207fb0e562f3084c03bee3fa8d077b46b42404e85d6ac4d2e9d75a72f968c",
+      "source_bytes": 29050,
+      "source_sha256": "c1da25885779d92c5ff6c3068a2e0d16e290ddeef9e483bda35d4eb9bc18efa3"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/base-5/recording.json.gz": {
+      "bytes": 2124,
+      "sha256": "5386ed3eb309904c0d1f14f965cf99f5e7c5d96a80509d527624b407c55aa557",
+      "source_bytes": 4122,
+      "source_sha256": "236be08b81902896ec3d5000990fe23bb81ea6b4caf64140b7ab3da7733d95b0"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-1/config.yaml.gz": {
+      "bytes": 629,
+      "sha256": "91ef902fd7479d60cdfba48c3d7dec99f8f0edea9e2a675604ae374659885031",
+      "source_bytes": 1101,
+      "source_sha256": "e54fe33ae0239aa5c84ad462f0df0306a81d8a569a303a8682ea990286087cfd"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-1/launch.json.gz": {
+      "bytes": 118,
+      "sha256": "4cb41a610045c9114d2c9907f3c3b69b1dbd92ffb90c3a1446e8cf3b6655c468",
+      "source_bytes": 116,
+      "source_sha256": "555cb5e4c545ed636e43e99681888d948439474a8aad93fd191ab25b14e10bcb"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-1/launch.log.gz": {
+      "bytes": 2983,
+      "sha256": "4f2bfa59425c9350405afe6a9e16c94f8cd3b66a24c628f286add6fed98a7685",
+      "source_bytes": 21660,
+      "source_sha256": "8b680ebb15f70518abf014d1eeb5092b26bacbe9fe240678b43b573b9ab91481"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-1/recording.json.gz": {
+      "bytes": 2138,
+      "sha256": "1547432598a0738dd61bcd331a73047b0bb85f293c442d1a90e181ab7bc1eea7",
+      "source_bytes": 4111,
+      "source_sha256": "f25220a633c8ad193099db01645fdbb27b2b2eff449f84b3aac94f0f3414f118"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-2/config.yaml.gz": {
+      "bytes": 630,
+      "sha256": "7b11a7b51de43c23e1d922f67b7d77b121bc7a1492a6d24809f152a9de5c67ec",
+      "source_bytes": 1101,
+      "source_sha256": "b1b02a848f59ad21154806103925400ee624fe2aca516f4d0bfb60ae3777cd6c"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-2/launch.json.gz": {
+      "bytes": 116,
+      "sha256": "11c440e9b75d25cd3af98584517e9e9e1851ffb1e3ce9b3eee28489a3448853f",
+      "source_bytes": 116,
+      "source_sha256": "231cbf5002d8055ba0f510ae445d229e5d1f89d217f53df4895cb1f73aafc909"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-2/launch.log.gz": {
+      "bytes": 2894,
+      "sha256": "bfc715fa92eaefeac524118eab60bc2533ecca9e110b8b2bf9426e83a1a14a78",
+      "source_bytes": 21029,
+      "source_sha256": "1b99c92d50c04d0127777a953b5ee2081590bfcd7423149292927d0a38a43069"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-2/recording.json.gz": {
+      "bytes": 2135,
+      "sha256": "c4045d566868905ddd6a76230103aec2af595b329773b468175f7b8a2c0fe052",
+      "source_bytes": 4108,
+      "source_sha256": "0112090898d3e64b15d6ad816b7c750d928d85c346d3e6931f7c6d5b92111cf1"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-3/config.yaml.gz": {
+      "bytes": 630,
+      "sha256": "10f505c2ab96374a9ae2564a54b96c8f930b126c4739e4805666bb66aad9af3f",
+      "source_bytes": 1101,
+      "source_sha256": "9b8caad0465ce445229e371ab7994500825e78a6dc06f9da04e70ccebeeda456"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-3/launch.json.gz": {
+      "bytes": 118,
+      "sha256": "57169145628100cd0b773ef952942358a5ca2438b8a26239df7a60e96d222a8a",
+      "source_bytes": 116,
+      "source_sha256": "eabb6f6015c4339fc7d00f14b19799fb4943a2f06245b625bcb0c6ec243a79d7"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-3/launch.log.gz": {
+      "bytes": 2858,
+      "sha256": "f554743f167c765928e681698cc0eeb70a1f520ceb13b517662e168386678767",
+      "source_bytes": 20823,
+      "source_sha256": "352efa84f0f8634f679340a8eebc99a6c8df4da03093ec09c5e886ae997b6b40"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-3/recording.json.gz": {
+      "bytes": 2137,
+      "sha256": "82fc1315d57b493575d17d6e482b72338f21ed7119df1477c26b65add9513b10",
+      "source_bytes": 4110,
+      "source_sha256": "20583b2b4d8021ce6b8a575448c6039279e9faef5a75d2ed7d3280ecc937dcb7"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-4/config.yaml.gz": {
+      "bytes": 629,
+      "sha256": "d4d51a8ea69e035f11090b77ad675ac280b7eb8ad8964421ba8b623b64129f24",
+      "source_bytes": 1101,
+      "source_sha256": "03f74f13c51855ee44bf963f0a4cd106416fe55070957fa42253840832711630"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-4/launch.json.gz": {
+      "bytes": 119,
+      "sha256": "ac62827f7c25c4987c0d05082538add570262c8a22011d18e4291aff2e9d5d90",
+      "source_bytes": 116,
+      "source_sha256": "d16536425e9d34d6885a506e7d85aed4206b10e7a717feedc79610715babdb9c"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-4/launch.log.gz": {
+      "bytes": 2946,
+      "sha256": "3b7ec6dd48dbcaee23c930fbac974c191baed98580680988aa8c6b6f4e747d2c",
+      "source_bytes": 21481,
+      "source_sha256": "0c2e4a044a7d5ba8450b2e6e5078e899e6ba625aed0827b9ea7487391f445d8e"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-4/recording.json.gz": {
+      "bytes": 2138,
+      "sha256": "e8a815acc179eae7cce4f04710de20ff15a82cc853296e8bd4d3145e27eb3492",
+      "source_bytes": 4109,
+      "source_sha256": "9153889190ca6c08454a780dc88af2be7bbb88fd670fcc2940dd2328da33f230"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-5/config.yaml.gz": {
+      "bytes": 630,
+      "sha256": "9105f2e768b244e0c9aa7205371355ab9c87ca3b2b54e166534588b6333943a1",
+      "source_bytes": 1101,
+      "source_sha256": "736d8ad6bb85501f1fc071ac3805a3dab5bf0050d129b405b128639c162ff905"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-5/launch.json.gz": {
+      "bytes": 119,
+      "sha256": "69bbca59fc7b395ef3cf45cf566f6a271d821d9cbbe71b6f24534fe479e09c74",
+      "source_bytes": 116,
+      "source_sha256": "340abf9a73681ad40cacc38c1129b2bdbfb240f371af87c035b36f6ebee89ed6"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-5/launch.log.gz": {
+      "bytes": 2892,
+      "sha256": "bf26c8f2703994f0e3ea883ce2d30c8efc8bcbddcb7de777ed79765313bdcafb",
+      "source_bytes": 21054,
+      "source_sha256": "a530a8ca6f4c8dc00f3f522cb3d1f7392933b22b69edec11e92a2245d53269bf"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/head-5/recording.json.gz": {
+      "bytes": 2135,
+      "sha256": "692f893ad76abbea09cbabd3c26c856b6e68b29bbac75cec3ffd6ebdae49d3c5",
+      "source_bytes": 4109,
+      "source_sha256": "ddfbe6bb4882aa87a8580e190b536010c36409ee2c27d4f3e7dd5036431e84a4"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-base/config.yaml.gz": {
+      "bytes": 633,
+      "sha256": "0c153b82a5590a4873a93f3f6ba61eb90dafe48f3def582363a07e092fc85f37",
+      "source_bytes": 1113,
+      "source_sha256": "98a500469eae416e05727398d3cbb1d09568caf323ba0572e3091b67edabc3c9"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-base/launch.json.gz": {
+      "bytes": 119,
+      "sha256": "4a62d92fafd2adcee0bd73216a12fb7c7b7692766586c8d37def6313430e78ca",
+      "source_bytes": 116,
+      "source_sha256": "46c188412dc74db8440a5fc650938bd15a678e99ef3f588412907be236afdc4d"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-base/launch.log.gz": {
+      "bytes": 4182,
+      "sha256": "0676c4c895daf5faf4a0b4a94dae18044ec56cfa59dc1d1fb9997bdb2605e3b5",
+      "source_bytes": 29643,
+      "source_sha256": "5f36090aabc58aec57a7b849b008cd3c172138993178619a5e36506bdeea584e"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-base/recording.json.gz": {
+      "bytes": 2132,
+      "sha256": "dce683024bc01779a137b74edeb6c97e7754568e264a7776323518b94e9b435a",
+      "source_bytes": 4128,
+      "source_sha256": "10643c31938abb524ed3d5be3aa6320292f65e56ba542e0e1ff50a8d65106ee6"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-head/config.yaml.gz": {
+      "bytes": 633,
+      "sha256": "5dc952e7b42447aa2f674826114db8edd85147e7b75cd78157ab88028e8d1d3d",
+      "source_bytes": 1113,
+      "source_sha256": "28ff4a907583bd0fe8e402c61c3e6ef480476f410b3abe5db7f95b801b8b8abe"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-head/launch.json.gz": {
+      "bytes": 118,
+      "sha256": "aee3f0c1e0631b71973f004a9a54f81b8c07cd6d35b95b6776a3bfae272ce8a9",
+      "source_bytes": 116,
+      "source_sha256": "e4775e496253711ff2e69214128740a3718095389acae9e2b2ee265d0e1a8124"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-head/launch.log.gz": {
+      "bytes": 3063,
+      "sha256": "8c8a6a853f979162bde9138d0852183401201c9b16a1ca42ff1c0ba6c354f428",
+      "source_bytes": 22255,
+      "source_sha256": "9a55e56fa0a894c81967863a3144bb2972c592c1817c21eb3eee1d3cd1147c71"
+    },
+    "ref/results/gemma4-26b-a4b-data-processing-cpu16/sample/warm-up-head/recording.json.gz": {
+      "bytes": 2144,
+      "sha256": "59bb3a4c350932e1e1b1d788730fb2fc6c3f7d6f22dc307c4ff2aac59e918c7f",
+      "source_bytes": 4117,
+      "source_sha256": "e5c3b2987c0e6ea89d550a147869ef3d6470330c98024b78cf69f1b8918ff204"
+    },
+    "report.json.gz": {
+      "bytes": 14938,
+      "sha256": "8343a5be7cf413295dec411bbe57eb08c9fd5443951ed3215a641de54f6ad623",
+      "source_bytes": 39899,
+      "source_sha256": "c2e3db9d7809f0f4537a83d8e21cdd31af2c234c0a9735c06759c29f760d97ec"
+    },
+    "rev-parse.log.gz": {
+      "bytes": 59,
+      "sha256": "926eae636c1d657d78a3baf6cf2580386b1f13a35635af510990261bbf836287",
+      "source_bytes": 41,
+      "source_sha256": "763e078e300f5579f6e5c1b2464f6a1e18950d4303780b09f67070ed50d9c7c3"
+    },
+    "status-before.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "verify-bundle.log.gz": {
+      "bytes": 199,
+      "sha256": "225e57c4690a9df992c442115294e69349d34c62c172c6b214722ea3593490d4",
+      "source_bytes": 264,
+      "source_sha256": "799685933156be605edc51a005dbd6e2836ce9b0f5660cfe38bce5a49f4fc4e4"
+    },
+    "halo-cpu-dp-gpuhost001-independent-audit.json.gz": {
+      "bytes": 16556,
+      "sha256": "0b550da0378684dc97f7a1ddd5e1f56364253dbc90d385fbf43d10784006f431",
+      "source_bytes": 117453,
+      "source_sha256": "78a2104cae68c64b962a1c470c6862e387ea5186bd65f9ba405a962c7a25f024"
+    }
+  },
+  "outcome": "Independent audit passed. Eligible GPU-host CPU comparison: speedup1.1960145871320655, 5 measured repeats per side, exact output digests. Entire cold-cache paired rehearsal630.594s; exact single measure command timing still pending."
+}

@@ -1,0 +1,50 @@
+{
+  "attachment": "a941615a6310b5ea2",
+  "payloads": {
+    "FILES.json.gz": {
+      "bytes": 308,
+      "sha256": "8bb3a1b0203670b25f0faa8e4e012c61e8b3713cc8aa033e16805947bed5fea3",
+      "source": "/tmp/halo-b300-connectivity-handoff/FILES.json",
+      "source_bytes": 596,
+      "source_sha256": "542681b4b618011458192e4ff1f1cf0e4b685fa45872221e8289b94e458a88b8"
+    },
+    "halo-b300-connectivity-controller.py.gz": {
+      "bytes": 4185,
+      "sha256": "8a34d2c0f6921f1ad9ffdb8a147566701fdad97dec9f096afe41a24fc577c13b",
+      "source": "/tmp/halo-b300-connectivity-handoff/halo-b300-connectivity-controller.py",
+      "source_bytes": 12742,
+      "source_sha256": "031daf1fa1f05c0676a5be63a09309dcfdc1cc91f024b7eabbc42ece083f2acb"
+    },
+    "halo-b300-connectivity-fixtures.json.gz": {
+      "bytes": 883,
+      "sha256": "c973d3751adf62236af231ed3efd68beeeb3905b6970c87ddfa749be5d897a88",
+      "source": "/tmp/halo-b300-connectivity-handoff/halo-b300-connectivity-fixtures.json",
+      "source_bytes": 1673,
+      "source_sha256": "eb39821981e1d9e5dc37fe9342b3aca1f2763c7bc2c3e7cf93f4a6b58206f1f2"
+    },
+    "halo-b300-connectivity-fixtures.py.gz": {
+      "bytes": 5009,
+      "sha256": "dffa156bff05f1e0fc1e4a808ea6e56fd672412978a6e45033c11cd71698f7ae",
+      "source": "/tmp/halo-b300-connectivity-handoff/halo-b300-connectivity-fixtures.py",
+      "source_bytes": 16110,
+      "source_sha256": "48beb071bdfa680a8f6968066a694f6cf77c188638cedee980d2a82388a4ce35"
+    },
+    "halo-b300-connectivity-worker.py.gz": {
+      "bytes": 7768,
+      "sha256": "98762f2c6dec5cef72ae419dd3fe6ec45de34ad3228edabd93b3c909d6cc5bc3",
+      "source": "/tmp/halo-b300-connectivity-handoff/halo-b300-connectivity-worker.py",
+      "source_bytes": 24145,
+      "source_sha256": "7ab36f5e80b594599916d0ab9be5fe3979538030d1ad22d6942e21fce1cfabdf"
+    },
+    "halo-modal-rate-discrepancy-2026-12-02.json.gz": {
+      "bytes": 458,
+      "sha256": "67d3d93f735d54da982f59d08a962a1b0c8dcbd4708c185f4b34d75d7c5b90c8",
+      "source": "/tmp/halo-modal-rate-discrepancy-2026-12-02.json",
+      "source_bytes": 806,
+      "source_sha256": "45c5022a6a350f779f687bbc9345ab5d388a011843aa26d7255ce05beecb752e"
+    }
+  },
+  "qualification": "Capture-complete may include unavailable CLI/API calls; peer/copy success never grants NVLink domain or training eligibility.",
+  "scope": "Read-only capability collector staging and mocked/static review; not runtime or training proof",
+  "source_commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32"
+}

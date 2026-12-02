@@ -8,20 +8,20 @@ Optimize Halo training speed or memory on Gemma 4 26B-A4B, following Surya's exp
 
 - Ledger initialized during the December 1, 2026 Toronto execution session.
 - Repository: /Users/suryasure/projects/halo-private.
-- Current branch: codex/training-cpu-filter, an isolated candidate atop training checkpoint 90b2ce7f. The baseline branch codex/training-optimization descends directly from approved official db5cca3f and retains unchanged Halo source. Archived work retains the inference source and its original draft. Main received no competition files.
+- Integration branch: codex/training-optimization, with validated source 21f486dd prepared on codex/training-cpu-filter atop checkpoint 90b2ce7f. Both descend directly from approved official db5cca3f. Archived work retains the inference source and its original draft. Main received no competition files.
 - Private origin: krupadav3/halo-private. Authenticated GitHub account: SurjaHead, with WRITE access.
 - Training base: db5cca3f2f529557a50dc9c76d116469dfbbdb32, the approved official competition tip. Historical inference uses e4048dd7 and its original pins. The halo remote points at whitecircle/halo; public publication remains deferred.
 - User explicitly confirmed competition acceptance, Terms/README awareness, deadline/publication requirements, team definition and GitHub App installation this turn.
-- The training draft records opt-gemma, provisional sft-step-time, the official SFT-EP2 row and planned two-B300 hardware. Its baseline is db5cca3f; measured result fields and reproduction command remain empty. Both initialized participant acknowledgments are preserved. No training improvement is claimed.
+- The training draft records opt-gemma/data-processing, official row gemma4-26b-a4b-data-processing-cpu16, one RTX PRO 6000 host and 16 pinned CPUs. The GPU was unused. The eligible-host result block is copied from the unchanged official report, with template seed null retained. Exact single-command cold timing, public-clone reproduction and release disclosures remain unfinished; final_review stays false and both acknowledgments are preserved.
 - Setup is pushed as b13ec876; baseline preparation as 5b8e009e; cache repair as 79c568b6; initial evidence as a2a0d7bb. Krupa's acknowledgment e8d946fa was verified and fast-forwarded. Development evidence 06951ad2 and Krupa's team-lead correction def473a9 are merged as fa191dc4. Krupa's frozen workload specification 1608dbae is integrated. The Triton method failed full-model parity and remains excluded. Production sparse dispatch passed GPU regressions, touching CPU tests, full CPU conventions and two opposite-order actual-base/head probes, with throughput ratios 1.079618 and 1.142955 on one synthetic workload. The corrected CPU VM wrapper exits cleanly; broader workloads remain pending.
 - This file is the execution ledger requested by the user. Its dated actions are intentional records rather than a change to the reference documentation style.
 - Archived inference runner checkpoint 83286c4794402b59f65ee520786ced9c19c104bc is pushed privately. Surya's twelve frozen cases passed both orders; Krupa's eight completed cases passed received source/observation audits. Her original provider receipt shows all twelve apps stopped with zero tasks. Five cases and two controls remain unlaunched after the pivot. The [archived inference run commands](https://github.com/krupadav3/halo-private/blob/ab6905bee2860a230ef43a6470d68d9901455746/agent-docs/optimization/gemma4-team-runs.md) retain their original pin and inputs.
 - Isolated cap-study code and evidence are retained on codex/sparse-cap24-probe at 0e53fb8d. Only the ledger and evidence are copied to work; its 600 runtime Python files remain identical to the runner pin above.
 - The cold-built ATen prototype and isolated evidence are retained on codex/aten-sparse-loop at 60a4694e. Its source remains outside the stable executable bundle.
 - Full-model development is isolated on codex/aten-model-prototype. All four preregistered model pilots and image validation passed at source 365ca69c. The compiled loop remains experimental because the real-text gain is not established against the observed A/A variation. Stable team commands still pin 83286c47.
-- Training scope is confirmed by Surya. Krupa's first CPU-row baseline passed the received-evidence audit, with an observed filter-pass opportunity awaiting a candidate. Root CPU doctor 002 passed source, full-loader imports, CLI help, console transport, retained-byte checks and terminal-state confirmation; failed 001 remains intact. Krupa's SFT data/cache preparation passed; the GPU worker must verify its retained data before loading. No training speed/memory improvement has been established.
-- CPU filter candidate 002 passed all 147 data tests and twenty subtests, then failed three test-file convention checks. The isolated signed candidate includes reviewed test-only corrections and the owning doc update; validation 003 remains required before promotion. No measured gain is established.
-- GPU diagnostic 001 failed its offline guard. Corrected 002 passed imports and found two idle B300s, then failed when Modal could not return the topology matrix. Neither loaded the model or trained. A short capability probe precedes any replacement connectivity gate.
+- Training scope is confirmed by Surya. Root CPU doctor 002 passed source, full-loader imports, CLI help, console transport, retained-byte checks and terminal-state confirmation; failed 001 remains intact. Krupa's SFT data/cache preparation passed; a future GPU worker must verify its retained data before loading. Current measured gains concern CPU preparation; no SFT step-time or GPU-memory gain is established.
+- Signed CPU candidate 21f486dd passed image validation 003, two audited CPU VM comparisons and an independently audited eligible-host cold-cache rehearsal. The RTX-host comparison measured 19.60% higher preparation throughput and complete launches of 41.7 versus 37.0 seconds; see [Training optimization measurements](#training-optimization-measurements). No allocated job remains active.
+- GPU diagnostic 001 failed its offline guard; 002 failed the topology-matrix query before model load. The separate capability probe established NVLink P2P capability but found seven marginal links, which fail the unchanged training guard. No GPU training or memory gain is measured. No further B300 job is queued.
 - Surya reports about $230 Modal credits and Krupa $1,000, superseding equal-compute assumptions. Plan roughly 20%/80% of compute charges, with more agent-heavy design on Surya's side and a 20% balance reserve. The first training-discovery tranche is $100 total, split $20/$80. Krupa separately raised her account cap to $300 through her agent.
 
 ## Decisions and constraints
@@ -29,8 +29,8 @@ Optimize Halo training speed or memory on Gemma 4 26B-A4B, following Surya's exp
 | Item | Decision and reason |
 | --- | --- |
 | Candidate model | google/gemma-4-26B-A4B-it, using the official pinned training row. |
-| Candidate GPU | Two B300s on one verified healthy NVLink domain for SFT-EP2. Published older capacity evidence covers 2k and 16k; actual current-image fit, availability and 32k remain unverified. |
-| Track | opt-gemma training optimization. Investigate SFT step time and the CPU preparation rows, then select one final category. |
+| Candidate hardware | One RTX PRO 6000 host, GPU unused, with 16 pinned CPUs for the official data-processing row. Two healthy NVLink B300s remain a secondary SFT investigation; the probed allocation failed health checks. |
+| Track | opt-gemma/data-processing after positive same-host comparisons on two CPU VMs and one eligible RTX host. Final release checks remain pending. |
 | Method | Build a cost model; profile actual training or preparation; test one measured bottleneck at a time; preserve learning behavior; retain uncertainty and slowdowns. |
 | Compute division | User-reported Modal credits: Krupa $1,000, Surya about $230. Plan approximately 80%/20% compute charges and a 20% reserve. Assign each complete same-host base/candidate comparison to one account, with at least three repeats per side for claims. |
 | Agent work division | Surya owns more reasoning-heavy design, implementation and review. Krupa owns CPU-row investigation, more run execution, evidence checks and reproduction. Compute and agent-credit allocations are distinct. |
@@ -67,8 +67,8 @@ Optimize Halo training speed or memory on Gemma 4 26B-A4B, following Surya's exp
 | TRAIN-01 | root, Krupa | Pivot to rule-aligned Halo training speed/memory optimization | Confirmed by Surya; inference retained as development evidence |
 | BASE-01 | root, competition-repo | Adopt reviewed db5 on a separate training branch | Approved baseline adopted; unchanged source/kit and initialized draft verified |
 | CPU-TRAIN-01 | Krupa | Diagnose unchanged official tokenization/data-processing rows | Baseline passed bounded evidence audit; profile failed and no retry authorized |
-| GPU-TRAIN-01 | root, SwarmChat agents | Validate exact-source image/imports, then diagnose SFT-EP2 on two B300s | GPU 002 passed imports/GPU inventory; topology API unavailable; connectivity probe needed |
-| OPT-TRAIN-01 | root, Krupa | Implement a training optimization supported by measured bottleneck evidence | Data semantics passed; isolated candidate fixes test conventions, awaits image gates and measurement |
+| GPU-TRAIN-01 | root, SwarmChat agents | Validate exact-source image/imports, then diagnose SFT-EP2 on two B300s | Capability confirmed; seven marginal links fail health guard; no training |
+| OPT-TRAIN-01 | root, Krupa | Implement a training optimization supported by measured bottleneck evidence | Image gates, both CPU A/Bs and eligible-host cold rehearsal passed; candidate ready for private promotion |
 
 ## Evidence and actions
 
@@ -258,8 +258,45 @@ Optimize Halo training speed or memory on Gemma 4 26B-A4B, following Surya's exp
 184. Root prepared the four reviewed candidate source/test files on isolated codex/training-cpu-filter, with the owning data-preparation page updated for raw-text filtering inside the map. Those four files match fd5da893 exactly. The candidate will receive a signed checkpoint and full image validation 003 before promotion to codex/training-optimization or a measured claim. The baseline branch remains at 90b2ce7f with official Halo code unchanged.
 185. Corrected GPU diagnostic 002 is created on Krupa's account: app ap-7Iznsz3bZrHoKjsKjvS2Xy, Sandbox sb-gQgE6Mni1DDMHY3i19U814. Her fresh launch report records rounded usage $3.88 and discovery headroom $78.74; account and staged caps remain unchanged. Runtime stage, training, profile and terminal receipts are pending.
 186. GPU diagnostic 002 failed before model load/training at nvidia-smi topo -m, which returned exit 255 and Unknown Error. The offline loader-selection correction passed. GPU inventory found two idle B300 SXM6 AC GPUs, driver 620.70.06, 274,119 MiB free each and zero volatile uncorrected ECC; these checks do not establish NVLink connectivity. The sender reports terminal 1, complete retention and no active app. Root is verifying the received evidence and preparing a separate short connectivity-capability probe; no topology guard is relaxed from these facts alone.
+187. Signed candidate 21f486dd passed image validation 003, including Ruff/format, 147 data tests with twenty subtests and 770 conventions with 4,149 subtests. Root verified all nineteen received manifest payloads and retained the [original validation evidence](../../competition/artifacts/gemma4-training-2026-12-02/cpu-filter-tests-003/). The sender reports Sandbox exit/poll 0 and app ap-ptt03QEv13AeAdQaV98L1r stopped with zero tasks. Candidate Halo source remains byte-identical to the earlier data-tested implementation.
+188. The first official CPU A/B completed on one fresh 16-CPU/32-GiB VM at unchanged db5 versus signed 21f486dd. Root and independent audit verified all 51 received manifest payloads, all eight launches, complete output digests, rendered configs and reference-kit identities. Its development measurements and limits are recorded below, with [original reports and audit](../../competition/artifacts/gemma4-training-2026-12-02/cpu-dp-compare-001/). Both sides drifted across three repeats; a five-repeat confirmation is required before promotion. The first packet lacked execution-time image/source receipts; separately collected original scripts corroborate the requested tag but do not retroactively supply those receipts.
+189. B300 connectivity probe 001 completed, with all seventy original manifest payloads verified. Mutual topo -p2p n OK supplies pair-specific NVLink capability; both directions also passed tiny CUDA copies. All 36 link ports were active, with no hard errors, but seven were marginal under the exact stock check. The stock marginal-only exit 0 does not override the stricter existing training guard. Consistent versioned NVML/XML fabric records show completed registration; no healthy training allocation or collective is established. [Raw evidence and independent interpretation](../../competition/artifacts/gemma4-training-2026-12-02/b300-connectivity-001/) remain unchanged. The app stopped and Sandbox terminal 0 was recorded. No further GPU allocation is queued, and no guard or counter was reset.
+190. Current published Modal B300 pricing exceeds the saved same-day account API quote. Future resource estimates use the higher published rate until reconciled, retaining both sources and actual usage separately. The shared Notion plan records that budget policy. Runtime estimates exclude separately tracked provisioning, storage and egress. Existing account caps, discovery allocation and reserve remain unchanged; the [rate comparison](../../competition/artifacts/gemma4-training-2026-12-02/connectivity-probe-staging/halo-modal-rate-discrepancy-2026-12-02.json.gz) preserves the arithmetic and uncertainty.
+191. Root reviewed and corrected the five-repeat confirmation launcher: it saves source/image receipts before and immediately after allocation, preserves known terminal results through cleanup errors, and fails on dirty or changed source. [Frozen scripts and bundle identities](../../competition/artifacts/gemma4-training-2026-12-02/cpu-dp-confirmation-staging/) are retained; the Git bundle itself is omitted because its code/history already lives here. Confirmation 002 runs signed 21f486dd on Krupa's account with hard 16 CPUs/32 GiB, a 1,800-second deadline and no retries. Its app is ap-SwINOfc36dkCy64Z39dZN0, Sandbox sb-01M8W1JW6NPGG6TDYEYR1GSYBA, resolved Modal image ID im-269NIs6ujFdprkSpJDt6uH. The requested public image and builder are recorded; OCI digest remains unobserved. Results are pending.
+192. Confirmation 002 passed. Root and independent audit verified all 71 manifest payloads, twelve launches, all input/output digests, rendered configs, source integrity and frozen execution receipts. Its five-repeat medians were 4,155.757802435274 and 4,992.012779552716 rows/s, a 1.20122803514377 ratio, outside the kit's 12.809832442313882% noise margin. Complete launches fell from 37.1 to 32.4 seconds. The app stopped with zero tasks and Sandbox wait/poll returned 0. [Original evidence and independent audit](../../competition/artifacts/gemma4-training-2026-12-02/cpu-dp-compare-002/) retain the measured values and limitations. This GPU-less VM result is development evidence, not RTX hardware evidence.
+193. The official README's CPU-row exception requires run.gpus 1 and the machine's actual allowed GPU type even though processing uses no GPU. It also requires run.minutes to include empty-scratch and HF-cache downloads and data construction. CPU result blocks omit seed; the manifest's seed stays null. Root therefore selected a cold-cache RTX PRO 6000 host rehearsal before recording submission results. Reference files, configs and data remain unchanged; no CPU result is relabeled as a GPU measurement.
+194. The separate tokenizer-batching [ablation design](../../competition/artifacts/gemma4-training-2026-12-02/next-ablation-design/) is retained as a hypothesis only. The current implementation still tokenizes one document per call. Any batching candidate needs pinned-tokenizer equivalence, exact packing/schema/order, rejection coverage, bounded peak memory and a separate measured comparison against 21f486dd.
+195. Following root and independent packet review, team message 255 authorized one RTX PRO 6000 CPU-row rehearsal with hard 16 CPUs/32 GiB, 1,800 seconds, a $4 runtime cap and no retries. Krupa reported app ap-FyjV2Ive9LY4C0xv97DIH1 and Sandbox sb-p5m72k6CMzzWs8f6sN0RV7 created at 19:35:05 UTC, image im-269NIs6ujFdprkSpJDt6uH. Her fresh rounded metered usage was $5.48, discovery headroom $77.14 and billed usage $0; the provider figure can settle downward as well as upward. The packet keeps CUDA hidden, strips HF credentials, disables implicit token use and starts empty HF caches. It uses the verified candidate Git bundle, so this is a cold-cache rehearsal rather than final public-clone reproduction. Results and terminal cleanup remain pending.
+196. The eligible-host rehearsal passed, with all 74 manifest payloads and twelve launch records verified by root and independent audit. The actual machine was NVIDIA RTX PRO 6000 Blackwell Server Edition; its UUID stayed fixed, memory use remained 9 MiB, compute-process lists were empty and volatile uncorrected ECC was zero before and after. Both driver commands hid CUDA. Driver HF caches were absent before the run; public downloads, canonical data build and all launches took 623.2 seconds inside the worker and 630.594 seconds at the client. All official checks passed beyond the 8.558367744246269% noise margin. The [original evidence and audit](../../competition/artifacts/gemma4-training-2026-12-02/cpu-dp-gpuhost-001/) retain source/image/cache/GPU receipts. Sandbox wait/poll returned 0 and the app stopped with zero tasks. Rounded account metered usage moved from $5.48 to $6.58; that settling account delta is not an exact job invoice.
+197. Updated the draft manifest and one-page description together to data-processing, the actual RTX host, fixed FineWeb-Edu sample-10BT and the exact printed five-repeat result block. Retained seed null and both acknowledgment paragraphs byte for byte. The exact existing-base single measure command is recorded, but run.minutes remains null until that command has its own timed cold run on both clean checkouts. Official-image [metadata validation](../../competition/artifacts/gemma4-training-2026-12-02/cpu-category-metadata-validation-001/) passed schema, types, result bytes/values, source/receipt pins and acknowledgments. Its bounded one-CPU/four-GiB app ap-EsvO4AUu8YLXtVvW1yHjEn stopped with zero tasks. No Halo or test code changed after validated 21f486dd.
+198. Krupa proposed treating unavailable topo -m and stock marginal-only counters as warnings for a future SFT diagnostic. Root acknowledged pair-specific NVLink capability and the limits of cumulative corrected counters, but held further B300 allocations and policy changes during the CPU milestone. Interleaving alone does not guarantee a hardware effect cancels. Reassess that proposal separately against the stock health contract and actual collective evidence; no guard was relaxed or extra allocation requested.
 
-## Job record
+## Training optimization measurements
+
+Both development comparisons used the official Gemma data-processing row and one discarded warm-up per side on
+separate idle 16-CPU VMs. Every same-host base db5cca3f/head 21f486dd launch produced identical retained digests
+for all 22,159 packed rows and 90,458,604 tokens from the fixed 100,000-document sample.
+
+| Measurement | Base median | Candidate median | Development effect |
+| --- | ---: | ---: | ---: |
+| Three-repeat preparation throughput | 3,841.13 rows/s | 4,838.40 rows/s | 25.96% higher |
+| Three-repeat complete child launch | 39.3 s | 33.1 s | 15.78% shorter |
+| Five-repeat preparation throughput | 4,155.76 rows/s | 4,992.01 rows/s | 20.12% higher |
+| Five-repeat complete child launch | 37.1 s | 32.4 s | 12.66% shorter |
+| Eligible RTX-host five-repeat throughput | 3,629.9 rows/s | 4,341.4 rows/s | 19.60% higher |
+| Eligible RTX-host complete child launch | 41.7 s | 37.0 s | 11.27% shorter |
+
+The unchanged kit accepted inputs, output digests, cold-launch and whole-launch checks on every repeat. Both
+effects exceeded its respective 19.27% and 12.81% noise margins. The first run had downward timing drift; the
+five-repeat VM run supplies the conservative VM development estimate. The separate eligible-host run used one
+RTX PRO 6000 host with its GPU unused, preserved the same output digests, and passed the kit's 8.56% noise
+margin. It is the draft manifest's result. Process-tree CPU accounting passed; cgroup accounting was unavailable.
+Its paired cold-cache client time was 630.594 seconds, including source preparation, public downloads, data build
+and all twelve launches. That is not the time of the single measure command in run.command, whose run.minutes
+remains unset. Final public-clone reproduction remains pending. No SFT step-time, inference or GPU-memory gain
+is established.
+
+## Archived inference jobs
 
 | Run | Hardware | State | Interpretation |
 | --- | --- | --- | --- |
@@ -336,7 +373,7 @@ Job artifacts remain on the Modal Volume under `runs/<run-id>/`; local client lo
 
 Production checkpoint app handles: cpu-validation-003 ap-Ew7BHHzeUjNblOy5yyUfU1; rtx-validation-003 ap-jgOaOpFHvHYqljaPfu66UR; rtx-halo-pair-001 ap-oPVqowRxdypaQycC5JUUGf; rtx-halo-pair-002 ap-oCLU1kJBBkT4FLDbjZISj2; rtx-aa-002 ap-J0VuYSRLUZ5RZsueBpq6WR.
 
-## Model cost model
+## Archived inference cost model
 
 All figures in this section are analytical or checkpoint metadata, not GPU measurements.
 
@@ -349,7 +386,7 @@ All figures in this section are analytical or checkpoint metadata, not GPU measu
 - Halo's sliding decode bypasses FlexAttention and takes SDPA with manual KV repeats. Global decode already takes a two-matmul path without KV duplication. Profile the LM head, MoE sorting/dispatch/GEMMs and host dispatch alongside attention.
 - The pinned checkpoint declares zero KV-shared layers. A family-level ability to share caches is not evidence that this checkpoint uses it.
 
-## Cloud budget and runner contract
+## Archived inference cloud contract
 
 - Verified with modal billing rates --json: RTX GPU $3.03/hour, H200 $4.54/hour, CPU $0.0473/core-hour, RAM $0.008/GiB-hour and Volume storage $0.09/GiB-month. Rates are account-reported, not final job charges.
 - At four CPU cores and 128 GiB host RAM, estimated function runtime is $4.2432/hour on RTX or $5.7532/hour on H200, before storage/egress. The initial job must have a short explicit deadline and no retries.
@@ -358,7 +395,7 @@ All figures in this section are analytical or checkpoint metadata, not GPU measu
 - Exclude .env, .git, credentials, caches and local outputs from source upload. Persist model cache/results in a separate Volume.
 - Record image import, scheduling, model download, compilation, load and execution separately. A Modal function timeout excludes queueing and does not prove the competition's complete rerun fits 30 minutes.
 
-## Initial baseline protocol
+## Archived inference baseline protocol
 
 1. Preflight verifies the actual GPU identity, compute capability, free VRAM, free host RAM and disk. Check the primitive kernels before downloading/loading the full model.
 2. Load through Halo's existing load_distributed_model with one rank, explicit SDPA and the pinned revision; finish model loading before entering no_grad. Call eval and left-pad for any batched generation.
@@ -366,7 +403,7 @@ All figures in this section are analytical or checkpoint metadata, not GPU measu
 4. Separate prefill and cached decode timings in the next profile. Generate only last-position logits where the existing generation path already does so; do not count an existing upstream optimization as novel work.
 5. Compare every candidate against the same base inside one GPU allocation. Store raw JSON and traces outside the source tree, and report failures and slowdowns.
 
-## Measurements
+## Archived inference measurements
 
 Small baseline, A/A, kernel, profile-summary and failed-parity artifacts are retained in [run evidence](../../competition/artifacts/gemma4-inference-2026-12-01/). Comparison copies use compact whitespace with every parsed value preserved; original reports, raw inputs, tensors and traces remain on the Volume. The December 2 checkpoint index lists artifact byte sizes and hashes; compressed client logs retain their original bytes. Prepared-input provenance copies omit token/mask arrays and identify the full raw input artifact by its file hash.
 
@@ -391,11 +428,11 @@ Isolated kernel 001 medians below are milliseconds per call, with repeated warm 
 
 ## Open issues
 
-- Verify official-image imports, source provenance, actual B300 topology/capacity and training fit before claiming a supported run.
-- Finish the bounded CPU diagnostics and profile valid training before choosing an optimization; no training improvement is established.
-- Select one final category, then complete its required same-job base/head grid and data/loss/gradient/update checks, retaining failures and slowdowns.
+- Keep later optimizations separate from validated source 21f486dd until their correctness and independent comparisons pass.
+- Evaluate tokenizer batching separately against the current fusion, preserving IDs, rejection behavior, schema, packing and order while bounding peak RAM.
+- Complete the selected category's required same-job base/head points, retaining every failed or slower comparison. SFT remains secondary and requires healthy hardware plus its full loss/gradient/update checks.
 - Keep each account within its staged limits and reserve, using actual usage and resource-specific rates.
-- Verify the credential-free, install-free cold reproduction of the selected effect within thirty minutes.
+- Time the exact single measure command from empty scratch/HF caches on both clean checkouts; keep run.minutes unset until that measurement exists. Verify credential-free, install-free reproduction within thirty minutes.
 - Complete manifest, provenance, sanitized trajectories and publication checks; final_review and public publication still require explicit instruction.
 
 ## Sources

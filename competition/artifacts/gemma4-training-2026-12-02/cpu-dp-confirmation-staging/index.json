@@ -1,0 +1,34 @@
+{
+  "attachment": "a892e20e9828011f7",
+  "base_commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+  "omitted_bundle": {
+    "bytes": 4968689,
+    "reason": "Git code/history already retained by repository; executable source identity verified by bundle heads and Git hashes.",
+    "sha256": "80777c0bb1011d685a8b385ead0676b5217f5cb8404f716f8f9ab17c3de32e3d"
+  },
+  "payloads": {
+    "FILES.json.gz": {
+      "bytes": 251,
+      "sha256": "b4cdb08c7d4c588425f9801224095452df2588ba8aee02be4d2f6eb762dd4d4d",
+      "source": "/tmp/halo-cpu-dp-compare002-final/FILES.json",
+      "source_bytes": 404,
+      "source_sha256": "305c7e0a57597fa75d0f57bf8aff88c8518de6300c1869491c1001ffe581e366"
+    },
+    "cpu_dp_compare.py.gz": {
+      "bytes": 1627,
+      "sha256": "2181d9ec1f5e31755e0e8243635143eb81466a69191e47c1a9e6b258cb57c240",
+      "source": "/tmp/halo-cpu-dp-compare002-final/cpu_dp_compare.py",
+      "source_bytes": 4558,
+      "source_sha256": "0e445f543a34c982439bc70a990e96e4964ad1852b110a5502f258638748e8e6"
+    },
+    "cpu_dp_compare_job.py.gz": {
+      "bytes": 2565,
+      "sha256": "34eaca3a158d56881bb9244c42f80ec749de409499d57b5c9f3ec2be89d89821",
+      "source": "/tmp/halo-cpu-dp-compare002-final/cpu_dp_compare_job.py",
+      "source_bytes": 7310,
+      "source_sha256": "433007900bc7b3be84273ced19ef60d4a1271548368aef2b963fbcbb9742ee78"
+    }
+  },
+  "scope": "Reviewed final five-repeat confirmation staging; runtime result pending",
+  "source_commit": "21f486dd96fb5ccf833d2f3d27476765192aebb6"
+}
