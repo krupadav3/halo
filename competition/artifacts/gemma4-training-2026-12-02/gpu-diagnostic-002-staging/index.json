@@ -1,0 +1,43 @@
+{
+  "change": "Match official model_source defaultignore_patterns in offline child; unique run id002 only. Original001records unchanged.",
+  "handoff_attachment": "acd05cb978618894d",
+  "payloads": {
+    "FILES.json.gz": {
+      "bytes": 317,
+      "sha256": "e68b7f1cb63c0a0496505cff37f1d344c61b2d9061fd2c2366f5855c4b2157a6",
+      "source": "/tmp/halo-gpu-diagnostic-002-handoff/FILES.json",
+      "source_bytes": 572,
+      "source_sha256": "99cf3cecef4613bc45eac5ec6d270dafbcb1f53b518aeeae1e2c70732086e61a"
+    },
+    "data-receipt.json.gz": {
+      "bytes": 3974,
+      "sha256": "f4101e499ddcacb5ae7ae3aa2f4e03622e6e2dbff67c8825bcbd5b89667a16ee",
+      "source": "/tmp/halo-gpu-diagnostic-002-handoff/data-receipt.json",
+      "source_bytes": 12421,
+      "source_sha256": "776c0a225308ec313b76da5c2bbdee62b9b1c031cfa00c6e2e79babb506de9d6"
+    },
+    "halo-training-gpu-diagnostic.py.gz": {
+      "bytes": 5078,
+      "sha256": "72420aa98377a7c9900be8a17731d955821ede270fafed5f9b0a22a86e875931",
+      "source": "/tmp/halo-gpu-diagnostic-002-handoff/halo-training-gpu-diagnostic.py",
+      "source_bytes": 16106,
+      "source_sha256": "6aa753aeb9bafce61c1bdc2a1615eb570221719327d035c0f45eb685a00ba1d6"
+    },
+    "halo-training-gpu-offline-check-fix.json.gz": {
+      "bytes": 528,
+      "sha256": "fccd9ab2ca5ded0fd50a1e818be6005c9aa1938d9fb0fe3b811794e3f36d502a",
+      "source": "/tmp/halo-gpu-diagnostic-002-handoff/halo-training-gpu-offline-check-fix.json",
+      "source_bytes": 780,
+      "source_sha256": "6313c27f92f3dfaeaba01efb7d8212941fe84ce51caef2b6245eadc5722cca40"
+    },
+    "halo-training-gpu-worker.py.gz": {
+      "bytes": 9624,
+      "sha256": "4243309582c50de7f117cdc2dcc5b5b9265caee8d771be3c3746531508e8daf5",
+      "source": "/tmp/halo-gpu-diagnostic-002-handoff/halo-training-gpu-worker.py",
+      "source_bytes": 31264,
+      "source_sha256": "e72f326e6f0d8e6cb77892bbb3d4b5e53b304f1a7549dfa37eb99728a533fb68"
+    }
+  },
+  "scope": "Corrected runner staging and static review only; not a runtime result",
+  "source_commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32"
+}
