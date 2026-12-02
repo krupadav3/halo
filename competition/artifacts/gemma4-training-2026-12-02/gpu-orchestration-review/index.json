@@ -1,0 +1,70 @@
+{
+  "handoff_attachment": "abd1a16cd4c760411",
+  "payloads": {
+    "FILES.json.gz": {
+      "bytes": 418,
+      "sha256": "675d50a44d6fe5d50aad6f53b111b96eb4dc543a0eecc9a8f6cf33f2c733ec1b",
+      "source": "/tmp/halo-gpu-diagnostic-handoff-20261202/FILES.json",
+      "source_bytes": 870,
+      "source_sha256": "f9d1983aa09514d4f25373fc055d359466298a7d09edf7a9ece49178c146ecc0"
+    },
+    "adoption-checkpoint.json.gz": {
+      "bytes": 340,
+      "sha256": "9c533213b2578706211985c646346998b38a867c4a417e17efd40d736ab879b9",
+      "source": "/tmp/halo-training-adoption-checkpoint.json",
+      "source_bytes": 581,
+      "source_sha256": "f456ef78d2009eab9f7c16fbcbe7858633e95210dd37419fd4e751ee9a622436"
+    },
+    "data-receipt.json.gz": {
+      "bytes": 3974,
+      "sha256": "f4101e499ddcacb5ae7ae3aa2f4e03622e6e2dbff67c8825bcbd5b89667a16ee",
+      "source": "/tmp/halo-gpu-diagnostic-handoff-20261202/data-receipt.json",
+      "source_bytes": 12421,
+      "source_sha256": "776c0a225308ec313b76da5c2bbdee62b9b1c031cfa00c6e2e79babb506de9d6"
+    },
+    "halo-training-gpu-cleanup-fixtures.json.gz": {
+      "bytes": 587,
+      "sha256": "4da126c5af9af5786f55fc28d80a70f69d248e9525de3362b8c84de88fc512a4",
+      "source": "/tmp/halo-gpu-diagnostic-handoff-20261202/halo-training-gpu-cleanup-fixtures.json",
+      "source_bytes": 3114,
+      "source_sha256": "1429f1e2c4631bdb203ebc45478a8cbefe54c9a61259b169cb4cc81a38b9d843"
+    },
+    "halo-training-gpu-cleanup-fixtures.py.gz": {
+      "bytes": 1446,
+      "sha256": "a1fceb38d989b07da895421f304e7a39f9712e1e55493fd56587e7c3b5e72480",
+      "source": "/tmp/halo-gpu-diagnostic-handoff-20261202/halo-training-gpu-cleanup-fixtures.py",
+      "source_bytes": 3861,
+      "source_sha256": "3ca3bfc4a0065daff6946a4177ac10217486ebe93bfb0db2b9b3f4c01b4c8ba5"
+    },
+    "halo-training-gpu-diagnostic.py.gz": {
+      "bytes": 5075,
+      "sha256": "9b8661a877d0cc3265ac2382dc43bc73d211bbac4a5cd03d90375379052359fe",
+      "source": "/tmp/halo-gpu-diagnostic-handoff-20261202/halo-training-gpu-diagnostic.py",
+      "source_bytes": 16106,
+      "source_sha256": "a737dc7812e8f992fa43e5fdc0d012d435ded4989e101b4310e001ebde2735ef"
+    },
+    "halo-training-gpu-static-checks.json.gz": {
+      "bytes": 405,
+      "sha256": "1282599ec75a7cc489518d1ea54f318b7211a35cdcf82f9b2c18dfe891774d2d",
+      "source": "/tmp/halo-gpu-diagnostic-handoff-20261202/halo-training-gpu-static-checks.json",
+      "source_bytes": 611,
+      "source_sha256": "52f98ab826475ed56247ed8f22cebda4fe5be6ef9b35dcd2bc87067f6067013a"
+    },
+    "halo-training-gpu-worker.py.gz": {
+      "bytes": 9570,
+      "sha256": "fcf2d16fd1f807210d64f08ecb82a654ab3e57a812ced5e5db6313f7bbb21ea2",
+      "source": "/tmp/halo-gpu-diagnostic-handoff-20261202/halo-training-gpu-worker.py",
+      "source_bytes": 31129,
+      "source_sha256": "abb650353a33d243a1b2efb9be4f916e77e06a392fcb91a60018ab7b4e2f7517"
+    }
+  },
+  "private_training_branch": "codex/training-optimization",
+  "qualifications": [
+    "Worker runtime, GPU topology, data/cache bytes and training remain unexecuted here.",
+    "Static checks identify an earlier controller snapshot; cleanup fixture and FILES.json identify the final corrected controller.",
+    "Controller creation90s is a cancellation deadline, not guaranteed full return time; unknown creation must be reconciled without retry.",
+    "Runtime estimate11.3072USD excludes separately tracked storage/egress/provisioning; account and discovery limits still apply."
+  ],
+  "scope": "Frozen scratch orchestration and local review; no GPU run or training improvement implied",
+  "source_commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32"
+}
