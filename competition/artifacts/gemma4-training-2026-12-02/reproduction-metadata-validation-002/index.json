@@ -1,0 +1,107 @@
+{
+  "limits": [
+    "Historical hardcoded validator draft_gaps output is retained unedited; current four-command completion comes from its separate audit.",
+    "No public fork/clean public-candidate/read-only-root/tmpfs/privateIPC or full installed-package attestation.",
+    "Prior local guard used universal-newline text and rejected before provider action; original-byte comparison passed without mutating input."
+  ],
+  "outcome": {
+    "all11_earlier_score_cold_and_template_ack_fixture_fields_unchanged": true,
+    "all13_input_fields_byte_verified": true,
+    "app_id": "ap-e2Bw5qTAt9Fzmf1BSucFaH",
+    "app_stop": "completed_after_terminal",
+    "controller_sha256": "753ea18e22e8dde875223b4ff9cd5caa726bdda874c8194e797eb033eddc4ca3",
+    "cost_limit": "Resource-runtime estimate, not wallet or invoice; excludes storage/egress/provisioning.",
+    "current_manifest_sha256": "4204cd5581dbadcc8bb7247950cb44601991a1cedb7490a63f57ad0472262842",
+    "current_submission_sha256": "976351a1130baf49235a32cb6a900ce2d8f5339b90ac94b2f64791658b185cb4",
+    "declared_discovery_remaining_after_conservative_caps_usd": 1.78,
+    "final_review": false,
+    "historical_output_qualification": "Reused unchanged validator has a historical hardcoded draft_gaps list, including four actual commands and agent disclosures. It is retained verbatim and does not represent the current project state. The separately pinned four-command audit establishes completion; current prose is reviewed separately.",
+    "input_sha256": "cefdc6e57db2b930e2d5824486e349a006a660af5b1a74f205034198796cacb4",
+    "nominal_resource_runtime_bound_usd": 0.011898,
+    "only_manifest_line_changes_from20b3": [
+      "notes",
+      "limitations"
+    ],
+    "provider_inventory": "All seven returned Apps have zero tasks; both diagnostic Apps and this validation App are stopped. Unrelated zero-task deployments were left alone.",
+    "run_minutes": 1.5,
+    "runtime_cap_usd": 0.02,
+    "status": "passed_root_evidence_audit",
+    "stock_result": "Unchanged byte-for-byte, validated against original official report",
+    "validator_sha256": "b916e8ddd8f10d883aac40666a9b8d6b6031e296d8e81089e02decba9b2686cb"
+  },
+  "payloads": {
+    "audit-and-source/halo-reproduction-metadata002-local-guard.json.gz": {
+      "bytes": 456,
+      "purpose": "Exact local pre-run guard correction, before provider action",
+      "sha256": "cdb515892b8bc4bf261bd46fb424c5886b71af4d7abbfdec25c3b4190eb891b4",
+      "source": "/tmp/halo-reproduction-metadata002-local-guard.json",
+      "source_bytes": 689,
+      "source_sha256": "5208e3e2f670667f0cbb5c3b4a3e6730fe68c3223d0804add4da2acb78e91fa9"
+    },
+    "audit-and-source/halo-reproduction-metadata002-root-audit.json.gz": {
+      "bytes": 998,
+      "purpose": "Root byte/source/input/lifecycle audit",
+      "sha256": "f11cffa9f706d354dbe33f5da527447e06343ee9741e48a62fca783557c334e8",
+      "source": "/tmp/halo-reproduction-metadata002-root-audit.json",
+      "source_bytes": 1697,
+      "source_sha256": "1d8876945246f76e210bfbbcd2e2ee0ed492ecadd14c5972d82dfa00ddb486d6"
+    },
+    "audit-and-source/halo-root-post-reproduction-app-inventory.json.gz": {
+      "bytes": 625,
+      "purpose": "Final read-only provider App inventory",
+      "sha256": "bcb419396e3f4dc2adfda4981bc188bf3aabdabe87462ad6c2c064ee6f78b5ca",
+      "source": "/tmp/halo-root-post-reproduction-app-inventory.json",
+      "source_bytes": 1938,
+      "source_sha256": "abf7c32fa5b4f3ba29522d68a15bfd26fcee6003eabf854507bb50215e76fbb1"
+    },
+    "audit-and-source/metadata-validation.py.gz": {
+      "bytes": 7713,
+      "purpose": "Unchanged reused executed controller and embedded validator",
+      "sha256": "25236d7a79553656d08d138b833972eb5e6e7f05072517ba530006afa5daec77",
+      "source": "/tmp/halo-stable-cold-metadata-draft/metadata-validation.py",
+      "source_bytes": 22503,
+      "source_sha256": "753ea18e22e8dde875223b4ff9cd5caa726bdda874c8194e797eb033eddc4ca3"
+    },
+    "input.json.gz": {
+      "bytes": 39821,
+      "purpose": "Exact returned input/receipt/result",
+      "sha256": "cc4bf47688517674e595e67ad99c64f47ad504b73fe3da9af05b3105829c960d",
+      "source": "/tmp/halo-reproduction-metadata-validation-002/input.json",
+      "source_bytes": 136437,
+      "source_sha256": "cefdc6e57db2b930e2d5824486e349a006a660af5b1a74f205034198796cacb4"
+    },
+    "receipt.json.gz": {
+      "bytes": 1233,
+      "purpose": "Exact returned input/receipt/result",
+      "sha256": "1d04566caecd25a0debe97ef9d2a5d19d3d229044dd187395bcfd8276bc158e0",
+      "source": "/tmp/halo-reproduction-metadata-validation-002/receipt.json",
+      "source_bytes": 2152,
+      "source_sha256": "df1d2e45227ca7c1d362020f3189f5d3190a43f7208fa0cda8f82298090072da"
+    },
+    "result.json.gz": {
+      "bytes": 1268,
+      "purpose": "Exact returned input/receipt/result",
+      "sha256": "4fe1705527ef3856d1dfd8f27aab30c064a42a647863a92d185137d5ac2bdeb8",
+      "source": "/tmp/halo-reproduction-metadata-validation-002/result.json",
+      "source_bytes": 2178,
+      "source_sha256": "bb4c280b5c432b0ef1a79da7781df4e196125fd9989d5223ed56465ad2c65761"
+    }
+  },
+  "scope": "Official-image metadata/YAML/template/type/unchanged-score/duration/ack validation only; no model/data benchmark or release approval",
+  "verification": {
+    "all_gzip_roundtrips_and_original_bytes": true,
+    "credential_pattern_counts": {
+      "assigned_credential_value": 0,
+      "aws_access_key": 0,
+      "bearer_value": 0,
+      "github_fine_grained_token": 0,
+      "github_token": 0,
+      "huggingface_token": 0,
+      "modal_token_value": 0,
+      "openai_token": 0,
+      "private_key": 0
+    },
+    "credential_scan_scope": "Nine targeted credential patterns only, not general secret-scanner or trajectory certification",
+    "empty_gzip_filename_and_zero_mtime": true
+  }
+}

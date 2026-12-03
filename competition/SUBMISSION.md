@@ -25,7 +25,7 @@ On the official Halo image, from each clean checkout:
 python scripts/benchmarks/reference/compare.py measure gemma4-26b-a4b-data-processing-cpu16
 ```
 
-The exact command completed from separate clean db5cca3f and d339163d worktrees on one RTX PRO 6000 host, with the GPU hidden from both CPU workloads. Each worktree used fresh caches; the candidate came from a verified Git bundle. `run.minutes: 1.5` rounds the slower complete command upward. The four-command budget is a projection; four actual invocations remain pending.
+The exact command passed from clean db5cca3f and stable-candidate worktrees on one RTX PRO 6000 host, with the GPU hidden from the CPU workloads. Four actual base/head/head/base invocations also passed with separate empty caches and finished together within 30 minutes. The candidate came from a verified Git bundle. `run.minutes: 1.5` retains the earlier slower cold-command estimate.
 
 ## What it builds on
 

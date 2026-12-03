@@ -1,0 +1,1768 @@
+{
+  "audited_interpretation": {
+    "binary_scope": "Three received CUDA ComputeCache files are preserved exactly, including a5,755,664-byte .bin; they were hashed and gzip-copied only, never imported, executed or labeled source.",
+    "decision": "retain_same_pair_diagnostic_only",
+    "future_work": "DeepEP design receipt is a separate unexecuted read-only design with no-spend verdict; no new diagnostic or SFT certificate follows.",
+    "health": {
+      "advisory_marginal_ports": 8,
+      "all18_ports_per_gpu": true,
+      "all_raw_counter_port_snapshots": 144,
+      "all_stock_and_later_raw_hard_values_zero": true,
+      "corrected_only_warning_records": 68,
+      "interpretation": "Corrections occurred during idle, communication-containing and post windows. These are cumulative per-GPU/per-port windows, not exclusive workload attribution or proof of corrupted payloads; supported deep/hard gates still passed. Stock marginal flags remain advisory, with eight ports on this pair. No old pair certificate is imported.",
+      "interval_totals_both_GPUs": [
+        206,
+        639,
+        100
+      ],
+      "kernel_log_scope": "All four dmesg commands returned0 with empty stdout; no new Xid observed in these captures. This is not complete host/service log attestation.",
+      "mandatory_queries_success": 39,
+      "namespace_and_ownership": "NSpid line absent in both ranks. Active app query shows PID1 /bin/dumb-init for both UUIDs; translation is correctly unresolved. No assertion those app rows belong to rank76/77 or are foreign, and no continuous-idleness claim. Pre/idle/post app queries empty.",
+      "new_helper_corrected_FEC_counts": 945,
+      "no_counter_decrease_or_deep_bin_growth": true,
+      "optional_topo_m": "All four retained topology-m queries returned255; not treated as stock hard-health failure or silently discarded.",
+      "query_status_records": 48,
+      "required_raw_key_inventory": 32,
+      "route_scope": "NCCL logs report NVL topology and P2P/CUMEM channels with successful initialization. Each retains three OFI GIN warnings. This is positive evidence of the selected NCCL route, not certification of GIN/DeepEP, every lane, universal peak bandwidth or future allocations."
+    },
+    "independent_audit_sha256": "a73670eaffa7572d33be672c677a2bb8b1cb39ee7f70de610a1218cd8046bd92",
+    "library": {
+      "bytes": 299259704,
+      "compile_time_scope": "Torch compile-time value is recorded and need not equal the overridden loaded runtime",
+      "installed_distribution_version": "2.31.2",
+      "loaded_path": "/usr/local/lib/python3.12/dist-packages/nvidia/nccl/lib/libnccl.so.2",
+      "ncclGetVersion_status": 0,
+      "runtime_version_code": 23102,
+      "sha256": "78103983bb558aef7277a0c05a9a5963e619a69f6e77ece3c449fb045a3368d4",
+      "torch_compile_time_nccl": [
+        2,
+        28,
+        9
+      ]
+    },
+    "library_limit": "Loaded path/hash/version are recorded by the exact child runtime; this host did not download or rehash the binary library body. NCCL_VERSION2.29.7 image metadata and Torch compile-time2.28.9 are distinct from observed loaded2.31.2.",
+    "lifecycle": {
+      "all_five_actual_supervised_steps_returncode0_without_cleanup_signals_or_remaining_processes": true,
+      "app_stop": "completed",
+      "cleanup_state": "terminal_confirmed",
+      "limitations": "Final retained controller and frozen successful upload/control flow checked; no new provider query or post-upload Volume redownload by this audit. PPID/startticks/subreaper tracking, not CPU003 state census.",
+      "terminal_returncode": 0,
+      "worker_elapsed_seconds": 35.802948363999995
+    },
+    "limits": [
+      "A valid same-pair diagnostic does not waive the unchanged old SFT guard or authorize training. DeepEP ElasticBuffer dispatch/combine, model loading,25 updates, gradients/loss/row order and SFT memory remain untested.",
+      "Later SFT must repeat fresh identity/health/representative transport checks on its own allocation; this completed allocation certifies no other pair.",
+      "Four short sequential endpoint snapshots cannot establish continuous occupancy, in-flight health, every fabric lane or sustained application performance. Counter windows include startup, idle/background and query skew.",
+      "Eight corrected-only marginal ports and topology-m failures are retained; passing values do not erase those observations.",
+      "Image tag/builder/Modal image ID are retained, registry OCI digest null. Filtered public registry metadata is not signature or cached image OCI proof.",
+      "All raw payload hashes checked, but original GPU tensors, mapped library bytes, arbitrary host activity and full driver/service logs were not independently replayed or observed by this host audit."
+    ],
+    "memory": {
+      "actual_torch_lifetime_allocated_bytes_each": 671089152,
+      "actual_torch_lifetime_reserved_bytes_each": 673185792,
+      "interpretation": "Observed Torch lifetime allocated peak is640MiB+512B, still below1GiB. Controlled-buffer formula excludes auxiliary library/driver allocations; do not label it total peak. NVML observed2737/2738MiB active and returned4/5MiB post, separate sequential snapshots\u2014not continuous device peaks or memory-optimization evidence.",
+      "maximum_controlled_buffer_formula_bytes": 671088640
+    },
+    "scope": "Valid same-allocation no-model two-B300 health/NCCL diagnostic only. Does not waive the unchanged old SFT guard or authorize DeepEP/training.",
+    "status": "passed",
+    "value_coverage": {
+      "CPU_negative_controls_rejected": [
+        "wrong-rank",
+        "wrong-source-order",
+        "wrong-destination",
+        "wrong-position-permutation",
+        "one-corrupt-element"
+      ],
+      "CPU_positive_rank_cases": 8,
+      "auxiliary_barriers_per_rank": 690,
+      "cells_per_rank": 16,
+      "host_limit": "Frozen runtime checks full tensors for every warm/timed call, every input reset and output sentinel. Host independently checked counts, shapes/cardinalities, call/repeat/shift indices and finite raw timing fields, plus hand-derived CPU tables. Full GPU output tensors were not retained/replayed on host; success is the source-bound executed equality-check receipt.",
+      "logical_calls_per_rank": 688,
+      "measured_calls_per_rank": 640,
+      "warm_calls_per_rank": 48
+    }
+  },
+  "base_commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+  "payloads": {
+    "active-telemetry-done.json.gz": {
+      "bytes": 60,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "a9b749cbea5dd17b54e6cda01bee4fd666f01669b993cad94194653360d76aa8",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/active-telemetry-done.json",
+      "source_bytes": 44,
+      "source_sha256": "c9a6de717bc594b0f1a352dea31d8a8a7b7b4857665c867dd63e08d6999f044f"
+    },
+    "artifacts.json.gz": {
+      "bytes": 5068,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "50a5e056c547b05b3f6558b636691834517bd8596cce2a80fa75a3283ea27bee",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/artifacts.json",
+      "source_bytes": 26005,
+      "source_sha256": "1ec10a1e0722ed1046b27684b5588e6f25756f62c3ad6d49750db9c4dc6035ca"
+    },
+    "audit-and-source/collectives.py.gz": {
+      "bytes": 4764,
+      "purpose": "Frozen executed source/protocol/unchanged db5 stock health helper",
+      "sha256": "756d22fff7066e716a7878c797fbcddc2904f94ad33f50420e4ec9660d3e5b41",
+      "source": "/tmp/halo-b300-nccl-diagnostic-001-prepared/payload/collectives.py",
+      "source_bytes": 14713,
+      "source_sha256": "ab44016e0569ed1e037dfb03c78795d0d9c45385b2f74811ed6a185a3d8d8ecf"
+    },
+    "audit-and-source/controller.py.gz": {
+      "bytes": 5073,
+      "purpose": "Frozen executed source/protocol/unchanged db5 stock health helper",
+      "sha256": "d9094f46c529574edcf91442d7938e923df739894b4794745e7de9d5dedf4086",
+      "source": "/tmp/halo-b300-nccl-diagnostic-001-prepared/payload/controller.py",
+      "source_bytes": 16991,
+      "source_sha256": "84f67bc3a3a3355fef5601aba96d1b7998d2644919a1926421280da85e52ff87"
+    },
+    "audit-and-source/halo-b300-nccl001-final-freeze-review.json.gz": {
+      "bytes": 2628,
+      "purpose": "Original review/provenance receipt; historical blocked and later corrected conclusions preserved",
+      "sha256": "a1b83750d4de6bc80c65a96fd50240323278d7b6ab571bc57fd6aec9f3ac039d",
+      "source": "/tmp/halo-b300-nccl001-final-freeze-review.json",
+      "source_bytes": 5243,
+      "source_sha256": "25c5df8997553de7f6aa2f3d096e6dd6787ddded93b88bbfd72aae9d3bc9951f"
+    },
+    "audit-and-source/halo-b300-nccl001-independent-audit.json.gz": {
+      "bytes": 5421,
+      "purpose": "Original review/provenance receipt; historical blocked and later corrected conclusions preserved",
+      "sha256": "3a499235879358e98a86f86e5cdfb2de385bf6f42d19904bd3ad17f530dc0274",
+      "source": "/tmp/halo-b300-nccl001-independent-audit.json",
+      "source_bytes": 17332,
+      "source_sha256": "a73670eaffa7572d33be672c677a2bb8b1cb39ee7f70de610a1218cd8046bd92"
+    },
+    "audit-and-source/halo-b300-nccl001-protocol-review-before-image-env-fix.json.gz": {
+      "bytes": 3296,
+      "purpose": "Original review/provenance receipt; historical blocked and later corrected conclusions preserved",
+      "sha256": "58d0c6bf68bfb20220266ab450fe8983f1ac3f11725eb22c56a06134ec64eaf7",
+      "source": "/tmp/halo-b300-nccl001-protocol-review-before-image-env-fix.json",
+      "source_bytes": 6547,
+      "source_sha256": "aee78518f77bdf9e25c5a8f2f825227455d293c68f2283509f6339903e0a213d"
+    },
+    "audit-and-source/halo-b300-nccl001-protocol-review-before-raw-fix.json.gz": {
+      "bytes": 3806,
+      "purpose": "Original review/provenance receipt; historical blocked and later corrected conclusions preserved",
+      "sha256": "5a8e42f98b976a44fd6f67c656494780529a853a359c723ec88e9ee5de6978f9",
+      "source": "/tmp/halo-b300-nccl001-protocol-review-before-raw-fix.json",
+      "source_bytes": 7584,
+      "source_sha256": "03fc820c39f475f36ffb3ccf1daf26d36e996d41ed088dbc7fb9905fe97cabde"
+    },
+    "audit-and-source/halo-b300-nccl001-protocol-review.json.gz": {
+      "bytes": 3939,
+      "purpose": "Original review/provenance receipt; historical blocked and later corrected conclusions preserved",
+      "sha256": "16bc9f673c53a0a5085a9492e71f885b45d1d2aee17f479aa4ff15007ddee3ab",
+      "source": "/tmp/halo-b300-nccl001-protocol-review.json",
+      "source_bytes": 7992,
+      "source_sha256": "e0a3622665aa5c1b130eea8fb12b1f12863d00a899aab3c1f1edd9301236f145"
+    },
+    "audit-and-source/halo-deepep-next-probe-design.json.gz": {
+      "bytes": 6472,
+      "purpose": "Original review/provenance receipt; historical blocked and later corrected conclusions preserved",
+      "sha256": "ce7a2fd5b2c66c5142aa440f8e56a4e6cd7440a3640ffe17d6ec64a0f6dd20d3",
+      "source": "/tmp/halo-deepep-next-probe-design.json",
+      "source_bytes": 14614,
+      "source_sha256": "cba6a553aa1503dbfab2a0f8aa9ab111f27d0679055b1f3feb28d52e0f09025c"
+    },
+    "audit-and-source/halo-official-image-transport-env-review.json.gz": {
+      "bytes": 507,
+      "purpose": "Original review/provenance receipt; historical blocked and later corrected conclusions preserved",
+      "sha256": "1c02705a8bcb7f8c555ec0136e3d4ec67265059c3e7945272dfdfef3c3ca1614",
+      "source": "/tmp/halo-official-image-transport-env-review.json",
+      "source_bytes": 749,
+      "source_sha256": "3ab5b19c1e74f4eb96060fa7ba79c1d27110be2837f042a36f9c47ff53353630"
+    },
+    "audit-and-source/halo-root-pre-b300-app-inventory.json.gz": {
+      "bytes": 455,
+      "purpose": "Original review/provenance receipt; historical blocked and later corrected conclusions preserved",
+      "sha256": "0b11370c38560b958a4f78446de0ff86c002064a618ed218de7a5d3da7c702a9",
+      "source": "/tmp/halo-root-pre-b300-app-inventory.json",
+      "source_bytes": 1135,
+      "source_sha256": "b5031c8cdd7511cb2a44266a9fb0e41cfd46ef5504d1578dc7354a94af6bd2e4"
+    },
+    "audit-and-source/image-env-fix.diff.gz": {
+      "bytes": 947,
+      "purpose": "Original review/provenance receipt; historical blocked and later corrected conclusions preserved",
+      "sha256": "47c109ebfb76d232265a2a08026f22f69f60948b9e1b788b9d19a53b84526c48",
+      "source": "/tmp/halo-b300-nccl-diagnostic-001-src/image-env-fix.diff",
+      "source_bytes": 2178,
+      "source_sha256": "509ef4506e1af48eb3c60b006c38d31568ad4723abef1b94f8b52e73c994cd1a"
+    },
+    "audit-and-source/nvlink_health.py.gz": {
+      "bytes": 3787,
+      "purpose": "Frozen executed source/protocol/unchanged db5 stock health helper",
+      "sha256": "84ac069353b14f5af019f2ed708585dee1a8dc3ebe0781b0f02f4309978e59c7",
+      "source": "/tmp/halo-b300-nccl-diagnostic-001-prepared/payload/nvlink_health.py",
+      "source_bytes": 9782,
+      "source_sha256": "c262361b0e587ba7db4f82c1020b802114660d29b7ad8589ca79b6133d269f22"
+    },
+    "audit-and-source/nvml_probe.py.gz": {
+      "bytes": 1495,
+      "purpose": "Frozen executed source/protocol/unchanged db5 stock health helper",
+      "sha256": "e9b288da2c412de34d0fd167b6c6715c2c8fbb4b989eba6bb5d235b75264bf82",
+      "source": "/tmp/halo-b300-nccl-diagnostic-001-prepared/payload/nvml_probe.py",
+      "source_bytes": 3938,
+      "source_sha256": "f55b3c6217730b9970b4a9df16ae9542d3a2e6a212dfe2e653abf805963e5494"
+    },
+    "audit-and-source/protocol.json.gz": {
+      "bytes": 9602,
+      "purpose": "Frozen executed source/protocol/unchanged db5 stock health helper",
+      "sha256": "a2999622fce8a2c876db094f04a4f1be78f1eea9af3e2599081cdbad923cdf50",
+      "source": "/tmp/halo-b300-nccl-diagnostic-001-prepared/payload/protocol.json",
+      "source_bytes": 23854,
+      "source_sha256": "7406ac07a1cf9b28432ced7431575a72427b03d4ab32f6c37239f9db733eaff4"
+    },
+    "audit-and-source/raw-hard-fix.diff.gz": {
+      "bytes": 1665,
+      "purpose": "Original review/provenance receipt; historical blocked and later corrected conclusions preserved",
+      "sha256": "3064926cf3ca1e42cc1f8c112b4746ed1275cf2d93edf3e230649df206b5ac43",
+      "source": "/tmp/halo-b300-nccl-diagnostic-001-src/raw-hard-fix.diff",
+      "source_bytes": 5220,
+      "source_sha256": "dfed5b74b706edcfef77a36592c60f58e394f0e9e62aa18477b40e299e0e628f"
+    },
+    "audit-and-source/reuse.diff.gz": {
+      "bytes": 15494,
+      "purpose": "Original review/provenance receipt; historical blocked and later corrected conclusions preserved",
+      "sha256": "fb507eca583045156cdb175a019cdba312a4a4d58c3a85b02654f405b24c82ff",
+      "source": "/tmp/halo-b300-nccl-diagnostic-001-src/reuse.diff",
+      "source_bytes": 51457,
+      "source_sha256": "2d0b535eb3dd79f326ac2b1faca1a97e925c28620d634b44f99ef3b830a16999"
+    },
+    "audit-and-source/static-review.json.gz": {
+      "bytes": 4768,
+      "purpose": "Original review/provenance receipt; historical blocked and later corrected conclusions preserved",
+      "sha256": "38c24cbac1afbdc9475f3bd49a872efa1bf3357b2bc5252ff8e9cfade05bf97c",
+      "source": "/tmp/halo-b300-nccl-diagnostic-001-src/static-review.json",
+      "source_bytes": 11375,
+      "source_sha256": "0e4583141c5e48f5f490589b01afdf9236c4329d7e04088b8fdc0b76817aa2a8"
+    },
+    "audit-and-source/telemetry.py.gz": {
+      "bytes": 4937,
+      "purpose": "Frozen executed source/protocol/unchanged db5 stock health helper",
+      "sha256": "dbb8fb4b65088516a74efa7d82b49e006828069dbbb1e2b764eddc24a825e826",
+      "source": "/tmp/halo-b300-nccl-diagnostic-001-prepared/payload/telemetry.py",
+      "source_bytes": 15073,
+      "source_sha256": "ddfe9bd3d3c2724cf25b2f0c79e36f1835d35bcc6eacdf62ef0690116d9ecb7c"
+    },
+    "audit-and-source/worker.py.gz": {
+      "bytes": 5777,
+      "purpose": "Frozen executed source/protocol/unchanged db5 stock health helper",
+      "sha256": "a708e6a019e0aa1bcbc49f134830024e242b3b355489405e81e2bb3c4469172a",
+      "source": "/tmp/halo-b300-nccl-diagnostic-001-prepared/payload/worker.py",
+      "source_bytes": 17006,
+      "source_sha256": "e916f0224b01ebc83f280c4967c9bd8234b6c7eca21e9179ee06dbda1994918d"
+    },
+    "controller.json.gz": {
+      "bytes": 5876,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "22000477af320a3a35b830471c8922396f69fce97682c075d69727b9645b18da",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/controller.json",
+      "source_bytes": 21794,
+      "source_sha256": "2f6ff48d5cd4b2a126443e27f2a1bb8dd62a35e2458a8d73a027cab1fa367c3a"
+    },
+    "cpu-oracle-controls.json.gz": {
+      "bytes": 413,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "474950b124e4defd43a9ec3454a027fc474f98e4f12a0713676ff61015bd3680",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/cpu-oracle-controls.json",
+      "source_bytes": 1309,
+      "source_sha256": "a1e513c4fa7e352ec9bc570d7db68623e621a4e454400df5603836cbf6c1905c"
+    },
+    "cpu-oracle-controls.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/cpu-oracle-controls.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cpu-oracle-controls.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/cpu-oracle-controls.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cpu-oracle-controls.supervision.json.gz": {
+      "bytes": 269,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "d984f9fa74e67853745acb1e7687bd86891eccd30b483d387b181a3c3f7e4ed3",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/cpu-oracle-controls.supervision.json",
+      "source_bytes": 434,
+      "source_sha256": "4897f02832a04cd6a908ecce18807c0a3d5ac19d2fae469ca2aa8ee6d4990e8b"
+    },
+    "home/.nv/ComputeCache/.gclock.gz": {
+      "bytes": 20,
+      "purpose": "Exact received CUDA compile-cache evidence, including binary; not source code or replay certificate",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/home/.nv/ComputeCache/.gclock",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "home/.nv/ComputeCache/.metadata.gz": {
+      "bytes": 25,
+      "purpose": "Exact received CUDA compile-cache evidence, including binary; not source code or replay certificate",
+      "sha256": "db2b15d46846538a1d4225fd2047864809165034cce3c216976620f2dec6e484",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/home/.nv/ComputeCache/.metadata",
+      "source_bytes": 8,
+      "source_sha256": "cb71a1dac74c476f6eb99268052d7c9cfed622d37329135642d18bbf47790bba"
+    },
+    "home/.nv/ComputeCache/39/54fafc9a4e1abdb707dd42d861553462674d84ce69ef147cf1c38e05778955.bin.gz": {
+      "bytes": 529454,
+      "purpose": "Exact received CUDA compile-cache evidence, including binary; not source code or replay certificate",
+      "sha256": "990b95bda856d4069eda393df2ba64cc82ba81d161da2085c214f8e27b83e747",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/home/.nv/ComputeCache/39/54fafc9a4e1abdb707dd42d861553462674d84ce69ef147cf1c38e05778955.bin",
+      "source_bytes": 5755664,
+      "source_sha256": "adae98faf7e1b826ed30c502f5467b23fed294d4b587504e5933ef26c265d756"
+    },
+    "nccl.modal.76.log.gz": {
+      "bytes": 5202,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "cc26c04d2d5629c9bd8fffd4ce6b5146a47235e67aec0fbfa64502fb4431a0c2",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/nccl.modal.76.log",
+      "source_bytes": 70117,
+      "source_sha256": "d3d4edcbffb1df278bdcc3e71e2943c1ea79360938b2494e13716892aacb815e"
+    },
+    "nccl.modal.77.log.gz": {
+      "bytes": 5030,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "61ba662d554861509efd7a35c8df27bda888119a2c730e52b84661011ec7030d",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/nccl.modal.77.log",
+      "source_bytes": 68433,
+      "source_sha256": "d6e4a6c1ec4947794dc3edce6b28a28eb09855349fcc44b2417a43bbda9b0d86"
+    },
+    "rank0.json.gz": {
+      "bytes": 19391,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "90d402dba6e31f513733d5c44fed51ab7fc25e460df6ee80eedadedc6b5e49f5",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/rank0.json",
+      "source_bytes": 241333,
+      "source_sha256": "cbfb1cfd1d55567d0d3a464b85a47fe2016f35a182808edf9c776b44c23f86bc"
+    },
+    "rank1.json.gz": {
+      "bytes": 19574,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "84a325d66babcde90c1bb9f29202b76cdb62b46affc732dfa8ef24612785f012",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/rank1.json",
+      "source_bytes": 241359,
+      "source_sha256": "15eae968c20e9ae7b60cdd1408b4e7beae3bb7c4183a2ba7b5e7971963d599a1"
+    },
+    "result.json.gz": {
+      "bytes": 8154,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "cafba083eb8af520f9bea811ce4636cf9ba5ac0aec8fca8674cdcebd3693ef81",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/result.json",
+      "source_bytes": 174696,
+      "source_sha256": "b82880762564b5a8aeb426903499774eff0ae73a8649a843e3a47a0c3a43171e"
+    },
+    "sandbox.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/sandbox.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sandbox.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/sandbox.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "source-manifest.json.gz": {
+      "bytes": 978,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "d82656362dbff445290e92812f4ac93ca61df87b0b1753353bac4fa0c676489c",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/source-manifest.json",
+      "source_bytes": 1742,
+      "source_sha256": "f6f79eb94596d7293f41af15db7b5ed5c7662d7b1035d8c27c56da1f2b703a08"
+    },
+    "telemetry-active/apps.command.json.gz": {
+      "bytes": 193,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "1fcf2fde79b69adf40f05fe1a283df4c7b540838e97a8e65a48fdfeff34c9706",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/apps.command.json",
+      "source_bytes": 249,
+      "source_sha256": "512b90643c92ec95cdbbc6e2713ec487deabf3bc7fdce41482cc0753a9a29eab"
+    },
+    "telemetry-active/apps.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/apps.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-active/apps.stdout.log.gz": {
+      "bytes": 118,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "c2167adb27b4e03267cbea89a3046d7ef6c7046eddb426269d99c8756c167328",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/apps.stdout.log",
+      "source_bytes": 132,
+      "source_sha256": "51544ed7ec5ffd75b195d39198c7ce15f66c4f88f501f3a4524c05c99607811c"
+    },
+    "telemetry-active/errors-gpu0.command.json.gz": {
+      "bytes": 146,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ebf63efc0926ef6e32c172dc1a55820c6b5a3464c9cd07ebb1e9a06fbca17a7",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/errors-gpu0.command.json",
+      "source_bytes": 190,
+      "source_sha256": "b7137d2eabf7317eabbfd5497efc0fa83eed6902a185888759e43253b4b379ee"
+    },
+    "telemetry-active/errors-gpu0.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/errors-gpu0.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-active/errors-gpu0.stdout.log.gz": {
+      "bytes": 3528,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "da92aec9e3c2709d17516e76917ffcde8bdc3570129e9615827aaee175df8622",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/errors-gpu0.stdout.log",
+      "source_bytes": 24198,
+      "source_sha256": "ce17155a081c87b06708c900d5240fa8b518e0cd20123ee0f372b9ec3e643a19"
+    },
+    "telemetry-active/errors-gpu1.command.json.gz": {
+      "bytes": 144,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "4e157361eb73d5e94c60325fec1527bd3ac4d873257bf1cb5391c42df8fc8773",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/errors-gpu1.command.json",
+      "source_bytes": 190,
+      "source_sha256": "7a02f595d709c3e914e2382caa6c888c5cf143e37771fb78975ee47178f046fd"
+    },
+    "telemetry-active/errors-gpu1.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/errors-gpu1.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-active/errors-gpu1.stdout.log.gz": {
+      "bytes": 3536,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "b3c46cc5fa96a25f9fe03e67ff20efd03dc8bacb88d75538f7de964bd3554f22",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/errors-gpu1.stdout.log",
+      "source_bytes": 24137,
+      "source_sha256": "984b9d67535a94e235724cbe4923b4d8b3b15112d935e51f0ff4ea2963a47207"
+    },
+    "telemetry-active/fabric-xml.command.json.gz": {
+      "bytes": 141,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "7431209b11b9b2f19cb86b797369626fb89ee3fdb72bccfba5642bc29d56b1f2",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/fabric-xml.command.json",
+      "source_bytes": 167,
+      "source_sha256": "251ee72dc47450b1b70a8e2db9473533b3e9f5eba0845550b4b0c7b2ec41426e"
+    },
+    "telemetry-active/fabric-xml.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/fabric-xml.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-active/fabric-xml.stdout.log.gz": {
+      "bytes": 9698,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "e8ab9e71eb964491011edacbafffab7a92e443b0efdd73de415444203265edee",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/fabric-xml.stdout.log",
+      "source_bytes": 70353,
+      "source_sha256": "edb654fe1c149e89fa3959ff86bdfd063b2a9ed3f8d4a302de653a620db86d9a"
+    },
+    "telemetry-active/gpu.command.json.gz": {
+      "bytes": 232,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "acea2a26400ed4f9aca798eb791435c40ed0f18bbd72da06bd20365b90711c60",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/gpu.command.json",
+      "source_bytes": 320,
+      "source_sha256": "af40bb2e7489a218f6f9d029f2c8bc75e8d271bf56b2a085b4d92763c1935884"
+    },
+    "telemetry-active/gpu.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/gpu.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-active/gpu.stdout.log.gz": {
+      "bytes": 158,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "60ef65b505a9c2d0a64958cc3e86f04b252876d16744001e8687aef0d3d8c612",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/gpu.stdout.log",
+      "source_bytes": 238,
+      "source_sha256": "339d001f9553e07c575d42fbde455fb85ea430f526ce572e0d317004ba8afeca"
+    },
+    "telemetry-active/kernel-messages.command.json.gz": {
+      "bytes": 148,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "24e2a4177fa1671cf0f89734d4dc46be9055c47241a3416c7b43591410cbdcb0",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/kernel-messages.command.json",
+      "source_bytes": 179,
+      "source_sha256": "7d0ca4f5bcaf4f44c3fc1eabc8a799164d147efd3a3d157164a35dfb40bc06bb"
+    },
+    "telemetry-active/kernel-messages.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/kernel-messages.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-active/kernel-messages.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/kernel-messages.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-active/nvml.command.json.gz": {
+      "bytes": 192,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "d1062c4250286d83e4d294d939128fe62d41469441964e57a5e8161a8b72a63b",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/nvml.command.json",
+      "source_bytes": 243,
+      "source_sha256": "3eac0f9be632540192c841ab38eb78cf03c4dd4a7a515eaa52d46b370e770c31"
+    },
+    "telemetry-active/nvml.json.gz": {
+      "bytes": 1214,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "d981ae015c40fd2d09b2d6032cc8e84bd96ff4f333f36a5aa5d46b27b44a96df",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/nvml.json",
+      "source_bytes": 27867,
+      "source_sha256": "3bc2fcabddccec9197a18ea507a891f44fc3d7eef3a916ad49923b1b8399f38c"
+    },
+    "telemetry-active/nvml.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/nvml.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-active/nvml.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/nvml.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-active/p2p-nvlink.command.json.gz": {
+      "bytes": 144,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "d0ab91335f0efbc49c8cc259540379c98164c4bbf034ca8a1e31424ed62220e1",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/p2p-nvlink.command.json",
+      "source_bytes": 179,
+      "source_sha256": "5a4164c8554837c28e1c10c4848dba82a16a3eca70aad1a6abe836e3c971b4f3"
+    },
+    "telemetry-active/p2p-nvlink.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/p2p-nvlink.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-active/p2p-nvlink.stdout.log.gz": {
+      "bytes": 174,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "b28219d78cf500307cf20fe6fbeba0b594abcae47e85a144a3ed515cc70cbc45",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/p2p-nvlink.stdout.log",
+      "source_bytes": 246,
+      "source_sha256": "a25b44bef2e6ba1f32620ceaae4e7fdaaed5c59a32ec7bd6e3231bd1ee216171"
+    },
+    "telemetry-active/snapshot.json.gz": {
+      "bytes": 7532,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "ef2f7149ddfd4892b1cf9f9747ab359023ae83f7c23c0d20724a519a886e0cac",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/snapshot.json",
+      "source_bytes": 75035,
+      "source_sha256": "7f7d5f1ac23a882fc6c45846ccb363e67a29df60b07d6a0845c3424f912f8b67"
+    },
+    "telemetry-active/speeds.command.json.gz": {
+      "bytes": 141,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "3c2c48a5a99c5fd2a7d4213359cd9172ff16890ed6a911114d2a3ef9c41d5a8d",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/speeds.command.json",
+      "source_bytes": 171,
+      "source_sha256": "a43d938711eec48e3c923d4a48c231e2a1886b055b283c91019e242d3c23a1b5"
+    },
+    "telemetry-active/speeds.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/speeds.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-active/speeds.stdout.log.gz": {
+      "bytes": 201,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "e26ccda353f00842e69f91dbcc775b5c9e737f4af3b9b3a3c180d2b6b6357c5e",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/speeds.stdout.log",
+      "source_bytes": 960,
+      "source_sha256": "3a1170fd5fcda75a1c5910733616c2cae15c5b221731c0beb0380c519c7c2997"
+    },
+    "telemetry-active/stock-health.command.json.gz": {
+      "bytes": 157,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "41e6c426e34a1f0c39ffdc4277b7536ca0ec713dda214b259baea4b8ab392efc",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/stock-health.command.json",
+      "source_bytes": 190,
+      "source_sha256": "0451a4b61d3e47d7a761d2dc03c2de34bdc9d5d1f5dd87c95ca4adc0a8a40426"
+    },
+    "telemetry-active/stock-health.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/stock-health.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-active/stock-health.stdout.log.gz": {
+      "bytes": 936,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "1d640a64b56eca4186e158b6e57d324200eb3127edebb8cf888c366ffa01f68a",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/stock-health.stdout.log",
+      "source_bytes": 9317,
+      "source_sha256": "8259f657f348c561ec2438f1130d0c05d9610410c7888e4c0b0e8e990ddea45e"
+    },
+    "telemetry-active/topology.command.json.gz": {
+      "bytes": 143,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "281a935dff6290ccbe431136007742a2f445473c30fd45e082f2ec79e7d46d0e",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/topology.command.json",
+      "source_bytes": 170,
+      "source_sha256": "1445650d556fe4c5ab95113e416bc6cc67841a29f90fee1056760611b4ea32cc"
+    },
+    "telemetry-active/topology.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/topology.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-active/topology.stdout.log.gz": {
+      "bytes": 108,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "a88648aa2a0902f44e28e6e30b03831e26398713edf9b3446d1ed121ecbc249b",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/topology.stdout.log",
+      "source_bytes": 104,
+      "source_sha256": "a48d843eb924c8fa31695486d4d9427152b7ae420fdb91739dccc04b6e6145bd"
+    },
+    "telemetry-active/traffic.command.json.gz": {
+      "bytes": 144,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "530fc8d6d5a7d53ff603b977604080a5c8aa5b534233ba375229b744428d8fdd",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/traffic.command.json",
+      "source_bytes": 181,
+      "source_sha256": "e871c2605060b11613f71ac42fd6c4cd7ad9b89331d0f2648c75940ca8db23ac"
+    },
+    "telemetry-active/traffic.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/traffic.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-active/traffic.stdout.log.gz": {
+      "bytes": 771,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "61b74851c573574405965857d72a8a53de50e80231b6fa5314818afccd882e91",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-active/traffic.stdout.log",
+      "source_bytes": 2740,
+      "source_sha256": "d692f0485a7e5b62b310253551b1cf78c73d575ec368ca9ebdce68a10b156928"
+    },
+    "telemetry-before.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-before.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-before.supervision.json.gz": {
+      "bytes": 346,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "99336b88c8ce7bf37c650850581b539447bdc9f3fe61b8c43d4bc8752cd65ea0",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before.supervision.json",
+      "source_bytes": 671,
+      "source_sha256": "ecf937ba7bfcbcb016987a533d4cf2e0a413a36c668830f94831e15b6a137e13"
+    },
+    "telemetry-before/apps.command.json.gz": {
+      "bytes": 196,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "0d8f9bb059bef9fd43986e5286d5ef25558219f8ec4df8da8c4d453cecaf850d",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/apps.command.json",
+      "source_bytes": 249,
+      "source_sha256": "3f8fd6d710086f0a3ce9a52237910a4fba1a21998e8e1a7d75707b130e7d5842"
+    },
+    "telemetry-before/apps.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/apps.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-before/apps.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/apps.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-before/errors-gpu0.command.json.gz": {
+      "bytes": 144,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "b6ad8a6b30b1e6ab52c0af56a295e8024c4535fc297ef203a6b1b74a0b424a8b",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/errors-gpu0.command.json",
+      "source_bytes": 189,
+      "source_sha256": "4e1506d60ff05655d3580868ef6f8b53a81f1af522cccc0700096eb2658db4b7"
+    },
+    "telemetry-before/errors-gpu0.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/errors-gpu0.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-before/errors-gpu0.stdout.log.gz": {
+      "bytes": 3509,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "f0c2c8b4a1aae71f83bfe367caa5559b68ad43cd14021e8372ac6a23c833b2a2",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/errors-gpu0.stdout.log",
+      "source_bytes": 24198,
+      "source_sha256": "df614ea43161c08c3bb7063892fcc8128d6956c2d01592f58304ff6b4ea53da5"
+    },
+    "telemetry-before/errors-gpu1.command.json.gz": {
+      "bytes": 145,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "90d78e14ae49a203717ada898ebbd118459d14e3772583ef3ebbe60f7ea56fb7",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/errors-gpu1.command.json",
+      "source_bytes": 189,
+      "source_sha256": "3a651957b98fab7dabe792b124d497261dd1bb358dc639012aae70f014ebf406"
+    },
+    "telemetry-before/errors-gpu1.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/errors-gpu1.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-before/errors-gpu1.stdout.log.gz": {
+      "bytes": 3546,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "255a447d57b5e5fc0bde42bc7fa2c805d2317777cd56027efe640eac4f9b65cf",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/errors-gpu1.stdout.log",
+      "source_bytes": 24137,
+      "source_sha256": "9c25f38638c388ba4ba7fe600b137800813ddb95412e200e8aa3dd98139cb59c"
+    },
+    "telemetry-before/fabric-xml.command.json.gz": {
+      "bytes": 140,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "98bfee0fad3d0e740222cfe03a787fd5e7fe6b1d83330ae3cc69d9745aca3de5",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/fabric-xml.command.json",
+      "source_bytes": 167,
+      "source_sha256": "fdc31cf8b336256a7530833958606752d94ff07fbd8023eb4020b3dc495dbcf3"
+    },
+    "telemetry-before/fabric-xml.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/fabric-xml.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-before/fabric-xml.stdout.log.gz": {
+      "bytes": 9544,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "0224798038cdd69cf8d8835baae6e0e6f5acae7586e0a1862df890d8dae89b08",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/fabric-xml.stdout.log",
+      "source_bytes": 69817,
+      "source_sha256": "9007dd208ef60c700a00a2e51a438cdb61c0f09d07a5f8016ad593586eaa8bd1"
+    },
+    "telemetry-before/gpu.command.json.gz": {
+      "bytes": 233,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "3554c41d8a9ead5c9fad4b677984725f606e1906abcf800ab70df01b0d6d8f3f",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/gpu.command.json",
+      "source_bytes": 318,
+      "source_sha256": "75035e29cd1499c14d35b42a129728703732470874aa92c60f7ef1b8c0428608"
+    },
+    "telemetry-before/gpu.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/gpu.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-before/gpu.stdout.log.gz": {
+      "bytes": 156,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "b9e1ad9613ad6ebb1107bb842cc19b99b295eca77fed92f5e0609082991694b8",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/gpu.stdout.log",
+      "source_bytes": 232,
+      "source_sha256": "b970f5a6a11ca128db502fc78f317c4d55c4b86081d1588f96956b162ee75fb3"
+    },
+    "telemetry-before/kernel-messages.command.json.gz": {
+      "bytes": 148,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "8d5289760447286eda130bba71da649c17d883515a88c1ac80b86a2823c68998",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/kernel-messages.command.json",
+      "source_bytes": 180,
+      "source_sha256": "98ae676e2e61a078aed8ee9be72087ac9ed58127765ca0d1a003da957be2f9fe"
+    },
+    "telemetry-before/kernel-messages.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/kernel-messages.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-before/kernel-messages.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/kernel-messages.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-before/nvml.command.json.gz": {
+      "bytes": 194,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "3562983164447b0307b16c4cc8327a47656e580ae8a7b3276f2aae3c6a8a8a05",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/nvml.command.json",
+      "source_bytes": 244,
+      "source_sha256": "9c959c5e7b18450a46f91a59900a057392275f6e7502676c9b5b5ce2e8206dfb"
+    },
+    "telemetry-before/nvml.json.gz": {
+      "bytes": 1214,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "d981ae015c40fd2d09b2d6032cc8e84bd96ff4f333f36a5aa5d46b27b44a96df",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/nvml.json",
+      "source_bytes": 27867,
+      "source_sha256": "3bc2fcabddccec9197a18ea507a891f44fc3d7eef3a916ad49923b1b8399f38c"
+    },
+    "telemetry-before/nvml.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/nvml.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-before/nvml.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/nvml.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-before/p2p-nvlink.command.json.gz": {
+      "bytes": 145,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "d6e964d1721d60084fad64edacffab3e23c53daa0aab3eb7113cebde13dee7ed",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/p2p-nvlink.command.json",
+      "source_bytes": 180,
+      "source_sha256": "f74925e2cae33a61f4615ec3ee5c35caca3352d71409325a5e860eebe65095a1"
+    },
+    "telemetry-before/p2p-nvlink.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/p2p-nvlink.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-before/p2p-nvlink.stdout.log.gz": {
+      "bytes": 174,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "b28219d78cf500307cf20fe6fbeba0b594abcae47e85a144a3ed515cc70cbc45",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/p2p-nvlink.stdout.log",
+      "source_bytes": 246,
+      "source_sha256": "a25b44bef2e6ba1f32620ceaae4e7fdaaed5c59a32ec7bd6e3231bd1ee216171"
+    },
+    "telemetry-before/snapshot.json.gz": {
+      "bytes": 7103,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "7b64816f90dd4c23aa8a6a77725148b1ef0266188775a252a757d8b90763fae1",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/snapshot.json",
+      "source_bytes": 73664,
+      "source_sha256": "7e32a2513e03c5f728a38b46345b3a6f11fdd5893f3ef7d1732e61c34a28ef26"
+    },
+    "telemetry-before/speeds.command.json.gz": {
+      "bytes": 140,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "e31e1e615e83f338f55563bab223127749605268206fcec3d47d2365148b819b",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/speeds.command.json",
+      "source_bytes": 170,
+      "source_sha256": "59a411a66b02a117288095314bbd4db514b925fa4b4009122c78b115e9e1fa50"
+    },
+    "telemetry-before/speeds.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/speeds.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-before/speeds.stdout.log.gz": {
+      "bytes": 201,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "e26ccda353f00842e69f91dbcc775b5c9e737f4af3b9b3a3c180d2b6b6357c5e",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/speeds.stdout.log",
+      "source_bytes": 960,
+      "source_sha256": "3a1170fd5fcda75a1c5910733616c2cae15c5b221731c0beb0380c519c7c2997"
+    },
+    "telemetry-before/stock-health.command.json.gz": {
+      "bytes": 155,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "d534af0f78d397beed52778bd3b4d8e44cacbb6108ee97d146439fc46099b60a",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/stock-health.command.json",
+      "source_bytes": 189,
+      "source_sha256": "8da107fa6b11148ad58f1a8c0b5a3e87e5317cbc193ef97e04362eb5d71b26dc"
+    },
+    "telemetry-before/stock-health.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/stock-health.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-before/stock-health.stdout.log.gz": {
+      "bytes": 923,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "7b358ceadcf3cf46ff7c569948295ac97d6156ee6280a45da26a98f1f63fbd37",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/stock-health.stdout.log",
+      "source_bytes": 9317,
+      "source_sha256": "412ede5749244d54f6f7f5207147f3215d745c3729b86c82697865bb37c90074"
+    },
+    "telemetry-before/topology.command.json.gz": {
+      "bytes": 141,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "06b9253a024772f6356476d14c546fe2a0b65e7031c8be7cf74cb9403365c59e",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/topology.command.json",
+      "source_bytes": 170,
+      "source_sha256": "91f93b97cb1ea6af23074e0fe589b514803a875f90c517016fb0b321f0efdc8b"
+    },
+    "telemetry-before/topology.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/topology.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-before/topology.stdout.log.gz": {
+      "bytes": 108,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "a88648aa2a0902f44e28e6e30b03831e26398713edf9b3446d1ed121ecbc249b",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/topology.stdout.log",
+      "source_bytes": 104,
+      "source_sha256": "a48d843eb924c8fa31695486d4d9427152b7ae420fdb91739dccc04b6e6145bd"
+    },
+    "telemetry-before/traffic.command.json.gz": {
+      "bytes": 144,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ed3c2719ced80bb56d6e97ed6d7958cf11855c51e729561dc2c7e22f1d1b746",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/traffic.command.json",
+      "source_bytes": 181,
+      "source_sha256": "5aa574e0849e4f4ab617e44bbab569f53879f8bf2a816bc58ade429139705dbd"
+    },
+    "telemetry-before/traffic.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/traffic.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-before/traffic.stdout.log.gz": {
+      "bytes": 763,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "3a38a2cf3e514c9a164eb353048cee2f0c6b391e5a618dd16a614b8dc7873bd1",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-before/traffic.stdout.log",
+      "source_bytes": 2740,
+      "source_sha256": "28ed7e97732819398a4d7e1b3de57051102971fd2b7c761ed36a5a6477a0b10f"
+    },
+    "telemetry-idle.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-idle.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-idle.supervision.json.gz": {
+      "bytes": 352,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "97f0929213e1c650bc42485d936772d75ea4f22d9a5237a8f8940658ea1cbcb4",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle.supervision.json",
+      "source_bytes": 713,
+      "source_sha256": "aeaa5fe64d550dd293235486d59d43ab5ef791298231f988f839113571120a56"
+    },
+    "telemetry-idle/apps.command.json.gz": {
+      "bytes": 193,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "471b00f2ff6646b0dcefbc0095b7b722a02921367469b7123c7cf8ce4fd9068d",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/apps.command.json",
+      "source_bytes": 249,
+      "source_sha256": "a6f48d81a87199797020ac13bf461f1462149e4f8e162f23a6cea393296f55e0"
+    },
+    "telemetry-idle/apps.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/apps.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-idle/apps.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/apps.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-idle/errors-gpu0.command.json.gz": {
+      "bytes": 146,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "d19d606a21b98db4b15c69f544def283379bb1bdfb798019457dd4e15370014c",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/errors-gpu0.command.json",
+      "source_bytes": 190,
+      "source_sha256": "719160f998dd7535e4c725a6117de581f911369cf2b972046c50e6e3e2fcbbf4"
+    },
+    "telemetry-idle/errors-gpu0.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/errors-gpu0.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-idle/errors-gpu0.stdout.log.gz": {
+      "bytes": 3513,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "afad183b5117253f79fd965e0744d9c7af56c3f6d73db322d3c156e5a459e4d5",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/errors-gpu0.stdout.log",
+      "source_bytes": 24198,
+      "source_sha256": "09bd76da38dacda9fbceb643f9a281b24bb6b66489773ef323e16d9addacea5c"
+    },
+    "telemetry-idle/errors-gpu1.command.json.gz": {
+      "bytes": 145,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "a62ee8cd83fb065de4c79419a75ac3d913826c41572acf8b7b8847919e68f4fc",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/errors-gpu1.command.json",
+      "source_bytes": 189,
+      "source_sha256": "0209fd44fcfbef500b6abf3e8c4fdcbd825a8432e11e1ff71b209039a072d748"
+    },
+    "telemetry-idle/errors-gpu1.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/errors-gpu1.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-idle/errors-gpu1.stdout.log.gz": {
+      "bytes": 3546,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "a62bc37b95bde5601cb5b2285f332cab749bc03f8f75c40fc0c91b05e8f4a3b0",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/errors-gpu1.stdout.log",
+      "source_bytes": 24137,
+      "source_sha256": "4605fa7a9f1cac202c83249d9b9879a09f1250219e052e7ecf01673f32067282"
+    },
+    "telemetry-idle/fabric-xml.command.json.gz": {
+      "bytes": 140,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "317508ff6a415b3e63a764be5fa66b93f04bd8bc2244b23a163f84e41bae10b3",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/fabric-xml.command.json",
+      "source_bytes": 167,
+      "source_sha256": "f9ad7ae688ba77cce37565da0464598c91188788e7cdeb6734084a791ac8c095"
+    },
+    "telemetry-idle/fabric-xml.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/fabric-xml.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-idle/fabric-xml.stdout.log.gz": {
+      "bytes": 9540,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "d40afcefc19247b2ab5849e48d53be9c149261e24b343e2c8bce0f4d61b0cd53",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/fabric-xml.stdout.log",
+      "source_bytes": 69817,
+      "source_sha256": "f589dd8e3c6039fc460100cd19566c27688d5390c1d31cb872673f73336eb2e9"
+    },
+    "telemetry-idle/gpu.command.json.gz": {
+      "bytes": 233,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "2574aa3a84b4ee726feee105d5705e3914c89ff19d0b4be032367742465d6074",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/gpu.command.json",
+      "source_bytes": 319,
+      "source_sha256": "9a3a8adf80438e2dfa7178256c2cab8c0e3b42c0d0cb9bb561ef0a0cdbea7ad4"
+    },
+    "telemetry-idle/gpu.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/gpu.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-idle/gpu.stdout.log.gz": {
+      "bytes": 156,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "b9e1ad9613ad6ebb1107bb842cc19b99b295eca77fed92f5e0609082991694b8",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/gpu.stdout.log",
+      "source_bytes": 232,
+      "source_sha256": "b970f5a6a11ca128db502fc78f317c4d55c4b86081d1588f96956b162ee75fb3"
+    },
+    "telemetry-idle/kernel-messages.command.json.gz": {
+      "bytes": 147,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "17efa3fe65b9bb8f0f2eae99ccaef10982f18fdeb9253dca03c6de632642e1ff",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/kernel-messages.command.json",
+      "source_bytes": 179,
+      "source_sha256": "0e20a0434026bdbfe2bc78c438c21910aed16c5282a7b424a45e825e039a28be"
+    },
+    "telemetry-idle/kernel-messages.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/kernel-messages.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-idle/kernel-messages.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/kernel-messages.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-idle/nvml.command.json.gz": {
+      "bytes": 191,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "ac910dcae319f9b612fd785f9deeeed0c349914a8aa9171829da301efadecd63",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/nvml.command.json",
+      "source_bytes": 241,
+      "source_sha256": "23c04dd3a25d917b471dfa588620ca6ca315c1cfefab0e1033321b7b1a8c898d"
+    },
+    "telemetry-idle/nvml.json.gz": {
+      "bytes": 1214,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "d981ae015c40fd2d09b2d6032cc8e84bd96ff4f333f36a5aa5d46b27b44a96df",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/nvml.json",
+      "source_bytes": 27867,
+      "source_sha256": "3bc2fcabddccec9197a18ea507a891f44fc3d7eef3a916ad49923b1b8399f38c"
+    },
+    "telemetry-idle/nvml.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/nvml.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-idle/nvml.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/nvml.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-idle/p2p-nvlink.command.json.gz": {
+      "bytes": 144,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "b60ad63164589d9ca2d42bd6e8795b0e76ae0587aa3054f7624a9029925b158a",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/p2p-nvlink.command.json",
+      "source_bytes": 180,
+      "source_sha256": "a05062399b2b1a4ca0ca8a3efd74231accd9e7d82fe439d05bad72621eb0d011"
+    },
+    "telemetry-idle/p2p-nvlink.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/p2p-nvlink.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-idle/p2p-nvlink.stdout.log.gz": {
+      "bytes": 174,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "b28219d78cf500307cf20fe6fbeba0b594abcae47e85a144a3ed515cc70cbc45",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/p2p-nvlink.stdout.log",
+      "source_bytes": 246,
+      "source_sha256": "a25b44bef2e6ba1f32620ceaae4e7fdaaed5c59a32ec7bd6e3231bd1ee216171"
+    },
+    "telemetry-idle/snapshot.json.gz": {
+      "bytes": 7074,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "7bc8a89b14ab1ba00d3873d6b5c613ab5932360edf241704485968df4fcc6516",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/snapshot.json",
+      "source_bytes": 73655,
+      "source_sha256": "100aa2b742e3b27db00a79848884c5a5d08e3a98f5b3efedb6fd7ae921cabb20"
+    },
+    "telemetry-idle/speeds.command.json.gz": {
+      "bytes": 141,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "035d022f6b45bc40b8e4ca7945868493a3b4419d6d1d4af70e9f36a574cd9000",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/speeds.command.json",
+      "source_bytes": 171,
+      "source_sha256": "e77fbfad33fdb12a8a7742ce493bdeda5ad6a452b9d544a80508fddf5fa63c10"
+    },
+    "telemetry-idle/speeds.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/speeds.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-idle/speeds.stdout.log.gz": {
+      "bytes": 201,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "e26ccda353f00842e69f91dbcc775b5c9e737f4af3b9b3a3c180d2b6b6357c5e",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/speeds.stdout.log",
+      "source_bytes": 960,
+      "source_sha256": "3a1170fd5fcda75a1c5910733616c2cae15c5b221731c0beb0380c519c7c2997"
+    },
+    "telemetry-idle/stock-health.command.json.gz": {
+      "bytes": 155,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "933546a2c4f360741a9f6ca184c7fd81d7bcf5efda6af469d6263a2ac6217777",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/stock-health.command.json",
+      "source_bytes": 187,
+      "source_sha256": "636807290ed1b08b9afd0371337bf8f79187a4ed1260a92fc3eb0b097b674558"
+    },
+    "telemetry-idle/stock-health.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/stock-health.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-idle/stock-health.stdout.log.gz": {
+      "bytes": 932,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "d122385a5cc96d01be9b8328b023e2400c7aea87ac8a5c84abc30237fabd579f",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/stock-health.stdout.log",
+      "source_bytes": 9314,
+      "source_sha256": "f7aef4254a96acada3f035e6dbd8bb424245319af1a3e4becef3700f518be2af"
+    },
+    "telemetry-idle/topology.command.json.gz": {
+      "bytes": 140,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "f05d58a5ba8470038805d04ef33f52f9c35e02941551040355eafd70b2a76e8b",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/topology.command.json",
+      "source_bytes": 169,
+      "source_sha256": "d88d22c88ddd9d020b2c666f137d77f1617a304bb68f65f4e347ab52c64a4dc8"
+    },
+    "telemetry-idle/topology.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/topology.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-idle/topology.stdout.log.gz": {
+      "bytes": 108,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "a88648aa2a0902f44e28e6e30b03831e26398713edf9b3446d1ed121ecbc249b",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/topology.stdout.log",
+      "source_bytes": 104,
+      "source_sha256": "a48d843eb924c8fa31695486d4d9427152b7ae420fdb91739dccc04b6e6145bd"
+    },
+    "telemetry-idle/traffic.command.json.gz": {
+      "bytes": 144,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "16851e4f175e67c69140759bf995ae31dcb7f3d5564c43aa3b35137096c83302",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/traffic.command.json",
+      "source_bytes": 181,
+      "source_sha256": "f316aa64f5937e146f65cc1b0e37ed23efb63e4a9348cca811edeba22146aaf8"
+    },
+    "telemetry-idle/traffic.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/traffic.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-idle/traffic.stdout.log.gz": {
+      "bytes": 763,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "3a38a2cf3e514c9a164eb353048cee2f0c6b391e5a618dd16a614b8dc7873bd1",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-idle/traffic.stdout.log",
+      "source_bytes": 2740,
+      "source_sha256": "28ed7e97732819398a4d7e1b3de57051102971fd2b7c761ed36a5a6477a0b10f"
+    },
+    "telemetry-post.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-post.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-post.supervision.json.gz": {
+      "bytes": 343,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "1a16c5d485e0b0d183818c6e61b567b5df2d39aa4867addd9d698dba0ac655cd",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post.supervision.json",
+      "source_bytes": 681,
+      "source_sha256": "c3103241ea56523ea8e8d7e1abdd4b6c3ab543b5565bbd25cdaf153ac3bc4269"
+    },
+    "telemetry-post/apps.command.json.gz": {
+      "bytes": 193,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "260cd07ae6c5b4029e1b98cc7016922c767634800bda9226924bfbd5750905b5",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/apps.command.json",
+      "source_bytes": 249,
+      "source_sha256": "bf010c3c2698aad151794e3bb73e7e74569989ecdfd6d1ac1693c77a20c10204"
+    },
+    "telemetry-post/apps.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/apps.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-post/apps.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/apps.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-post/errors-gpu0.command.json.gz": {
+      "bytes": 146,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "e8ef7b79757b52435dcf06ec6ab0a582ba6481008e31b8eae376c46857b02054",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/errors-gpu0.command.json",
+      "source_bytes": 190,
+      "source_sha256": "80caa031d74a26e656db5701348ad066db6eb68862080b796dfc0356dac0a1fe"
+    },
+    "telemetry-post/errors-gpu0.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/errors-gpu0.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-post/errors-gpu0.stdout.log.gz": {
+      "bytes": 3524,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "d3d5f9be4ce2a1ee0d54dac37490a84c6ae5a0fc4d66519b533962614fed06b6",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/errors-gpu0.stdout.log",
+      "source_bytes": 24198,
+      "source_sha256": "4d2ee5d3bd2e28852bb4d7fd3b1f47c790f4fce74fb3b6b577c372a1e80a1dad"
+    },
+    "telemetry-post/errors-gpu1.command.json.gz": {
+      "bytes": 146,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "7c0d40ab4d4c8c49567ae10d09c5c23e21a895ce6930a33444e8d5c7c99ccc15",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/errors-gpu1.command.json",
+      "source_bytes": 190,
+      "source_sha256": "6118f50b264648c8491a3e19acd4e950a98b39b052f9823520bcd193fe1eab2b"
+    },
+    "telemetry-post/errors-gpu1.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/errors-gpu1.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-post/errors-gpu1.stdout.log.gz": {
+      "bytes": 3544,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "269454102f9fa8c000e253fcc929950abcfccb11d1361ee334dca9446ea8508c",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/errors-gpu1.stdout.log",
+      "source_bytes": 24137,
+      "source_sha256": "d14a4b08b476a80a4f68b638093018d1ffa85f197b853d3455408b499ae44ec6"
+    },
+    "telemetry-post/fabric-xml.command.json.gz": {
+      "bytes": 142,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "e4a5cd8839d4fec136e03b5db55884dc8fe8ece25ce6db43ce2759188989b854",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/fabric-xml.command.json",
+      "source_bytes": 167,
+      "source_sha256": "b73b507c3c2d053cd5b741c6e4c810d1e1a924dd7242f0ad8e7b04ddbcbb2b55"
+    },
+    "telemetry-post/fabric-xml.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/fabric-xml.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-post/fabric-xml.stdout.log.gz": {
+      "bytes": 9512,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "60ca6d9c5d921a607a612a9ac429e255b718addb4687ad59ff763411d4f66e8a",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/fabric-xml.stdout.log",
+      "source_bytes": 69831,
+      "source_sha256": "e522b3cfa75f4a9686d1f4f06649febc3a69aa2e43fef2e3aaa859ae63ca1b29"
+    },
+    "telemetry-post/gpu.command.json.gz": {
+      "bytes": 232,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "07efc51c69681056b56b66f2dab9715ae66a630805c666d6a1de387c2b4fe28e",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/gpu.command.json",
+      "source_bytes": 318,
+      "source_sha256": "35b389095cfcb10cf7ef9a75ce9efb4f6015a199644f2f5309289d9c6a2b28e2"
+    },
+    "telemetry-post/gpu.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/gpu.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-post/gpu.stdout.log.gz": {
+      "bytes": 156,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "b9e1ad9613ad6ebb1107bb842cc19b99b295eca77fed92f5e0609082991694b8",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/gpu.stdout.log",
+      "source_bytes": 232,
+      "source_sha256": "b970f5a6a11ca128db502fc78f317c4d55c4b86081d1588f96956b162ee75fb3"
+    },
+    "telemetry-post/kernel-messages.command.json.gz": {
+      "bytes": 148,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "0b9d058305d6054270fb0b006623ccf771a4de4bf68ba682606b4477f2c34a0f",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/kernel-messages.command.json",
+      "source_bytes": 179,
+      "source_sha256": "b6d7776681b07622d542d880d368cdffc1aa4e4b80b11bce73f9bc1a840a4b0a"
+    },
+    "telemetry-post/kernel-messages.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/kernel-messages.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-post/kernel-messages.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/kernel-messages.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-post/nvml.command.json.gz": {
+      "bytes": 193,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "a866fd920305519f15b97d8b151481539a997e44a081646e03c39a8cc1b4a233",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/nvml.command.json",
+      "source_bytes": 242,
+      "source_sha256": "197bda5c1bc7b7e48178f7fa4c9b48ed04aa1d02ead865e062e74874e6586dcc"
+    },
+    "telemetry-post/nvml.json.gz": {
+      "bytes": 1214,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "d981ae015c40fd2d09b2d6032cc8e84bd96ff4f333f36a5aa5d46b27b44a96df",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/nvml.json",
+      "source_bytes": 27867,
+      "source_sha256": "3bc2fcabddccec9197a18ea507a891f44fc3d7eef3a916ad49923b1b8399f38c"
+    },
+    "telemetry-post/nvml.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/nvml.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-post/nvml.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/nvml.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-post/p2p-nvlink.command.json.gz": {
+      "bytes": 144,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "22498defa672f66d67ad4bd5f350fc2ddc768a5dd408a46f279ceb980f5196ef",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/p2p-nvlink.command.json",
+      "source_bytes": 180,
+      "source_sha256": "3c1727cc99249d11f87b83647135343b465ad7c372e04eaf2124a3fe0bc42788"
+    },
+    "telemetry-post/p2p-nvlink.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/p2p-nvlink.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-post/p2p-nvlink.stdout.log.gz": {
+      "bytes": 174,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "b28219d78cf500307cf20fe6fbeba0b594abcae47e85a144a3ed515cc70cbc45",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/p2p-nvlink.stdout.log",
+      "source_bytes": 246,
+      "source_sha256": "a25b44bef2e6ba1f32620ceaae4e7fdaaed5c59a32ec7bd6e3231bd1ee216171"
+    },
+    "telemetry-post/snapshot.json.gz": {
+      "bytes": 7110,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "51965f4544f4d273050c6a835af001500af8b450253b8e2ca2ae461e77a823a8",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/snapshot.json",
+      "source_bytes": 73662,
+      "source_sha256": "61075d1b8951354f8924dce41d8397337bc1c2ec63106d9a50fee5f838bab901"
+    },
+    "telemetry-post/speeds.command.json.gz": {
+      "bytes": 140,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "a13d1a1e1f3413bc046b8463f24e5264b5f7858cbdf33146c9387b426aa677b3",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/speeds.command.json",
+      "source_bytes": 171,
+      "source_sha256": "d61b57e5bbb2165321a49223542cee5ea6524aa50d393930c96714fe9e491c6a"
+    },
+    "telemetry-post/speeds.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/speeds.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-post/speeds.stdout.log.gz": {
+      "bytes": 201,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "e26ccda353f00842e69f91dbcc775b5c9e737f4af3b9b3a3c180d2b6b6357c5e",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/speeds.stdout.log",
+      "source_bytes": 960,
+      "source_sha256": "3a1170fd5fcda75a1c5910733616c2cae15c5b221731c0beb0380c519c7c2997"
+    },
+    "telemetry-post/stock-health.command.json.gz": {
+      "bytes": 156,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "154c24bcf35c91a0b2bcee1a1b2cd8d83911f70a5a8ec2a26e8b8b3a63e04414",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/stock-health.command.json",
+      "source_bytes": 190,
+      "source_sha256": "39f115140cf6dde58354b2ab6cf3a9d30d8a7f58de9d6f25dc50120b6062ab89"
+    },
+    "telemetry-post/stock-health.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/stock-health.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-post/stock-health.stdout.log.gz": {
+      "bytes": 935,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "eac9afdca453d732d683c6442d356890b3de1b4782ae563dacc76e71e1f2746f",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/stock-health.stdout.log",
+      "source_bytes": 9316,
+      "source_sha256": "f772c55b2009aad35841eac90b1a5f0d33ce559ede498f1d7e90de770dd4be01"
+    },
+    "telemetry-post/topology.command.json.gz": {
+      "bytes": 141,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "7fd3c8db113bbbeb83eb9397f0ade0a8bdf50cb01b955eda57b5e58f0719e6db",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/topology.command.json",
+      "source_bytes": 170,
+      "source_sha256": "b6dbbdf1a94b568c8cdfb873ea6db9db43f59b5a0f129a9482ab0b798e7666ac"
+    },
+    "telemetry-post/topology.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/topology.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-post/topology.stdout.log.gz": {
+      "bytes": 108,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "a88648aa2a0902f44e28e6e30b03831e26398713edf9b3446d1ed121ecbc249b",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/topology.stdout.log",
+      "source_bytes": 104,
+      "source_sha256": "a48d843eb924c8fa31695486d4d9427152b7ae420fdb91739dccc04b6e6145bd"
+    },
+    "telemetry-post/traffic.command.json.gz": {
+      "bytes": 142,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "f3392146daec7c4f9a8623bd28c1c087c767fac01c303d379a5ca08854037ece",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/traffic.command.json",
+      "source_bytes": 180,
+      "source_sha256": "5213618bf7b6d848ab34967bc615dff616520ae3b8b853ea047734ffcc2ae9b9"
+    },
+    "telemetry-post/traffic.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/traffic.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "telemetry-post/traffic.stdout.log.gz": {
+      "bytes": 767,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "2a2d0441ad26fe7e459dcbdf5a618f1720bcfee3338213f84b94adf714667de9",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/telemetry-post/traffic.stdout.log",
+      "source_bytes": 2740,
+      "source_sha256": "5b92626243836e1dfd37b46c438b623d6e7be6d7c38945d0dff286637f1db0ab"
+    },
+    "torchrun-collectives.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/torchrun-collectives.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "torchrun-collectives.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/torchrun-collectives.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "torchrun-collectives.supervision.json.gz": {
+      "bytes": 445,
+      "purpose": "final received original; raw diagnostic evidence",
+      "sha256": "622f2722f65e244acf8b2883f44179708ba58b1c25db6a1491d868a71b5b4b8d",
+      "source": "/tmp/halo-root-b300-nccl-diagnostic-001/torchrun-collectives.supervision.json",
+      "source_bytes": 884,
+      "source_sha256": "df935a52a2006c1c1fdfe6dc339b90fcd0bfc5090d5b5497d6ada194d1be63b4"
+    }
+  },
+  "provenance": {
+    "builder": "2025.06",
+    "executed_frozen_source_protocol_stock_count": 7,
+    "executed_payload_sha256": {
+      "collectives.py": "ab44016e0569ed1e037dfb03c78795d0d9c45385b2f74811ed6a185a3d8d8ecf",
+      "controller.py": "84f67bc3a3a3355fef5601aba96d1b7998d2644919a1926421280da85e52ff87",
+      "nvlink_health.py": "c262361b0e587ba7db4f82c1020b802114660d29b7ad8589ca79b6133d269f22",
+      "nvml_probe.py": "f55b3c6217730b9970b4a9df16ae9542d3a2e6a212dfe2e653abf805963e5494",
+      "protocol.json": "7406ac07a1cf9b28432ced7431575a72427b03d4ab32f6c37239f9db733eaff4",
+      "telemetry.py": "ddfe9bd3d3c2724cf25b2f0c79e36f1835d35bcc6eacdf62ef0690116d9ecb7c",
+      "worker.py": "e916f0224b01ebc83f280c4967c9bd8234b6c7eca21e9179ee06dbda1994918d"
+    },
+    "final_independent_audit_sha256": "a73670eaffa7572d33be672c677a2bb8b1cb39ee7f70de610a1218cd8046bd92",
+    "frozen_source_manifest_sha256": "f6f79eb94596d7293f41af15db7b5ed5c7662d7b1035d8c27c56da1f2b703a08",
+    "image": "public.ecr.aws/whitecircle/halo:blackwell-1.3.0",
+    "received_original_count": 182,
+    "registry_digest_scope": "Public ECR current-tag manifest/config content-digests retained separately; not cryptographic signature verification or proof of cached Modal OCI digest",
+    "run_id": "b300-nccl-diagnostic-001"
+  },
+  "qualifications": [
+    "Every local original is retained, including hidden CUDA-cache metadata, lock and binary. Binary is received cache evidence, not source or a host replay certificate.",
+    "Historical blocked/static reviews and exact diffs are preserved unchanged; corrected conclusions come from final frozen/runtime audit.",
+    "Nine targeted credential patterns are count-only checks, not general secret-scanner certification.",
+    "No new metric claims, gate waivers, DeepEP allocation, model/data download or core/dependency change follows from this archive."
+  ],
+  "scope": "Same-allocation no-model two-B300 health plus value-checked NCCL only; no DeepEP, training, SFT readiness or performance/memory improvement certificate",
+  "verification": {
+    "all_originals_present_and_byte_identical": true,
+    "all_roundtrips_byte_identical": true,
+    "credential_pattern_counts_decompressed": {
+      "assigned_credential_value": 0,
+      "aws_access_key": 0,
+      "bearer_value": 0,
+      "github_fine_grained_token": 0,
+      "github_token": 0,
+      "huggingface_token": 0,
+      "modal_token_value": 0,
+      "openai_token": 0,
+      "private_key": 0
+    },
+    "credential_pattern_counts_index": {
+      "assigned_credential_value": 0,
+      "aws_access_key": 0,
+      "bearer_value": 0,
+      "github_fine_grained_token": 0,
+      "github_token": 0,
+      "huggingface_token": 0,
+      "modal_token_value": 0,
+      "openai_token": 0,
+      "private_key": 0
+    },
+    "credential_pattern_counts_originals": {
+      "assigned_credential_value": 0,
+      "aws_access_key": 0,
+      "bearer_value": 0,
+      "github_fine_grained_token": 0,
+      "github_token": 0,
+      "huggingface_token": 0,
+      "modal_token_value": 0,
+      "openai_token": 0,
+      "private_key": 0
+    },
+    "credential_scan_scope": "All original and decompressed payload bytes plus final index; nine targeted patterns, counts only; no general credential-free certification.",
+    "deterministic_gzip_mtime": 0,
+    "gzip_filename_header_absent": true,
+    "maximum_original_payload_bytes": 5755664,
+    "maximum_stored_payload_bytes": 529454,
+    "no_symlinks": true,
+    "payload_count": 201,
+    "source_bytes": 7783545,
+    "stored_bytes": 804626
+  }
+}

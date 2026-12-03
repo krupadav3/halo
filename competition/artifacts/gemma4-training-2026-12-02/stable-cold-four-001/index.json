@@ -1,0 +1,1124 @@
+{
+  "audited_interpretation": {
+    "archive_scope": "All local originals/receipt bytes preserved; no Arrow/sample/tokenizer cache body replay on host, source/metadata edits, provider requery or public publication.",
+    "canonical_content": {
+      "CLI_measure_launch_recording_log_consistency": true,
+      "aggregate_digest_sha256": "909344254774501d91573536a06a43a582ce095db1e918a077a9af6fe4166b25",
+      "all4_canonical_and87_block_digests_equal": true,
+      "config_bytes_equal_exact_stock_rendering": true,
+      "content_sha256": "b0ebb908198d2f6adfd457dad5ddea531130a3932ddb2b9842c0b58758bcd2a1",
+      "digest_columns": [
+        "input_ids",
+        "seq_lengths"
+      ],
+      "input_rows_each": 100000,
+      "limit": "Raw Arrow/sample/tokenizer caches remain Volume; no host Arrow replay or mask/schema redigestion.",
+      "output_rows_each": 22159,
+      "output_tokens_each": 90458604,
+      "sample_sha256": "6c28be092469c33d983d50786511908b4a77261e8dda3c677e8c2d04f1889bcf",
+      "tokenizer_sha256": "bca34862f49c6a63155300a313b0d3f901ad1c16d619d19c2677ba963449085d",
+      "versions": {
+        "datasets": "5.0.1",
+        "pyarrow": "24.0.0",
+        "python": "3.12.3",
+        "tokenizers": "0.23.1",
+        "transformers": "5.24.1"
+      }
+    },
+    "clocks": {
+      "actual4_complete_cli_sum_seconds": 283.40809559499996,
+      "all4_exact_outer120_second_allowances": true,
+      "clock_scope": "CLI includes fetch/build/import through observed direct-child exit. Source setup, post-exit cleanup, inner launch and preparation clocks are distinct.",
+      "clone_and_bundle_seconds": 11.564988117,
+      "duration_decision": "KEEP run.minutes1.5. Prior cold002 maximum87.832691974 is slower than this run76.746876566; ceiling the slower retained maximum to0.1minute gives1.5. No favorable reduction or new score.",
+      "maximum_complete_cli_seconds": 76.746876566,
+      "setup_before_first_seconds": 27.839024008,
+      "sum_under1800": true,
+      "this_run_round_up_minutes": 1.3,
+      "worker_seconds": 335.007183948
+    },
+    "command_scope": "Four actual bare stock CLI commands in fixed ABBA order, two per source, complete functional/cold-duration rehearsal. Ordinary rates remain observations; no new five-repeat score or rejected native promotion.",
+    "commands": {
+      "actual_ABBA_order": [
+        "base-1",
+        "head-1",
+        "head-2",
+        "base-2"
+      ],
+      "all4_started_complete_no_missing_no_retry": true,
+      "bare_argv": [
+        "python",
+        "scripts/benchmarks/reference/compare.py",
+        "measure",
+        "gemma4-26b-a4b-data-processing-cpu16"
+      ],
+      "four_distinct_worktrees_and_initially_empty_cache_sets": true,
+      "freshness": "Eight empty/absent path sets per invocation, distinct REF_ROOT/HOME/HF/HUB/DATASETS/token/XDG/Halo/TMP. One writable Sandbox; no OS-page-cache/CDN/fresh-container claim.",
+      "records": [
+        {
+          "complete_cli_seconds": 76.746876566,
+          "config_sha256": "8786f655685e3cc386cdd273ab9ba147e05b3b346f6a83db5ba635c8e71b732b",
+          "cpu_seconds": 232.83,
+          "inner_launch_seconds": 40.1,
+          "invocation": "base-1",
+          "preparation_clock_seconds": 25.578,
+          "rate_rows_per_second_observed_only": 3909.60982093987,
+          "source_side": "base",
+          "supervisor_seconds": 76.747525207
+        },
+        {
+          "complete_cli_seconds": 66.718181531,
+          "config_sha256": "9fa0236b63939b9c9c30efb267695e1c79c5176b6988c84d44f2e5def2345716",
+          "cpu_seconds": 176.89,
+          "inner_launch_seconds": 34.9,
+          "invocation": "head-1",
+          "preparation_clock_seconds": 19.841,
+          "rate_rows_per_second_observed_only": 5040.068544932211,
+          "source_side": "head",
+          "supervisor_seconds": 66.71862216400001
+        },
+        {
+          "complete_cli_seconds": 66.57870373,
+          "config_sha256": "0e42f2604c728f7c19614a8c5be6458475e8d43be95558aa1e4bb1424d1b68b5",
+          "cpu_seconds": 181.52,
+          "inner_launch_seconds": 35.6,
+          "invocation": "head-2",
+          "preparation_clock_seconds": 20.962,
+          "rate_rows_per_second_observed_only": 4770.537162484496,
+          "source_side": "head",
+          "supervisor_seconds": 66.579126056
+        },
+        {
+          "complete_cli_seconds": 73.364333768,
+          "config_sha256": "7a8d3bc908bf827ad15688e8bc1b981df2af9ba44ae4c3b00061abca73b7b9bd",
+          "cpu_seconds": 231.37,
+          "inner_launch_seconds": 40.7,
+          "invocation": "base-2",
+          "preparation_clock_seconds": 26.1,
+          "rate_rows_per_second_observed_only": 3831.4176245210724,
+          "source_side": "base",
+          "supervisor_seconds": 73.36485207599998
+        }
+      ]
+    },
+    "decision": "four_actual_commands_complete_keep_existing_duration_and_score",
+    "duration_policy": {
+      "current_slowest_complete_cli_seconds": 76.746876566,
+      "decision": "Prior slower retained command remains controlling. Keep existing1.5 minutes; current-run1.3 rounding is descriptive only, not an accepted metadata reduction.",
+      "existing_run_minutes": 1.5,
+      "keep_existing": true,
+      "prior_evidence_index": {
+        "path": "competition/artifacts/gemma4-training-2026-12-02/cold-measure-002/index.json",
+        "sha256": "6f1ad9ae9cb6e0278e61a098a8a7a34c9ee78e33748a4743f80b07e67d6616dd"
+      },
+      "prior_slower_complete_cli_seconds": 87.832691974
+    },
+    "independent_audit_sha256": "c335f28710d18b92d8aab498b2802b2462c49e762d46a70d342d5ba53b7cd0ab",
+    "lifecycle": {
+      "all_returncode0_no_forced_signals_no_remaining_descendants": true,
+      "app_id": "ap-o8V0ivbXutN5bFZXOi3V4w",
+      "app_stop": "completed",
+      "cleanup_state": "terminal_confirmed",
+      "limit": "Final retained receipt and source-bound successful upload flow checked. No new provider query/post-upload redownload. PPID/startticks supervisor is not CPU003 state census.",
+      "retention_stream_upload_errors": null,
+      "sandbox_id": "sb-FHNsvalkzrS8Ep2fb560HG",
+      "supervised_commands": 23,
+      "terminal_returncode": 0
+    },
+    "limits": [
+      "Four actual timing/functional invocations are established; no new five-repeat score or promotion. Selected19.6% remains unchanged.",
+      "Private verified bundle is not final public-candidate clone. Publication/public-clone proof remains pending.",
+      "Root/interpreter/source are writable and IPC lifetime shared; true read-only-root/tmpfs/privateIPC/fresh-container proof remains pending. No UID/chmod substitute.",
+      "Image tag/builder/Modal image ID are retained; OCI digest null. Versions/stock source guards are not full installed-package byte attestation.",
+      "Earlier slower cold002 observation remains controlling. This audit changed no metadata and preserved all original observations."
+    ],
+    "resources": {
+      "actual_pinned_CPUs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "actual_worker_count": 16,
+      "all5_raw_idle_ECC_driver_free_memory_endpoint_gates_pass": true,
+      "all_process_tree_CPU_envelopes_passed": true,
+      "benchmark_CUDA_VISIBLE_DEVICES": "",
+      "budget_scope": "Declaration, not wallet/invoice; storage/egress/non-runtime provisioning excluded.",
+      "cgroup_accounting": "All4 CPU/outside-run values unavailable/null, not zero.",
+      "declared_discovery_allocation_usd": 2.9,
+      "initial_and4_post_GPU_used_MiB": [
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "limit": "Endpoint observations, not continuous occupancy or GPU-memory improvement.",
+      "nominal_runtime_usd": 1.071696,
+      "physical_GPU_uuid": "GPU-9e48f468-94fc-a0f5-947d-62f7467d40d3",
+      "requested": {
+        "cpu": [
+          16,
+          16
+        ],
+        "create_deadline": 90,
+        "gpu": "RTX-PRO-6000",
+        "memory_mib": [
+          32768,
+          32768
+        ],
+        "runtime_timeout": 600
+      },
+      "runtime_cap_usd": 1.1
+    },
+    "source": {
+      "actual_Git_mode_blob_maps": {
+        "base": 3246,
+        "head": 5311
+      },
+      "all74_kit_hashes_and_null_owners_match_actual_base_head_Git": true,
+      "base": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+      "bundle_single_ref_at_exact_head_checked": true,
+      "four_worktree_before_after_final_receipts_match": true,
+      "head": "20b3ffc430994fb720be75dcd64e62ce81ab0d22",
+      "limit": "Expected maps independently equal actual Git objects. Frozen worker walked actual Volume source copies; this host did not re-walk those copies.",
+      "native_module_test_absent": true,
+      "official_kit_import_owners_deps_build_diff_from_db5_empty": true,
+      "runtime_tests_scripts_deps_build_diff_from_d339_empty": true,
+      "validated_runtime": "d339163d71b4e91c00aecb07dd98f9386dc01754"
+    },
+    "status": "passed"
+  },
+  "base_commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+  "omitted": [
+    {
+      "advertised_heads": [
+        "20b3ffc430994fb720be75dcd64e62ce81ab0d22 refs/remotes/origin/codex/training-optimization"
+      ],
+      "bytes": 11315064,
+      "public_prerequisite": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+      "reason": "Git bundle exceeds10MB; not copied into archive. Exact pin/single-ref/prerequisite verification receipt and executed manifest retained.",
+      "sha256": "5d7fffaba0d8b93855adccc84f4b83b1503b28fa83b6fd0725d740068574ec13",
+      "source": "/tmp/halo-stable-cold-four-001-prepared/payload/candidate.bundle"
+    }
+  ],
+  "payloads": {
+    "artifacts.json.gz": {
+      "bytes": 3016,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "98b6365146da46f7e9668204fe2818f03f687f31fdfab0d2c6a9b6fe1d49cd0e",
+      "source": "/tmp/halo-root-stable-cold-four-001/artifacts.json",
+      "source_bytes": 12728,
+      "source_sha256": "bf40523702efd8fe80624bf48802e52727d983d6923e232f663d4df32ee0fda8"
+    },
+    "audit-and-source/changes.diff.gz": {
+      "bytes": 9242,
+      "purpose": "Original draft/static/freeze/bundle review or final runtime audit; historical bytes preserved",
+      "sha256": "8da3ed62b06665e2a162c145b3494b5a45ce22b0b99a1db5fd62b60fdc9a7757",
+      "source": "/tmp/halo-stable-cold-four-001-src/changes.diff",
+      "source_bytes": 34159,
+      "source_sha256": "957c50013a9ad0b62e514e177a87fad3ff2119aa9bbcbc6a9af5bbdcae0f686c"
+    },
+    "audit-and-source/controller.py.gz": {
+      "bytes": 6002,
+      "purpose": "Exact frozen executed source",
+      "sha256": "3398636a0a752dfe32b925fbdbe34b6127b44acf81831a131b48a3ef3aaea6ec",
+      "source": "/tmp/halo-stable-cold-four-001-prepared/payload/controller.py",
+      "source_bytes": 19901,
+      "source_sha256": "e0026865eea7363db2a3ee363e1a842018800d39bbc9c057620c1c702a8a46d7"
+    },
+    "audit-and-source/halo-stable-cold-four-001-bundle-review.json.gz": {
+      "bytes": 476,
+      "purpose": "Original draft/static/freeze/bundle review or final runtime audit; historical bytes preserved",
+      "sha256": "b4b352a74f61a6394f477b90e3bbb9973e67d65fe68a4b65a15d3e24e5a7be2e",
+      "source": "/tmp/halo-stable-cold-four-001-bundle-review.json",
+      "source_bytes": 955,
+      "source_sha256": "9f14e0662521106cb5229e6da89c5ac6b396a08a890fb445957c60656738cb0e"
+    },
+    "audit-and-source/halo-stable-cold-four001-final-freeze-review.json.gz": {
+      "bytes": 583,
+      "purpose": "Original draft/static/freeze/bundle review or final runtime audit; historical bytes preserved",
+      "sha256": "f2e870492eb6b22ebb001d70796f283bfb55f6a0312c505c79da27a5c7882dce",
+      "source": "/tmp/halo-stable-cold-four001-final-freeze-review.json",
+      "source_bytes": 893,
+      "source_sha256": "58ce2e9399f50f6e70df7eaf5db0b933ad157e6220914ba7a3589857e97188b8"
+    },
+    "audit-and-source/halo-stable-cold-four001-independent-audit.json.gz": {
+      "bytes": 3938,
+      "purpose": "Original draft/static/freeze/bundle review or final runtime audit; historical bytes preserved",
+      "sha256": "e8f87393a7df7ebed0db02023af4129b08ff4b2a480961bdaa3d5fdc33349498",
+      "source": "/tmp/halo-stable-cold-four001-independent-audit.json",
+      "source_bytes": 8918,
+      "source_sha256": "c335f28710d18b92d8aab498b2802b2462c49e762d46a70d342d5ba53b7cd0ab"
+    },
+    "audit-and-source/halo-stable-cold-four001-independent-review.json.gz": {
+      "bytes": 3604,
+      "purpose": "Original draft/static/freeze/bundle review or final runtime audit; historical bytes preserved",
+      "sha256": "5fe79c5fbea6eff75eb6e16a7de0f29d3ba671bb07031ddc8b276477653a04e1",
+      "source": "/tmp/halo-stable-cold-four001-independent-review.json",
+      "source_bytes": 7151,
+      "source_sha256": "fdadfb97213d5cd9e36eb84e1f77ffb76879a8206f5edb534fc31c2ac78884c7"
+    },
+    "audit-and-source/protocol.json.gz": {
+      "bytes": 4838,
+      "purpose": "Original draft/static/freeze/bundle review or final runtime audit; historical bytes preserved",
+      "sha256": "cbdfa38e93492d73fac61486d9073745e329febcaf69e07ff30a50b2de00450f",
+      "source": "/tmp/halo-stable-cold-four-001-src/protocol.json",
+      "source_bytes": 10864,
+      "source_sha256": "676913eb2dd33a1cd4f29f516afbdd8004325ee41b687ce3382028cf5870cef0"
+    },
+    "audit-and-source/static-review.json.gz": {
+      "bytes": 1580,
+      "purpose": "Original draft/static/freeze/bundle review or final runtime audit; historical bytes preserved",
+      "sha256": "3ed0a081f6b41ff2303b9cfc40f62d4f8f5f1360180136203ae87dfc080115bb",
+      "source": "/tmp/halo-stable-cold-four-001-src/static-review.json",
+      "source_bytes": 2994,
+      "source_sha256": "5e9e97b93012287aa05df029fb8d98ce2744e2be31b7960d8dd3feaa2b423ca9"
+    },
+    "audit-and-source/worker.py.gz": {
+      "bytes": 8097,
+      "purpose": "Exact frozen executed source",
+      "sha256": "9f48b939502d212898e040d2570f1616329cbb4d3e7f59f464754788164dbc2c",
+      "source": "/tmp/halo-stable-cold-four-001-prepared/payload/worker.py",
+      "source_bytes": 26609,
+      "source_sha256": "c49bf0b88a2706da9bf49c826d6b872f6c8d8b8d8c4b2c88c09c04377439f4ba"
+    },
+    "base-1-measure.stderr.log.gz": {
+      "bytes": 328,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "7b422e88645521951d97c887ef7769876cf7c105cd7e6dec67a9a4bb7ee77126",
+      "source": "/tmp/halo-root-stable-cold-four-001/base-1-measure.stderr.log",
+      "source_bytes": 529,
+      "source_sha256": "313e25b589f5f128645e58d8eda95eb6656385dedc274ae145ec7082290478bd"
+    },
+    "base-1-measure.stdout.log.gz": {
+      "bytes": 4397,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "0abaa70dd5c69eb9983012659db0292198390f5a408daf17c18cbca79972256b",
+      "source": "/tmp/halo-root-stable-cold-four-001/base-1-measure.stdout.log",
+      "source_bytes": 11040,
+      "source_sha256": "f48e4647b297d0d54ae36040e5e1a74851739c7e9c94b070afc45f018c6fc7f8"
+    },
+    "base-1-measure.supervision.json.gz": {
+      "bytes": 547,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "f038aa13df0d9aa0e8a72e51db55d8e3140cc528df9d7bb9100b8d9f47d82f5d",
+      "source": "/tmp/halo-root-stable-cold-four-001/base-1-measure.supervision.json",
+      "source_bytes": 1368,
+      "source_sha256": "32b1549f8642ced225597225aacc9ff318b1578283bebcdb0d2b0420f3ca7e7d"
+    },
+    "base-1-worktree.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/base-1-worktree.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "base-1-worktree.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/base-1-worktree.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "base-1-worktree.supervision.json.gz": {
+      "bytes": 313,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "21f323ac9f78ed1e428f0b403c13ef1d28b05922184dc9e7b4c9ab745a668af1",
+      "source": "/tmp/halo-root-stable-cold-four-001/base-1-worktree.supervision.json",
+      "source_bytes": 542,
+      "source_sha256": "6648c05868e35eb328eaf81b82d076bcbcc486a91ba3f01bfe334a1939cda515"
+    },
+    "base-2-measure.stderr.log.gz": {
+      "bytes": 329,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "e35f925e7494f631bc7aa07b7dfd6408f104ffbab49056c049decc5e130062dd",
+      "source": "/tmp/halo-root-stable-cold-four-001/base-2-measure.stderr.log",
+      "source_bytes": 529,
+      "source_sha256": "3951f577991ca5bc87a37163c5e2f2f27f4153ee26f993ddf4fff3bdfb4e7f25"
+    },
+    "base-2-measure.stdout.log.gz": {
+      "bytes": 4399,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "23159b7173a379cec50b1fed5ebaa528bf4285bbd7ebfc65021eb3769c75479a",
+      "source": "/tmp/halo-root-stable-cold-four-001/base-2-measure.stdout.log",
+      "source_bytes": 11042,
+      "source_sha256": "00135b682e6c0bb81b42ca6475ba590b59b1e76665608bdee9dd69fcf8e2ef95"
+    },
+    "base-2-measure.supervision.json.gz": {
+      "bytes": 546,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9b29975ef95d0d5a13da88b48297e58c3f423a1c22ffc3937b1fdff1f3be052f",
+      "source": "/tmp/halo-root-stable-cold-four-001/base-2-measure.supervision.json",
+      "source_bytes": 1482,
+      "source_sha256": "c051f3f746ef5c6c077599e82b61bd97878eb46d2d07d3f2ecb313249024a1e3"
+    },
+    "base-2-worktree.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/base-2-worktree.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "base-2-worktree.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/base-2-worktree.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "base-2-worktree.supervision.json.gz": {
+      "bytes": 316,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "41cf55dece50a34bf0c4557f937813e3bf0e45ab9cebc6432ea852472ad2ee09",
+      "source": "/tmp/halo-root-stable-cold-four-001/base-2-worktree.supervision.json",
+      "source_bytes": 543,
+      "source_sha256": "1092d06ac071500ad1215e6ac64be84b53c0dcd5cd01c138a68e9cae124ec775"
+    },
+    "bundle-fetch.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/bundle-fetch.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "bundle-fetch.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/bundle-fetch.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "bundle-fetch.supervision.json.gz": {
+      "bytes": 312,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "537e77d202ea9c48a9a5f0fa8c7712fe5636d649f49507b5a9b2e81662d890cd",
+      "source": "/tmp/halo-root-stable-cold-four-001/bundle-fetch.supervision.json",
+      "source_bytes": 499,
+      "source_sha256": "7efc94d159d7170b0643192e244aff0e1a730216c48b1605c666d312f7d355db"
+    },
+    "bundle-verify.stderr.log.gz": {
+      "bytes": 54,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "5229dce440859c2486765a8483a3be3014c1b7b3dbf51ca3532d2b29a853300b",
+      "source": "/tmp/halo-root-stable-cold-four-001/bundle-verify.stderr.log",
+      "source_bytes": 34,
+      "source_sha256": "844a08592cec0f31f8f639a0933c74824fd7f8c9aed703222770de5354844eb9"
+    },
+    "bundle-verify.stdout.log.gz": {
+      "bytes": 183,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "c1f0899e61719597d1758a431a42ce87404bdbe888d2d0b6b36e10a5ccb9fe63",
+      "source": "/tmp/halo-root-stable-cold-four-001/bundle-verify.stdout.log",
+      "source_bytes": 233,
+      "source_sha256": "c6e79b85f0a6f3db2aaf25221ae919f21ecc716e2e3cc87921e39484b9c2c4c8"
+    },
+    "bundle-verify.supervision.json.gz": {
+      "bytes": 270,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "f9d6cf680fd542c3ccccb6d43aae1b70270aaa7ec77afee4389d7310f97eccdf",
+      "source": "/tmp/halo-root-stable-cold-four-001/bundle-verify.supervision.json",
+      "source_bytes": 428,
+      "source_sha256": "05a05f5c041e7e114b95ab7c3570a17909759297f70c8c1e383f1c31b8b7dda2"
+    },
+    "clone.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/clone.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "clone.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/clone.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "clone.supervision.json.gz": {
+      "bytes": 290,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "c23ea19efcfaff2220f18a1d38f8329857da7fcf3127895104aca6ad88a11162",
+      "source": "/tmp/halo-root-stable-cold-four-001/clone.supervision.json",
+      "source_bytes": 476,
+      "source_sha256": "247994b788378e01b7824560edcab05d5c388b793ee723a08f76e4affc59abfa"
+    },
+    "controller.json.gz": {
+      "bytes": 3750,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "e1f60957010e7d51ee8e43dbaba855035c85a367cd72c700e0e259bf1bd5ecb8",
+      "source": "/tmp/halo-root-stable-cold-four-001/controller.json",
+      "source_bytes": 11276,
+      "source_sha256": "3e7d6a7ae828984d63ab8ea8b745df2d49bee5d98e962c104538f78efbca1a4c"
+    },
+    "gpu-after-base-1.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-after-base-1.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "gpu-after-base-1.stdout.log.gz": {
+      "bytes": 137,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "6762fba8e90e81e8ad74ee2e5b0e4a104c2ec874e11d01df32c0a7e02de36f4a",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-after-base-1.stdout.log",
+      "source_bytes": 128,
+      "source_sha256": "18b65451e99233d14dc1f84c2030521b5a02517e50bf56a7a08d543fa40eac8b"
+    },
+    "gpu-after-base-1.supervision.json.gz": {
+      "bytes": 316,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "e1aea36efccc76d6291ef34601abd20db05132340225b021a3779c76104516af",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-after-base-1.supervision.json",
+      "source_bytes": 509,
+      "source_sha256": "64b1a20c13b3143037fec29f70b0d1ef2463e863e89120d715bf4448b4b20eae"
+    },
+    "gpu-after-base-2.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-after-base-2.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "gpu-after-base-2.stdout.log.gz": {
+      "bytes": 137,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "6762fba8e90e81e8ad74ee2e5b0e4a104c2ec874e11d01df32c0a7e02de36f4a",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-after-base-2.stdout.log",
+      "source_bytes": 128,
+      "source_sha256": "18b65451e99233d14dc1f84c2030521b5a02517e50bf56a7a08d543fa40eac8b"
+    },
+    "gpu-after-base-2.supervision.json.gz": {
+      "bytes": 317,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "136b043acb14dfb67327ebdd927d2645d355722254187a5a10da8fbfc4709404",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-after-base-2.supervision.json",
+      "source_bytes": 511,
+      "source_sha256": "5198e18b8480c849f54a859c5ea67c10dfc23ce642935879458ef1679a175f42"
+    },
+    "gpu-after-head-1.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-after-head-1.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "gpu-after-head-1.stdout.log.gz": {
+      "bytes": 137,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "6762fba8e90e81e8ad74ee2e5b0e4a104c2ec874e11d01df32c0a7e02de36f4a",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-after-head-1.stdout.log",
+      "source_bytes": 128,
+      "source_sha256": "18b65451e99233d14dc1f84c2030521b5a02517e50bf56a7a08d543fa40eac8b"
+    },
+    "gpu-after-head-1.supervision.json.gz": {
+      "bytes": 319,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "f92e4575815780a551c1dff39812e75a7a555c1e93c7958f3070ff377501c237",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-after-head-1.supervision.json",
+      "source_bytes": 511,
+      "source_sha256": "5943df9da7473b07f61c4aaba54ec2503623c82094329b4e04c78d0513fc4f20"
+    },
+    "gpu-after-head-2.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-after-head-2.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "gpu-after-head-2.stdout.log.gz": {
+      "bytes": 137,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "6762fba8e90e81e8ad74ee2e5b0e4a104c2ec874e11d01df32c0a7e02de36f4a",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-after-head-2.stdout.log",
+      "source_bytes": 128,
+      "source_sha256": "18b65451e99233d14dc1f84c2030521b5a02517e50bf56a7a08d543fa40eac8b"
+    },
+    "gpu-after-head-2.supervision.json.gz": {
+      "bytes": 318,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "42472977daee261be945a65ec1b544353d100b382e52a920fa799cf088750c3d",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-after-head-2.supervision.json",
+      "source_bytes": 509,
+      "source_sha256": "98587b2ad275e8823ef8a112e141c42468beb7a63597f2b16a57de00ba8095f5"
+    },
+    "gpu-apps-after-base-1.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-apps-after-base-1.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "gpu-apps-after-base-1.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-apps-after-base-1.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "gpu-apps-after-base-1.supervision.json.gz": {
+      "bytes": 272,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "98cdef92071b703876b0371d8918f239397d084ffe4ce9a3f33f10edccf52f34",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-apps-after-base-1.supervision.json",
+      "source_bytes": 430,
+      "source_sha256": "867a36b10da009db2dfee8857cf68acba09f63be16be95bdc93c93f6336e9b93"
+    },
+    "gpu-apps-after-base-2.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-apps-after-base-2.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "gpu-apps-after-base-2.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-apps-after-base-2.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "gpu-apps-after-base-2.supervision.json.gz": {
+      "bytes": 277,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "77e215c762ae8dde32504aed3fd963e69a7575accd483fe8ae42723385d5f461",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-apps-after-base-2.supervision.json",
+      "source_bytes": 434,
+      "source_sha256": "d1891841233cefa453348c38865ca94b552212aa73145f32bcc67836388fc55b"
+    },
+    "gpu-apps-after-head-1.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-apps-after-head-1.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "gpu-apps-after-head-1.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-apps-after-head-1.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "gpu-apps-after-head-1.supervision.json.gz": {
+      "bytes": 275,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "13d3f03cebc625b6e59569774db1f1fb7a27def07b2dc2ea3ad458e02e9cc3af",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-apps-after-head-1.supervision.json",
+      "source_bytes": 432,
+      "source_sha256": "e0c0b299a59818174b4003839e723ec3cb0681de73aa377142b4e594f4333feb"
+    },
+    "gpu-apps-after-head-2.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-apps-after-head-2.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "gpu-apps-after-head-2.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-apps-after-head-2.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "gpu-apps-after-head-2.supervision.json.gz": {
+      "bytes": 270,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "2736a06d1fa565d467dfcf2b618dfd5595fe0e217284d07bd0e7462d23148dec",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-apps-after-head-2.supervision.json",
+      "source_bytes": 423,
+      "source_sha256": "cdc0a9227c16957fd9e7bc9743d60a67d4a751690a8e027ad0c663f3751fb298"
+    },
+    "gpu-apps-before.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-apps-before.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "gpu-apps-before.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-apps-before.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "gpu-apps-before.supervision.json.gz": {
+      "bytes": 267,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "f9845ce7229611fd0df4dd6e35e8eda26449e58af8d9c8ecd44af784c1ff2b7e",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-apps-before.supervision.json",
+      "source_bytes": 423,
+      "source_sha256": "17d5e08b560f5c02faf7c16b2ec64586767ef3b1150f155b097f1aa68af347ce"
+    },
+    "gpu-before.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-before.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "gpu-before.stdout.log.gz": {
+      "bytes": 137,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "6762fba8e90e81e8ad74ee2e5b0e4a104c2ec874e11d01df32c0a7e02de36f4a",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-before.stdout.log",
+      "source_bytes": 128,
+      "source_sha256": "18b65451e99233d14dc1f84c2030521b5a02517e50bf56a7a08d543fa40eac8b"
+    },
+    "gpu-before.supervision.json.gz": {
+      "bytes": 309,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "f719e054dae9313819e8445dbee0eb4a35045260813dba5f938da15e24776d22",
+      "source": "/tmp/halo-root-stable-cold-four-001/gpu-before.supervision.json",
+      "source_bytes": 503,
+      "source_sha256": "f6d9ef9f18c457f9e3bfd18e98012600f2965f03c056cc0786ec46194b2802b8"
+    },
+    "head-1-measure.stderr.log.gz": {
+      "bytes": 328,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "3280b55b3d10020b234d9b931e28eb88210dd2a3f0d8c0ed02e0a857b52ce88b",
+      "source": "/tmp/halo-root-stable-cold-four-001/head-1-measure.stderr.log",
+      "source_bytes": 529,
+      "source_sha256": "aa0da6ff2468f9fe7fd170fc2836581bb41840c75ddeef1364c2c36dba584b57"
+    },
+    "head-1-measure.stdout.log.gz": {
+      "bytes": 4399,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "c1b08a229b557682a539653e6290989347c0c18de6e64545dcc2751f27985148",
+      "source": "/tmp/halo-root-stable-cold-four-001/head-1-measure.stdout.log",
+      "source_bytes": 11041,
+      "source_sha256": "d453fd54847b7fd9f61e6d8732faf5d826a9e5fe908f35c25c8a2dc2a6640b5f"
+    },
+    "head-1-measure.supervision.json.gz": {
+      "bytes": 472,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "7ea4bf95b0d7313385fe5d77edc09ccc38ef0f03a16bb390febe1b5614c3263b",
+      "source": "/tmp/halo-root-stable-cold-four-001/head-1-measure.supervision.json",
+      "source_bytes": 1124,
+      "source_sha256": "6b328af5af52c710dd830069b9136a0854a9f6a68b9f2e82939cb9546023efcc"
+    },
+    "head-1-worktree.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/head-1-worktree.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "head-1-worktree.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/head-1-worktree.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "head-1-worktree.supervision.json.gz": {
+      "bytes": 313,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "6bd2bee704d326141ebb204f07e43e269b7414c650298614d9df5275fc310a05",
+      "source": "/tmp/halo-root-stable-cold-four-001/head-1-worktree.supervision.json",
+      "source_bytes": 535,
+      "source_sha256": "e960ea7a5f4e236ab3825ea3a84e7cbc635b3e3eeedd3ab1a71e1cdea54a9f9c"
+    },
+    "head-2-measure.stderr.log.gz": {
+      "bytes": 329,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "68f82ac69b4d51913f95dd1c747c03c54210ed476a644a6ae7ef54562b4ce11c",
+      "source": "/tmp/halo-root-stable-cold-four-001/head-2-measure.stderr.log",
+      "source_bytes": 529,
+      "source_sha256": "9952927057645126a85d5c46c45fa26faf49693a0a3052f34f55ebb565110aec"
+    },
+    "head-2-measure.stdout.log.gz": {
+      "bytes": 4397,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "ba0f1b5c450eb4f6321fc55297593cff3353d0688f68f0f780820ed47cfb69c8",
+      "source": "/tmp/halo-root-stable-cold-four-001/head-2-measure.stdout.log",
+      "source_bytes": 11041,
+      "source_sha256": "94edb86b70cb6ac450dba430d0572d86c27af527684b8dfacbfbec5f6ab31841"
+    },
+    "head-2-measure.supervision.json.gz": {
+      "bytes": 476,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "b7e37b8268e6a8f5c260c6e8341dc40b9e9e2520923a22fe7f9d12415daf971d",
+      "source": "/tmp/halo-root-stable-cold-four-001/head-2-measure.supervision.json",
+      "source_bytes": 1118,
+      "source_sha256": "5025d3800492a4f07cd36c7c7e199586762763f9e757cc156827245300ff2391"
+    },
+    "head-2-worktree.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/head-2-worktree.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "head-2-worktree.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/head-2-worktree.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "head-2-worktree.supervision.json.gz": {
+      "bytes": 313,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "617769290020c09f726783ea6e5186fb209e20f8f0f65554bb357441e2e0acc3",
+      "source": "/tmp/halo-root-stable-cold-four-001/head-2-worktree.supervision.json",
+      "source_bytes": 536,
+      "source_sha256": "b0594f28110423ca92c79347c7aea1221eaad2beeab3c9835702e0afa1962762"
+    },
+    "official-kit-diff.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/official-kit-diff.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "official-kit-diff.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/official-kit-diff.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "official-kit-diff.supervision.json.gz": {
+      "bytes": 363,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "35171f71929355baf115aee8b2f969a6c9bf9709fddd69a9aa1f7a946c91d00d",
+      "source": "/tmp/halo-root-stable-cold-four-001/official-kit-diff.supervision.json",
+      "source_bytes": 650,
+      "source_sha256": "96830d2a62808533cac3c2f630609b0e5624da5196145be8280edc37ceb0e627"
+    },
+    "result.json.gz": {
+      "bytes": 3409,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "a56706843590d2a011141a914f673c2cd2b7fb9938ccfb009e5b520966c97eab",
+      "source": "/tmp/halo-root-stable-cold-four-001/result.json",
+      "source_bytes": 18075,
+      "source_sha256": "14489348145ee9d4b8156cc134951d3df7a81258da0fcac409906b93bcb100d2"
+    },
+    "retained/base-1/config.yaml.gz": {
+      "bytes": 631,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "fd67262b8ecd8361544b5fcebb00b2277ba0180e1cbf2ba1cfae48c3830f8f2c",
+      "source": "/tmp/halo-root-stable-cold-four-001/retained/base-1/config.yaml",
+      "source_bytes": 1120,
+      "source_sha256": "8786f655685e3cc386cdd273ab9ba147e05b3b346f6a83db5ba635c8e71b732b"
+    },
+    "retained/base-1/launch.json.gz": {
+      "bytes": 119,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "a71dbf752ad8d306ea15cc83e97a4b4288be7433459c6ce3cdeb815460b1fc3e",
+      "source": "/tmp/halo-root-stable-cold-four-001/retained/base-1/launch.json",
+      "source_bytes": 116,
+      "source_sha256": "a5034ea05ceb528b5e2cca1e6cf980cb00d5cddde3d7b538665dbf2d79ead73c"
+    },
+    "retained/base-1/launch.log.gz": {
+      "bytes": 4308,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "ffaf42ec0d9d18ab71c97e1c54a98df2df501b340eed4bee0d45f389cca2022c",
+      "source": "/tmp/halo-root-stable-cold-four-001/retained/base-1/launch.log",
+      "source_bytes": 30654,
+      "source_sha256": "7f70f41dd8c9ab89e6cad5d91a2dda41a2e6c10c587883894d707a84f276a105"
+    },
+    "retained/base-1/measure.json.gz": {
+      "bytes": 4004,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "c7c52745dbabe5db54f397385ad7e1160a0837b44a4ddaa7709e0659e2365e8e",
+      "source": "/tmp/halo-root-stable-cold-four-001/retained/base-1/measure.json",
+      "source_bytes": 10439,
+      "source_sha256": "0f7b50efb866f8386a51b08643fef1d54ffe99e6d76a6ffeca97328a6d180b8a"
+    },
+    "retained/base-1/recording.json.gz": {
+      "bytes": 2150,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "23e6332a305f98b4ebb93beed0063e1e855431cd3d5ef30ad7c493521f80b205",
+      "source": "/tmp/halo-root-stable-cold-four-001/retained/base-1/recording.json",
+      "source_bytes": 4170,
+      "source_sha256": "47fe146e69fb0ac7d42946fc64425e119427f5019123ca8cd174314767a4cb63"
+    },
+    "retained/base-2/config.yaml.gz": {
+      "bytes": 631,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "b8e774ba9110fc84549fed62ac70e616d48b015088ea9418a96468b3be8efec0",
+      "source": "/tmp/halo-root-stable-cold-four-001/retained/base-2/config.yaml",
+      "source_bytes": 1120,
+      "source_sha256": "7a8d3bc908bf827ad15688e8bc1b981df2af9ba44ae4c3b00061abca73b7b9bd"
+    },
+    "retained/base-2/launch.json.gz": {
+      "bytes": 119,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "4be7cc8d0d105676355b6f10ff83e820e8788e98dd94ccaa57e0db00d5545fba",
+      "source": "/tmp/halo-root-stable-cold-four-001/retained/base-2/launch.json",
+      "source_bytes": 116,
+      "source_sha256": "75b6b8baf3ac33fa4cbb60b335b7c5b4d96f67c96cb2ebe0b5cc8dd79eb32eeb"
+    },
+    "retained/base-2/launch.log.gz": {
+      "bytes": 4324,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "87c4d2f9ee1922dfc1a60603c368c7b4f77a58f66664de41449fd51501ebbf78",
+      "source": "/tmp/halo-root-stable-cold-four-001/retained/base-2/launch.log",
+      "source_bytes": 30284,
+      "source_sha256": "aa8999504f946bcd90a1a4eee61fbb6ae5fe1843b9a01e6b1216495f3e38f845"
+    },
+    "retained/base-2/measure.json.gz": {
+      "bytes": 4006,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "bdce7a0758bd8f9687909630134944ba643867d79fee871b7a672f7cebe9928a",
+      "source": "/tmp/halo-root-stable-cold-four-001/retained/base-2/measure.json",
+      "source_bytes": 10441,
+      "source_sha256": "d8495e1b71b5f32ffc936a4129bc6fad35ef81430fe8210d7afbd542b3a70555"
+    },
+    "retained/base-2/recording.json.gz": {
+      "bytes": 2148,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "fe8726f41f3cd5ec699c3612d03acd14643aba650383288e3dcd9837ce876e9c",
+      "source": "/tmp/halo-root-stable-cold-four-001/retained/base-2/recording.json",
+      "source_bytes": 4169,
+      "source_sha256": "d9cb81eae6230c720fd87443018d0cf9ff88a1c7bee9cc44c1217bb91803d717"
+    },
+    "retained/head-1/config.yaml.gz": {
+      "bytes": 631,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "8141bcc6d3cb95edff683495877bbce580b0b8bcfc4404f7c68d0e60f8e379e3",
+      "source": "/tmp/halo-root-stable-cold-four-001/retained/head-1/config.yaml",
+      "source_bytes": 1120,
+      "source_sha256": "9fa0236b63939b9c9c30efb267695e1c79c5176b6988c84d44f2e5def2345716"
+    },
+    "retained/head-1/launch.json.gz": {
+      "bytes": 119,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "5d4b60bf12ccc0344a208b545dd421ac8f5808c225abdaa2691a5f01faa0c0b8",
+      "source": "/tmp/halo-root-stable-cold-four-001/retained/head-1/launch.json",
+      "source_bytes": 116,
+      "source_sha256": "0755536a43639fe378c0b6fefdb8c6c1a8d009c82784332314a70bf3e2720fd8"
+    },
+    "retained/head-1/launch.log.gz": {
+      "bytes": 3138,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9611e75612720c54b875dbda5fe1e41ddcf5aa7d6521de837b1e2252280af2ed",
+      "source": "/tmp/halo-root-stable-cold-four-001/retained/head-1/launch.log",
+      "source_bytes": 22715,
+      "source_sha256": "63d51d21ecac856ea858f324a4ab150bf5b9c12fb2735d5dfe261e3d4547c15e"
+    },
+    "retained/head-1/measure.json.gz": {
+      "bytes": 4005,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "f55b978d83f60c24e309a7e303b208a3400c21a31385de681d73e8f6433dc22f",
+      "source": "/tmp/halo-root-stable-cold-four-001/retained/head-1/measure.json",
+      "source_bytes": 10440,
+      "source_sha256": "af81421f1ae8b008ec4a8031a8aba11bebf12b4be0fdd812066ef25b4892c704"
+    },
+    "retained/head-1/recording.json.gz": {
+      "bytes": 2134,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "6e94bb864d37dfbf3554a9aae2fe4c0aac56feffa0501fc742c2afe07a75bdbe",
+      "source": "/tmp/halo-root-stable-cold-four-001/retained/head-1/recording.json",
+      "source_bytes": 4120,
+      "source_sha256": "e239ae66499a33277e8a148b9827f8c74d13d539e987804fdf8c6c0bdda3bc62"
+    },
+    "retained/head-2/config.yaml.gz": {
+      "bytes": 631,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "96b9ebfffa1028033d563e9f41621b420e7a8d32d5180dfc1172eac6727667c4",
+      "source": "/tmp/halo-root-stable-cold-four-001/retained/head-2/config.yaml",
+      "source_bytes": 1120,
+      "source_sha256": "0e42f2604c728f7c19614a8c5be6458475e8d43be95558aa1e4bb1424d1b68b5"
+    },
+    "retained/head-2/launch.json.gz": {
+      "bytes": 119,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "17bbd8bbd25421068b6bd19bc0f858b62048bfe5431744a18ebc119bcb8ce7de",
+      "source": "/tmp/halo-root-stable-cold-four-001/retained/head-2/launch.json",
+      "source_bytes": 116,
+      "source_sha256": "d3fe99de39dd4342ffd289cd2c42756f36c489272b80cda47686c2a413b0a4fb"
+    },
+    "retained/head-2/launch.log.gz": {
+      "bytes": 3025,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9f8619128372d5afab7b4bb8465bfeedcb6c07649d0201c3df69cf1cdc0a6abc",
+      "source": "/tmp/halo-root-stable-cold-four-001/retained/head-2/launch.log",
+      "source_bytes": 21984,
+      "source_sha256": "54a7a28ff5e83c187b5ad5aa64e14cff2b754c1355a42ef5f38e8a2313550149"
+    },
+    "retained/head-2/measure.json.gz": {
+      "bytes": 4002,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "b1bb545d7deae704da7381755f841e6b22b371844030998fd29c1f6ed5eb2ff2",
+      "source": "/tmp/halo-root-stable-cold-four-001/retained/head-2/measure.json",
+      "source_bytes": 10440,
+      "source_sha256": "7b234afc1e9081352f9d9fd97e4f95ddae6a709ba6c8bb41914d93aa469a7d83"
+    },
+    "retained/head-2/recording.json.gz": {
+      "bytes": 2132,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "87c1f245fc547ad5c88c8775c1edc9c6ad1c2f5a341fe42f914c81a9ee07197f",
+      "source": "/tmp/halo-root-stable-cold-four-001/retained/head-2/recording.json",
+      "source_bytes": 4124,
+      "source_sha256": "b7d430c3aaf325da11b29651e807c8ac108df834395f11fb7629a0bd98512f83"
+    },
+    "sandbox.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/sandbox.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sandbox.stdout.log.gz": {
+      "bytes": 205,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "ce116b8c5de1510863e15d435e585b85ce8933125472d388155c3a1c4980ad3e",
+      "source": "/tmp/halo-root-stable-cold-four-001/sandbox.stdout.log",
+      "source_bytes": 256,
+      "source_sha256": "d87377e487491911989b1c99434bc505ed9707697a622e6ede748d51ca329256"
+    },
+    "source-manifest.json.gz": {
+      "bytes": 290375,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "2b9b133eb03ac04abc513bca64690e785799eedaf33f156c302e68a00fc15933",
+      "source": "/tmp/halo-root-stable-cold-four-001/source-manifest.json",
+      "source_bytes": 1302568,
+      "source_sha256": "27c36476842dae1f5e6a43061c9f3d6cbfff00ff4e1cda9bc4ba90dd7dff3056"
+    },
+    "validated-runtime-diff.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/validated-runtime-diff.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "validated-runtime-diff.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-stable-cold-four-001/validated-runtime-diff.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "validated-runtime-diff.supervision.json.gz": {
+      "bytes": 374,
+      "purpose": "Exact final received original; all four ordinary cold measurements, logs and receipts",
+      "sha256": "f40f10a67f42c9aff129931cb3b8aa59bad25b0ca4cc0a6a64d5d7691527c8cf",
+      "source": "/tmp/halo-root-stable-cold-four-001/validated-runtime-diff.supervision.json",
+      "source_bytes": 644,
+      "source_sha256": "0dc7ecea2c1103e246a9cbb5d05e4f93c493e2682bafe0080d3b025ad0d8cd66"
+    }
+  },
+  "provenance": {
+    "builder": "2025.06",
+    "draft_static_freeze_bundle_receipt_count": 6,
+    "executed_frozen_source_count": 2,
+    "executed_payload_sha256": {
+      "candidate.bundle": "5d7fffaba0d8b93855adccc84f4b83b1503b28fa83b6fd0725d740068574ec13",
+      "controller.py": "e0026865eea7363db2a3ee363e1a842018800d39bbc9c057620c1c702a8a46d7",
+      "worker.py": "c49bf0b88a2706da9bf49c826d6b872f6c8d8b8d8c4b2c88c09c04377439f4ba"
+    },
+    "final_independent_audit_sha256": "c335f28710d18b92d8aab498b2802b2462c49e762d46a70d342d5ba53b7cd0ab",
+    "frozen_source_manifest_sha256": "27c36476842dae1f5e6a43061c9f3d6cbfff00ff4e1cda9bc4ba90dd7dff3056",
+    "image": "public.ecr.aws/whitecircle/halo:blackwell-1.3.0",
+    "received_original_count": 95,
+    "registry_digest_scope": "Published image tag/builder/resolved Modal ID retained; no OCI digest proof assumed.",
+    "run_id": "stable-cold-four-001"
+  },
+  "qualifications": [
+    "Every one of four actual commands and ordinary outputs/configs/recordings/launch logs is retained, with all cold paths/CPU/endpoint GPU/source/kit/canonical receipts. No slower invocation was discarded.",
+    "Prior cold002 slower complete CLI87.832691974s remains part of the duration policy, so existing run.minutes1.5 stays unchanged; current max is not permission to lower it.",
+    "Fresh invocation directories do not establish OS/CDN/network coldness or new containers. One writable Sandbox shares root/interpreter and IPC; true read-only-root/tmpfs/privateIPC remain pending.",
+    "Public upstream plus verified private selected-source bundle is not final public-candidate clone/release proof. No public publication or metadata edit performed by this archive.",
+    "Historical draft/static reviews are preserved unchanged; final runtime conclusions come from the pinned independent audit.",
+    "Nine targeted credential patterns are count-only checks, not general secret-scanner certification."
+  ],
+  "runtime_identical_to_validated_commit": "d339163d71b4e91c00aecb07dd98f9386dc01754",
+  "scope": "Four actual cold bare stock measure commands, stable selected20b3 versus officialdb5, eligible unused GPU host. Functional/cold-duration rehearsal only, no new five-repeat score or native promotion.",
+  "source_commit": "20b3ffc430994fb720be75dcd64e62ce81ab0d22",
+  "verification": {
+    "all_originals_present_and_byte_identical": true,
+    "all_roundtrips_byte_identical": true,
+    "credential_pattern_counts_decompressed": {
+      "assigned_credential_value": 0,
+      "aws_access_key": 0,
+      "bearer_value": 0,
+      "github_fine_grained_token": 0,
+      "github_token": 0,
+      "huggingface_token": 0,
+      "modal_token_value": 0,
+      "openai_token": 0,
+      "private_key": 0
+    },
+    "credential_pattern_counts_index": {
+      "assigned_credential_value": 0,
+      "aws_access_key": 0,
+      "bearer_value": 0,
+      "github_fine_grained_token": 0,
+      "github_token": 0,
+      "huggingface_token": 0,
+      "modal_token_value": 0,
+      "openai_token": 0,
+      "private_key": 0
+    },
+    "credential_pattern_counts_originals": {
+      "assigned_credential_value": 0,
+      "aws_access_key": 0,
+      "bearer_value": 0,
+      "github_fine_grained_token": 0,
+      "github_token": 0,
+      "huggingface_token": 0,
+      "modal_token_value": 0,
+      "openai_token": 0,
+      "private_key": 0
+    },
+    "credential_scan_scope": "All original and decompressed payload bytes plus final index; nine targeted patterns, counts only; no general credential-free certification.",
+    "deterministic_gzip_mtime": 0,
+    "gzip_filename_header_absent": true,
+    "maximum_original_payload_bytes": 1302568,
+    "maximum_stored_payload_bytes": 290375,
+    "no_symlinks": true,
+    "payload_count": 104,
+    "source_bytes": 1688088,
+    "stored_bytes": 409804
+  }
+}
