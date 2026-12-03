@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "base": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+  "head": "4e49c411e9895e90a0054d788b469ac8c1a661bb",
+  "commits_after_excluding_base_ancestry": 20,
+  "distinct_path_blob_versions": 4000,
+  "distinct_blob_versions": 3022,
+  "conservative_per_path_version_bytes": 94007750,
+  "unique_blob_bytes": 82362841,
+  "maximum_changed_blob_bytes": 885173,
+  "working_paths": 1,
+  "working_bytes": 270956,
+  "limit_bytes": 100000000,
+  "remaining_conservative_bytes": 5992250,
+  "method": "Selected integration HEAD history, distinct(path,blob) versions differing from approved official base, plus working versions; deleted historical files included. Public base ancestry excluded. Shared blobs counted again per path. Unmerged private experimental branches are not included; their aggregate is retained in the separate all-ref report.",
+  "scope": "Changed-file contents per competition AGENTS rule, not a whole-repository disk/object size or final public-fork certification."
+}

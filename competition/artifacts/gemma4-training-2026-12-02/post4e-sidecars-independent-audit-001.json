@@ -1,0 +1,41 @@
+{
+  "status": "passed_independent_review_sidecar_byte_audit",
+  "blockers": [],
+  "sidecars": {
+    "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/post4e-evidence-review-001",
+    "index_sha256": "571154c1e3d54265e729b3f317f1896ce9126599f01afa19b570d4bb9a8586d4",
+    "index_bytes": 6694,
+    "files": 15,
+    "regular_files_including_index": 16,
+    "all_file_modes": {
+      "0o644": 16
+    },
+    "symlinks": 0,
+    "payload_stored_bytes": 54801,
+    "total_stored_bytes": 61495,
+    "gzip_roundtrips": 2
+  },
+  "checks": [
+    "Every15storedsize/SHA andsource size/SHA/exactbyte equality verified.",
+    "Exactly16files,indexplusdeclared15;noextrasorlinks.",
+    "BothgzipsCRCdecompress andmatchsource;nooptionalfilename/zeroMTime headers. No recompression or authoredwriter/control execution.",
+    "Exactf431executionadapter retained verbatim, resolving priornonblockingretention note.",
+    "Archiveindexbinding26b26 matches separatelyaudited81payloadarchive;neitherdirectory changed.",
+    "Exacta5c9rootcontrolssource contains1literal fabricatedPEMtestheader;fullsourcewaspreviouslyreadasfakefixture/no keybody. This is literalcountverification,notgeneralcredentials scan."
+  ],
+  "root_controls_receipt": {
+    "status": "passed",
+    "count": 22,
+    "scope": "Rootreported actualfabricatedcontrols receipt retainedexactly;notrerunbyreviewer."
+  },
+  "previous_main_archive_audit": {
+    "path": "/tmp/halo-post4e-written-archive-independent-audit.json",
+    "sha256": "7c312b2c12353c14d5c08d316fdd955080c180492c3663b3bddba85fd86dab4e",
+    "unchanged": true
+  },
+  "limits": [
+    "Actualbyteverificationonly;nosource/artifact/repositorymutation,scans/provider/controls/Gitcommands.",
+    "Allowedsource/countmetadata only;nosession/finding/nativebody access.",
+    "Indexnotselfhashed;thisauditprovidesindependentpin. No publication/history/privacycertificateclaim."
+  ]
+}

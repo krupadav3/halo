@@ -1,0 +1,37 @@
+{
+  "status": "frozen_inert_writer_and_JSON_execution_adapter_ready_for_root_and_peer_review",
+  "writer": {
+    "path": "/tmp/halo-archive-post4e.py",
+    "bytes": 12557,
+    "sha256": "b040137f49f54af07e1e65017d3e0e56505280a6c702926b1dc2118f367283be"
+  },
+  "execution_plan": {
+    "path": "/tmp/halo-post4e-archive-execution-plan.json",
+    "bytes": 33858,
+    "sha256": "f431f5bc1379f325ecb020979758858c33f6e4a53c725d1af4795bad90e2c5e3"
+  },
+  "protocol": {
+    "path": "/tmp/halo-archive-post4e-protocol.json",
+    "bytes": 4463,
+    "sha256": "521fcdce40c19b205cb4b6f36e963dbb7526a617aa50acabb186a6859f71b398"
+  },
+  "diff": {
+    "path": "/tmp/halo-archive-post4e-reuse.diff",
+    "bytes": 6873,
+    "sha256": "caaa6ae73f1b6c5fd045b7f81c4a4add9ee77b76b896e582dfea6082f7836dd4"
+  },
+  "static_proof": {
+    "path": "/tmp/halo-archive-post4e-static-proof.json",
+    "bytes": 901,
+    "sha256": "0966a6f3fc8a67cca5866df950d6968f9e901d42656c84aaf22d36f5ab202368"
+  },
+  "preserved_writer": {
+    "path": "/tmp/halo-archive-followup003.py",
+    "bytes": 11967,
+    "sha256": "65c4687cac1e56441a87456667dd9435147190e213295eb12b0faaddab14e315"
+  },
+  "not_done": [
+    "No imports/controls/dryrun/compression/write/provider/scanner/Git execution.",
+    "No repository changes or private role/finding/body reads."
+  ]
+}

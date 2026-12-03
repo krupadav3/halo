@@ -1,0 +1,1185 @@
+{
+  "excluded": [
+    "Every native/sanitized role/eventJSONL and privateexportbody, Raw/RawV2/SecretParts candidate values or rawfindings.",
+    "Model/data/cache/tensors/pickles/rawtraces/bundles/executabletools/auth/GitcatalogIDs/refnames.",
+    "Any unprovided future contextclassification/redaction/policy/approval or publication outcome."
+  ],
+  "external_source_references": [
+    {
+      "prior_file": "run/sandbox.stderr.log.gz",
+      "prior_gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "prior_index_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/profile002-trace-analysis-001/index.json",
+      "prior_index_sha256": "ac1ea2b67bc121ad0e0d4438a207c65f754af294dad0dc51a8a928aeee511410",
+      "source_bytes": 0,
+      "source_category": "source-and-reviews",
+      "source_path": "/tmp/halo-trajectory-carrier-census-001-root-controls.stderr",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "prior_file": "run/sandbox.stderr.log.gz",
+      "prior_gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "prior_index_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/profile002-trace-analysis-001/index.json",
+      "prior_index_sha256": "ac1ea2b67bc121ad0e0d4438a207c65f754af294dad0dc51a8a928aeee511410",
+      "source_bytes": 0,
+      "source_category": "census-runtime",
+      "source_path": "/tmp/halo-trajectory-carrier-census-001-run-001-console.stderr",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "prior_file": "run/sandbox.stderr.log.gz",
+      "prior_gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "prior_index_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/profile002-trace-analysis-001/index.json",
+      "prior_index_sha256": "ac1ea2b67bc121ad0e0d4438a207c65f754af294dad0dc51a8a928aeee511410",
+      "source_bytes": 0,
+      "source_category": "identity-failed-runtime",
+      "source_path": "/tmp/halo-trajectory-git-identity001-console.stderr",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "prior_file": "run/sandbox.stderr.log.gz",
+      "prior_gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "prior_index_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/profile002-trace-analysis-001/index.json",
+      "prior_index_sha256": "ac1ea2b67bc121ad0e0d4438a207c65f754af294dad0dc51a8a928aeee511410",
+      "source_bytes": 0,
+      "source_category": "source-and-reviews",
+      "source_path": "/tmp/halo-trajectory-git-identity001-root-controls.stderr",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "prior_file": "run/sandbox.stderr.log.gz",
+      "prior_gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "prior_index_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/profile002-trace-analysis-001/index.json",
+      "prior_index_sha256": "ac1ea2b67bc121ad0e0d4438a207c65f754af294dad0dc51a8a928aeee511410",
+      "source_bytes": 0,
+      "source_category": "identity002-runtime",
+      "source_path": "/tmp/halo-trajectory-git-identity002-console.stderr",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "prior_file": "run/sandbox.stderr.log.gz",
+      "prior_gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "prior_index_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/profile002-trace-analysis-001/index.json",
+      "prior_index_sha256": "ac1ea2b67bc121ad0e0d4438a207c65f754af294dad0dc51a8a928aeee511410",
+      "source_bytes": 0,
+      "source_category": "source-and-reviews",
+      "source_path": "/tmp/halo-trajectory-git-identity002-root-controls.stderr",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "files": [
+    {
+      "file": "audit-and-source/halo-archive-post4e-protocol.json.gz",
+      "gzip_bytes": 2230,
+      "gzip_sha256": "2806e1e2d5cb941c87038b70d1e257a1e9ebb789c72c8431775bfe6357f705cd",
+      "source_bytes": 4463,
+      "source_categories": [
+        "Archive execution adapter/source/protocol/historical plan"
+      ],
+      "source_paths": [
+        "/tmp/halo-archive-post4e-protocol.json"
+      ],
+      "source_sha256": "521fcdce40c19b205cb4b6f36e963dbb7526a617aa50acabb186a6859f71b398"
+    },
+    {
+      "file": "audit-and-source/halo-archive-post4e-reuse.diff.gz",
+      "gzip_bytes": 2488,
+      "gzip_sha256": "2135e808246e82351b8503d3e2f15bc0a0fd618eb7db72be0c2d23417a24d9cd",
+      "source_bytes": 6873,
+      "source_categories": [
+        "Archive execution adapter/source/protocol/historical plan"
+      ],
+      "source_paths": [
+        "/tmp/halo-archive-post4e-reuse.diff"
+      ],
+      "source_sha256": "caaa6ae73f1b6c5fd045b7f81c4a4add9ee77b76b896e582dfea6082f7836dd4"
+    },
+    {
+      "file": "audit-and-source/halo-archive-post4e.py.gz",
+      "gzip_bytes": 4171,
+      "gzip_sha256": "7bcd6dd8cda809fd62aff766d39bda6f5224be000c264f8927cea0cff74d517d",
+      "source_bytes": 12557,
+      "source_categories": [
+        "Archive execution adapter/source/protocol/historical plan"
+      ],
+      "source_paths": [
+        "/tmp/halo-archive-post4e.py"
+      ],
+      "source_sha256": "b040137f49f54af07e1e65017d3e0e56505280a6c702926b1dc2118f367283be"
+    },
+    {
+      "file": "audit-and-source/halo-circle4-local-git-proof-plan.json.gz",
+      "gzip_bytes": 6358,
+      "gzip_sha256": "5efcb98ebbe8f9d287fcfb0b295942465926291cbc802346e848490720809435",
+      "source_bytes": 16057,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-circle4-local-git-proof-plan.json"
+      ],
+      "source_sha256": "5646459342ee160b719e2a677c3b8111ee5bf50a3e3f4e71f8453fe25f9daa2e"
+    },
+    {
+      "file": "audit-and-source/halo-cpu-packing-next-opportunity-review.json.gz",
+      "gzip_bytes": 5834,
+      "gzip_sha256": "bf94142698a02d734fa7c1bdc90dbe42e53196a20755cc20e0be98d330b11eb4",
+      "source_bytes": 19220,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-cpu-packing-next-opportunity-review.json"
+      ],
+      "source_sha256": "40b8bc0a65f591b36f0810eac4b48452785109eb754ff9cbb4c8a28c37ba8d32"
+    },
+    {
+      "file": "audit-and-source/halo-cpu-packing-root-cost-review.json.gz",
+      "gzip_bytes": 1038,
+      "gzip_sha256": "5e7c7eff0277979a75465a3db26a310259868fa47511a36896a831a1e2a96ee8",
+      "source_bytes": 1731,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-cpu-packing-root-cost-review.json"
+      ],
+      "source_sha256": "8dad0ffa7d448c430be482fca495d5244d8ceae06673f66d73da26b5e9d92868"
+    },
+    {
+      "file": "audit-and-source/halo-datasets501-parquet-audit/src__datasets__arrow_dataset.py.gz",
+      "gzip_bytes": 67166,
+      "gzip_sha256": "0668ae2a546688b8eea0f1e73a17ea450ed1896e69422834dc618452719b4db2",
+      "source_bytes": 343664,
+      "source_categories": [
+        "public-primary"
+      ],
+      "source_paths": [
+        "/tmp/halo-datasets501-parquet-audit/src__datasets__arrow_dataset.py"
+      ],
+      "source_sha256": "2674f783f9ae407cd03ebf4389aa0a66f69921ba62167be41ca3fa37b35bbd15"
+    },
+    {
+      "file": "audit-and-source/halo-git-identity-decoder-invariant-source-review.json.gz",
+      "gzip_bytes": 2316,
+      "gzip_sha256": "c6077281fa02df5b5c4071d15b49e518e77fbdb97c23be82dda160a04b5a23ea",
+      "source_bytes": 4704,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-git-identity-decoder-invariant-source-review.json"
+      ],
+      "source_sha256": "d7d28f42c046cf85afe397ab1dba3ee47dbf8f077e692083ae0bbe4d8a8e7505"
+    },
+    {
+      "file": "audit-and-source/halo-local-git-catalog-feasibility-counts.json.gz",
+      "gzip_bytes": 436,
+      "gzip_sha256": "4a9d46470a194f1658e581a5961322ff6bd9e5875a4562b617e05c4edb60abad",
+      "source_bytes": 814,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-local-git-catalog-feasibility-counts.json"
+      ],
+      "source_sha256": "721a4a787a14fcabf802e3cc7210e1d921396d8d22879fbe1413e5cf883f3cf6"
+    },
+    {
+      "file": "audit-and-source/halo-local-git-commit-catalog-feasibility-counts.json.gz",
+      "gzip_bytes": 486,
+      "gzip_sha256": "663a66712542c2de418b8fca02df467a44eab3881a9881480805d27da98cea56",
+      "source_bytes": 881,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-local-git-commit-catalog-feasibility-counts.json"
+      ],
+      "source_sha256": "46f5f4be7d7b47984f3292a49496f46a92c2ebf9b6cc0829cee6b71c7dc54b32"
+    },
+    {
+      "file": "audit-and-source/halo-post4e-evidence-archive-plan-002.json.gz",
+      "gzip_bytes": 7287,
+      "gzip_sha256": "703371dc39dda75253d2f04546128c8116e57dcc7c1bea5e8cbab631b6df3c0d",
+      "source_bytes": 27611,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-post4e-evidence-archive-plan-002.json"
+      ],
+      "source_sha256": "05d81d4668a89a65ea0abd787a5f20f7fd1dedc4a813afeec544b4b14e9f1366"
+    },
+    {
+      "file": "audit-and-source/halo-post4e-evidence-archive-plan-003.json.gz",
+      "gzip_bytes": 7702,
+      "gzip_sha256": "06f28d50aa1f756dbfc7e03e225b07139be9f380172261df8261499728af1a0d",
+      "source_bytes": 30318,
+      "source_categories": [
+        "Archive execution adapter/source/protocol/historical plan"
+      ],
+      "source_paths": [
+        "/tmp/halo-post4e-evidence-archive-plan-003.json"
+      ],
+      "source_sha256": "6a22a924156cf19c0a2b3a1e1699d734fa954e582063efe20a1a45fd0162172a"
+    },
+    {
+      "file": "audit-and-source/halo-post4e-evidence-archive-plan.json.gz",
+      "gzip_bytes": 5472,
+      "gzip_sha256": "0caf952d4dd5da48601a04e4dff7baf741748a3079b208e2a107eea84602c79b",
+      "source_bytes": 20139,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-post4e-evidence-archive-plan.json"
+      ],
+      "source_sha256": "67dae7cc3f1dfa48fc7138545896ea1d5e0e7913080bee19b938c59d304db217"
+    },
+    {
+      "file": "audit-and-source/halo-public-writeup-draft-20261203.txt.gz",
+      "gzip_bytes": 2348,
+      "gzip_sha256": "7efcb01c72d4dbd8ed475b5557f3efe96746e0a04ac4764f2f69fd28e4769acd",
+      "source_bytes": 4837,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-public-writeup-draft-20261203.txt"
+      ],
+      "source_sha256": "55e6d3c9379574f22a4e37ec28e3ff80ae27ec0425685e44a27cd57856ff0037"
+    },
+    {
+      "file": "audit-and-source/halo-public-writeup-draft-independent-review-20261203.json.gz",
+      "gzip_bytes": 2500,
+      "gzip_sha256": "2e1512cecee5ccafc3b190436244cae5aeccbb07c7ba3e5cd68e3e9bd3d1a74e",
+      "source_bytes": 5113,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-public-writeup-draft-independent-review-20261203.json"
+      ],
+      "source_sha256": "a6333cc41f31a724b3f3515c5fac469ae2179b4ab67bf9784a46098527cdd644"
+    },
+    {
+      "file": "audit-and-source/halo-public-writeup-revised-draft-independent-review-20261203.json.gz",
+      "gzip_bytes": 1344,
+      "gzip_sha256": "a365de5bf61287250ab5bb38ee89770935439288c17c7e47872a01bfdebba31c",
+      "source_bytes": 2580,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-public-writeup-revised-draft-independent-review-20261203.json"
+      ],
+      "source_sha256": "ebab1d5ba7e9441e9e988d2e0f257b4faeaa1b3a34471388156831fcaaa9acc1"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-carrier-census-001-controls.py.gz",
+      "gzip_bytes": 3210,
+      "gzip_sha256": "46f6e561c048b74d2a7405dbd97355f551d4d3d8d25e55dcd2b70c1519cd52a9",
+      "source_bytes": 9164,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-carrier-census-001-controls.py"
+      ],
+      "source_sha256": "9184f1b3070e99d1d36537c7199210b3dc3d9f139f5c15a23c1ebdab8c15e212"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-carrier-census-001-handoff.json.gz",
+      "gzip_bytes": 902,
+      "gzip_sha256": "cebddce577aa0ea370123759267dba2c0a03a397822e5a81684fefe0c9108cbe",
+      "source_bytes": 1918,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-carrier-census-001-handoff.json"
+      ],
+      "source_sha256": "294592c6b8f2f3bbb41b057557d60e6a9c56d6db75bd3768c783f4404655926e"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-carrier-census-001-protocol.json.gz",
+      "gzip_bytes": 4889,
+      "gzip_sha256": "57795f193c45e4441ca5a176558546a0ffab31114c915bc58ffc946a67cb29fd",
+      "source_bytes": 10853,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-carrier-census-001-protocol.json"
+      ],
+      "source_sha256": "9d2773c5e7c452023fa1b21d3159b081aba77866a2a4941cedb0a5780ef6c48f"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-carrier-census-001-public-tags.json.gz",
+      "gzip_bytes": 1237,
+      "gzip_sha256": "3d9d577c41cdd8f2d7a5ecaa878c2f2cee48d0af5a9ebff3873c94b691ce6109",
+      "source_bytes": 3805,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-carrier-census-001-public-tags.json"
+      ],
+      "source_sha256": "8e9c12c93226066f9589d7e324c49831b4de5bd0692122ac22d65e23a8177d78"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-carrier-census-001-refusals.json.gz",
+      "gzip_bytes": 445,
+      "gzip_sha256": "8181b308167a78ba2eaed9ffc4a0996d44914e5f2b0d182dd38a150643412b21",
+      "source_bytes": 1602,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-carrier-census-001-refusals.json"
+      ],
+      "source_sha256": "2d3babe96aa8b399c3259eec26019a59b275f351db1b7c860f22e5a2aad82955"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-carrier-census-001-root-controls.json.gz",
+      "gzip_bytes": 765,
+      "gzip_sha256": "8df7672f96e4012c9fee2750f5a268239a6929e7a369a99249ecc31323bea22f",
+      "source_bytes": 1741,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-carrier-census-001-root-controls.json"
+      ],
+      "source_sha256": "f60b91387da7d468203f2eb903b39888345c79fc5116cc950a29c6bbbde18fbd"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-carrier-census-001-root-run-authorization.json.gz",
+      "gzip_bytes": 700,
+      "gzip_sha256": "c1ec4c3a6d49421eb0281aea229dff6ca8dbd511f2ad398a0a978275dbafae6e",
+      "source_bytes": 1106,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-carrier-census-001-root-run-authorization.json"
+      ],
+      "source_sha256": "12aad696fa42a0353b18d1bc85a99fdcaf2f609ae12a625fafece5926115942f"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-carrier-census-001-root-source-review.json.gz",
+      "gzip_bytes": 789,
+      "gzip_sha256": "0d8196116558b21246f65567c218ffefcc1b2c943de62c02f74cb808cae4be96",
+      "source_bytes": 1297,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-carrier-census-001-root-source-review.json"
+      ],
+      "source_sha256": "2e6140bc71af179b859d9aff2a31403d70b6f81d913d8d0ce8863569052dc7a8"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-carrier-census-001-run-001-console.json.gz",
+      "gzip_bytes": 7707,
+      "gzip_sha256": "ae14df4d2566cbbf82a88e80cee9107c372d13cfaa645f7170caa59eb5a8c5d1",
+      "source_bytes": 444960,
+      "source_categories": [
+        "census-runtime"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-carrier-census-001-run-001-console.json"
+      ],
+      "source_sha256": "3504fcb2d423555e0292ed0c1e8a1c435b59f4a0bd29b67905b26dca9f7b7a65"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-carrier-census-001-run-001/result.json.gz",
+      "gzip_bytes": 7236,
+      "gzip_sha256": "55391a2bb4fd09b41cb68ff5df3fa2af363f490f624a72b492b99b848529e659",
+      "source_bytes": 397093,
+      "source_categories": [
+        "census-runtime"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-carrier-census-001-run-001/result.json"
+      ],
+      "source_sha256": "741ba7e772907258e8316fbdd15dcca0540079c2e4405d72abf7e48cef0f6ce4"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-carrier-census-001-source.diff.gz",
+      "gzip_bytes": 5183,
+      "gzip_sha256": "29838a199ea5f33114e4e09bcaa339a9fd1da017e83885f3149e98186c589dc5",
+      "source_bytes": 16756,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-carrier-census-001-source.diff"
+      ],
+      "source_sha256": "6f296a69c62ad25469e866c2e40e401d3bd3c9d5dfc457457dc5a397d25f7876"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-carrier-census-001-static-proof.json.gz",
+      "gzip_bytes": 633,
+      "gzip_sha256": "733efebd3c143647565a419050f0b1ccb43ff3a3bd6418c6db1c8fecef0a7275",
+      "source_bytes": 1158,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-carrier-census-001-static-proof.json"
+      ],
+      "source_sha256": "1e8db2ce58884a943a2b03b9253fce5facda4fb14ab44faeadf998a59e1d92af"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-carrier-census-001.py.gz",
+      "gzip_bytes": 5120,
+      "gzip_sha256": "81f26ae0f058ba36c4a4accb9f9b4eaee5a55e1dfbc3cb18134095de4526304e",
+      "source_bytes": 16358,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-carrier-census-001.py"
+      ],
+      "source_sha256": "7063e78680a9c48adb7cfea6e7696cf0a8a4d5d37951bf7c7afa9e00c61832e2"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-carrier-census001-independent-actual-audit.json.gz",
+      "gzip_bytes": 2313,
+      "gzip_sha256": "3eed79e2d634f44c2e1ae7548fcaf52981119d9d6d09a601da4276286d18c26e",
+      "source_bytes": 4893,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-carrier-census001-independent-actual-audit.json"
+      ],
+      "source_sha256": "2a5a0fb4378802540b6a84a00cea5feac3dbab3607e14f6f1c5dbf6621510e20"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-carrier-census001-independent-source-review.json.gz",
+      "gzip_bytes": 3161,
+      "gzip_sha256": "e86fac54eb8d562e93e363e0f85c4553d52a93a50c9bc0cf5af419c561ee7d01",
+      "source_bytes": 6892,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-carrier-census001-independent-source-review.json"
+      ],
+      "source_sha256": "f2d83f756845b0722dff3e2c4849ab65cc8f9aa89e6ceb59a0594cb1be0087b4"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity-001-before-cohort-fix/halo-trajectory-git-identity-001-controls.py.gz",
+      "gzip_bytes": 5669,
+      "gzip_sha256": "d395bf9cd9bae823a7a62e7be9df7c9e2ea69612e766517ded5496597e2297b2",
+      "source_bytes": 16887,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity-001-before-cohort-fix/halo-trajectory-git-identity-001-controls.py"
+      ],
+      "source_sha256": "bbeec07c3901ed1114006e3f5f1fa6683d6a902131cb16f3fa3202013b118ed6"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity-001-before-cohort-fix/halo-trajectory-git-identity-001.py.gz",
+      "gzip_bytes": 6442,
+      "gzip_sha256": "2fed5ef0b40f8ae3ce3a788fc54a31c2bec9d07844cd7fe20e931b7b00e3be2d",
+      "source_bytes": 19358,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity-001-before-cohort-fix/halo-trajectory-git-identity-001.py"
+      ],
+      "source_sha256": "8b89b3a668c1799dff62d0a54764eac740971a152f612e3a4c8e29d5e9f2145c"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity-001-before-cohort-fix/snapshot.json.gz",
+      "gzip_bytes": 266,
+      "gzip_sha256": "380b39e4cbf13a59f017196ff1d48269c06042945971a5571e4f99f80691283d",
+      "source_bytes": 421,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity-001-before-cohort-fix/snapshot.json"
+      ],
+      "source_sha256": "60049c3227d8d5c6a3a9ba62d8396bc49d4116623920c482a8c269bcde3bbc16"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity-001-cohort-fix.diff.gz",
+      "gzip_bytes": 1476,
+      "gzip_sha256": "b62d0f742dd9db472ec3a77a336b3343f7c7f6690eda9969887bbf72557924ca",
+      "source_bytes": 3727,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity-001-cohort-fix.diff"
+      ],
+      "source_sha256": "2f3fd8f8c686e5a532dbfda0c31c0389cc81414e3c3e132ced91a739c57e2ff8"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity-001-controls.py.gz",
+      "gzip_bytes": 6094,
+      "gzip_sha256": "45040238b4326d3dbad3e8ecc4207ebbc41226c14b61f5470b614d897e1af111",
+      "source_bytes": 18492,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity-001-controls.py"
+      ],
+      "source_sha256": "6c7234faedab45358e54eb83498500f287140007f3a0c1552c0462e83aa38eb6"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity-001-handoff.json.gz",
+      "gzip_bytes": 1052,
+      "gzip_sha256": "94c1deecb286ca59ed09e363d11e5bb51de2c769a62e32e787f6370da1ecac46",
+      "source_bytes": 2283,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity-001-handoff.json"
+      ],
+      "source_sha256": "45d6252675ce01b2baf47c1c12538714412c3019f94635169576231ea665239e"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity-001-protocol.json.gz",
+      "gzip_bytes": 5295,
+      "gzip_sha256": "d12ed9884f36b6bb1442d168ea7465a6359773f3abecd6521bd966d58b086a81",
+      "source_bytes": 12039,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity-001-protocol.json"
+      ],
+      "source_sha256": "c12e3340b86660c097586ba1243d91ea313d6a89a19c064952d36908d5eb53ac"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity-001-reuse.diff.gz",
+      "gzip_bytes": 10363,
+      "gzip_sha256": "3ddec470c1e50a19e7e0325bc16b11073e839e8a45a428e8592f5da986291f9e",
+      "source_bytes": 36160,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity-001-reuse.diff"
+      ],
+      "source_sha256": "cb75d73a8a81216992466e96202b7b6175357a4687e898e91b9e36bdf8c2f520"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity-001-run-001/result.json.gz",
+      "gzip_bytes": 6887,
+      "gzip_sha256": "d63c7dfbd5fbb68cf35c4b1fef5cac5b604edccaac6156fddb1dd3b025e52b29",
+      "source_bytes": 397229,
+      "source_categories": [
+        "identity-failed-runtime"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity-001-run-001/result.json"
+      ],
+      "source_sha256": "70f4a0d2d31c3909769d23e7814343617632b8b72554293318e8a39ee23481f0"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity-001-static-proof.json.gz",
+      "gzip_bytes": 509,
+      "gzip_sha256": "42f1f3fe2032ee2465f2d92512a5a63a1f129a19ea0a9930481e169e18717065",
+      "source_bytes": 862,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity-001-static-proof.json"
+      ],
+      "source_sha256": "b00873cd7dd4339f508daa0ffc25b83de4a4d578967876243cd3be0d214f4fb4"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity-001.py.gz",
+      "gzip_bytes": 6711,
+      "gzip_sha256": "9d1faa6c52a2da447e37b1efdd1ca3590b2d7a6d982130e1618dac00e0469318",
+      "source_bytes": 20346,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity-001.py"
+      ],
+      "source_sha256": "2bf6d7468f22c6d1298e96cd79dfb06875ee58034330dd3197e3808ae8d737cb"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity-002-controls.py.gz",
+      "gzip_bytes": 6679,
+      "gzip_sha256": "4fbaad96eaabd59b0618ad8d0052f5c0d75a13d28c80d2fb88e3d6487590edb3",
+      "source_bytes": 21566,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity-002-controls.py"
+      ],
+      "source_sha256": "5a99b426f938b6bb97b828bde7e6e1e594316dd889b8f3026f31255608a2c6b3"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity-002-decoder-fix.diff.gz",
+      "gzip_bytes": 2875,
+      "gzip_sha256": "a7b0652ee9fe1460a91548fddbaafbb77c502a602396fb8a67777f6e4e2a9a3c",
+      "source_bytes": 8295,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity-002-decoder-fix.diff"
+      ],
+      "source_sha256": "133ac5821b29f85ad063962310052b243724bd74288b118076f523a4bf7d2b64"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity-002-handoff.json.gz",
+      "gzip_bytes": 874,
+      "gzip_sha256": "82babcfceaf540074ee3cb6985452fb71a31ed4cd14e9fcb35232d30c25663d7",
+      "source_bytes": 1967,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity-002-handoff.json"
+      ],
+      "source_sha256": "ec47dd8918a1c5a1ea6840887d904be16f63315fceae1976fd74f276d684964b"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity-002-protocol.json.gz",
+      "gzip_bytes": 6323,
+      "gzip_sha256": "10bb13fc71a048741b845217752c9439e273c174a12218cf953b16da38be549d",
+      "source_bytes": 14957,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity-002-protocol.json"
+      ],
+      "source_sha256": "199d6fabb223651d0b97d04a35124b3f871b57e0c4a6cbcca18963919f9d321b"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity-002-run-001/result.json.gz",
+      "gzip_bytes": 8430,
+      "gzip_sha256": "0f269cc8f0e5216b371294cd3ccf247cb9dbfdb70fcfbcaf69c04ec1934a9549",
+      "source_bytes": 402241,
+      "source_categories": [
+        "identity002-runtime"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity-002-run-001/result.json"
+      ],
+      "source_sha256": "4340bd72e680204885055a4b24998ac7adba8cc91ab58353f0f8b9de7043f69b"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity-002-static-proof.json.gz",
+      "gzip_bytes": 632,
+      "gzip_sha256": "24c6ca86c64b2f4c2231e8f68b1f77d5a255b9c2ab3c3263bc0d0cc1de509cc7",
+      "source_bytes": 1196,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity-002-static-proof.json"
+      ],
+      "source_sha256": "fc6fc3c1f3948bfb5255adfa06c29f4fb6a9031f441c2ce2103f8373336be791"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity-002.py.gz",
+      "gzip_bytes": 6907,
+      "gzip_sha256": "f0e7eb1b924ce82ac15f7f11dd7448a13f9b575c19c15fdc216d64a8c9ca4400",
+      "source_bytes": 21043,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity-002.py"
+      ],
+      "source_sha256": "c391f207206205d531d350678d2e7683e00cafabaf0f29c643fb1c5fbcbd540e"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity001-console.json.gz",
+      "gzip_bytes": 7429,
+      "gzip_sha256": "3f011c40852e34aa3cdfb308d6149258f253cbb5f2c0c190c4f1148fe5172aab",
+      "source_bytes": 445199,
+      "source_categories": [
+        "identity-failed-runtime"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity001-console.json"
+      ],
+      "source_sha256": "4ef7a14c504c31691565156e7696d3a69ef4ea484bc9ca36d6a566ddb5e9b0aa"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity001-draft-independent-review.json.gz",
+      "gzip_bytes": 1882,
+      "gzip_sha256": "52a091914780d62478d87de07eef9035e096c82106783c9571a3e7f40fac73a8",
+      "source_bytes": 3602,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity001-draft-independent-review.json"
+      ],
+      "source_sha256": "530d45f6ad7d582bab3e079ea96e5b75d95d5f1f51430e8980a45752ecdc3771"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity001-failure-independent-audit.json.gz",
+      "gzip_bytes": 3041,
+      "gzip_sha256": "3b2d36ee8c3b0635507dad9c18a7a4d447dbffdea0fb67bd09f0b089d212511b",
+      "source_bytes": 18173,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity001-failure-independent-audit.json"
+      ],
+      "source_sha256": "29b063bec0c2053a655a57c1353a823b1569191ec7673f74c468744cdfa13574"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity001-final-independent-review.json.gz",
+      "gzip_bytes": 2871,
+      "gzip_sha256": "66e14364c960f364fed611ff7cc2d560dd06e96529dc8d393d0973aada24897e",
+      "source_bytes": 6247,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity001-final-independent-review.json"
+      ],
+      "source_sha256": "0badccdb0732e2b68935400bb63974461626bb2f6a3de4a6ba096641090dbbfe"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity001-root-controls.json.gz",
+      "gzip_bytes": 1195,
+      "gzip_sha256": "38b937dd0d66bc6c9709a7982ed68f4d41b9c64b94ac44c02a8b020e4c3b0812",
+      "source_bytes": 3555,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity001-root-controls.json"
+      ],
+      "source_sha256": "c24e6bbbc34df8305e8b75ceb7365aa665bb21bf179d941b231b4042979e4a4c"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity001-root-run-authorization.json.gz",
+      "gzip_bytes": 721,
+      "gzip_sha256": "81ba49c4cf460eb9c906bdde3b32cc0776faecc17265f72f73936a8591f42b02",
+      "source_bytes": 1185,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity001-root-run-authorization.json"
+      ],
+      "source_sha256": "7bbdb258d4cdd3133eb3ee3bf05504aaebdc288b38f1e1716addb216161b0103"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity001-root-source-review.json.gz",
+      "gzip_bytes": 1028,
+      "gzip_sha256": "d4965bdc7dd56843013050a74ee98a2bbfe02b2319ab1abb0b727a38b2db06e5",
+      "source_bytes": 1959,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity001-root-source-review.json"
+      ],
+      "source_sha256": "9adcccdbc882f9ccb40d9f16877bbb9d12869ac98976e05989e1a8680660139a"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity002-console.json.gz",
+      "gzip_bytes": 9061,
+      "gzip_sha256": "977c0d0988f312cf1d3573fcfef5ba5ee530c4699aeb2552066674c38fccef06",
+      "source_bytes": 450513,
+      "source_categories": [
+        "identity002-runtime"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity002-console.json"
+      ],
+      "source_sha256": "c41467bcd28ab735f00f67ec145b415ebd36f49550302db076e5f6d7e8731782"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity002-independent-actual-audit.json.gz",
+      "gzip_bytes": 2339,
+      "gzip_sha256": "d3b796c589d841adc5de06d953315281602dbfb6177b1b8738006f01a76c97de",
+      "source_bytes": 5866,
+      "source_categories": [
+        "Completed independent actual002 audit/rootreadout"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity002-independent-actual-audit.json"
+      ],
+      "source_sha256": "dd2abff3c2a42dc6e905f25ed0c64f6cbf3681e2349a3ba14899662ed2a1f3de"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity002-independent-source-review.json.gz",
+      "gzip_bytes": 2518,
+      "gzip_sha256": "e2d3df1e7134a8b5eac8360dc2463def8c7269eba0eb6288fd4152b502bd141d",
+      "source_bytes": 5574,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity002-independent-source-review.json"
+      ],
+      "source_sha256": "e2f765c4e0985355d7dccb99fdeb80d972e64e3c81b44af3eeedd8588f27dce9"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity002-root-actual-review.json.gz",
+      "gzip_bytes": 713,
+      "gzip_sha256": "fcc9ab2530eeff068a6223c5a0a319e2cf0b66d523c7c69dd0b0e56c8b0f408b",
+      "source_bytes": 1209,
+      "source_categories": [
+        "Completed independent actual002 audit/rootreadout"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity002-root-actual-review.json"
+      ],
+      "source_sha256": "880079b5e7b9bd49f611ecd324dd831556fb75a89cc383fb31bac5aaf72d4bd6"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity002-root-controls.json.gz",
+      "gzip_bytes": 1295,
+      "gzip_sha256": "c18e7e6e26dfe2324758ff530aae5c31d1bde8e41c2622d545bf3a82a98ccdc3",
+      "source_bytes": 3806,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity002-root-controls.json"
+      ],
+      "source_sha256": "2dbda5657ad6c513ee3fee0d84b000e935603fd848d5dd7fa58f4cc0830f10f7"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity002-root-run-authorization.json.gz",
+      "gzip_bytes": 902,
+      "gzip_sha256": "1b9ee79fa2381d0956ccdc5a0db88fb11ef5a85df690af064b208de8768a658a",
+      "source_bytes": 1492,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity002-root-run-authorization.json"
+      ],
+      "source_sha256": "e32fdd146fe94635c3c49e415603d72aa915c9880c1f8e874e8e11f342a32e3f"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-git-identity002-root-source-review.json.gz",
+      "gzip_bytes": 798,
+      "gzip_sha256": "b587d81927d979fdc1ddb68644d2d706d5ca4425b1818b6e5c9a0b20fad2b2a7",
+      "source_bytes": 1357,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-git-identity002-root-source-review.json"
+      ],
+      "source_sha256": "c352c046401a0670ce9c1020eb4674981331efc030e5ab1dbef1d5bd604b5b3f"
+    },
+    {
+      "file": "audit-and-source/halo-trufflehog-circleci-v1-4ef51.go.gz",
+      "gzip_bytes": 1331,
+      "gzip_sha256": "040267e5aad555e2c408e4814a44ec04e4eea04e5911b93a0161d3d96eac0d99",
+      "source_bytes": 3010,
+      "source_categories": [
+        "public-primary"
+      ],
+      "source_paths": [
+        "/tmp/halo-trufflehog-circleci-v1-4ef51.go"
+      ],
+      "source_sha256": "91ec1aef0f92a6cec904cb1472842d1afd97e128c11f61171b0141ef0492feab"
+    },
+    {
+      "file": "audit-and-source/halo-trufflehog-circleci-v2-4ef51.go.gz",
+      "gzip_bytes": 1041,
+      "gzip_sha256": "87537989227e9011474ca0d4a80141b57faf364e4d0d65fca4e0a1f8a4f4e859",
+      "source_bytes": 2305,
+      "source_categories": [
+        "public-primary"
+      ],
+      "source_paths": [
+        "/tmp/halo-trufflehog-circleci-v2-4ef51.go"
+      ],
+      "source_sha256": "5fc24397544e7c5f08853b9a2619d965b50afcfae5def19d2d5a16114db2af12"
+    },
+    {
+      "file": "audit-and-source/halo-trufflehog-decoder-dedup-root-review.json.gz",
+      "gzip_bytes": 680,
+      "gzip_sha256": "2d177612b725d1e3cce7e3f7dec4a920db8b1b5501743714d9d82ebd546e39e4",
+      "source_bytes": 1120,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trufflehog-decoder-dedup-root-review.json"
+      ],
+      "source_sha256": "e33adfbdc6a2cafd73b4bc72da69513223a472b5e25821df536d0c58b54d2c1c"
+    },
+    {
+      "file": "audit-and-source/halo-trufflehog-decoder-dedup-source-review.json.gz",
+      "gzip_bytes": 3428,
+      "gzip_sha256": "05a32f9725525dace6a942a3d0810906f34e016d1846827ac3a15018e8268042",
+      "source_bytes": 8936,
+      "source_categories": [
+        "source-and-reviews"
+      ],
+      "source_paths": [
+        "/tmp/halo-trufflehog-decoder-dedup-source-review.json"
+      ],
+      "source_sha256": "7c81cb5be66efdf0a259ae19f5b5f36cd09bdad1087020555d6184a550e56c26"
+    },
+    {
+      "file": "audit-and-source/halo-trufflehog-decoder-dedup-source/docs/concurrency.md.gz",
+      "gzip_bytes": 740,
+      "gzip_sha256": "7d713d5e3a8309a2600297c740a4d40d5d535a8f2e2c33db90cf0ab0a8369fd1",
+      "source_bytes": 2290,
+      "source_categories": [
+        "public-primary"
+      ],
+      "source_paths": [
+        "/tmp/halo-trufflehog-decoder-dedup-source/docs/concurrency.md"
+      ],
+      "source_sha256": "c5ddaffdbf77581e1eb00666a393fdf5c87ae5a0f7c3e7ebfbfa6f5ff21fd04c"
+    },
+    {
+      "file": "audit-and-source/halo-trufflehog-decoder-dedup-source/docs/process_flow.md.gz",
+      "gzip_bytes": 1437,
+      "gzip_sha256": "b2cbca144b9a3551ee6d6cec7453ae0a07e54a65fa1e5f31dda95e329adb685d",
+      "source_bytes": 3979,
+      "source_categories": [
+        "public-primary"
+      ],
+      "source_paths": [
+        "/tmp/halo-trufflehog-decoder-dedup-source/docs/process_flow.md"
+      ],
+      "source_sha256": "781df0087a1dba0c64d02fa14c8092c2a73300039da9a0bb2444f4b9f2f53622"
+    },
+    {
+      "file": "audit-and-source/halo-trufflehog-decoder-dedup-source/main.go.gz",
+      "gzip_bytes": 18294,
+      "gzip_sha256": "fdda51d3bcccc57523c9c0a89ac2b09bfe1f078e6eadfd39b6c93f0a4dbb99d9",
+      "source_bytes": 71772,
+      "source_categories": [
+        "public-primary"
+      ],
+      "source_paths": [
+        "/tmp/halo-trufflehog-decoder-dedup-source/main.go"
+      ],
+      "source_sha256": "193d3211a16a6583a6a80a80e749b500eafe4c494a22b1ed1bb4a664d8e6514f"
+    },
+    {
+      "file": "audit-and-source/halo-trufflehog-decoder-dedup-source/pkg/verificationcache/verification_cache.go.gz",
+      "gzip_bytes": 2474,
+      "gzip_sha256": "44b7c381ef3fc019cc9c676f07bb532f70218aba1493f032ffe21bc94b01a2ed",
+      "source_bytes": 8269,
+      "source_categories": [
+        "public-primary"
+      ],
+      "source_paths": [
+        "/tmp/halo-trufflehog-decoder-dedup-source/pkg/verificationcache/verification_cache.go"
+      ],
+      "source_sha256": "97f98c2c3211cae1d0dc603e2aa757713bf7d9399858e76326486e3caa30f3ed"
+    },
+    {
+      "file": "audit-and-source/halo-trufflehog-detector-type-4ef51.pb.go.gz",
+      "gzip_bytes": 47800,
+      "gzip_sha256": "7a6ac77a73aefb72885308423f4127314c52ba136070d8cd55869b2d0c7bf22d",
+      "source_bytes": 253412,
+      "source_categories": [
+        "public-primary"
+      ],
+      "source_paths": [
+        "/tmp/halo-trufflehog-detector-type-4ef51.pb.go"
+      ],
+      "source_sha256": "901522a319ab24147b9cd04166e5d4db6c7d25fa542d20bd801aed47bb1d5509"
+    },
+    {
+      "file": "audit-and-source/halo-trufflehog-engine-defaults-4ef51.go.gz",
+      "gzip_bytes": 12103,
+      "gzip_sha256": "59ab93562fbe24b345bc4d079c8397a29ae3f4938cb7d5f2e75101a4bfab45bd",
+      "source_bytes": 91838,
+      "source_categories": [
+        "public-primary"
+      ],
+      "source_paths": [
+        "/tmp/halo-trufflehog-engine-defaults-4ef51.go"
+      ],
+      "source_sha256": "5f8b6b6e4e5ee9be017d7588ef3069671bbeaad5f7fdf82cf73b9400c8563f9a"
+    },
+    {
+      "file": "audit-and-source/halo-trufflehog-line-attribution-source/pkg/decoders/decoders.go.gz",
+      "gzip_bytes": 634,
+      "gzip_sha256": "f2b823dcae154cb139e66dfeff3b07713176b485e414138476fc545d3225f519",
+      "source_bytes": 1221,
+      "source_categories": [
+        "public-primary"
+      ],
+      "source_paths": [
+        "/tmp/halo-trufflehog-line-attribution-source/pkg/decoders/decoders.go"
+      ],
+      "source_sha256": "f7165e9e32c0773c830a61ce6579f2c775fb2a582a75ccd610ed50f92582b5b1"
+    },
+    {
+      "file": "audit-and-source/halo-trufflehog-line-attribution-source/pkg/decoders/escaped_unicode.go.gz",
+      "gzip_bytes": 4012,
+      "gzip_sha256": "e615e127bc945a798f6df70bc26918ddc3b68ebda8583e7cb9de15bfab57df94",
+      "source_bytes": 11719,
+      "source_categories": [
+        "public-primary"
+      ],
+      "source_paths": [
+        "/tmp/halo-trufflehog-line-attribution-source/pkg/decoders/escaped_unicode.go"
+      ],
+      "source_sha256": "74379b9dea866cd1b083dece079e0011d45307668e059612d0e77e142cc282a0"
+    },
+    {
+      "file": "audit-and-source/halo-trufflehog-line-attribution-source/pkg/decoders/utf8.go.gz",
+      "gzip_bytes": 1269,
+      "gzip_sha256": "1517307ab5322498c444b7805eb8bf7c5f0cef5593bd5a972ec4208b2ea8a48e",
+      "source_bytes": 2863,
+      "source_categories": [
+        "public-primary"
+      ],
+      "source_paths": [
+        "/tmp/halo-trufflehog-line-attribution-source/pkg/decoders/utf8.go"
+      ],
+      "source_sha256": "d4fe1172176a123d062290a4213e8c4bb0a7e5acc262b3b9905d9a19dcf1fe10"
+    },
+    {
+      "file": "audit-and-source/halo-trufflehog-line-attribution-source/pkg/detectors/detectors.go.gz",
+      "gzip_bytes": 5800,
+      "gzip_sha256": "47ab553fb05f9bb6266a78ec3fbe9cc841c39ceec81b91f40f5284b11b48ad77",
+      "source_bytes": 16568,
+      "source_categories": [
+        "public-primary"
+      ],
+      "source_paths": [
+        "/tmp/halo-trufflehog-line-attribution-source/pkg/detectors/detectors.go"
+      ],
+      "source_sha256": "dce3875a48e9c7c98c14cb3a5a54ed0099559cb43ca1044e391ec23a3dcbe64c"
+    },
+    {
+      "file": "audit-and-source/halo-trufflehog-line-attribution-source/pkg/engine/engine.go.gz",
+      "gzip_bytes": 18891,
+      "gzip_sha256": "79e0aa56c64b2240ca15d45893082b0735edc164f5c0c98527122be3e94fac74",
+      "source_bytes": 67513,
+      "source_categories": [
+        "public-primary"
+      ],
+      "source_paths": [
+        "/tmp/halo-trufflehog-line-attribution-source/pkg/engine/engine.go"
+      ],
+      "source_sha256": "efccffe3b5b450609217b8350e50ff420aa1fc62b090a781e03444d7b4b646e2"
+    },
+    {
+      "file": "audit-and-source/halo-trufflehog-line-attribution-source/pkg/output/json.go.gz",
+      "gzip_bytes": 1047,
+      "gzip_sha256": "dc0b378d8405e58487dc824c81c662a8c56b6b6e6482c9a2cecf3122501fd7b4",
+      "source_bytes": 3102,
+      "source_categories": [
+        "public-primary"
+      ],
+      "source_paths": [
+        "/tmp/halo-trufflehog-line-attribution-source/pkg/output/json.go"
+      ],
+      "source_sha256": "2f6b16fd0e984fd7e14d317fd0f5e8c837e310cc67c691865bf0022e7c07a980"
+    },
+    {
+      "file": "audit-and-source/halo-trufflehog-tree-4ef51-public.json.gz",
+      "gzip_bytes": 185848,
+      "gzip_sha256": "8ed2a59fe0f96f2d23f8b907975563d3dd4355327e3a8deb19f38dd3b54fbdb8",
+      "source_bytes": 1474742,
+      "source_categories": [
+        "public-primary"
+      ],
+      "source_paths": [
+        "/tmp/halo-trufflehog-tree-4ef51-public.json"
+      ],
+      "source_sha256": "0696473fd8a759659c76ffb193f794bde31e72f64e5522f164dd1464a6196ea4"
+    },
+    {
+      "file": "audit-and-source/halo-trufflehog-v31001-tag-current-primary.json.gz",
+      "gzip_bytes": 234,
+      "gzip_sha256": "8da128924ddfd21126cf7b175a78daab5974104f50a4a6118b84572562ad4620",
+      "source_bytes": 404,
+      "source_categories": [
+        "public-primary"
+      ],
+      "source_paths": [
+        "/tmp/halo-trufflehog-v31001-tag-current-primary.json"
+      ],
+      "source_sha256": "4aeebbca8c51577ba2ea5fbd40abeaeb8bc0b0861d1c5f52fd96282d437483f2"
+    }
+  ],
+  "interpretation": [
+    "Full census128/183 with118individuallyaccepted/10protectedrefusals. Prior blockeddecoderlabels9PLAIN/1ESCAPED are observations, not invariant identities. Individualmapping is not a joint residual plan.",
+    "Preserved001 failed public_metadata_cohort_changed; final ref/source checks unreached and partial proofcounts incomplete. No retrospective pass.",
+    "Completed002 independentlyaudited:128/183,118/10,9strictv1/8localcommits/7publicbase,all10contextunresolved andoriginallyblocked. HTMLstrictproof remainsfalse. Finalendpoint checks sourcebound, not independentrawcatalogreplay/continuousimmutability; root observedexit0 with no separatehostexitfile.",
+    "Decoderlabel can vary for equal cross-decoderdedup keys; metadata matching ignores ordinalanddecoder only, not locator/carrier/detector/outcome/reason/multiplicities. It does not prove full prior/current subjectequality.",
+    "Publicwriteup current55e6 bytes reviewed by ebab but remainunpublished; packing sourcehypothesis is unmeasured. SelectedCPU+19.6% unchanged. No new scan/redaction/exception/export/privacycertificate."
+  ],
+  "prior_archives_unchanged": {
+    "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/profile002-trace-analysis-001/index.json": "ac1ea2b67bc121ad0e0d4438a207c65f754af294dad0dc51a8a928aeee511410"
+  },
+  "run_id": "trajectory-census-identity-and-next-step-001",
+  "schema": 1,
+  "scope": "Exact frozen allowlisted source and bounded CPU metadata only; raw-byte dedup retains every source alias.",
+  "source_plan_sha256": "f431f5bc1379f325ecb020979758858c33f6e4a53c725d1af4795bad90e2c5e3",
+  "status": "completed_count_only_census_and_identity_observations_all_contexts_unresolved",
+  "totals": {
+    "external_reference_aliases": 6,
+    "gzip_bytes": 589806,
+    "payloads": 81,
+    "source_bytes": 5395027,
+    "source_path_aliases": 81
+  },
+  "verification": {
+    "gzip_filename": "",
+    "gzip_mtime": 0,
+    "known_fabricated_source_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 4,
+      "swarm_or_jwt": 0
+    },
+    "pattern_scope": "Correctly escaped byte regexes with fabricated positive/negative controls; no universal secret-free/privacy certificate.",
+    "source_aliases_exact": true,
+    "targeted_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 4,
+      "swarm_or_jwt": 0
+    },
+    "unexpected_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    }
+  }
+}

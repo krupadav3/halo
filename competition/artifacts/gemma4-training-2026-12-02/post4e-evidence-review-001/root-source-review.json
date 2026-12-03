@@ -1,0 +1,33 @@
+{
+  "status": "root_archive_source_scope_review_passed",
+  "writer_sha256": "b040137f49f54af07e1e65017d3e0e56505280a6c702926b1dc2118f367283be",
+  "execution_plan_sha256": "f431f5bc1379f325ecb020979758858c33f6e4a53c725d1af4795bad90e2c5e3",
+  "scope": "Full predecessor writer read plus focused successor diff/protocol/allowlist reviewed; all87exact input hashes/sizes verified. No writer import or execution in this review.",
+  "changed_definitions": [
+    "require_bytes",
+    "build",
+    "main"
+  ],
+  "unchanged_definitions": [
+    "digest",
+    "detector_controls",
+    "reject_finding_fields",
+    "packed_bytes"
+  ],
+  "privacy_observation": {
+    "targeted_patterns": 9,
+    "raw_pem_test_header_matches": 4,
+    "known_fabricated_pem_header_matches": 4,
+    "unexpected_targeted_matches": 0,
+    "exemptions": "Two exact header marker occurrences in exact reviewed writerb040 and two in exact reviewed diffcaaa. Sourcehash and exactcount pinned in externally supplied reviewed plan. No other pattern shape discounted."
+  },
+  "scope_limits": [
+    "Targeted patterns and allowlist are not a universal privacy certificate.",
+    "No native role/eventJSONL, raw findings, Gitcatalog/refvalues, model/data/cache/trace/pickle/auth/binary tools allowed.",
+    "All sources built/checked before output creation; later failure may leave partial newarchive and is preserved.",
+    "Leaf symlinks refused; no claim of adversarial filesystem-race protection.",
+    "Selectedbranch history budget differs from allref aggregate."
+  ],
+  "controls_source_sha256": "a5c9e11fd023e3e4808b4507f14f91f5e54bbabc9d58658d3361dbba89fae6ae",
+  "authorization": "Wait for independent frozen writer review; then root fabricated controls and one metadata-only dryrun. Repository write separately gated after actual dryrun/output-size inspection."
+}

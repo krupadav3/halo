@@ -1,0 +1,24 @@
+{
+  "status": "root_authorized_one_private_archive_write",
+  "writer_sha256": "b040137f49f54af07e1e65017d3e0e56505280a6c702926b1dc2118f367283be",
+  "execution_plan_sha256": "f431f5bc1379f325ecb020979758858c33f6e4a53c725d1af4795bad90e2c5e3",
+  "root_source_review_sha256": "992815884463bf239f291251644971624ec41df859546b9c3ae06425da6022ce",
+  "peer_source_review_sha256": "7a9b257a4522696c9c3a2af8df31a55d5d9cde76ac7723494f6a884f7c89d00b",
+  "fabricated_controls": 22,
+  "controls_receipt_sha256": "8741abd38f399527a3423e808e986fa6fad51b86b0e06bd8efdb3c55e8144ebd",
+  "dryrun_summary_sha256": "9b0e1a412c211b8fa820d0a94aed00922fc1ee568ac8a9ceb135cf56875d88f8",
+  "expected_archive_index_sha256": "26b26ddffb6ce3bb46c1c581d3a6c7a2b5217ea676ca97f46460310ee97edf89",
+  "planned_archive_bytes": 637885,
+  "selected_history_before_write_bytes": 94007750,
+  "additional_review_sidecars_budget_bytes": 150000,
+  "projected_selected_history_upper_bound_bytes": 94795635,
+  "target": "competition/artifacts/gemma4-training-2026-12-02/trajectory-census-identity-and-next-step-001",
+  "sidecars": "Retain exact execution adapter, handoff, reviews, controls and dryrun/write metadata in an independently indexed sibling.",
+  "limits": [
+    "Only reviewed metadata/source allowlist; no roleJSONL/finding/model/data/auth/catalog bodies.",
+    "Four known fabricated header strings are exact sourcehash/count exceptions, not allzero privacy.",
+    "Allrefs aggregate remains over100MB; selectedbranch scope is distinct.",
+    "No runtime/manifest/protected/dependency change, publicpublication or final_review.",
+    "Verify actual gzip/raw/source aliases and exact output set before commit."
+  ]
+}

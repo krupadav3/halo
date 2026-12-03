@@ -1,0 +1,32 @@
+{
+  "status": "root_actual_archive_and_sidecars_verified",
+  "archive_index_sha256": "26b26ddffb6ce3bb46c1c581d3a6c7a2b5217ea676ca97f46460310ee97edf89",
+  "sidecar_index_sha256": "571154c1e3d54265e729b3f317f1896ce9126599f01afa19b570d4bb9a8586d4",
+  "archive_payloads": 81,
+  "archive_aliases": 81,
+  "external_prior_references": 6,
+  "sidecar_files": 15,
+  "all_gzip_raw_source_and_stored_hashes_sizes_and_aliases_match": true,
+  "exact_output_sets_and_no_symlinks": true,
+  "archive_bytes": 637885,
+  "sidecar_bytes": 61495,
+  "targeted_pattern_counts": {
+    "modal": 0,
+    "baseten": 0,
+    "hf": 0,
+    "openai": 0,
+    "github": 0,
+    "aws_access_id": 0,
+    "pem_private_key": 5,
+    "bearer_value": 0,
+    "swarm_or_jwt": 0
+  },
+  "known_fabricated_test_header_count": 5,
+  "unexpected_targeted_matches": 0,
+  "scope": "Every new archive payload/reference and15sidecar exactbytes checked. Fullsource aliasbytes retained; no private session/finding/model/data/auth/catalog values included.",
+  "limits": [
+    "Five testheaders are exacthash/count allowances (2writer+2diff+1controls), not a claim of allzero patterns or universal privacy.",
+    "Selectedbranch and allref history sizes differ.",
+    "No redaction exception, export, final_review or publication."
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "status": "passed_static_writer_plan_review_ready_for_root_controls_and_dryrun",
+  "blockers": [],
+  "reviewer_executed_writer_controls_dryrun_or_compression": false,
+  "handoff": {
+    "path": "/tmp/halo-archive-post4e-handoff.json",
+    "sha256": "61c581b08cf2ca707c539415f38e29380d28faf335104f790ed2fd608d23fa02",
+    "bytes": 1319
+  },
+  "verified_packet_pins": {
+    "writer": {
+      "path": "/tmp/halo-archive-post4e.py",
+      "bytes": 12557,
+      "sha256": "b040137f49f54af07e1e65017d3e0e56505280a6c702926b1dc2118f367283be"
+    },
+    "execution_plan": {
+      "path": "/tmp/halo-post4e-archive-execution-plan.json",
+      "bytes": 33858,
+      "sha256": "f431f5bc1379f325ecb020979758858c33f6e4a53c725d1af4795bad90e2c5e3"
+    },
+    "protocol": {
+      "path": "/tmp/halo-archive-post4e-protocol.json",
+      "bytes": 4463,
+      "sha256": "521fcdce40c19b205cb4b6f36e963dbb7526a617aa50acabb186a6859f71b398"
+    },
+    "diff": {
+      "path": "/tmp/halo-archive-post4e-reuse.diff",
+      "bytes": 6873,
+      "sha256": "caaa6ae73f1b6c5fd045b7f81c4a4add9ee77b76b896e582dfea6082f7836dd4"
+    },
+    "static_proof": {
+      "path": "/tmp/halo-archive-post4e-static-proof.json",
+      "bytes": 901,
+      "sha256": "0966a6f3fc8a67cca5866df950d6968f9e901d42656c84aaf22d36f5ab202368"
+    },
+    "preserved_writer": {
+      "path": "/tmp/halo-archive-followup003.py",
+      "bytes": 11967,
+      "sha256": "65c4687cac1e56441a87456667dd9435147190e213295eb12b0faaddab14e315"
+    }
+  },
+  "source_delta": {
+    "changed_functions": [
+      "require_bytes",
+      "build",
+      "main"
+    ],
+    "AST_identical_functions": [
+      "digest",
+      "detector_controls",
+      "reject_finding_fields",
+      "packed_bytes"
+    ],
+    "approved_behavior": "Oneexplicit externallySHA-bound executionplan;exactonearchive;.gopublicsource suffix;threefixedconsolebasenames;sourcehash/exactcount-pinned fabricatedPEMheaderexception. Existing deterministicgzip/aliasdedup/strictsourcebeforeafter/roundtrip behavior retained.",
+    "no_execution": "Fullwriter/delta/protocol and controls read; static AST/hash/JSON checks only, no importedauthoredmodule/main/build/control calls."
+  },
+  "inventory_verified": {
+    "input_paths": 87,
+    "original003inventory_entries_preserved_exactbytes_sha": 81,
+    "additions": 6,
+    "input_bytes_including_aliases": 5395027,
+    "largest_input_bytes": 1474742,
+    "suffix_counts": {
+      ".json": 51,
+      ".diff": 5,
+      ".py": 10,
+      ".txt": 1,
+      ".stderr": 6,
+      ".go": 12,
+      ".md": 2
+    },
+    "paths": "Allfixed/tmp regularfiles, noleafsymlink;exactsourcebytes/SHA and<2MiB each; archive member namesrelative/.gz/no.. andunique.",
+    "scope": "Only approvedsource/publicprimary/countordinalbooleanmetadata; no nativeJSONL/image/ZIP/model/data/cache/pickle/rawtrace/auth/toolbinary/findingvalues. Final002dd2ab/root8800,failed00170f4 andoldprecohorthistory preserved. Current55e6writeup/ebab qualification retained."
+  },
+  "privacy_checks": {
+    "JSON_documents_independently_checked": 51,
+    "forbidden_finding_containers_absent": true,
+    "nine_regexes": "Independently extracted constant bytepatterns via AST,notauthoredcontrols; inspected approvedinputbytes withcount-only outcomes.",
+    "raw_counts": {
+      "modal": 0,
+      "baseten": 0,
+      "hf": 0,
+      "openai": 0,
+      "github": 0,
+      "aws_access_id": 0,
+      "pem_private_key": 4,
+      "bearer_value": 0,
+      "swarm_or_jwt": 0
+    },
+    "fabricated_exception": "Exactly2literalBEGIN PRIVATE KEY headers inwriterb040 and2indiffcaaa. Exceptionmap has onlythose2exactsourcehashes andcounts;otherheaderforms/count/hash mismatchesremainunexpected. Noactualkeybody exemption orarbitraryinputtrust.",
+    "unexpected_counts_all_zero": true,
+    "qualification": "These narrowcontrols/fieldguards/sourceallowlist checks are not a universalprivacy orsecretfreecertificate."
+  },
+  "determinism_and_validation": {
+    "source": "gzip filenameempty/mtime0/compresslevel9, stableinput/member sorting, exactbytehash+lengthdedup retainingaliases andmetadatareferences.",
+    "prior": "ac1eaindexhash verified;onlyemptybyteSHA allowed forreference. Runtimebuildvalidates referencedstoredgziphash/size andexactdecompressedraw; nootherpriorreuse. Actualpayloadvalidation willoccurrootdryrun.",
+    "write_order": "Allinputs/sourcepins/patternchecks/gzipbuild occurbeforeoutputdirectorycreation. Existingtarget/leafsymlinkreject,exclusivefiles andpostwritegzip/raw/sourcealiaschecks retained. Laterfailurecanleavepartialnewarchive; inheritedparent-route/race limitations explicitlyqualified."
+  },
+  "controls_static_sanity": {
+    "path": "/tmp/halo-archive-post4e-root-controls.py",
+    "sha256": "a5c9e11fd023e3e4808b4507f14f91f5e54bbabc9d58658d3361dbba89fae6ae",
+    "bytes": 6262,
+    "verdict": "Noissuefound: extractsactualstdlibfunctions; fabricatedtemporaryfiles only. Coversninepatternpositive+negative,sixnestedforbiddenfields,nativesignature/JSONL/hashreject,Go/threeconsoleframepositives,exactvswrongPEMcount/hash,aliasdedup andgzipdeterminism. Nohelpermain/privateinput/provider invoked byreviewer."
+  },
+  "retention_note": {
+    "severity": "nonblocking_for_controls_dryrun",
+    "finding": "Exactf431executionadapter JSON is notoneof87payloadinputs;itsSHAonly isstoredinindex. Historical003inventory is included.",
+    "recommendation": "Retain actualexecutionadapter/handoff/review bytes through aseparatelyindexedmetadataappend/receipt afterwritercompletion, avoidinginputselfhashcycle. Rootownsfinalarchiveintegration."
+  },
+  "limits": [
+    "No repo/outputarchive writes,actualwriter/control/dryrun/compression/scanner/provider/Git execution byreviewer.",
+    "Read approvedallowlisted source/metadata only; no privatefinding/nativebodies.",
+    "No publication/release/privacyexception approval. Selected19.6%unchanged;sourcehypothesis unmeasured andidentitycontexts unresolved.",
+    "Archiveestimate/historyscope not recomputed; selectedsubmissionhistory andallrefs remain different scopes."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "count": 22,
+  "checks": [
+    "nine_detector_positive_and_ordinary_negative_controls",
+    "nested_Raw_blocked",
+    "nested_RawV2_blocked",
+    "nested_SecretParts_blocked",
+    "nested_Redacted_blocked",
+    "nested_ExtraData_blocked",
+    "nested_StructuredData_blocked",
+    "ordinary_metadata_accepted",
+    "finding_json_file_blocked_before_archival",
+    "native_session_json_signature_blocked",
+    "jsonl_suffix_blocked",
+    "pinned_public_source_suffix_supported",
+    "wrong_source_hash_blocked",
+    "fixed_count_console_multidocument_json_supported",
+    "untrusted_pem_header_still_blocks",
+    "pinned_public_go_suffix_supported",
+    "three_exact_new_console_names_support_bounded_json_framing",
+    "only_exact_source_hash_and_exact_fabricated_marker_count_allowed",
+    "wrong_fabricated_marker_count_blocks",
+    "wrong_fabricated_source_hash_blocks",
+    "within_archive_dedup_preserves_both_exact_source_aliases",
+    "gzip_filename_and_mtime_zero_roundtrip_reproducible"
+  ],
+  "writer_sha256": "b040137f49f54af07e1e65017d3e0e56505280a6c702926b1dc2118f367283be",
+  "scope": "Extracted actual stdlib functions with fabricated local inputs only; no private bodies/provider/repo or archive writes."
+}

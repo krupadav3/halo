@@ -1,0 +1,44 @@
+{
+  "status": "passed_independent_written_archive_audit",
+  "blockers": [],
+  "archive": {
+    "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory-census-identity-and-next-step-001",
+    "index_sha256": "26b26ddffb6ce3bb46c1c581d3a6c7a2b5217ea676ca97f46460310ee97edf89",
+    "index_bytes": 48079,
+    "payloads": 81,
+    "source_aliases": 81,
+    "linked_prior_empty_aliases": 6,
+    "regular_files_total": 82,
+    "directories": 16,
+    "all_files_mode": "0644",
+    "symlinks": 0,
+    "gzip_bytes": 589806,
+    "uncompressed_payload_bytes": 5395027,
+    "total_stored_bytes": 637885
+  },
+  "verification": [
+    "Exact82file inventory equalsindex+81namedpayloads;noextra files/links.",
+    "All81gzip compressedbytes/SHA,CRCdecompression,rawbytes/SHA andsourcealias exactbyteequality pass.",
+    "Allgzip headers havecompressionmethod8/nooptionalfilename/zeroMTime;writerdeterministic settings andexacthashpins retained. No recompression performed.",
+    "All87planaliases andcategoriesaccounted for:81ownpayloadaliases+6emptyreferences. Frozenf431executionplan hash matchesindex.source_plan_sha256.",
+    "All6priorreferences resolve toexactunchangedac1eaindex andstored9ceffb73emptygzip;compressedhash/size/rawhash/size/content verified againstpriorindex andactualemptyaliases.",
+    "Archival001result remainsincomplete/public_metadata_cohort_changed withexact70f4bytes;002remainsgit_identity_counterexperiment_complete/exact4340bytes. No retrospectivepass/exception/export inferred."
+  ],
+  "old_archive_scope": {
+    "tracked_HEAD": "4e49c411e9895e90a0054d788b469ac8c1a661bb",
+    "git_diff_HEAD_competition_artifacts_empty": true,
+    "interpretation": "No existingtracked artifact differs fromHEAD atobservation;linkedprior index/payload additionallyhashverified. This is notafreshalloldarchivebodyreplay orclaimaboutuntrackeddirectories."
+  },
+  "source_reviews": {
+    "frozen_writer_review_sha256": "7a9b257a4522696c9c3a2af8df31a55d5d9cde76ac7723494f6a884f7c89d00b",
+    "writer_sha256": "b040137f49f54af07e1e65017d3e0e56505280a6c702926b1dc2118f367283be",
+    "plan_sha256": "f431f5bc1379f325ecb020979758858c33f6e4a53c725d1af4795bad90e2c5e3"
+  },
+  "truth_and_limits": [
+    "Archiveinterpretation retains118individualacceptances/10protectedrefusals and9strict/8local/7publicidentityobservations withallcontextsunresolved. It establishesnojointmapping/redactionexception/privacycertificate.",
+    "Unpublished55e6writeup andpackinghypothesis remainunpublished/unmeasured;selectedCPU19.6%unchanged.",
+    "Siblingreview-sidecars intentionallyoutside thisaudit;rootwasstillcreatingthem. No size/history/publicationapproval implied.",
+    "Onlyapprovedsource/countmetadataarchiveandaliasbytes read; noactualnativefinding/session/model/data/trace/cachebodies,scans/provider/Gitmutations orarchive/sourcechanges.",
+    "Earliernarrowpattern/privacyreviewisreferenced,notrerunasageneralscannerhere."
+  ]
+}

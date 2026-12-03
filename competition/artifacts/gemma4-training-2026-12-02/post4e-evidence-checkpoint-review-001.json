@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "status": "reviewed_private_evidence_checkpoint",
+  "archive": {
+    "index": "trajectory-census-identity-and-next-step-001/index.json",
+    "sha256": "26b26ddffb6ce3bb46c1c581d3a6c7a2b5217ea676ca97f46460310ee97edf89",
+    "payloads": 81,
+    "external_references": 6,
+    "bytes": 637885
+  },
+  "review_sidecars": {
+    "index": "post4e-evidence-review-001/index.json",
+    "sha256": "571154c1e3d54265e729b3f317f1896ce9126599f01afa19b570d4bb9a8586d4",
+    "files": 15,
+    "bytes": 61495,
+    "execution_plan_retained": true
+  },
+  "actual_verification_receipts": [
+    {
+      "file": "post4e-root-actual-archive-review-001.json",
+      "source_path": "/tmp/halo-post4e-root-actual-archive-review.json",
+      "bytes": 1278,
+      "sha256": "48ebbbe5b970e99038028138fabc7b0b5bcd7c5bc6fb8db22ee14b66861b1cd4"
+    },
+    {
+      "file": "post4e-archive-independent-audit-001.json",
+      "source_path": "/tmp/halo-post4e-written-archive-independent-audit.json",
+      "bytes": 2968,
+      "sha256": "7c312b2c12353c14d5c08d316fdd955080c180492c3663b3bddba85fd86dab4e"
+    },
+    {
+      "file": "post4e-sidecars-independent-audit-001.json",
+      "source_path": "/tmp/halo-post4e-review-sidecars-independent-audit.json",
+      "bytes": 1936,
+      "sha256": "4bf1d31a15cce1b447efb57744a07db3064b3ca8aa6a0f245e83f4a5577d1f80"
+    }
+  ],
+  "scope": "Root and independent reviewers verified every new payload/sourcealias/priorreference and sidecar. Exact output sets, gzip headers, raw/stored hashes and lengths match.",
+  "privacy": {
+    "known_fabricated_headers": 5,
+    "scope": "2exactwriter+2exactdiff+1exactrootcontrols, sourcehash/count bound; no unexpected targeted matches. This is not a general privacy certificate."
+  },
+  "measurement": "Selected CPU preparation result +19.6% remains unchanged. Packing review is unimplemented/unmeasured; isolated profiler guard is not promoted.",
+  "failures_and_limits": [
+    "Failed identity001 stays failed; completed002 establishes only current unit/commit identity observations.",
+    "All ten protected contexts remain unresolved, no acceptedjointmapping or export.",
+    "Krupa Windows006 scan is reported complete pending source/receipt bundle audit.",
+    "Selectedbranch history and allref aggregate are different scopes; allref aggregate is over100MB.",
+    "No manifest/runtime/dependency/referencekit/protectedpath change, final_review or public release."
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "archive_index_sha256": "26b26ddffb6ce3bb46c1c581d3a6c7a2b5217ea676ca97f46460310ee97edf89",
+  "execution_plan_sidecar": "execution-plan.json",
+  "files": [
+    {
+      "encoding": "exact_bytes",
+      "file": "execution-plan.json",
+      "source_bytes": 33858,
+      "source_path": "/tmp/halo-post4e-archive-execution-plan.json",
+      "source_sha256": "f431f5bc1379f325ecb020979758858c33f6e4a53c725d1af4795bad90e2c5e3",
+      "stored_bytes": 33858,
+      "stored_sha256": "f431f5bc1379f325ecb020979758858c33f6e4a53c725d1af4795bad90e2c5e3"
+    },
+    {
+      "encoding": "exact_bytes",
+      "file": "archive-handoff.json",
+      "source_bytes": 1319,
+      "source_path": "/tmp/halo-archive-post4e-handoff.json",
+      "source_sha256": "61c581b08cf2ca707c539415f38e29380d28faf335104f790ed2fd608d23fa02",
+      "stored_bytes": 1319,
+      "stored_sha256": "61c581b08cf2ca707c539415f38e29380d28faf335104f790ed2fd608d23fa02"
+    },
+    {
+      "encoding": "exact_bytes",
+      "file": "archive-source-review.json",
+      "source_bytes": 6044,
+      "source_path": "/tmp/halo-archive-post4e-independent-source-review.json",
+      "source_sha256": "7a9b257a4522696c9c3a2af8df31a55d5d9cde76ac7723494f6a884f7c89d00b",
+      "stored_bytes": 6044,
+      "stored_sha256": "7a9b257a4522696c9c3a2af8df31a55d5d9cde76ac7723494f6a884f7c89d00b"
+    },
+    {
+      "encoding": "exact_bytes",
+      "file": "root-source-review.json",
+      "source_bytes": 1831,
+      "source_path": "/tmp/halo-archive-post4e-root-source-review.json",
+      "source_sha256": "992815884463bf239f291251644971624ec41df859546b9c3ae06425da6022ce",
+      "stored_bytes": 1831,
+      "stored_sha256": "992815884463bf239f291251644971624ec41df859546b9c3ae06425da6022ce"
+    },
+    {
+      "encoding": "gzip_mtime0_emptyfilename",
+      "file": "root-controls.py.gz",
+      "source_bytes": 6262,
+      "source_path": "/tmp/halo-archive-post4e-root-controls.py",
+      "source_sha256": "a5c9e11fd023e3e4808b4507f14f91f5e54bbabc9d58658d3361dbba89fae6ae",
+      "stored_bytes": 2158,
+      "stored_sha256": "187cd09b8dd84a1c2d86add79c8147440c4adb66e553c2db447b990a11503f08"
+    },
+    {
+      "encoding": "exact_bytes",
+      "file": "root-controls.json",
+      "source_bytes": 1248,
+      "source_path": "/tmp/halo-archive-post4e-root-controls.json",
+      "source_sha256": "8741abd38f399527a3423e808e986fa6fad51b86b0e06bd8efdb3c55e8144ebd",
+      "stored_bytes": 1248,
+      "stored_sha256": "8741abd38f399527a3423e808e986fa6fad51b86b0e06bd8efdb3c55e8144ebd"
+    },
+    {
+      "encoding": "exact_bytes",
+      "file": "root-controls.stderr",
+      "source_bytes": 0,
+      "source_path": "/tmp/halo-archive-post4e-root-controls.stderr",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stored_bytes": 0,
+      "stored_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "encoding": "exact_bytes",
+      "file": "dryrun-summary.json",
+      "source_bytes": 1473,
+      "source_path": "/tmp/halo-post4e-archive-dryrun-001/plan-summary.json",
+      "source_sha256": "9b0e1a412c211b8fa820d0a94aed00922fc1ee568ac8a9ceb135cf56875d88f8",
+      "stored_bytes": 1473,
+      "stored_sha256": "9b0e1a412c211b8fa820d0a94aed00922fc1ee568ac8a9ceb135cf56875d88f8"
+    },
+    {
+      "encoding": "exact_bytes",
+      "file": "dryrun-console.json",
+      "source_bytes": 1325,
+      "source_path": "/tmp/halo-post4e-archive-dryrun-001-console.json",
+      "source_sha256": "6f82089a884b6f0a647f25239da84177d045129b73c894c45c641839536e18b8",
+      "stored_bytes": 1325,
+      "stored_sha256": "6f82089a884b6f0a647f25239da84177d045129b73c894c45c641839536e18b8"
+    },
+    {
+      "encoding": "exact_bytes",
+      "file": "dryrun-console.stderr",
+      "source_bytes": 0,
+      "source_path": "/tmp/halo-post4e-archive-dryrun-001-console.stderr",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stored_bytes": 0,
+      "stored_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "encoding": "gzip_mtime0_emptyfilename",
+      "file": "history-before-write.py.gz",
+      "source_bytes": 3336,
+      "source_path": "/tmp/halo-post4e-selected-history-size-before-write.py",
+      "source_sha256": "d0a6abb02c1ae87d6800f1cc484b5af47c3800886dea145c2b4b2686bee6c341",
+      "stored_bytes": 1543,
+      "stored_sha256": "1d21eafeaaa5a03bb8014ad2e2a60692602dbd732daefd89cbd3aa9b42078ec4"
+    },
+    {
+      "encoding": "exact_bytes",
+      "file": "history-before-write.json",
+      "source_bytes": 999,
+      "source_path": "/tmp/halo-post4e-selected-history-size-before-write.json",
+      "source_sha256": "443650f39714e4b8d06458b91c1c388daaff6bb17bf98e9ca223d9b1cdc83c2a",
+      "stored_bytes": 999,
+      "stored_sha256": "443650f39714e4b8d06458b91c1c388daaff6bb17bf98e9ca223d9b1cdc83c2a"
+    },
+    {
+      "encoding": "exact_bytes",
+      "file": "write-authorization.json",
+      "source_bytes": 1684,
+      "source_path": "/tmp/halo-post4e-archive-root-write-authorization.json",
+      "source_sha256": "c5179f636939308fcbae9662c76f982f80a2c054c8a907ddfc6f5619d720eda4",
+      "stored_bytes": 1684,
+      "stored_sha256": "c5179f636939308fcbae9662c76f982f80a2c054c8a907ddfc6f5619d720eda4"
+    },
+    {
+      "encoding": "exact_bytes",
+      "file": "write-console.json",
+      "source_bytes": 1319,
+      "source_path": "/tmp/halo-post4e-archive-write-001-console.json",
+      "source_sha256": "e0b1eead1668b6c7af97a37300b57809cbf69edd9b85f9520b631d2c6ee5817d",
+      "stored_bytes": 1319,
+      "stored_sha256": "e0b1eead1668b6c7af97a37300b57809cbf69edd9b85f9520b631d2c6ee5817d"
+    },
+    {
+      "encoding": "exact_bytes",
+      "file": "write-console.stderr",
+      "source_bytes": 0,
+      "source_path": "/tmp/halo-post4e-archive-write-001-console.stderr",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stored_bytes": 0,
+      "stored_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "limits": [
+    "Index is not self-hashed; final root checkpoint review pins its bytes.",
+    "Root controls source contains one literal fabricated PEM header, not a private-key body; source hash retained.",
+    "Targeted patterns do not establish universal privacy or final release readiness."
+  ],
+  "schema": 1,
+  "scope": "Exact execution-plan adapter, handoff/reviews, fabricated control source/receipt and dryrun/write/size metadata; no session or finding values.",
+  "status": "review_sidecars_exact_bytes_retained",
+  "totals": {
+    "files": 15,
+    "stored_bytes": 54801
+  }
+}
