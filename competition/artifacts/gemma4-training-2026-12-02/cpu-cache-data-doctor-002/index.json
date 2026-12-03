@@ -1,0 +1,947 @@
+{
+  "app_id": "ap-UMhQ7gVIJH2ofLfjZ7So0J",
+  "excluded": [
+    "Raw model/config/tokenizer/weight/canonical/Arrow/cache/worktree bodies, auth files, private trajectories, source wheels/binaries/bytecode.",
+    "Unchanged older public Hub source proofs and byte-identical extra source copies beyond explicit provenance aliases.",
+    "Any proposed GPU profile source/results or live provider query."
+  ],
+  "files": [
+    {
+      "file": "artifacts.json.gz",
+      "gzip_bytes": 1303,
+      "gzip_sha256": "83ef7301ee52204f816bf40a85c54191538d4f5fda82cc151680422333734586",
+      "source_bytes": 5101,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/artifacts.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/artifacts.json"
+      ],
+      "source_sha256": "9cb1ffa73c0b3b736a723393917a852ea59e1cd41d8d6fe735871feabd6a5ee8"
+    },
+    {
+      "file": "audit-and-source/frozen/controller.py.gz",
+      "gzip_bytes": 6190,
+      "gzip_sha256": "2d57b2e1852debbde87332841815e5783f993493c04c6679fc2ac57da7d2a4a0",
+      "source_bytes": 20585,
+      "source_categories": [
+        "executed prepared source/manifest",
+        "reviewed source alias exact to prepared"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002-prepared/payload/controller.py",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002-prepared/payload/controller.py",
+        "/tmp/halo-root-sft-cache-data-doctor-002-src/controller.py"
+      ],
+      "source_sha256": "617b629ec33d2896f5467d280fdd95cc8131418a74c580157c5a128400e7aae2"
+    },
+    {
+      "file": "audit-and-source/frozen/doctor.py.gz",
+      "gzip_bytes": 6857,
+      "gzip_sha256": "3abd834215ad5a1984a6f7b68acc36cf0a44235e032fe29676afcc91abcf12b2",
+      "source_bytes": 21957,
+      "source_categories": [
+        "executed prepared source/manifest",
+        "reviewed source alias exact to prepared"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002-prepared/payload/doctor.py",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002-prepared/payload/doctor.py",
+        "/tmp/halo-root-sft-cache-data-doctor-002-src/doctor.py"
+      ],
+      "source_sha256": "00d5a6c6b8b71e04aa4c9c1cd7f0299e04201110ef01ebd803dbd8531f0f8f13"
+    },
+    {
+      "file": "audit-and-source/frozen/expected-inputs.json.gz",
+      "gzip_bytes": 7206,
+      "gzip_sha256": "4a5109241cea9fa4324619541c6241df203c5a53c823e22dde623eb63751fbec",
+      "source_bytes": 35636,
+      "source_categories": [
+        "executed prepared source/manifest",
+        "reviewed source alias exact to prepared"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002-prepared/payload/expected-inputs.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002-prepared/payload/expected-inputs.json",
+        "/tmp/halo-root-sft-cache-data-doctor-002-src/expected-inputs.json"
+      ],
+      "source_sha256": "d1f0a169e84c8d773b258ea9bd82292ca76ebe7fa5583045215919fddf36aed5"
+    },
+    {
+      "file": "audit-and-source/frozen/protocol.json.gz",
+      "gzip_bytes": 6510,
+      "gzip_sha256": "d7e67e2db96cd17a83e42a01d68cc8eac8d67e90dc6ba3d1009fba39b8f1657f",
+      "source_bytes": 15623,
+      "source_categories": [
+        "executed prepared source/manifest",
+        "reviewed source alias exact to prepared"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002-prepared/payload/protocol.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002-prepared/payload/protocol.json",
+        "/tmp/halo-root-sft-cache-data-doctor-002-src/protocol.json"
+      ],
+      "source_sha256": "deb2d0ae0094983d70cfa24bfd5563c7e4c51c8b65f775c0071e6917b1e36e0d"
+    },
+    {
+      "file": "audit-and-source/frozen/worker.py.gz",
+      "gzip_bytes": 7040,
+      "gzip_sha256": "5f1f3fb26b38ac40120948d85ae22f2cccc5e8d02652d8971c8a234b9f326b33",
+      "source_bytes": 21382,
+      "source_categories": [
+        "executed prepared source/manifest",
+        "reviewed source alias exact to prepared"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002-prepared/payload/worker.py",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002-prepared/payload/worker.py",
+        "/tmp/halo-root-sft-cache-data-doctor-002-src/worker.py"
+      ],
+      "source_sha256": "9c226bfc1518e0c0201cc90e9b843a6fef40420386fb4ca9175fde7bcae21ec4"
+    },
+    {
+      "file": "audit-and-source/halo-root-sft-cache-data-doctor-002-console.json.gz",
+      "gzip_bytes": 2374,
+      "gzip_sha256": "27ec6ece1fe670a6643fa1325299fa46432d6bb1bf4d5e1c26496eda191a0054",
+      "source_bytes": 6298,
+      "source_categories": [
+        "control/review/freeze/lifecycle/runtime or preserved local CLI-failure receipt"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002-console.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002-console.json"
+      ],
+      "source_sha256": "42bbbb63381361ecd82ae26aa35e2c8d16ec172cd655921d49866837b0a09217"
+    },
+    {
+      "file": "audit-and-source/halo-root-sft-cache-data-doctor-002-handoff.json.gz",
+      "gzip_bytes": 999,
+      "gzip_sha256": "9539c009dbe75cbb06329f8072f5bc7dcb79fb1bca0c8a09c015c55883e12d3d",
+      "source_bytes": 1894,
+      "source_categories": [
+        "control/review/freeze/lifecycle/runtime or preserved local CLI-failure receipt"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002-handoff.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002-handoff.json"
+      ],
+      "source_sha256": "50badad92d1fa85af749a490eca4e8facf9abbfc81459b3e4e47cd6623bf5050"
+    },
+    {
+      "file": "audit-and-source/halo-root-sft-cache-data-doctor-002-local-controls.json.gz",
+      "gzip_bytes": 1082,
+      "gzip_sha256": "587bb917ac011601778eebe9e3ef2f52829f1745f4dea17b1070b1d355ac2067",
+      "source_bytes": 2465,
+      "source_categories": [
+        "control/review/freeze/lifecycle/runtime or preserved local CLI-failure receipt"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002-local-controls.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002-local-controls.json"
+      ],
+      "source_sha256": "6cfcd5f47ea3ca4aedc04571cd2df9a6473319b021afac75fd877d8f02aa3202"
+    },
+    {
+      "file": "audit-and-source/halo-root-sft-cache-data-doctor-002-local-controls.py.gz",
+      "gzip_bytes": 4934,
+      "gzip_sha256": "44b2a9e4ff21646126003c94c0f6c7f24e867b8ecd67a36d4af3687fb07013b1",
+      "source_bytes": 15056,
+      "source_categories": [
+        "control/review/freeze/lifecycle/runtime or preserved local CLI-failure receipt"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002-local-controls.py",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002-local-controls.py"
+      ],
+      "source_sha256": "317c8140315274336be94fc288f64590987d713f6c2b9f36f5ad2d9769a4aae6"
+    },
+    {
+      "file": "audit-and-source/halo-root-sft-cache-data-doctor-002-local-path-failure-console.json.gz",
+      "gzip_bytes": 531,
+      "gzip_sha256": "15152c65aebabe77e0ae0d7102e7030e909ee78cec50bb6dc25ddd3e3e7c652c",
+      "source_bytes": 1286,
+      "source_categories": [
+        "control/review/freeze/lifecycle/runtime or preserved local CLI-failure receipt"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002-local-path-failure-console.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002-local-path-failure-console.json"
+      ],
+      "source_sha256": "968da76e73f70f79c3566932dbfdf5407d5ca315bc93d5035bae50c46c69cf91"
+    },
+    {
+      "file": "audit-and-source/halo-root-sft-cache-data-doctor-002-local-path-failure.json.gz",
+      "gzip_bytes": 293,
+      "gzip_sha256": "a00357f950b8ddfb8eca7a4cda7e14bfcfa7b812cd6f81a42295b6d480a1d86b",
+      "source_bytes": 493,
+      "source_categories": [
+        "control/review/freeze/lifecycle/runtime or preserved local CLI-failure receipt"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002-local-path-failure.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002-local-path-failure.json"
+      ],
+      "source_sha256": "208b736b181d8c2caa2df8fa00d780e285dbb1d44744ce652a24edff7c0a3fe9"
+    },
+    {
+      "file": "audit-and-source/halo-root-sft-cache-data-doctor-002-route-controls.json.gz",
+      "gzip_bytes": 364,
+      "gzip_sha256": "235f677350f29ac4aa3d9149e3cbaf475f7dae2dfda71bfc1f3696959705b57a",
+      "source_bytes": 699,
+      "source_categories": [
+        "control/review/freeze/lifecycle/runtime or preserved local CLI-failure receipt"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002-route-controls.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002-route-controls.json"
+      ],
+      "source_sha256": "724d963e9196330d09cf16dcca54df02aaacbb74aca1ef75b1c5e5446c97c17f"
+    },
+    {
+      "file": "audit-and-source/halo-root-sft-cache-data-doctor-002-route-controls.py.gz",
+      "gzip_bytes": 1585,
+      "gzip_sha256": "09d7c3a10fc86dda452ab8479d38fafb15f42e0638b7b16dc23cdb55a40684dc",
+      "source_bytes": 4588,
+      "source_categories": [
+        "control/review/freeze/lifecycle/runtime or preserved local CLI-failure receipt"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002-route-controls.py",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002-route-controls.py"
+      ],
+      "source_sha256": "a3dcb2270a9493b9f913f47b5d599600c7dd0a1b9f83ab5f89e7726e93d7e5d6"
+    },
+    {
+      "file": "audit-and-source/halo-root-sft-cache-data-doctor-002.diff.gz",
+      "gzip_bytes": 5814,
+      "gzip_sha256": "672b8ffea222181f50a0e82a026b29de9f1de5b176ecc5b31f4f6c601e0982de",
+      "source_bytes": 18370,
+      "source_categories": [
+        "control/review/freeze/lifecycle/runtime or preserved local CLI-failure receipt"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002.diff",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002.diff"
+      ],
+      "source_sha256": "1f4222e4875f1272feb833b9c92ad38b878a76ef64a715421cf8ffcbcd3e3f29"
+    },
+    {
+      "file": "audit-and-source/halo-root-sft-cache-data-doctor002-independent-audit.json.gz",
+      "gzip_bytes": 4542,
+      "gzip_sha256": "6b5eff895bef489f1154f9ac58642d1caa3c5dce35024cc2b6cb694a7d1bcbcc",
+      "source_bytes": 10953,
+      "source_categories": [
+        "control/review/freeze/lifecycle/runtime or preserved local CLI-failure receipt"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor002-independent-audit.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor002-independent-audit.json"
+      ],
+      "source_sha256": "6553bc76c5db948c1c45bf527811fb9410c0197bfd2570ddd629b7b837943f34"
+    },
+    {
+      "file": "audit-and-source/halo-root-sft-cache-data-doctor002-independent-review.json.gz",
+      "gzip_bytes": 2869,
+      "gzip_sha256": "9bf7768bff1de6159b7862601a1f4346916411ab3887497aa10735f752900e54",
+      "source_bytes": 5774,
+      "source_categories": [
+        "control/review/freeze/lifecycle/runtime or preserved local CLI-failure receipt"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor002-independent-review.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor002-independent-review.json"
+      ],
+      "source_sha256": "b30f92b04a15db1566bd34725d0bdca11d77b716a32833557838a5b760ee755b"
+    },
+    {
+      "file": "audit-and-source/halo-root-sft-cache-data-doctor002-prelaunch-inventory.json.gz",
+      "gzip_bytes": 451,
+      "gzip_sha256": "f06e5a55265f62710c1e158d147b30e4eadc0e3ce97497901fefc1b746d24647",
+      "source_bytes": 1347,
+      "source_categories": [
+        "control/review/freeze/lifecycle/runtime or preserved local CLI-failure receipt"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor002-prelaunch-inventory.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor002-prelaunch-inventory.json"
+      ],
+      "source_sha256": "1128ba9113d2015b1154056cf4e443af8352e465d07752bc221864b6fb624d32"
+    },
+    {
+      "file": "audit-and-source/halo-root-sft-cache-data-doctor002-root-final-review.json.gz",
+      "gzip_bytes": 636,
+      "gzip_sha256": "bd9b388e1a6977f60d85f4ec0c1f76fe38c3da52af824d54dfd38488c4794fa7",
+      "source_bytes": 972,
+      "source_categories": [
+        "control/review/freeze/lifecycle/runtime or preserved local CLI-failure receipt"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor002-root-final-review.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor002-root-final-review.json"
+      ],
+      "source_sha256": "2cbbe5a0a7463d75040f587d9c05457339391256663d2bd3b1a1a465c046369a"
+    },
+    {
+      "file": "audit-and-source/historical-progress/halo-root-sft-cache-data-doctor-002-progress.json.gz",
+      "gzip_bytes": 2537,
+      "gzip_sha256": "a17dd12874746234cb2097e2db3f395d170544b12f74bf6fb40750a4d8e95cb2",
+      "source_bytes": 7661,
+      "source_categories": [
+        "historical partial progress observation; final runtime receipts control outcome"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002-progress.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002-progress.json"
+      ],
+      "source_sha256": "321609fc09ab253caaad0d757c3b93876b32c59be4754fe0b4a1707aaaafdd6b"
+    },
+    {
+      "file": "audit-and-source/postrun-app-inventory.json.gz",
+      "gzip_bytes": 479,
+      "gzip_sha256": "5ed2d371b6b993c2e6f54609e03dd9ad2cbdddf9c02d5fd8ce7068b9ca8c7f33",
+      "source_bytes": 1552,
+      "source_categories": [
+        "root follow-up evidence"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor002-postrun-inventory.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor002-postrun-inventory.json"
+      ],
+      "source_sha256": "403265856e5a4dabb9d38df12756b62ee8dc388315620de4df6e4672c95e550b"
+    },
+    {
+      "file": "audit-and-source/root-archive-audit.json.gz",
+      "gzip_bytes": 274,
+      "gzip_sha256": "5ade005f03c34e5e209f5acdb5f41cac14bf682d604cf2598fba72f36a18f18c",
+      "source_bytes": 361,
+      "source_categories": [
+        "root follow-up evidence"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor002-archive-root-audit.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor002-archive-root-audit.json"
+      ],
+      "source_sha256": "715a51722bd918b2a496c9caad0761343afbd2184a468972bb188823be62031f"
+    },
+    {
+      "file": "controller.json.gz",
+      "gzip_bytes": 2307,
+      "gzip_sha256": "f8b68a4df3d38a5f08bf649504cd689673b0ff8f7f22be37b03b3a8f900570eb",
+      "source_bytes": 6035,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/controller.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/controller.json"
+      ],
+      "source_sha256": "0b944cede03b37d172e33297724a8f399e1ebb1d2af12751c7ce37c051eca5c8"
+    },
+    {
+      "file": "data-verification.json.gz",
+      "gzip_bytes": 1654,
+      "gzip_sha256": "ba86ffbc64a3d4ff49ae2370829375159c4749b661bbef3657ff86ee45037ac2",
+      "source_bytes": 5684,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/data-verification.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/data-verification.json"
+      ],
+      "source_sha256": "5f7bcd3a094ee26801ec30f423fc529ca92597b2ba82a3ad64d49a710fb63c9e"
+    },
+    {
+      "file": "data-verification.stderr.log.gz",
+      "gzip_bytes": 159,
+      "gzip_sha256": "13f69eef33f61d1883e6f09ce9ed26da5d8b89927b18d67e6edc682c397c1673",
+      "source_bytes": 166,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/data-verification.stderr.log",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/data-verification.stderr.log"
+      ],
+      "source_sha256": "88f9e1908577705ab82c5eed7ede79131ca2c30274b6e203050931b65e8aed52"
+    },
+    {
+      "file": "data-verification.stdout.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/data-verification.stdout.log",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/data-verification.stdout.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "data-verification.supervision.json.gz",
+      "gzip_bytes": 344,
+      "gzip_sha256": "7a5e73150141a5dbced0891a0ceebe96da915f57727667eed89c523c4f7ed7a1",
+      "source_bytes": 697,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/data-verification.supervision.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/data-verification.supervision.json"
+      ],
+      "source_sha256": "8d0d875950cb3d7e8cfee94a56c5e8fc3d9a7de1b4c26259e91b9e7839e6bb2f"
+    },
+    {
+      "file": "final-input-stability.json.gz",
+      "gzip_bytes": 514,
+      "gzip_sha256": "d85491abb7f340617b531c8a18d0cf4fe951822e1e421d678a5871a0d82e6423",
+      "source_bytes": 1455,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/final-input-stability.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/final-input-stability.json"
+      ],
+      "source_sha256": "2d984d5c26af5bc0b301b8f3b6eb8cfab43cdfe58eac1666478b54182277a577"
+    },
+    {
+      "file": "final-input-stability.stderr.log.gz",
+      "gzip_bytes": 159,
+      "gzip_sha256": "13f69eef33f61d1883e6f09ce9ed26da5d8b89927b18d67e6edc682c397c1673",
+      "source_bytes": 166,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/final-input-stability.stderr.log",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/final-input-stability.stderr.log"
+      ],
+      "source_sha256": "88f9e1908577705ab82c5eed7ede79131ca2c30274b6e203050931b65e8aed52"
+    },
+    {
+      "file": "final-input-stability.stdout.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/final-input-stability.stdout.log",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/final-input-stability.stdout.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "final-input-stability.supervision.json.gz",
+      "gzip_bytes": 369,
+      "gzip_sha256": "fcc73dd5591a28455dc35ebd67a36b7c35dc6918565164d9abae867661c972f1",
+      "source_bytes": 804,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/final-input-stability.supervision.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/final-input-stability.supervision.json"
+      ],
+      "source_sha256": "165fcf637a4509b668514fd2dd6f6830816af674ed93e9a0554e7cd9809a8b6d"
+    },
+    {
+      "file": "model-verification.json.gz",
+      "gzip_bytes": 2447,
+      "gzip_sha256": "5b8cf50de11e9d8eaac77dd5a4496a390dc2aa02a31052bfeb79467cffdfa3d8",
+      "source_bytes": 8488,
+      "source_categories": [
+        "all final retained runtime originals",
+        "historical partial progress observation; final runtime receipts control outcome"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/model-verification.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/model-verification.json",
+        "/tmp/halo-root-sft-cache-data-doctor-002-model-progress.json"
+      ],
+      "source_sha256": "62cb44d8e7c7fe5ee2911067694cc68728088e1e6c4c2e232a1c748c77ea1f03"
+    },
+    {
+      "file": "model-verification.stderr.log.gz",
+      "gzip_bytes": 1225,
+      "gzip_sha256": "cf353d3ee04c86043f71cf24ac11f2b069d9f01139e64d7177d7f81b3029f604",
+      "source_bytes": 4277,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/model-verification.stderr.log",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/model-verification.stderr.log"
+      ],
+      "source_sha256": "32e93f1ae7e586f52e0b878fd27bdcda81d0ccac78fe449f4ed960524fe2df25"
+    },
+    {
+      "file": "model-verification.stdout.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/model-verification.stdout.log",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/model-verification.stdout.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "model-verification.supervision.json.gz",
+      "gzip_bytes": 328,
+      "gzip_sha256": "7d53a2c9c51f64507328707876b22cce3a40acedc39cc216f1c9f6f11f793e88",
+      "source_bytes": 604,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/model-verification.supervision.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/model-verification.supervision.json"
+      ],
+      "source_sha256": "cababf8baca8452b93d9593cc2e93de59aee8ad01674fb747ea6f55ec01f21ce"
+    },
+    {
+      "file": "packages-after.json.gz",
+      "gzip_bytes": 208,
+      "gzip_sha256": "0b63fd5330cdca2ef2c40f524c81b59e26757de31f31078545823e91d3346402",
+      "source_bytes": 283,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/packages-after.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/packages-after.json"
+      ],
+      "source_sha256": "8a060c0f6d279d1ac78ab67637d618c8ac5af2f37645ddb68a89017467edc68b"
+    },
+    {
+      "file": "packages-after.stderr.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/packages-after.stderr.log",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/packages-after.stderr.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "packages-after.stdout.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/packages-after.stdout.log",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/packages-after.stdout.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "packages-after.supervision.json.gz",
+      "gzip_bytes": 521,
+      "gzip_sha256": "dcb3b167fe87c5e1360f4429a26f66bb68dda3734ad2d09f56d0745f50e79faa",
+      "source_bytes": 873,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/packages-after.supervision.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/packages-after.supervision.json"
+      ],
+      "source_sha256": "099923fd7d6d557ae9e7c6cf2d4e0916b67dac008d5a9d631ac6b8b51fd8bcae"
+    },
+    {
+      "file": "packages-before.json.gz",
+      "gzip_bytes": 208,
+      "gzip_sha256": "0b63fd5330cdca2ef2c40f524c81b59e26757de31f31078545823e91d3346402",
+      "source_bytes": 283,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/packages-before.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/packages-before.json"
+      ],
+      "source_sha256": "8a060c0f6d279d1ac78ab67637d618c8ac5af2f37645ddb68a89017467edc68b"
+    },
+    {
+      "file": "packages-before.stderr.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/packages-before.stderr.log",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/packages-before.stderr.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "packages-before.stdout.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/packages-before.stdout.log",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/packages-before.stdout.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "packages-before.supervision.json.gz",
+      "gzip_bytes": 517,
+      "gzip_sha256": "0779beaae1813807f83c8e245069712168cf551181a9c92e9b327a730ced6a0a",
+      "source_bytes": 870,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/packages-before.supervision.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/packages-before.supervision.json"
+      ],
+      "source_sha256": "5d5fbd36d710252d8ce01ac5e4fcd16452dbfc63f52f8611408c0dd1b4b64e92"
+    },
+    {
+      "file": "preflight.json.gz",
+      "gzip_bytes": 1009,
+      "gzip_sha256": "e813522d7e406c2d595aece475cfbdb93326dbbe03733663fda7e85da7e9b449",
+      "source_bytes": 2313,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/preflight.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/preflight.json"
+      ],
+      "source_sha256": "25dfe2d10b046b866ab11347f056e3397842df4f3f2619c387c5fbfeaf433b96"
+    },
+    {
+      "file": "result.json.gz",
+      "gzip_bytes": 3392,
+      "gzip_sha256": "93f17274e80ce9eb1fc959656fdb9fe03c89a160a955dae48b91d55ff023d212",
+      "source_bytes": 12502,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/result.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/result.json"
+      ],
+      "source_sha256": "eee628515c67a4597262c54419e8c803f3c74164ef5e468be3ab02d947d3496c"
+    },
+    {
+      "file": "sandbox.stderr.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/sandbox.stderr.log",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/sandbox.stderr.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "sandbox.stdout.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/sandbox.stdout.log",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/sandbox.stdout.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "source-after.json.gz",
+      "gzip_bytes": 265768,
+      "gzip_sha256": "75333d15c58fa02e50839052b4daa1b46c0ed753384c11404dfeddb7a671ccd5",
+      "source_bytes": 813343,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/source-after.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/source-after.json"
+      ],
+      "source_sha256": "81d1f2fa857a64dd0a0c8715b3846a75d60a32370800fa64fa40816278376c38"
+    },
+    {
+      "file": "source-before.json.gz",
+      "gzip_bytes": 265768,
+      "gzip_sha256": "75333d15c58fa02e50839052b4daa1b46c0ed753384c11404dfeddb7a671ccd5",
+      "source_bytes": 813343,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/source-before.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/source-before.json"
+      ],
+      "source_sha256": "81d1f2fa857a64dd0a0c8715b3846a75d60a32370800fa64fa40816278376c38"
+    },
+    {
+      "file": "source-checkout.stderr.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/source-checkout.stderr.log",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/source-checkout.stderr.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "source-checkout.stdout.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/source-checkout.stdout.log",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/source-checkout.stdout.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "source-checkout.supervision.json.gz",
+      "gzip_bytes": 313,
+      "gzip_sha256": "be460013bd466a1a9b50775203e1980ab057530c9fe81a20bd2eb3b9eb18a2c2",
+      "source_bytes": 537,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/source-checkout.supervision.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/source-checkout.supervision.json"
+      ],
+      "source_sha256": "b91d33e14612f74de5e9737ddfcf392b810f56cb4e4e51d838d1edb36527906a"
+    },
+    {
+      "file": "source-clone.stderr.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/source-clone.stderr.log",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/source-clone.stderr.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "source-clone.stdout.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/source-clone.stdout.log",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/source-clone.stdout.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "source-clone.supervision.json.gz",
+      "gzip_bytes": 320,
+      "gzip_sha256": "f2aef18fb5d0a1b7730c3dd8a2b005a9315f30c07b10134afe01e3878b82ea2e",
+      "source_bytes": 552,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/source-clone.supervision.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/source-clone.supervision.json"
+      ],
+      "source_sha256": "47cfa94491d5cf5399309a93f7c2704be9840d962919f0a2c8d1ec58cb90f6ff"
+    },
+    {
+      "file": "source-fetch.stderr.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/source-fetch.stderr.log",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/source-fetch.stderr.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "source-fetch.stdout.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/source-fetch.stdout.log",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/source-fetch.stdout.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "source-fetch.supervision.json.gz",
+      "gzip_bytes": 320,
+      "gzip_sha256": "818e4485227cabe1d99cd1d0e5c9f8664f585ce1ef064301ebb8870af54548af",
+      "source_bytes": 547,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/source-fetch.supervision.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/source-fetch.supervision.json"
+      ],
+      "source_sha256": "ae9a6a412f6ddd41d5f97699b9c8b4d540d69800a30f1b1c1f2a7db91f9176df"
+    },
+    {
+      "file": "source-manifest.json.gz",
+      "gzip_bytes": 266931,
+      "gzip_sha256": "cad65ba0b0971d056f4fc962b41afc73bb9021e9fb516f98cd4cbdee0b871ccc",
+      "source_bytes": 815126,
+      "source_categories": [
+        "all final retained runtime originals",
+        "executed prepared source/manifest"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/source-manifest.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/source-manifest.json",
+        "/tmp/halo-root-sft-cache-data-doctor-002-prepared/payload/source-manifest.json"
+      ],
+      "source_sha256": "cd03ff2ce0aab2a7474e58953cc11961c73627e9a5a7ccac945f6b16b20fbf80"
+    },
+    {
+      "file": "stock-data-build.stderr.log.gz",
+      "gzip_bytes": 3692,
+      "gzip_sha256": "b202f237b74a6e0ef3b2174c46ae932c8543aae29ff8d742f5afc437d518a011",
+      "source_bytes": 22661,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/stock-data-build.stderr.log",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/stock-data-build.stderr.log"
+      ],
+      "source_sha256": "4983b6b9512cbe1c91a510a00f21273331234a0b27837d86a9ee8015c2a3039f"
+    },
+    {
+      "file": "stock-data-build.stdout.log.gz",
+      "gzip_bytes": 677,
+      "gzip_sha256": "49801ad5f4c032fc4285c61329f08642693f7d45c1f716fb0fe871b989083aaa",
+      "source_bytes": 1382,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/stock-data-build.stdout.log",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/stock-data-build.stdout.log"
+      ],
+      "source_sha256": "026a5f20a3d05b0ed4cad21e399a5c680db716a72dbb4bbd298c8a07e59a70ea"
+    },
+    {
+      "file": "stock-data-build.supervision.json.gz",
+      "gzip_bytes": 348,
+      "gzip_sha256": "4ce4e90b9ffcee4ebf9d21662e7d908b46ce918bffbfb2ab6b558b2e467cca03",
+      "source_bytes": 639,
+      "source_categories": [
+        "all final retained runtime originals"
+      ],
+      "source_path": "/tmp/halo-root-sft-cache-data-doctor-002/stock-data-build.supervision.json",
+      "source_paths": [
+        "/tmp/halo-root-sft-cache-data-doctor-002/stock-data-build.supervision.json"
+      ],
+      "source_sha256": "d9fae6f7e0b37bb2db4f157546fdcbab0bb98dd8339064a53b538f644a308320"
+    }
+  ],
+  "interpretation": [
+    "The eleven file sizes and public Git/LFS identities matched pinned expected metadata at the accepted exact cache-relative targets. Both complete weight files,51,612,009,916 bytes, were streamed once in-image; safetensors955+58headers/contiguous payload/index and tokenizer262144 checks passed.",
+    "One unchanged stock SFT data build completed in63.824563818s at the unique run-owned root. Eighteen files totaled63,675,859bytes; canonical1600rows/53d4756f identity and every1602 ordered Arrow IDs/labels/masks/schema/index checks passed in-image. Only metadata.json hash differs from original receipt; all17other files including allArrow bodies match. The generated created_at field was compared semantically, never rewritten.",
+    "Nine child stages exited0 without cleanup signals or remaining tracked descendants; worker173.081340035s completion observation, terminal0/App.stop completed. Model completecommand75.955708444s differs from body56.575875479s, which excludes imports/argument setup.",
+    "Final input stability validates model stat/target and small-file hashes plus all data hashes; it is not a second full weight stream or postjob/permanent immutability guarantee. Source3246/kit74 and seven package versions matched before/after, as did absent fresh token lookup paths.",
+    "The earlier local CLI command duplicated the002 prepared directory segment and failed at manifestread before output/allocation. Its original receipt/console are retained. Correcting the argument changed no source and was not a provider retry. Historical partial progress remains distinct from final PASS.",
+    "Stock CPU fallback/optional-kernel/public unauthenticated-request/cache-fingerprint warnings are preserved. No dependency install, warning suppression, cache repair, automatic retry or core/config/kit change occurred."
+  ],
+  "prepared_manifest_sha256": "cd03ff2ce0aab2a7474e58953cc11961c73627e9a5a7ccac945f6b16b20fbf80",
+  "provenance": {
+    "all_runtime_originals": 41,
+    "executed_prepared_sources": 5,
+    "future_scope": "Any actual-model profile still needs separately reviewed packet and current input/source/fresh GPU health verification; no launch/promotion/public release approval follows.",
+    "prepared_manifest_alias_already_retained": true,
+    "prior_failure_and_public_source_proof": "../cpu-cache-data-doctor-001/index.json; unchanged public Hub source and old full expectation proofs not duplicated.",
+    "route_observation_prerequisite": "../cpu-cache-route-probe-001/index.json; metadata resultf4290d88 and audit08853db1 precede exact route map, not content proof.",
+    "runtime_independent_audit_sha256": "6553bc76c5db948c1c45bf527811fb9410c0197bfd2570ddd629b7b837943f34",
+    "source_deduplication": "All runtime logical filenames retained. Identical additional source/progress aliases share a payload with every original source path recorded.",
+    "source_independent_review_sha256": "b30f92b04a15db1566bd34725d0bdca11d77b716a32833557838a5b760ee755b"
+  },
+  "root_archive_audit_scope": "Original60 payloads/index7003ea1f; root audit and fresh stopped/tasks0 inventory appended afterwards.",
+  "run_id": "root-sft-cache-data-doctor-002",
+  "sandbox_id": "sb-eOboGjpoYfVECNmtWQ4hwR",
+  "schema": 1,
+  "scope": "Complete root-account CPU model-cache and stock SFT data readiness evidence at one allocation/time only. Retained metadata/source-backed in-image full hashes and data validation; no host raw-body replay, model construction, GPU/SFT/performance or memory-gain proof.",
+  "status": "completed_cpu_cache_and_data_readiness_independent_evidence_audit_passed",
+  "totals": {
+    "gzip_bytes": 884668,
+    "largest_gzip_bytes": 266931,
+    "largest_source_bytes": 815126,
+    "original_source_path_occurrences": 69,
+    "payloads": 62,
+    "source_bytes": 2713683
+  },
+  "verification": {
+    "all_files_under_decimal_10MB": true,
+    "all_original_decompressed_sizes_hashes_match": true,
+    "exact_regular_file_set_no_symlinks": true,
+    "gzip_filename": "",
+    "gzip_mtime": 0,
+    "privacy": {
+      "pattern_counts": {
+        "aws_access_id": 0,
+        "baseten": 0,
+        "bearer_value": 0,
+        "github": 0,
+        "hf": 0,
+        "modal": 0,
+        "openai": 0,
+        "pem_private_key": 0,
+        "swarm_or_jwt": 0
+      },
+      "scope": "Nine targeted credential-shaped byte patterns, counts only, on every original/decompressed payload. Not a general scanner or complete privacy/secrets certificate."
+    }
+  }
+}
