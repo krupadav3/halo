@@ -1,0 +1,2122 @@
+{
+  "actual_audit_sha256": "b2ed87ba2f1fba33aebac4bc2a9702c08ede1890659fda73c40ae447f004c3fe",
+  "archive_review_append": {
+    "independent_review_sha256": "310f2e94033b8083d469f11f96b6f56d50ee7ad5d4bac8c4cb17228dfd70038f",
+    "prior_index_sha256": "97e9e70788afc3b92dd1373fd757a061183b45fc8c8e5a18553d665d292d430e",
+    "scope": "The original174 payloads/321aliases were independently reviewed; root byte-verified this appended original index and review receipt. Existing payloads unchanged."
+  },
+  "excluded": [
+    "No raw trace/pickle/model/data/canonical/Arrow/cache/auth/trajectory bodies; raw artifacts remain on owned Volume.",
+    "No post-source/package or full all-rank artifact-verifier PASS, historical repair, dependency install, optimization gain or publication approval."
+  ],
+  "files": [
+    {
+      "file": "001-stock-health.stdout.log.gz",
+      "gzip_bytes": 942,
+      "gzip_sha256": "ba36c6173834caacb905fda627f3050c65175dcbc52fc709c8d5b1fbbc4510b8",
+      "source_bytes": 9323,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/stock-health.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/stock-health.stdout.log"
+      ],
+      "source_sha256": "007735f9711e2c16871924af1f98ae38fd96caa2c9610b134b16530549e9ccc1"
+    },
+    {
+      "file": "002-traffic.command.json.gz",
+      "gzip_bytes": 144,
+      "gzip_sha256": "8c0f103c8490f0d4826247d6af9cf3c65b8fc3112ff1f038b2abbf209e8b21ac",
+      "source_bytes": 181,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/traffic.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/traffic.command.json"
+      ],
+      "source_sha256": "0142fc8d9ecfd3ade670a4106bfa0acaf65532648364d4236aa57b7ff9a75d21"
+    },
+    {
+      "file": "003-inputs-after-data.json.gz",
+      "gzip_bytes": 1635,
+      "gzip_sha256": "cb5811a9e452bc7642f614b4234de84c7fdab8bb15e8014173aca8ae4c3b3fcd",
+      "source_bytes": 5405,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/inputs-after-data.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/inputs-after-data.json"
+      ],
+      "source_sha256": "02470e07e6045c0203ad8fcfa21a273f8ca3da83ee6f665775b0f50795622ec4"
+    },
+    {
+      "file": "004-fabric-xml.stdout.log.gz",
+      "gzip_bytes": 9489,
+      "gzip_sha256": "c4149b0ed9b4304a3e58a3e7e248fa0fadfdc3ac59a4a61a0c41ab7e33d4d21d",
+      "source_bytes": 69772,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/fabric-xml.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/fabric-xml.stdout.log"
+      ],
+      "source_sha256": "03e94271782c558901eb5fe490dc8f16a2f0d8881e506c928a5f4bfd663fad20"
+    },
+    {
+      "file": "005-speeds.command.json.gz",
+      "gzip_bytes": 140,
+      "gzip_sha256": "e4010aae4d85f3bbac1457582f4a7d501065474b05cefb65a5e6f9aaf77f5b62",
+      "source_bytes": 171,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/speeds.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/speeds.command.json"
+      ],
+      "source_sha256": "06aea6f1228242ae1da56b18e7445dfa1c8168843c6d77de62c39657868bbc8b"
+    },
+    {
+      "file": "006-actual-sft-profile.stdout.log.gz",
+      "gzip_bytes": 16636,
+      "gzip_sha256": "92688f884c4dfc9dd532cbf6e90890864ff68228087dcb9bb0572105d4fad66a",
+      "source_bytes": 171664,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/actual-sft-profile.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/actual-sft-profile.stdout.log"
+      ],
+      "source_sha256": "06b60a1e6d01109dc8e31d5197e0eec0ba6c5689d99dc21cf4f07fe4e6865339"
+    },
+    {
+      "file": "007-errors-gpu1.command.json.gz",
+      "gzip_bytes": 146,
+      "gzip_sha256": "6e72e5c606aa3b573d0c87814803873d0b9688b9fb56b9efa755c206ea76f270",
+      "source_bytes": 189,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/errors-gpu1.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/errors-gpu1.command.json"
+      ],
+      "source_sha256": "0793f8c310155837392bdcae7f8c5ed28d5edf0a976ad422ae220371f61a1e68"
+    },
+    {
+      "file": "008-errors-gpu1.command.json.gz",
+      "gzip_bytes": 146,
+      "gzip_sha256": "d72760e5456e10a9f8b5d60711e5075d3f586bf3784a1b883fb24ca7f8086379",
+      "source_bytes": 190,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/errors-gpu1.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/errors-gpu1.command.json"
+      ],
+      "source_sha256": "0a1a78d92ba04b782e14ac34d043f64f49f75d6a52c163e44dd7877ddc3fd542"
+    },
+    {
+      "file": "009-gpu.command.json.gz",
+      "gzip_bytes": 232,
+      "gzip_sha256": "2178a7a28c9fc74947b142fc46f4f228343f186c3d36984ad555dd07c811c50c",
+      "source_bytes": 318,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/gpu.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/gpu.command.json"
+      ],
+      "source_sha256": "0c6089b79d02b1799bf452185ec110c37cd957bf216101c3bb46991a3cf77955"
+    },
+    {
+      "file": "010-topology.command.json.gz",
+      "gzip_bytes": 140,
+      "gzip_sha256": "55d4a117fb686da20df8e5e700fe11b72c8ec7278e80018a2e1461aa1557956f",
+      "source_bytes": 169,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/topology.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/topology.command.json"
+      ],
+      "source_sha256": "0ce4e9aaefdb8fda9eb6d8b4132f564f0692cb7ff0db793a78bf14b663c28d0d"
+    },
+    {
+      "file": "011-sandbox.stdout.log.gz",
+      "gzip_bytes": 662,
+      "gzip_sha256": "5b6d08aa61e288b7315f4106f9974ca7f70aeebbf597718e99e5d29a97116509",
+      "source_bytes": 5882,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sandbox.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sandbox.stdout.log"
+      ],
+      "source_sha256": "0f66abcaa6d08e1d86d0e8d304170ef641de32986956e6e9abde0e1bc25e1cb9"
+    },
+    {
+      "file": "012-stock-health.command.json.gz",
+      "gzip_bytes": 158,
+      "gzip_sha256": "979723a3956e75a57438a1250ca570e81b68d7d334c38187952f948181dcc8bd",
+      "source_bytes": 190,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/stock-health.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/stock-health.command.json"
+      ],
+      "source_sha256": "13a7379aa3365237bd89a90878b7428068d26b05c1d41232489c3b3f9b103c69"
+    },
+    {
+      "file": "013-nvml.command.json.gz",
+      "gzip_bytes": 197,
+      "gzip_sha256": "6d024e5c551c8b449d10755ac78ce9ef9e31fc718e5127a57dd35bb0ec013889",
+      "source_bytes": 251,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/nvml.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/nvml.command.json"
+      ],
+      "source_sha256": "1718eaaa4916a1067b42d140f49cd4cf9e81a4b067394eb5cdc55aad81d4cf17"
+    },
+    {
+      "file": "014-source-checkout.supervision.json.gz",
+      "gzip_bytes": 312,
+      "gzip_sha256": "419fd5b3ce00184e6002b190ea1b28c3880ff62b69527da2cc3a21c7d6267c91",
+      "source_bytes": 539,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/source-checkout.supervision.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/source-checkout.supervision.json"
+      ],
+      "source_sha256": "175dc2c60ba9de5cf6c8b7a52e8047e50fa218eb8f8f8c4e5eb3c8ede877b462"
+    },
+    {
+      "file": "015-config.yaml.gz",
+      "gzip_bytes": 805,
+      "gzip_sha256": "991d6923bce6e69a60cdb7d80bc32345e3d418da598eed7c18da98b15add5aa1",
+      "source_bytes": 1375,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/config.yaml",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/config.yaml"
+      ],
+      "source_sha256": "17febd4d5070cd0d25871a3f7a2fa5c0d1197b1ca9fd92f8fe4d2fbb1303dc21"
+    },
+    {
+      "file": "016-nvml.command.json.gz",
+      "gzip_bytes": 197,
+      "gzip_sha256": "c9373df28c925551f277407576156fb59250a8ab8c83e2e1eccf9972aa3a1acc",
+      "source_bytes": 251,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/nvml.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/nvml.command.json"
+      ],
+      "source_sha256": "1961bf34181b5b0f6054606c115b24dd1c9b35c635af59ebaef9cfbd8c4fc4d0"
+    },
+    {
+      "file": "017-stock-health.stdout.log.gz",
+      "gzip_bytes": 935,
+      "gzip_sha256": "7e715865c31caa39d54807c1fbbe7cbc9a395574680494c73c8f26bd57793043",
+      "source_bytes": 9324,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/stock-health.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/stock-health.stdout.log"
+      ],
+      "source_sha256": "1ed091311e96f8a4e9da856836bc225d6c2ee81aa587420994dff795c381efa5"
+    },
+    {
+      "file": "018-errors-gpu0.stdout.log.gz",
+      "gzip_bytes": 3535,
+      "gzip_sha256": "59d7f9d3ebe20bd04b4a959ed0f5c92f62d319c25487fd028463ac6961ab4229",
+      "source_bytes": 24230,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/errors-gpu0.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/errors-gpu0.stdout.log"
+      ],
+      "source_sha256": "1f28df43f3cf1675a64373a9ef6350a7e8c9694ce86f8754231e927fb3df266a"
+    },
+    {
+      "file": "019-speeds.command.json.gz",
+      "gzip_bytes": 139,
+      "gzip_sha256": "6b196d898fb9becbb68fa63189aa26de30f4da33eb4a7c7560fa159f72bcce03",
+      "source_bytes": 170,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/speeds.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/speeds.command.json"
+      ],
+      "source_sha256": "1f37c60c87561e36bb079d977b2b869ddff40d76d802d7ea93d46e29fbec2288"
+    },
+    {
+      "file": "020-speeds.command.json.gz",
+      "gzip_bytes": 141,
+      "gzip_sha256": "62d27069fc964d3bc803ead5be87523dd263354e233b4b80fdd3680c89b7c010",
+      "source_bytes": 170,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/speeds.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/speeds.command.json"
+      ],
+      "source_sha256": "206d112d8c496d83171d9c4d4cd4f43889c7fc90589e13c27d71b8136d73ef8a"
+    },
+    {
+      "file": "021-gpu.command.json.gz",
+      "gzip_bytes": 233,
+      "gzip_sha256": "7ec08c66b10bf1c7236159d017656699ce9f05a55a2b411b7a12e1e298d1fe6c",
+      "source_bytes": 320,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/gpu.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/gpu.command.json"
+      ],
+      "source_sha256": "207679c2c3afac0b64849db8c7f2abc4dc76688c042948b2a4c441774a5ec171"
+    },
+    {
+      "file": "022-p2p-nvlink.command.json.gz",
+      "gzip_bytes": 144,
+      "gzip_sha256": "e435acc0d329975d2ef88ab969edced5c3268b6f319dfb25bae0b5e3d25328f4",
+      "source_bytes": 179,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/p2p-nvlink.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/p2p-nvlink.command.json"
+      ],
+      "source_sha256": "20c70f5a4b78fda5ef9ef8419864f1664420d3da5ca2645a39b950359e871681"
+    },
+    {
+      "file": "023-fabric-xml.command.json.gz",
+      "gzip_bytes": 140,
+      "gzip_sha256": "d3eae5faee8390ba766f9015802b120e9e75ca8241c05b3067ed61d1a4ccfd6c",
+      "source_bytes": 167,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/fabric-xml.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/fabric-xml.command.json"
+      ],
+      "source_sha256": "2201c24e3ca6e71325d2f0614e3cc1276762b654aa0e3b7b6116ce53fa9504f9"
+    },
+    {
+      "file": "024-gpu.command.json.gz",
+      "gzip_bytes": 234,
+      "gzip_sha256": "524573a431d52ec3a0d4088237775eb847534d06c47082076c40e272a2344160",
+      "source_bytes": 320,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/gpu.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/gpu.command.json"
+      ],
+      "source_sha256": "22ff099d36fe90d576b30f6ea0a3e2a7e77b9c92f665f61a08b47acb5e9c3abe"
+    },
+    {
+      "file": "025-fabric-xml.stdout.log.gz",
+      "gzip_bytes": 9489,
+      "gzip_sha256": "b8207de335302306af11d925d99982eef98ea486900e6082112cb467bd844b24",
+      "source_bytes": 69772,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/fabric-xml.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/fabric-xml.stdout.log"
+      ],
+      "source_sha256": "230e782b9cfb771976e9457ecabf4271d4bb88e3fc78752492137b16094d0bbe"
+    },
+    {
+      "file": "026-traffic.command.json.gz",
+      "gzip_bytes": 142,
+      "gzip_sha256": "8e95f2e5776f451d6fb46358926ca4d431cac9220dfd91a40e1aac6d889e153b",
+      "source_bytes": 180,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/traffic.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/traffic.command.json"
+      ],
+      "source_sha256": "236d1b3842bf39c73bb07db95cf0be797cb49c3a52dc6a234527892e42b719f9"
+    },
+    {
+      "file": "027-p2p-nvlink.command.json.gz",
+      "gzip_bytes": 144,
+      "gzip_sha256": "1bd20b8f4d3257c3a9761be2f32c15a9662978cf66ebe16a26df0e2304a6f0ae",
+      "source_bytes": 179,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/p2p-nvlink.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/p2p-nvlink.command.json"
+      ],
+      "source_sha256": "239efd368de0116aa732e4f094da4ec83ed934825c1f8a09de06deb55fb89ef6"
+    },
+    {
+      "file": "028-errors-gpu0.stdout.log.gz",
+      "gzip_bytes": 3540,
+      "gzip_sha256": "0e5872e2311293ce31ab4360a3de98aea5d899443de3d7a38465b0f1630f2378",
+      "source_bytes": 24230,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/errors-gpu0.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/errors-gpu0.stdout.log"
+      ],
+      "source_sha256": "24302aecc4f012abb5dcddfacc1765a0f09d986f31e59c27b1c46e77db390cf0"
+    },
+    {
+      "file": "029-errors-gpu1.command.json.gz",
+      "gzip_bytes": 146,
+      "gzip_sha256": "e9f1ccb0ee1605d02351af7fb19201b13a0ff5884bcd05f5ac4e62c483f135c6",
+      "source_bytes": 190,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/errors-gpu1.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/errors-gpu1.command.json"
+      ],
+      "source_sha256": "29b093b997fbc3ec9b08c3c883554bedf37a9240528a7e34331c3ac9a33d4d1e"
+    },
+    {
+      "file": "030-halo-gemma-sft-profile002-missing-html-diagnosis.json.gz",
+      "gzip_bytes": 3993,
+      "gzip_sha256": "e050cc57b6ee0e4268d239d295e5590c87b717cf69ed55fc58df74da1e6d5cf8",
+      "source_bytes": 9722,
+      "source_path": "/tmp/halo-gemma-sft-profile002-missing-html-diagnosis.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile002-missing-html-diagnosis.json"
+      ],
+      "source_sha256": "2c520f374310de34b0cb4eb5cc5b3ce7b3e1ed16c74ce481193a2caa3b788ec3"
+    },
+    {
+      "file": "031-nvml.command.json.gz",
+      "gzip_bytes": 193,
+      "gzip_sha256": "7f3b0890ff41763be9a9d4f4fa77e9fcf7660e767548f08737dcfdae82ee067b",
+      "source_bytes": 250,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/nvml.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/nvml.command.json"
+      ],
+      "source_sha256": "2de1e5bdaf9234ccf8455daf2f1f898478afa59edd2c8d0012bb683e445d215c"
+    },
+    {
+      "file": "032-errors-gpu1.stdout.log.gz",
+      "gzip_bytes": 3529,
+      "gzip_sha256": "0b3922604f244cbb4a4f1dfd7c8ce71d5095455ccbca24c0346db279d4a88a39",
+      "source_bytes": 24182,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/errors-gpu1.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/errors-gpu1.stdout.log"
+      ],
+      "source_sha256": "2f4e9b34c7f25e3f922c55430b88364f5bfea0f53c23bbe1aa37425ec6a28a81"
+    },
+    {
+      "file": "033-value-checked-nccl.stderr.log.gz",
+      "gzip_bytes": 237,
+      "gzip_sha256": "fc9a6e59424e3f00f8517685daac1ecdc0ca735378970634ba0e6aa603f74826",
+      "source_bytes": 519,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/value-checked-nccl.stderr.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/value-checked-nccl.stderr.log"
+      ],
+      "source_sha256": "320e8206b5f94a3985cdbd2dbca64a77f0127028773b59f6757007c1503e4bd4"
+    },
+    {
+      "file": "034-speeds.command.json.gz",
+      "gzip_bytes": 139,
+      "gzip_sha256": "aadc87c47e325a4d715934f140ad85b4e138f33667a2dc9c3e162c3ae51d0053",
+      "source_bytes": 170,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/speeds.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/speeds.command.json"
+      ],
+      "source_sha256": "32f722ac0684ac52f2e691d7cc9f388839deac4e7cf7977e5c6148b41aa72841"
+    },
+    {
+      "file": "035-snapshot.json.gz",
+      "gzip_bytes": 7088,
+      "gzip_sha256": "92656e96fb9a52906b5507dce1a223ccf4b8836535ac42d70fb6e21dd5d9a833",
+      "source_bytes": 73888,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/snapshot.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/snapshot.json"
+      ],
+      "source_sha256": "37b9800fde25af1bffd6d8d0a80c3269430191b12c4c0dbebc2043796d0d7d5b"
+    },
+    {
+      "file": "036-stock-health.stdout.log.gz",
+      "gzip_bytes": 938,
+      "gzip_sha256": "934892ce8e1a7fc86f87b73cd3dd126948b46b4db591c4917e9ace5ae4db32d5",
+      "source_bytes": 9325,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/stock-health.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/stock-health.stdout.log"
+      ],
+      "source_sha256": "3ac9cec811801bf7cb44835dfa28e63c90598bbd3b2d31aee262ab7cd858d5dc"
+    },
+    {
+      "file": "037-kernel-messages.command.json.gz",
+      "gzip_bytes": 148,
+      "gzip_sha256": "1176fc4cb32ac9850fdaa1604fb156e130affa7f25f6f8bd96ca78bfdfdb123e",
+      "source_bytes": 180,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/kernel-messages.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/kernel-messages.command.json"
+      ],
+      "source_sha256": "3c813d8e2b5801afad2acf3f846cde07531576a24e7c4ac4b872bbea750c5fe0"
+    },
+    {
+      "file": "038-artifacts.json.gz",
+      "gzip_bytes": 8595,
+      "gzip_sha256": "6d9b92a2fc145aa94b9bf39ffb9c22de79ffda7174c4efe039d0874add286793",
+      "source_bytes": 47068,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/artifacts.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/artifacts.json"
+      ],
+      "source_sha256": "3e717ced8b23832000391ea7b8afba250d281eacf5d8d2fd50c52ef7f2475f60"
+    },
+    {
+      "file": "039-fabric-xml.command.json.gz",
+      "gzip_bytes": 141,
+      "gzip_sha256": "88032d4f0166d7e533a5025c2d83ed168fc007698b7db2fe5a367444caa5a18d",
+      "source_bytes": 165,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/fabric-xml.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/fabric-xml.command.json"
+      ],
+      "source_sha256": "40804d3ecd35f54041f7326258fb73791b6eaac89b0415ed0a5106fe8a4e48c4"
+    },
+    {
+      "file": "040-traffic.stdout.log.gz",
+      "gzip_bytes": 745,
+      "gzip_sha256": "9c56b0ab82fcdb3afb0a0aafa27ec6e673e7e152ae7725b035c4b03d302fbad7",
+      "source_bytes": 2776,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/traffic.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/traffic.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/traffic.stdout.log"
+      ],
+      "source_sha256": "4319d74ea8e984f69fed64041555687d93063d6562fd3d5fdd4e3adeb4839fe3"
+    },
+    {
+      "file": "041-gpu.command.json.gz",
+      "gzip_bytes": 233,
+      "gzip_sha256": "209f7ec6394fa62f71601e92189295aab3c1a0df719e6f845adfd616ac077cfd",
+      "source_bytes": 319,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/gpu.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/gpu.command.json"
+      ],
+      "source_sha256": "447bdf899f9a0d519b99571b35812d867f964c3b8ced42161172aa4930ef1bf9"
+    },
+    {
+      "file": "042-traffic.command.json.gz",
+      "gzip_bytes": 143,
+      "gzip_sha256": "45115a40a31a08e0685d7c5eb9dbdb520b2644ffd2465ea7ca03baa08e43f99a",
+      "source_bytes": 181,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/traffic.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/traffic.command.json"
+      ],
+      "source_sha256": "47453200419a51fee9a49374cd848b3492a82773d6589bc530ae3e5c0e145043"
+    },
+    {
+      "file": "043-errors-gpu0.stdout.log.gz",
+      "gzip_bytes": 3558,
+      "gzip_sha256": "872f77d518a160a3ef819f482610a3b04bc4f4480d877dca498150068081a9c1",
+      "source_bytes": 24230,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/errors-gpu0.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/errors-gpu0.stdout.log"
+      ],
+      "source_sha256": "48376dc06afd948817b26e0dce8154004d2022fc1e1458f9174420cdbcc731d0"
+    },
+    {
+      "file": "044-errors-gpu0.command.json.gz",
+      "gzip_bytes": 146,
+      "gzip_sha256": "f9a6c715f774ca2029ef2e9cb8eedb0de58282e4fe98ce8ce80d693d93fb6ecd",
+      "source_bytes": 189,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/errors-gpu0.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/errors-gpu0.command.json"
+      ],
+      "source_sha256": "485b951c86c2b69cfdbe7bd095d6f63da9eaac0ebabed10e5799fbeb8689bf10"
+    },
+    {
+      "file": "045-kernel-messages.command.json.gz",
+      "gzip_bytes": 147,
+      "gzip_sha256": "b11f0a625a812edbf46109dc515519169310ae8514855c70bd47156b5c71404f",
+      "source_bytes": 180,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/kernel-messages.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/kernel-messages.command.json"
+      ],
+      "source_sha256": "49609d423809651a3c28198ec341a8908d7f3b8dd4d3f9ba201b2e50fdac3940"
+    },
+    {
+      "file": "046-nvml.command.json.gz",
+      "gzip_bytes": 195,
+      "gzip_sha256": "c0921e6f214b5bd4f5ef550b5070b849f9d592124e8c3d929a9d6867a8c9f7ce",
+      "source_bytes": 252,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/nvml.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/nvml.command.json"
+      ],
+      "source_sha256": "4d07687730db4e7ed727d3c2ef2458d2ce8ecc35441d8144858f29c56e98e100"
+    },
+    {
+      "file": "047-actual-sft-profile.stderr.log.gz",
+      "gzip_bytes": 1972,
+      "gzip_sha256": "541f22e7f1bfae4d0cbe83667a43ef90a50113c5b3ac564c236da961eee81002",
+      "source_bytes": 6861,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/actual-sft-profile.stderr.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/actual-sft-profile.stderr.log"
+      ],
+      "source_sha256": "4de9748c876639e8fb968180fa256a35ec0f2733730bee574d416214a6ed0ccb"
+    },
+    {
+      "file": "048-nvml.command.json.gz",
+      "gzip_bytes": 195,
+      "gzip_sha256": "30181e665f992e17e0a303550b1fd5bf24b83bd2671a0dd3394ce314de8efce6",
+      "source_bytes": 249,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/nvml.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/nvml.command.json"
+      ],
+      "source_sha256": "4f50cc765bf421861509a5430622afe7133d622fd78f10f84328ff48608241a0"
+    },
+    {
+      "file": "049-traffic.stdout.log.gz",
+      "gzip_bytes": 747,
+      "gzip_sha256": "a7fac83e21ffda348ee13b3737651462c358fe20846656255c567ec17bd7536e",
+      "source_bytes": 2776,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/traffic.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/traffic.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/traffic.stdout.log"
+      ],
+      "source_sha256": "57993d5b4b8410444b95bac04c5d789c66b73e7be3728c956a919f803fcf807c"
+    },
+    {
+      "file": "050-errors-gpu1.stdout.log.gz",
+      "gzip_bytes": 3536,
+      "gzip_sha256": "f9d1bbe38f8c280750d3757acc6313964d8613615ac43ad730dd95846ea2c0c7",
+      "source_bytes": 24182,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/errors-gpu1.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/errors-gpu1.stdout.log"
+      ],
+      "source_sha256": "57f623345c51b2f2cab0c4b0df8ce83a6589e0aaa5120baf5cb81c84d2e263e3"
+    },
+    {
+      "file": "051-halo-modal-apps-after-sft-profile002.json.gz",
+      "gzip_bytes": 377,
+      "gzip_sha256": "b81cb4d349d3a455d6b5b3d297c84738f8bad3ee855e521c2214705957390248",
+      "source_bytes": 1120,
+      "source_path": "/tmp/halo-modal-apps-after-sft-profile002.json",
+      "source_paths": [
+        "/tmp/halo-modal-apps-after-sft-profile002.json"
+      ],
+      "source_sha256": "58e6ac9c5171eb0f51355e4181d4a384e836b0c86b24895ed6468245baf30a70"
+    },
+    {
+      "file": "052-kernel-messages.command.json.gz",
+      "gzip_bytes": 148,
+      "gzip_sha256": "bed36ff674ed7d3dc234b920d6d41acc60dee764c92cb7b168060b5744ea41ad",
+      "source_bytes": 180,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/kernel-messages.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/kernel-messages.command.json"
+      ],
+      "source_sha256": "5a2d7d2600a068079f977085795c6fc933ca7b79d1c5d039086c6b8e687ff2cd"
+    },
+    {
+      "file": "053-telemetry-readiness-before.supervision.json.gz",
+      "gzip_bytes": 346,
+      "gzip_sha256": "fb1482edb550c74137c5b84a1a27ba0e740117fe0dfae7ad905c7fb0bd6e30f1",
+      "source_bytes": 674,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/telemetry-readiness-before.supervision.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/telemetry-readiness-before.supervision.json"
+      ],
+      "source_sha256": "5a7e3753fc9e3e17178e72f8dcee5b2ace4830589cf5a04e1431cfba3c072c7d"
+    },
+    {
+      "file": "054-stock-health.command.json.gz",
+      "gzip_bytes": 156,
+      "gzip_sha256": "660cf28aaa990e0b25e862032f12399b2a8a89f179671b3f8d9ef0886fbfad35",
+      "source_bytes": 189,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/stock-health.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/stock-health.command.json"
+      ],
+      "source_sha256": "5aea09d58c5206d949a140837aed9b8335bc483c4ca869b56d7d8c5e7d1cb876"
+    },
+    {
+      "file": "055-local-ipc-preflight.supervision.json.gz",
+      "gzip_bytes": 292,
+      "gzip_sha256": "44fb117249b5af419fed7c0dda505f7b80f5833ed58e56b27ec24cf1d3af736b",
+      "source_bytes": 528,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/local-ipc-preflight.supervision.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/local-ipc-preflight.supervision.json"
+      ],
+      "source_sha256": "5b46c826be064a9e139ccc8f97c0ebd4d469792f5c673e11ef54aaab36c2976a"
+    },
+    {
+      "file": "056-errors-gpu0.command.json.gz",
+      "gzip_bytes": 145,
+      "gzip_sha256": "6dcff4b9915669fe0e582d299504a6da6089d572642b006306b447f91c0e5580",
+      "source_bytes": 190,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/errors-gpu0.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/errors-gpu0.command.json"
+      ],
+      "source_sha256": "5cf004c8939f27b1febd10ade12faa2f7b135b19ee093d6cdacbe528043aa1ad"
+    },
+    {
+      "file": "057-errors-gpu0.command.json.gz",
+      "gzip_bytes": 144,
+      "gzip_sha256": "322fd183f2a38e65e53a3936d4e900e98eeb5969f87e32e960fc3f33041e346e",
+      "source_bytes": 188,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/errors-gpu0.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/errors-gpu0.command.json"
+      ],
+      "source_sha256": "5df3716497060f7dcbe4d857763b7a2ee9181570dd5268523651e4bbd233be5d"
+    },
+    {
+      "file": "058-fabric-xml.command.json.gz",
+      "gzip_bytes": 139,
+      "gzip_sha256": "ac5d7b4a062bb3ab7f5db9b3be0c6bfc86f199686a2adf07c729b5f163be8599",
+      "source_bytes": 167,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/fabric-xml.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/fabric-xml.command.json"
+      ],
+      "source_sha256": "5fb044b1880094c71c80f4416d397536b2b462482add00ae93e2d1510c32091c"
+    },
+    {
+      "file": "059-fabric-xml.command.json.gz",
+      "gzip_bytes": 139,
+      "gzip_sha256": "b2b2d753effd73b52665c04543ea790031869f8d494df3c635a9a7ad8831d3b0",
+      "source_bytes": 167,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/fabric-xml.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/fabric-xml.command.json"
+      ],
+      "source_sha256": "609e91015404b712b6531add7844951787a9ce2444b85ea747b79e7e8ab50448"
+    },
+    {
+      "file": "060-apps.command.json.gz",
+      "gzip_bytes": 193,
+      "gzip_sha256": "7d1d54274499d2b75e32495574ded85b55c56d25d507047d4d3f732b74aab7ec",
+      "source_bytes": 249,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/apps.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/apps.command.json"
+      ],
+      "source_sha256": "6237fd374797145c9e5e94a5b520893a95a4cb7f9df26ec241cd8ad4fa577444"
+    },
+    {
+      "file": "061-gpu.command.json.gz",
+      "gzip_bytes": 232,
+      "gzip_sha256": "7012ed8a3a23dc1ed64d45082d873552f652bdab1d8fa82f58dab45ac1105adb",
+      "source_bytes": 320,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/gpu.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/gpu.command.json"
+      ],
+      "source_sha256": "6321a171f6ac95454b46ba5d7ea8fc4357123255ca7c80bd1b50c8b20d370ecf"
+    },
+    {
+      "file": "062-p2p-nvlink.command.json.gz",
+      "gzip_bytes": 144,
+      "gzip_sha256": "9ad669f012f742729fab4fe7eb1940af4d5854c4286afb8712f1f4dd1114f06d",
+      "source_bytes": 180,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/p2p-nvlink.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/p2p-nvlink.command.json"
+      ],
+      "source_sha256": "660b9f773e922539c7fdf86aa3199980a0720b63e9d81619a3362a0c81e684d9"
+    },
+    {
+      "file": "063-packages-before.supervision.json.gz",
+      "gzip_bytes": 1131,
+      "gzip_sha256": "9e7c07553ca3666f05623cfb3f4b5a791f08af06c39b4f92bc8c900b18c4b0ca",
+      "source_bytes": 2291,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/packages-before.supervision.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/packages-before.supervision.json"
+      ],
+      "source_sha256": "66eb42ba45887354b406aa2fc6076b3599ba90c362ca58fee7f3c0c73a3c2d93"
+    },
+    {
+      "file": "064-value-checked-nccl.supervision.json.gz",
+      "gzip_bytes": 452,
+      "gzip_sha256": "27c3c3b27fdb2686ccb9d6f2632792171162ff1be433ae86aad34eceaadcc415",
+      "source_bytes": 903,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/value-checked-nccl.supervision.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/value-checked-nccl.supervision.json"
+      ],
+      "source_sha256": "6709d619c3250ef713f9345d24cfd3a9d4ca93b0d6c2161c66423e107dc9a4bc"
+    },
+    {
+      "file": "065-fabric-xml.stdout.log.gz",
+      "gzip_bytes": 9488,
+      "gzip_sha256": "00af3a2677e4737000fa3e8602c8f4c050979134abbc2c877ced87c1cb88bad6",
+      "source_bytes": 69780,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/fabric-xml.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/fabric-xml.stdout.log"
+      ],
+      "source_sha256": "6726f68baa2863184f116864565181b5bdb8370f84330d92282fbabfb798237d"
+    },
+    {
+      "file": "066-p2p-nvlink.command.json.gz",
+      "gzip_bytes": 147,
+      "gzip_sha256": "ccc31d119e5d08a43d8f1af22b455ff7a0c1615c5ba4dca8648144b0084b58e1",
+      "source_bytes": 180,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/p2p-nvlink.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/p2p-nvlink.command.json"
+      ],
+      "source_sha256": "6839e49b3c53fa3e275c5d4a52f13d8f0da85d8a35941c329482bbb73bee4b5e"
+    },
+    {
+      "file": "067-controller.json.gz",
+      "gzip_bytes": 10618,
+      "gzip_sha256": "a5e99e703aab94dc95ef82598024c333114c541c3096a3fd6a4eb7eaae0f0986",
+      "source_bytes": 40674,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/controller.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/controller.json"
+      ],
+      "source_sha256": "697cba9b08d22a21fba62ee3935987d558e2181149b784774a0d72d403ae9c00"
+    },
+    {
+      "file": "068-recovery.json.gz",
+      "gzip_bytes": 636,
+      "gzip_sha256": "f5ff44c56173342e6876fece47492bdcbac65325e0467c5d3a4fafaa49490753",
+      "source_bytes": 1410,
+      "source_path": "/tmp/halo-gemma-sft-profile-002-recovered-metadata/recovery.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-recovered-metadata/recovery.json"
+      ],
+      "source_sha256": "6a936f915ad7038a920a85cd95c30408f9a4073ebf765aa16428f7fc8710919b"
+    },
+    {
+      "file": "069-fabric-xml.stdout.log.gz",
+      "gzip_bytes": 9467,
+      "gzip_sha256": "7596265bf5f12d47abb06ea3e8fdbe6cdda2b89bceae11bd2559d80d16abf0c4",
+      "source_bytes": 69786,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/fabric-xml.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/fabric-xml.stdout.log"
+      ],
+      "source_sha256": "6db6aae22ee91f1bd6ab7411ccecfe877c546d0fc260b9f5bd7be0264c1b13b6"
+    },
+    {
+      "file": "070-packages-before.json.gz",
+      "gzip_bytes": 2439,
+      "gzip_sha256": "43f716ab5e108ba02d92c35f8a7678794837476424b6be802d3aeadfb70830cb",
+      "source_bytes": 6318,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/packages-before.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/packages-before.json"
+      ],
+      "source_sha256": "70398bf35be7a2406363f3cb13420c94dea8918edb6add7409b2d7dd7b14220f"
+    },
+    {
+      "file": "071-halo-modal-billing-after-sft-profile002.json.gz",
+      "gzip_bytes": 255,
+      "gzip_sha256": "9d55fdcebee2e6bdc524c881d83bba7b38d7d2f658ce3a47cd692bc2a6ff34fa",
+      "source_bytes": 459,
+      "source_path": "/tmp/halo-modal-billing-after-sft-profile002.json",
+      "source_paths": [
+        "/tmp/halo-modal-billing-after-sft-profile002.json"
+      ],
+      "source_sha256": "71556049355133bd603448cda3bad30489f3ac135e9187b3b3ac84436553d317"
+    },
+    {
+      "file": "072-snapshot.json.gz",
+      "gzip_bytes": 7548,
+      "gzip_sha256": "726b67441605984902c71b98b2cd8269fbc5f1368ef4d4bce9ca948e5fd8b0d6",
+      "source_bytes": 75258,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/snapshot.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/snapshot.json"
+      ],
+      "source_sha256": "736bf485e33b6420b9f0de85e9bac273f8c0ee75230692c9256151b30463342e"
+    },
+    {
+      "file": "073-snapshot.json.gz",
+      "gzip_bytes": 7115,
+      "gzip_sha256": "11f1cfdb872a843644e2b599c549b5bb15da0beb52fd49a791a4b1f202b6fce0",
+      "source_bytes": 73882,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/snapshot.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/snapshot.json"
+      ],
+      "source_sha256": "75649080ecdae7058a27286652f49d036385de1b367cbe864fe647ef09f7f829"
+    },
+    {
+      "file": "074-apps.command.json.gz",
+      "gzip_bytes": 195,
+      "gzip_sha256": "ea166543b8129115af6e9c260b77cca6285e04007c121c985cd2c1b72c1b942c",
+      "source_bytes": 250,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/apps.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/apps.command.json"
+      ],
+      "source_sha256": "76b405acd598e46638ee7ebfce79b86e4228b642ac45e7af5c3497339df06054"
+    },
+    {
+      "file": "075-trace-cycle1-rank00.top_ops.txt.gz",
+      "gzip_bytes": 1431,
+      "gzip_sha256": "8dddc8da93ad6b2ce1a4a0e99759de121d1233be63ad8c7973e7c896eb6b295b",
+      "source_bytes": 7428,
+      "source_path": "/tmp/halo-gemma-sft-profile-002-recovered-metadata/trace-cycle1-rank00.top_ops.txt",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-recovered-metadata/trace-cycle1-rank00.top_ops.txt"
+      ],
+      "source_sha256": "76df1aa0532b64e625f24d38896d2f7d25177af4bc78890597f993e00871211b"
+    },
+    {
+      "file": "076-errors-gpu0.command.json.gz",
+      "gzip_bytes": 145,
+      "gzip_sha256": "685186c1fe81c1af81df8d778bc958d8fc9914676603c9f143df27c80708c473",
+      "source_bytes": 190,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/errors-gpu0.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/errors-gpu0.command.json"
+      ],
+      "source_sha256": "778b6764b2d5a051cfd4f50920e31477a1189e1e997e08adcf5a191fad6e1fb3"
+    },
+    {
+      "file": "077-gpu.stdout.log.gz",
+      "gzip_bytes": 153,
+      "gzip_sha256": "6d9b28bc62f08e44add65187f400bab696deb136b81ef73f6a889294bd0cd294",
+      "source_bytes": 238,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/gpu.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/gpu.stdout.log"
+      ],
+      "source_sha256": "77a5e04da0452805a56844da9e822353c7a0e1274719b7565859abc78d2a8e1c"
+    },
+    {
+      "file": "078-errors-gpu0.command.json.gz",
+      "gzip_bytes": 145,
+      "gzip_sha256": "da6f64954e468247c74a1469e8de56efb4a6bed42c58e61325c3cdd2105e1698",
+      "source_bytes": 189,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/errors-gpu0.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/errors-gpu0.command.json"
+      ],
+      "source_sha256": "77ebe868c4e3c15947d716fe2dc4f447f79eec326663701479c552e1d4332577"
+    },
+    {
+      "file": "079-rank1.json.gz",
+      "gzip_bytes": 19275,
+      "gzip_sha256": "a3223c8cae9888028664f4bf4454805b58d9c5dddbd9065a61ccd8b04d984cdd",
+      "source_bytes": 241312,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/rank1.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/rank1.json"
+      ],
+      "source_sha256": "78139d5d3b0da901d899c8173c0123fa18b1e93ccf0ed956369f5ec92545082b"
+    },
+    {
+      "file": "080-traffic.command.json.gz",
+      "gzip_bytes": 144,
+      "gzip_sha256": "20aed383252133f7471a756129ba8e817891ee534d4364e6fd5b0de40bcdf4a6",
+      "source_bytes": 181,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/traffic.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/traffic.command.json"
+      ],
+      "source_sha256": "7a2af211f9c0b8612b2a280c1284d32cf000e007e960d433b40d0ea929faad4e"
+    },
+    {
+      "file": "081-topology.command.json.gz",
+      "gzip_bytes": 141,
+      "gzip_sha256": "18d486a623a8b016a8e3f59cfa3a4f06f9b7b381025ce7f647603eb28f707d00",
+      "source_bytes": 170,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/topology.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/topology.command.json"
+      ],
+      "source_sha256": "7b7047d9ad998851b7b44b4e42b5ebd69cfc98002fde85cccaefb49ebbcee2c4"
+    },
+    {
+      "file": "082-gpu.command.json.gz",
+      "gzip_bytes": 232,
+      "gzip_sha256": "788a0c492bee96a64328d1b8a0890e3957893a3737aecaee086426ec6ff7ebc6",
+      "source_bytes": 320,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/gpu.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/gpu.command.json"
+      ],
+      "source_sha256": "7d120f8bd7b4caabbec05f387a132dd66c7223a0d763902b5808a7a07368283f"
+    },
+    {
+      "file": "083-telemetry-readiness-idle.supervision.json.gz",
+      "gzip_bytes": 348,
+      "gzip_sha256": "a5b8b53d7728b8dbf6f24fe36d42546c2b92ebf797936927042e505b3b8ba1e9",
+      "source_bytes": 707,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/telemetry-readiness-idle.supervision.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/telemetry-readiness-idle.supervision.json"
+      ],
+      "source_sha256": "7d9a82e67961074e43d7b3107dca7433e0ec0162cd7e8a9a816e0df4982da97e"
+    },
+    {
+      "file": "084-speeds.command.json.gz",
+      "gzip_bytes": 140,
+      "gzip_sha256": "c3c4471de304bae0ac5d943099c34db53a227897915207127c85e55da6e7483c",
+      "source_bytes": 171,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/speeds.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/speeds.command.json"
+      ],
+      "source_sha256": "7fafe1c9f6746be05182ef7fdfb154847e0cd4a8cd1069f7ef06ffd9dd19d713"
+    },
+    {
+      "file": "085-ipc-events.jsonl.gz",
+      "gzip_bytes": 161,
+      "gzip_sha256": "ba617cab9c9662ab910b76886fe34873188b5da88ed026cd692c897ec1cb2084",
+      "source_bytes": 384,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/ipc-events.jsonl",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/ipc-events.jsonl"
+      ],
+      "source_sha256": "81caa4dc7648d5914c04c99c18638149d0ad535fe3a07e25a7a00ce7479dfced"
+    },
+    {
+      "file": "086-source-before.json.gz",
+      "gzip_bytes": 265768,
+      "gzip_sha256": "8cc7e61b38fb5d5a509045e12b51005bc8b235865cd1ab947892d942b778fb82",
+      "source_bytes": 813343,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/source-before.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/source-before.json"
+      ],
+      "source_sha256": "81d1f2fa857a64dd0a0c8715b3846a75d60a32370800fa64fa40816278376c38"
+    },
+    {
+      "file": "087-source-manifest.json.gz",
+      "gzip_bytes": 268581,
+      "gzip_sha256": "581d5ad8d6af5bc73252573b9ddd030c3400a91afec1a490b6d6a3333438f810",
+      "source_bytes": 819693,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/source-manifest.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/source-manifest.json"
+      ],
+      "source_sha256": "81ff77f85df7ee05aa688264699cf8429acbf91ab400d86e31d9587cc5025f03"
+    },
+    {
+      "file": "088-source-clone.supervision.json.gz",
+      "gzip_bytes": 317,
+      "gzip_sha256": "d3ee6e8265dcab754ff2d7c4120c77a5022b2f346d3e036cf6179eb78d7adcc5",
+      "source_bytes": 547,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/source-clone.supervision.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/source-clone.supervision.json"
+      ],
+      "source_sha256": "8475490f8849b80c0e5cb57ac92ea947abc7110547d44b864bda57ad696ce926"
+    },
+    {
+      "file": "089-stock-health.command.json.gz",
+      "gzip_bytes": 156,
+      "gzip_sha256": "65440faf623551ac380b5a7c1f533e4cf9995c701850c95aab20571c44c9de94",
+      "source_bytes": 189,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/stock-health.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/stock-health.command.json"
+      ],
+      "source_sha256": "88160518d6450ff84067e8981ffc958294df29d81385a4d852b0fef893515aab"
+    },
+    {
+      "file": "090-inputs-after-data.stderr.log.gz",
+      "gzip_bytes": 159,
+      "gzip_sha256": "a757767a2bc4367074d44dabbcebf9822a8a7c882708159fd4d9297c4515c59e",
+      "source_bytes": 166,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/inputs-after-data.stderr.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/inputs-after-data.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/inputs-before-data.stderr.log"
+      ],
+      "source_sha256": "88f9e1908577705ab82c5eed7ede79131ca2c30274b6e203050931b65e8aed52"
+    },
+    {
+      "file": "091-topology.command.json.gz",
+      "gzip_bytes": 142,
+      "gzip_sha256": "2e29a88a5ddcdf01f52c6e04a5422d9aaf5f908e82c4a3a23b32a3d1e7b2eb5b",
+      "source_bytes": 170,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/topology.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/topology.command.json"
+      ],
+      "source_sha256": "89c8231d38ac8af0a7d15faeabaa26343b21c17d2f16a04afb4ef6ad55bcedd6"
+    },
+    {
+      "file": "092-cpu-oracle-controls.supervision.json.gz",
+      "gzip_bytes": 273,
+      "gzip_sha256": "dcf808aa8eec0a87c1cfc09e3e5a2003fa4f290d83395ebdfbdca76961e61bdb",
+      "source_bytes": 437,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/cpu-oracle-controls.supervision.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/cpu-oracle-controls.supervision.json"
+      ],
+      "source_sha256": "8b1a0a0208f16bf60dac9b19099bb9bdad38d52eebacf636fda62b5b1d1a78b4"
+    },
+    {
+      "file": "093-halo-profile002-root-recording-readout.json.gz",
+      "gzip_bytes": 985,
+      "gzip_sha256": "b00ad6a68b9955565778db69b77149a418a3259610f789a9938d3f7783b85576",
+      "source_bytes": 1846,
+      "source_path": "/tmp/halo-profile002-root-recording-readout.json",
+      "source_paths": [
+        "/tmp/halo-profile002-root-recording-readout.json"
+      ],
+      "source_sha256": "8d1bbf66d37860007c31c31d5c65fec24745ba4b8d9162c1b00da2dae168cc35"
+    },
+    {
+      "file": "094-errors-gpu1.command.json.gz",
+      "gzip_bytes": 146,
+      "gzip_sha256": "a0cff2e1cb83bfef61b8611e2e68148424180599f338d98d9ab626b8bb425baf",
+      "source_bytes": 190,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/errors-gpu1.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/errors-gpu1.command.json"
+      ],
+      "source_sha256": "935f3049dc12e9bc433e4913ac474edbf8aafad57b7199c3428c83ed7a586ada"
+    },
+    {
+      "file": "095-errors-gpu1.command.json.gz",
+      "gzip_bytes": 145,
+      "gzip_sha256": "ca838582ac101bd7b6f5406fde55bb89acef97353d58ce581cce3d4edb377bed",
+      "source_bytes": 188,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/errors-gpu1.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/errors-gpu1.command.json"
+      ],
+      "source_sha256": "93fa535d9997fdeb0ca90c7d58ea0c77d166ab03092257a7fceaf48d0c08a3a5"
+    },
+    {
+      "file": "096-stock-health.command.json.gz",
+      "gzip_bytes": 158,
+      "gzip_sha256": "a1473044f8b7d86da0523e186a757aad75622803a43a34905df56aabf0c56b5c",
+      "source_bytes": 190,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/stock-health.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/stock-health.command.json"
+      ],
+      "source_sha256": "968a7158bfda115fd5c04071a3d3c2201ef17340abfe4e7ec55a71e797ca6a88"
+    },
+    {
+      "file": "097-gpu.stdout.log.gz",
+      "gzip_bytes": 155,
+      "gzip_sha256": "1a9bc3074b7869dfcd81870358d27b077603e63b50e70a308e287968426cff64",
+      "source_bytes": 232,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/gpu.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/gpu.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/gpu.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/gpu.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/gpu.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/gpu.stdout.log"
+      ],
+      "source_sha256": "9778e7f2af95e8c86594f3343822cd36ecd3a42287cb27c67849fcad4fe4061d"
+    },
+    {
+      "file": "098-inputs-after-model.json.gz",
+      "gzip_bytes": 2533,
+      "gzip_sha256": "e255c7fc990733608583e9c3c0408bb423fa98aeebce498d22f816831c352ff7",
+      "source_bytes": 9194,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/inputs-after-model.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/inputs-after-model.json"
+      ],
+      "source_sha256": "97cf7980ac4c4a5ba7834b85165d8797ba84e0904c466140df5a7b74911afe5d"
+    },
+    {
+      "file": "099-errors-gpu0.command.json.gz",
+      "gzip_bytes": 143,
+      "gzip_sha256": "8b150098d49d4dd8a933bd378b5ab6e3b7b8e2192a92b2f382fb2deb393110b9",
+      "source_bytes": 187,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/errors-gpu0.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/errors-gpu0.command.json"
+      ],
+      "source_sha256": "9b1905d43a6be1147246640c53861f719e71abbcf2ac65146efcade47edd5909"
+    },
+    {
+      "file": "100-kernel-messages.command.json.gz",
+      "gzip_bytes": 146,
+      "gzip_sha256": "5e66e3a4a337e555ab500d8021f297619ef494cca8b37a14874d205762b642ec",
+      "source_bytes": 179,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/kernel-messages.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/kernel-messages.command.json"
+      ],
+      "source_sha256": "9b39511dbf530d0d4218317a9185b738a0e0b307f82736a33d502bee87bd8d4f"
+    },
+    {
+      "file": "101-stock-health.command.json.gz",
+      "gzip_bytes": 157,
+      "gzip_sha256": "e7140c4be13de084c1f4e3eb28f00c8d8e5502284f2f7e936675c33dc89919fa",
+      "source_bytes": 190,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/stock-health.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/stock-health.command.json"
+      ],
+      "source_sha256": "9eab8e873dad2297489e717cd23ec95680f761d1e37406ad1e83447b3091f74f"
+    },
+    {
+      "file": "102-ipc-preflight.json.gz",
+      "gzip_bytes": 440,
+      "gzip_sha256": "ef7a46380eca5529b3c1310f84cf292bfd121df4c316776b45b193774e5f2db4",
+      "source_bytes": 850,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/ipc-preflight.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/ipc-preflight.json"
+      ],
+      "source_sha256": "9eca4f036b538d6b39ccec0f0e9212cdc08a884576cd9e3c873818104f4c0ee8"
+    },
+    {
+      "file": "103-cpu-oracle-controls.json.gz",
+      "gzip_bytes": 413,
+      "gzip_sha256": "039ccb6c4458359e3216b8b80d32b005271b07f23a444da44fcd8498107f9d81",
+      "source_bytes": 1309,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/cpu-oracle-controls.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/cpu-oracle-controls.json"
+      ],
+      "source_sha256": "a1e513c4fa7e352ec9bc570d7db68623e621a4e454400df5603836cbf6c1905c"
+    },
+    {
+      "file": "104-p2p-nvlink.stdout.log.gz",
+      "gzip_bytes": 174,
+      "gzip_sha256": "671d0d57a2f1cf3bed5e97aabc95a4b0577c80cf0fd12c57c7a5ff09fe0fbf5f",
+      "source_bytes": 246,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/p2p-nvlink.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/p2p-nvlink.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/p2p-nvlink.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/p2p-nvlink.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/p2p-nvlink.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/p2p-nvlink.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/p2p-nvlink.stdout.log"
+      ],
+      "source_sha256": "a25b44bef2e6ba1f32620ceaae4e7fdaaed5c59a32ec7bd6e3231bd1ee216171"
+    },
+    {
+      "file": "105-topology.command.json.gz",
+      "gzip_bytes": 140,
+      "gzip_sha256": "44348717465f3ed9ee9ed1a25c20e87ed9875171d581e47f05762a3dbbfef1c9",
+      "source_bytes": 169,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/topology.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/topology.command.json"
+      ],
+      "source_sha256": "a270457ac4c217fbe5f6d4d51a4821c19f95f6859ee2dc1a67e12ea197a00d5c"
+    },
+    {
+      "file": "106-topology.stdout.log.gz",
+      "gzip_bytes": 108,
+      "gzip_sha256": "a52f58ceff8c3a3a6c0d6c89de737d6fc24c428673af6a15d9aad8980d3cc373",
+      "source_bytes": 104,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/topology.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/topology.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/topology.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/topology.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/topology.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/topology.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/topology.stdout.log"
+      ],
+      "source_sha256": "a48d843eb924c8fa31695486d4d9427152b7ae420fdb91739dccc04b6e6145bd"
+    },
+    {
+      "file": "107-errors-gpu0.stdout.log.gz",
+      "gzip_bytes": 3543,
+      "gzip_sha256": "d196d5b778a3b32217000f37a6528efcf934d2113e9d5c9158a659a5f799fe8b",
+      "source_bytes": 24230,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/errors-gpu0.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/errors-gpu0.stdout.log"
+      ],
+      "source_sha256": "a620ffbbf515ac405d5ad38a2ec0ee631ab2ad1ff3bc83eac8945033d9b507da"
+    },
+    {
+      "file": "108-command.json.gz",
+      "gzip_bytes": 658,
+      "gzip_sha256": "025616046d934f49e587fe00d125f5c459562d361a0166f0b932d6207a601692",
+      "source_bytes": 1789,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/command.json"
+      ],
+      "source_sha256": "a7348bc19ff862fd3f7395a0e999bfaad10383ebd26d4909828670cc7d8c671a"
+    },
+    {
+      "file": "109-inputs-before-model.supervision.json.gz",
+      "gzip_bytes": 329,
+      "gzip_sha256": "8dbefd0a41b216787c16bd54050e01e9fd99df744fefed75074d67b811617323",
+      "source_bytes": 627,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/inputs-before-model.supervision.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/inputs-before-model.supervision.json"
+      ],
+      "source_sha256": "a872c022c350198b248bfa43f2a5b43dcbc9903784fc1de36121f34b3fbdabff"
+    },
+    {
+      "file": "110-stock-health.stdout.log.gz",
+      "gzip_bytes": 937,
+      "gzip_sha256": "b2a13b4c0b42c996c483fb5584b51d56038818a10e54fce4e903b21d795cf4d5",
+      "source_bytes": 9326,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/stock-health.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/stock-health.stdout.log"
+      ],
+      "source_sha256": "ac17703552971b6180769064a1f41f9ce184aa6a35965add98074e697371a9ae"
+    },
+    {
+      "file": "111-apps.command.json.gz",
+      "gzip_bytes": 197,
+      "gzip_sha256": "b444245986c806d94d537eea5011ff64cb5d35f57d494ebfa341a3fdc29242c2",
+      "source_bytes": 250,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/apps.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/apps.command.json"
+      ],
+      "source_sha256": "adc3a9ca695b4de8704c62cb2039be18f0762961ce074a4ae57b2bf668eca2d4"
+    },
+    {
+      "file": "112-nvml.json.gz",
+      "gzip_bytes": 1211,
+      "gzip_sha256": "b35d47fa734715ea5f152dbd3cb1e1233f9e1478af06563ea746c5f0b963da69",
+      "source_bytes": 27855,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/nvml.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/nvml.json",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/nvml.json",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/nvml.json",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/nvml.json",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/nvml.json",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/nvml.json"
+      ],
+      "source_sha256": "ae378635986954c0dc1f7b91a1f3938e4258834e78a5a0001604d799203b4dbc"
+    },
+    {
+      "file": "113-rank0.json.gz",
+      "gzip_bytes": 19247,
+      "gzip_sha256": "e472583bd48225574fd5d080dcd905a9bcf39fa9dc83f1167e59e2e1b63641b9",
+      "source_bytes": 241323,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/rank0.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/rank0.json"
+      ],
+      "source_sha256": "ae7e8b46b2c9d038f2effbf4fa8dd92ee76586c5767fd6e40f43b285f44d3dfe"
+    },
+    {
+      "file": "114-traffic.stdout.log.gz",
+      "gzip_bytes": 750,
+      "gzip_sha256": "3a5b3e5b4cc3a3700e80fe7cabda10c0cf71645658e5a26f69ee5e472840b0c5",
+      "source_bytes": 2776,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/traffic.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/traffic.stdout.log"
+      ],
+      "source_sha256": "aee7d35d4f7b256a959ba9f4c698cd373ff12732c6fff92e2e34c53897a087e0"
+    },
+    {
+      "file": "115-errors-gpu1.stdout.log.gz",
+      "gzip_bytes": 3524,
+      "gzip_sha256": "87108205722909d9660ff52d258327a0f6f26c2903d46917afdbeb94e35bea15",
+      "source_bytes": 24182,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/errors-gpu1.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/errors-gpu1.stdout.log"
+      ],
+      "source_sha256": "af49c180e88d9d32b4ed95ad9d6ce70335084a9326be74ce7ba14eec49acc884"
+    },
+    {
+      "file": "116-telemetry-sft-health-before.supervision.json.gz",
+      "gzip_bytes": 354,
+      "gzip_sha256": "0b045f65afdfc1a6bb99bc0cb9156dde667d5517d5c2c9b4684bb472741dc45a",
+      "source_bytes": 723,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/telemetry-sft-health-before.supervision.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/telemetry-sft-health-before.supervision.json"
+      ],
+      "source_sha256": "b0bc1a4bcc7d9608f5b603307c9c72389f033c3da724cf6d73a02606d1ed9def"
+    },
+    {
+      "file": "117-halo-gemma-sft-profile002-independent-actual-audit.json.gz",
+      "gzip_bytes": 5903,
+      "gzip_sha256": "b5870167e0d05e4f2761f0630428e79605512b902062d76a9010f2cbf1fc3f6c",
+      "source_bytes": 16492,
+      "source_path": "/tmp/halo-gemma-sft-profile002-independent-actual-audit.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile002-independent-actual-audit.json"
+      ],
+      "source_sha256": "b2ed87ba2f1fba33aebac4bc2a9702c08ede1890659fda73c40ae447f004c3fe"
+    },
+    {
+      "file": "118-inputs-after-data.supervision.json.gz",
+      "gzip_bytes": 356,
+      "gzip_sha256": "b837ee96ede9f5d9afe8eb5a03cc50df991f17bf20a242692d5ab34d0f246448",
+      "source_bytes": 699,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/inputs-after-data.supervision.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/inputs-after-data.supervision.json"
+      ],
+      "source_sha256": "b2f28d2a6cc8048b891401fbf3abc94a6ebc1ebc083fcba2a14a9af19dc8a5b6"
+    },
+    {
+      "file": "119-errors-gpu1.stdout.log.gz",
+      "gzip_bytes": 3516,
+      "gzip_sha256": "b06bf787abe6adc6d7edc16d9e782931fc8ce78e104a7a1a2ff29f8d53acc681",
+      "source_bytes": 24182,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/errors-gpu1.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/errors-gpu1.stdout.log"
+      ],
+      "source_sha256": "b34ac7df1259b0bd8aefbeee834819e1406e908d6d9f892bd3d0ba89ccd04518"
+    },
+    {
+      "file": "120-traffic.stdout.log.gz",
+      "gzip_bytes": 744,
+      "gzip_sha256": "f0736d244402ef0a7b9a1aa5899b4a9c85eb75d19cc02bae0b0f694da1b28ed4",
+      "source_bytes": 2776,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/traffic.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/traffic.stdout.log"
+      ],
+      "source_sha256": "b37fdd2404593381f44b18197409bf7e72fccb87986803890156dd5f7332f201"
+    },
+    {
+      "file": "121-telemetry-readiness-post.supervision.json.gz",
+      "gzip_bytes": 345,
+      "gzip_sha256": "a742b6c5b1b9f30de3ecefb44dc426ac715f0768eec789df49eda41d113387b8",
+      "source_bytes": 687,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/telemetry-readiness-post.supervision.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/telemetry-readiness-post.supervision.json"
+      ],
+      "source_sha256": "b3e225be7d632b3c330516a12efaacf96ca41a59ca32c30bb28948dfab6a215d"
+    },
+    {
+      "file": "122-fabric-xml.command.json.gz",
+      "gzip_bytes": 139,
+      "gzip_sha256": "d5fd1862a07411ffa236ab33aed04c520cad09e221f91de9b820361f34dafd26",
+      "source_bytes": 166,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/fabric-xml.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/fabric-xml.command.json"
+      ],
+      "source_sha256": "b7a59066352c46aa1b1364b0ad3038c004d1b1badf32d2eff93994dab0f6f680"
+    },
+    {
+      "file": "123-source-fetch.supervision.json.gz",
+      "gzip_bytes": 310,
+      "gzip_sha256": "6d611ca126edaac9f6812de85ff5662c3121559ec5b5a0f8ebff4986b825e1f1",
+      "source_bytes": 525,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/source-fetch.supervision.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/source-fetch.supervision.json"
+      ],
+      "source_sha256": "b832fe33e01153150e08cae4d30e1b213a24a7bcc4174e9958110e9bd253e107"
+    },
+    {
+      "file": "124-inputs-before-data.json.gz",
+      "gzip_bytes": 1635,
+      "gzip_sha256": "fe241784f1a78f205403a14e7f6de8ba552bf6879ee30a7164d2388ccc3dae71",
+      "source_bytes": 5406,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/inputs-before-data.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/inputs-before-data.json"
+      ],
+      "source_sha256": "bae1422ec5298639279164542ceb75590f76ae52e41a53c293f35f50479d2e5a"
+    },
+    {
+      "file": "125-speeds.command.json.gz",
+      "gzip_bytes": 141,
+      "gzip_sha256": "5c1df5eae9399d92065739033cc5d81fcdbf2018a348e3552349882b114664ab",
+      "source_bytes": 171,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/speeds.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/speeds.command.json"
+      ],
+      "source_sha256": "bbe6b43de28408f5cbafac7405fb9de9e68f04c62ee5f04b60fb9e4c4b8e281e"
+    },
+    {
+      "file": "126-expected-actual-inputs-after.json.gz",
+      "gzip_bytes": 7077,
+      "gzip_sha256": "9b9dd3965dc006ba5eb17945774024b1dc0c2f57aea750eeab301bba6fdec9eb",
+      "source_bytes": 35636,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/expected-actual-inputs-after.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/expected-actual-inputs-after.json",
+        "/tmp/halo-gemma-sft-profile-002/expected-actual-inputs-before.json"
+      ],
+      "source_sha256": "bbe79bb5ce38c06a7d73f8873b18e8724f5993b6dfb4b7f3bf558f8eb56aa83d"
+    },
+    {
+      "file": "127-errors-gpu0.stdout.log.gz",
+      "gzip_bytes": 3562,
+      "gzip_sha256": "8da7d104c8fe9d95abfaefce6f23b30e8f73d2a52fb97c467e306686e5ceb8a3",
+      "source_bytes": 24230,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/errors-gpu0.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/errors-gpu0.stdout.log"
+      ],
+      "source_sha256": "bd7183c2ba53697c48b7f1ce68cf78b0cfcdba972191016c8414c51f2eb0fb05"
+    },
+    {
+      "file": "128-kernel-messages.command.json.gz",
+      "gzip_bytes": 148,
+      "gzip_sha256": "bddc91dd173dc83bff9f3d0e2ab093b72f8e8b20405509747c54fdfb32cdc838",
+      "source_bytes": 180,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/kernel-messages.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/kernel-messages.command.json"
+      ],
+      "source_sha256": "bd7d815cc3846a0a471f9b7cc6481ea742736438b011abeb76ba54a516d39f51"
+    },
+    {
+      "file": "129-telemetry-sft-health-post.supervision.json.gz",
+      "gzip_bytes": 345,
+      "gzip_sha256": "54350a84ee67c9b0d61c2755295ae8a6bc9fe961ae1093e687d6b5b150218196",
+      "source_bytes": 700,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/telemetry-sft-health-post.supervision.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/telemetry-sft-health-post.supervision.json"
+      ],
+      "source_sha256": "bdad3ca721bcafc9d40fa78f7daf7eb140aa31833a3823d318d6f5bf7d5eb53a"
+    },
+    {
+      "file": "130-fabric-xml.command.json.gz",
+      "gzip_bytes": 140,
+      "gzip_sha256": "99ef16e31ca51409175dc139df4a6ff0fb8a5293942a536b79c1bb7ce2b56316",
+      "source_bytes": 167,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/fabric-xml.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/fabric-xml.command.json"
+      ],
+      "source_sha256": "bf91da5a80704b6394148bef5ed98aaae8d484e0a5b50f8251f367a65d0249ec"
+    },
+    {
+      "file": "131-traffic.command.json.gz",
+      "gzip_bytes": 143,
+      "gzip_sha256": "dd29a91206f6eb1470c5b98fa8fa12db7c6098734d702702b44a50ef44a27064",
+      "source_bytes": 181,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/traffic.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/traffic.command.json"
+      ],
+      "source_sha256": "c0d3e3e0bb5238c0f6f5f0ca8699c4ed54632857b22643bb0d4115497e54234e"
+    },
+    {
+      "file": "132-snapshot.json.gz",
+      "gzip_bytes": 7116,
+      "gzip_sha256": "15ffc3a97a170ba6463d0217d2c0eadc85f6a03b93c9b998302f32f8277ec1a6",
+      "source_bytes": 73887,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/snapshot.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/snapshot.json"
+      ],
+      "source_sha256": "c13d5dab43276adf2286ca5c519bf21f9488f69f09eb05c95b658b7d06ccf046"
+    },
+    {
+      "file": "133-render-official-row.supervision.json.gz",
+      "gzip_bytes": 328,
+      "gzip_sha256": "b52e79bf75536fd30c7bab3626be9fcf0565346d3fb9e724bf448f63bd8329e4",
+      "source_bytes": 692,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/render-official-row.supervision.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/render-official-row.supervision.json"
+      ],
+      "source_sha256": "c486abeefba77ef40d33d434b697e60dafa9d785fc169575526f0a696b6311db"
+    },
+    {
+      "file": "134-nccl.modal.130.log.gz",
+      "gzip_bytes": 5176,
+      "gzip_sha256": "1352dbd4a6e0c45b14c094369a7a5cd9eff2c1b9d24f8646505b65f3a7ceee66",
+      "source_bytes": 71478,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/nccl.modal.130.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/nccl.modal.130.log"
+      ],
+      "source_sha256": "c579962bc8ef559747caa4250e298632bbcb438ea6bce5f3fbf5fdaf258d544c"
+    },
+    {
+      "file": "135-p2p-nvlink.command.json.gz",
+      "gzip_bytes": 143,
+      "gzip_sha256": "ea3b9b291aaf29d8b4f5c8d1dd9aabac75b8a9d7c4061820163b289df05524ac",
+      "source_bytes": 178,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/p2p-nvlink.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/p2p-nvlink.command.json"
+      ],
+      "source_sha256": "c5d4664e2c6a9dd9b6e56a0667955df56744f20227d7c53306666c069980b083"
+    },
+    {
+      "file": "136-nccl.modal.419.log.gz",
+      "gzip_bytes": 7076,
+      "gzip_sha256": "1eb3a72592ee9df3dc815b25ad32b9b0c73f53352d4d147f635bfcf6fc5f274a",
+      "source_bytes": 80971,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/nccl.modal.419.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/nccl.modal.419.log"
+      ],
+      "source_sha256": "c61666245222a9df7f5f565ff94e8e4ddaf23f58ab1c04d183be9ddd30d9364d"
+    },
+    {
+      "file": "137-errors-gpu1.stdout.log.gz",
+      "gzip_bytes": 3529,
+      "gzip_sha256": "be78edccf162ba45feba2ecff11f20a5d58611c2050569f3de48df00cc8bbc4d",
+      "source_bytes": 24182,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/errors-gpu1.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/errors-gpu1.stdout.log"
+      ],
+      "source_sha256": "c81a47d0db4f54eafdecded820ed2bff79ad46b7761de167983c201296b6f4d3"
+    },
+    {
+      "file": "138-actual-sft-profile.supervision.json.gz",
+      "gzip_bytes": 2193,
+      "gzip_sha256": "49ca1268757f18133833f7479993a4fc6ac238b5611ef76e3f50ee4a3f1f1395",
+      "source_bytes": 10372,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/actual-sft-profile.supervision.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/actual-sft-profile.supervision.json"
+      ],
+      "source_sha256": "c878dbfcb7c48ac6ba9e8d233943a3a49c2c88f46f2804fbdaaa8aea0960d812"
+    },
+    {
+      "file": "139-active-telemetry-done.json.gz",
+      "gzip_bytes": 60,
+      "gzip_sha256": "d74a5a9ff3aa8b81bcc626fb475e77ad43d46a9be2d9e4533554633ab0cacead",
+      "source_bytes": 44,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/active-telemetry-done.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/active-telemetry-done.json"
+      ],
+      "source_sha256": "c9a6de717bc594b0f1a352dea31d8a8a7b7b4857665c867dd63e08d6999f044f"
+    },
+    {
+      "file": "140-verify-recording-and-profiles.stderr.log.gz",
+      "gzip_bytes": 328,
+      "gzip_sha256": "c81bcf039bdc3cabb0411b22a7fa249a10d1771cedbd5135e6eee20041d62c05",
+      "source_bytes": 732,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/verify-recording-and-profiles.stderr.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/verify-recording-and-profiles.stderr.log"
+      ],
+      "source_sha256": "cb1b4277f9d3ad6973b3e648249e2419d538fcffd1522024c56f3179c15e6694"
+    },
+    {
+      "file": "141-snapshot.json.gz",
+      "gzip_bytes": 7142,
+      "gzip_sha256": "9568b9071160d81ee861423949610abfcda43be86928662aafe1b7747cb54daa",
+      "source_bytes": 73891,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/snapshot.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/snapshot.json"
+      ],
+      "source_sha256": "cb3235bcf6d25d2d6c421a2f6960979185db1e9e342385212ec1f4aecebef68a"
+    },
+    {
+      "file": "142-stock-health.command.json.gz",
+      "gzip_bytes": 157,
+      "gzip_sha256": "047a092333633925bd057cd031fabf48b18dd19b16d50b9a38a87682e87163f5",
+      "source_bytes": 189,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/stock-health.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/stock-health.command.json"
+      ],
+      "source_sha256": "ccdc2dfa6ecd9cfd6a61ec99933de8c73f6270183bb26c486b76526898c171a9"
+    },
+    {
+      "file": "143-inputs-before-model.json.gz",
+      "gzip_bytes": 2533,
+      "gzip_sha256": "9bccb42b913b98af24612a8fb0cb86bfeaec0c23f7051f2f734313a748e1d884",
+      "source_bytes": 9193,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/inputs-before-model.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/inputs-before-model.json"
+      ],
+      "source_sha256": "cef79353b14cdef5021652266972526c4991b96dada6aba266d68f4b053f2238"
+    },
+    {
+      "file": "144-verify-recording-and-profiles.supervision.json.gz",
+      "gzip_bytes": 335,
+      "gzip_sha256": "52b624ba25e98743b0a0299aaa52cd098306f3ff1b074ad93e6853a98567f82a",
+      "source_bytes": 702,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/verify-recording-and-profiles.supervision.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/verify-recording-and-profiles.supervision.json"
+      ],
+      "source_sha256": "d14ac07f98b220f71ab1ffd268a32ad0bf25db2c89cafe498e26bbb5caad2660"
+    },
+    {
+      "file": "145-apps.command.json.gz",
+      "gzip_bytes": 194,
+      "gzip_sha256": "77fa163a2fd2963d08d118369e02d1264e86f103b29dce5e295d5cafa810874a",
+      "source_bytes": 250,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/apps.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/apps.command.json"
+      ],
+      "source_sha256": "d2ece05c43b22cf3b82af5736c9204c16d5c843000070e4c9e69058905573382"
+    },
+    {
+      "file": "146-nccl.modal.131.log.gz",
+      "gzip_bytes": 5027,
+      "gzip_sha256": "67e0f681d706841c14dfdc96e3ac70076501875bc605ac5abc27d7611b94ba71",
+      "source_bytes": 69724,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/nccl.modal.131.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/nccl.modal.131.log"
+      ],
+      "source_sha256": "d3cfb45262546b86a5c7adb520fba0ef89f0092d2c9ac84bbbe04bbb7767f850"
+    },
+    {
+      "file": "147-inputs-before-model.stderr.log.gz",
+      "gzip_bytes": 1257,
+      "gzip_sha256": "1e845b099202fbe039cc08b16216fd90391ab03016bfa6bd118e76dfafa3d78c",
+      "source_bytes": 4313,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/inputs-before-model.stderr.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/inputs-before-model.stderr.log"
+      ],
+      "source_sha256": "d6ede77f35989245d70a9cbd171be1dacd81506e8464ae7945ff3ed7c2ba5395"
+    },
+    {
+      "file": "148-errors-gpu0.stdout.log.gz",
+      "gzip_bytes": 3558,
+      "gzip_sha256": "69f245a91947e21c784e2e307642b78acd33f2e808a061325574a60428e19f96",
+      "source_bytes": 24230,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/errors-gpu0.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/errors-gpu0.stdout.log"
+      ],
+      "source_sha256": "d890e9560626d7c87d1eda2a74619de94e1a94b3e1c87a615a61cc797bceec96"
+    },
+    {
+      "file": "149-errors-gpu1.command.json.gz",
+      "gzip_bytes": 144,
+      "gzip_sha256": "3ff2d6d6355b5d2c95480374eccdf421d2d010b21e8fc9e055527ea470fd913c",
+      "source_bytes": 187,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/errors-gpu1.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/errors-gpu1.command.json"
+      ],
+      "source_sha256": "dea03f22ccee4442a23fc3f77fe4cd383d5afd64f6c7cda347b02ac379dab926"
+    },
+    {
+      "file": "150-topology.command.json.gz",
+      "gzip_bytes": 143,
+      "gzip_sha256": "5511704468d8035dba19c9e1000580c0c063acb6b67d150f24b6404c19267753",
+      "source_bytes": 170,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/topology.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/topology.command.json"
+      ],
+      "source_sha256": "dff986530fddeb328efcac58dacb8c896870672fc114f3689c57bb8cc8b0a9a2"
+    },
+    {
+      "file": "151-inputs-after-data.stdout.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source_bytes": 0,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/inputs-after-data.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/inputs-after-data.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/telemetry-readiness-idle.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/source-fetch.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/cpu-oracle-controls.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/telemetry-readiness-post.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/inputs-before-data.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/telemetry-sft-health-before.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/telemetry-sft-health-post.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/local-ipc-preflight.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/packages-before.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/source-clone.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/source-checkout.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/telemetry-readiness-before.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/render-official-row.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/source-fetch.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/cpu-oracle-controls.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/inputs-after-model.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/telemetry-readiness-idle.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/telemetry-sft-health-before.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/value-checked-nccl.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/inputs-before-model.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/telemetry-readiness-post.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/sandbox.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/local-ipc-preflight.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/packages-before.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/telemetry-sft-health-post.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/render-official-row.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/telemetry-readiness-before.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/verify-recording-and-profiles.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/source-checkout.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/source-clone.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/apps.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/stock-health.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/nvml.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/topology.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/errors-gpu1.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/traffic.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/kernel-messages.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/apps.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/gpu.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/p2p-nvlink.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/errors-gpu0.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/nvml.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/fabric-xml.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/kernel-messages.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/speeds.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/apps.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/stock-health.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/nvml.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/topology.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/errors-gpu1.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/traffic.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/kernel-messages.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/apps.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/gpu.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/p2p-nvlink.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/errors-gpu0.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/nvml.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/fabric-xml.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/kernel-messages.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/speeds.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/stock-health.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/nvml.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/topology.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/errors-gpu1.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/traffic.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/kernel-messages.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/apps.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/gpu.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/p2p-nvlink.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/errors-gpu0.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/nvml.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/fabric-xml.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/kernel-messages.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/speeds.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/apps.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/stock-health.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/nvml.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/topology.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/errors-gpu1.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/traffic.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/kernel-messages.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/apps.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/gpu.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/p2p-nvlink.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/errors-gpu0.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/nvml.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/fabric-xml.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/kernel-messages.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/speeds.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/apps.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/stock-health.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/nvml.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/topology.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/errors-gpu1.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/traffic.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/kernel-messages.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/apps.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/gpu.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/p2p-nvlink.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/errors-gpu0.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/nvml.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/fabric-xml.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/kernel-messages.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/speeds.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/apps.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/stock-health.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/nvml.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/topology.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/errors-gpu1.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/traffic.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/kernel-messages.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/apps.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/gpu.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/p2p-nvlink.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/errors-gpu0.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/nvml.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/fabric-xml.stderr.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/kernel-messages.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/speeds.stderr.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "152-nvml.command.json.gz",
+      "gzip_bytes": 195,
+      "gzip_sha256": "a813da6998cb6aa4b772fa33cf9ad67c7bf23c35104a6a53149f52e3d3134cea",
+      "source_bytes": 248,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/nvml.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/nvml.command.json"
+      ],
+      "source_sha256": "e509d16744d5cb500a3583280fdb070d390824c06474f5b9c79e00f95a339be4"
+    },
+    {
+      "file": "153-halo-gemma-sft-profile002-console.json.gz",
+      "gzip_bytes": 10751,
+      "gzip_sha256": "32209f15f64fb4b395b09a362b345407464aff4c301b5dbc6cbc2bc77473fe52",
+      "source_bytes": 40929,
+      "source_path": "/tmp/halo-gemma-sft-profile002-console.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile002-console.json"
+      ],
+      "source_sha256": "e66ffc1db1e2a368871227a0f4a7bd3188b8b2531890af5190ff7f022da6c61b"
+    },
+    {
+      "file": "154-inputs-before-data.supervision.json.gz",
+      "gzip_bytes": 355,
+      "gzip_sha256": "a97cdda504b1ec88c35519259612b6417fd8f03bcb570a7fdf4f2ab07c16b5cc",
+      "source_bytes": 699,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/inputs-before-data.supervision.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/inputs-before-data.supervision.json"
+      ],
+      "source_sha256": "e77e2cc96ae62da6db16ff283e8d69ba97ee4f7ec2e142ddef533af34c44bad5"
+    },
+    {
+      "file": "155-apps.command.json.gz",
+      "gzip_bytes": 193,
+      "gzip_sha256": "426796ffac01a49deb109d7e211dfd9a8e2b59184519abc2300c1722c87edc13",
+      "source_bytes": 249,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/apps.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/apps.command.json"
+      ],
+      "source_sha256": "e7f7213051e610a89a6b4e4edf6e1b80ef89e65013d70fcd61bf01966f3e4a54"
+    },
+    {
+      "file": "156-fabric-xml.stdout.log.gz",
+      "gzip_bytes": 9645,
+      "gzip_sha256": "42b5640d3ee61bb9ac96a5ea5fa71e7c7550d669ca0531386012afcbea6f080f",
+      "source_bytes": 70308,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/fabric-xml.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/fabric-xml.stdout.log"
+      ],
+      "source_sha256": "e8bfb1b8b549d912967c40b7ec147430b73f9562c2f862debb6eb174c0b5d2d8"
+    },
+    {
+      "file": "157-nccl.modal.418.log.gz",
+      "gzip_bytes": 7378,
+      "gzip_sha256": "a0ff8a9751268e9e197f0c8a41b4d2df98b04b14a4af8d7619302df29209b850",
+      "source_bytes": 84478,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/nccl.modal.418.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/nccl.modal.418.log"
+      ],
+      "source_sha256": "ea2bfd3e64aedaabbc304278fc87d17e43421283c1c8bc1d2a825a8bffb1a70e"
+    },
+    {
+      "file": "158-traffic.command.json.gz",
+      "gzip_bytes": 144,
+      "gzip_sha256": "7bffaf75471174aca8d118eab94ec10c2e730c564e772d94fa63be0ec578ea2d",
+      "source_bytes": 181,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/traffic.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/traffic.command.json"
+      ],
+      "source_sha256": "ea58f19d98ff4fe8e92b4af15854dfa0551872cd546c60dbe1f779bcaafb31e5"
+    },
+    {
+      "file": "159-trace-cycle1-rank01.top_ops.txt.gz",
+      "gzip_bytes": 1464,
+      "gzip_sha256": "f3ccaa74369a29168ccbeec8e96058feb3a1b65c61d2e6b69c4704e614aed547",
+      "source_bytes": 7425,
+      "source_path": "/tmp/halo-gemma-sft-profile-002-recovered-metadata/trace-cycle1-rank01.top_ops.txt",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-recovered-metadata/trace-cycle1-rank01.top_ops.txt"
+      ],
+      "source_sha256": "eaba618223bf9b46f679cb0ad0f1e2b8fbed6d709ef9a6510c28e05a66ddb1d6"
+    },
+    {
+      "file": "160-apps.stdout.log.gz",
+      "gzip_bytes": 117,
+      "gzip_sha256": "75a7ad9e12ae386aabbfdd39a1dcf06c463ab4f1e99e31706b5e439930e375af",
+      "source_bytes": 132,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/apps.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/apps.stdout.log"
+      ],
+      "source_sha256": "f016fce382a0341447cb578e276d34ccde85d24297316b2f2e6d0819202dfb14"
+    },
+    {
+      "file": "161-recording.json.gz",
+      "gzip_bytes": 1541,
+      "gzip_sha256": "bea220f5896666aff3ec2c773cad18983d1dfa350b31d6dcb13c9b17946afddc",
+      "source_bytes": 3905,
+      "source_path": "/tmp/halo-gemma-sft-profile-002-recovered-metadata/recording.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-recovered-metadata/recording.json"
+      ],
+      "source_sha256": "f05d673f4dd1d97ec53c8654de409e39cc2f1498c0b23ca5922a05a8e93f6a91"
+    },
+    {
+      "file": "162-errors-gpu1.stdout.log.gz",
+      "gzip_bytes": 3528,
+      "gzip_sha256": "5bc25962cbb610aa634c9303aae461834ca3908478ffc48471cb7938979a81f4",
+      "source_bytes": 24182,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/errors-gpu1.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/errors-gpu1.stdout.log"
+      ],
+      "source_sha256": "f0c9836337375344c8247af378294f19cd2415442940c947e2c6c79cbb609a0e"
+    },
+    {
+      "file": "163-stock-health.stdout.log.gz",
+      "gzip_bytes": 936,
+      "gzip_sha256": "8b159f94f3b91d1e66bc7c75ab4e5ae831fffa0a3392170db8d748ac90ff4988",
+      "source_bytes": 9330,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/stock-health.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/stock-health.stdout.log"
+      ],
+      "source_sha256": "f1aa80740f89acbca9c50f24dcfc0498914e65d1178aed46a10180ccfc6c5481"
+    },
+    {
+      "file": "164-p2p-nvlink.command.json.gz",
+      "gzip_bytes": 144,
+      "gzip_sha256": "7dc64ea0a1607b8b42ed6345fb6cc19639431ba73b47d8fe5079773efa4dccf9",
+      "source_bytes": 180,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/p2p-nvlink.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/p2p-nvlink.command.json"
+      ],
+      "source_sha256": "f3a5e333a92e99d71b16b36dbd9b706c0533d09d4d058ef1b6a42b94a299eb79"
+    },
+    {
+      "file": "165-speeds.stdout.log.gz",
+      "gzip_bytes": 200,
+      "gzip_sha256": "d9983ded69e92f7fb996ebc94dd55dba2bd4cf8150ff6450af4e4627000c690b",
+      "source_bytes": 960,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/speeds.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/speeds.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-idle/speeds.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/speeds.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/speeds.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-post/speeds.stdout.log",
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/speeds.stdout.log"
+      ],
+      "source_sha256": "f6a65e3da02d5a793a423e0d55c074eda4b663a7b5a1d11d3355814e3e98b81d"
+    },
+    {
+      "file": "166-topology.command.json.gz",
+      "gzip_bytes": 141,
+      "gzip_sha256": "076e5caad556a789c97506069c65b70cdfbfab2df7ac44f61f0ed6daf7a6dda6",
+      "source_bytes": 170,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/topology.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/topology.command.json"
+      ],
+      "source_sha256": "f7d2451858f8d675d16187bbcf46cdd62e38cd60ff7f139d7e6b956de017de8a"
+    },
+    {
+      "file": "167-stock-health.stdout.log.gz",
+      "gzip_bytes": 943,
+      "gzip_sha256": "2cce7ee8a2a831a1aacbf42648ad75d4d233ea8c2eb3537d67f55cdf7ece98c3",
+      "source_bytes": 9330,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/stock-health.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-active/stock-health.stdout.log"
+      ],
+      "source_sha256": "fab768a05afb7ce091804b09901a3494287a8b7b97cd3e4280551bcb89009d39"
+    },
+    {
+      "file": "168-result.json.gz",
+      "gzip_bytes": 74484,
+      "gzip_sha256": "6984594539b33ab93d4db1522ec701c85a8d0aff18be35b97eb77642cc3da5bc",
+      "source_bytes": 919392,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/result.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/result.json"
+      ],
+      "source_sha256": "faf541076d454b8d59ed1b9dc2dce223e5c1ef7a1e7cf46ff71e20f0ff906888"
+    },
+    {
+      "file": "169-fabric-xml.stdout.log.gz",
+      "gzip_bytes": 9492,
+      "gzip_sha256": "2bdc7020c7e206370126710af84c85d4c00e63aefb3482a8a651d56a6b33f1ae",
+      "source_bytes": 69772,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/fabric-xml.stdout.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/sft-health/telemetry-before/fabric-xml.stdout.log"
+      ],
+      "source_sha256": "fb7aec18878c1c82e42c3cfe04f10b3562b54896b1f39fe7881119321ffc3d85"
+    },
+    {
+      "file": "170-inputs-after-model.stderr.log.gz",
+      "gzip_bytes": 1257,
+      "gzip_sha256": "80b8b6e3ed62e9af142f15fb21604bbcc5215d668dcd653e0fe37f72a1bc9472",
+      "source_bytes": 4313,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/inputs-after-model.stderr.log",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/inputs-after-model.stderr.log"
+      ],
+      "source_sha256": "fd06a579a876012fe2ad0273c89ca765a460922bcad462d57b42203338596fb2"
+    },
+    {
+      "file": "171-inputs-after-model.supervision.json.gz",
+      "gzip_bytes": 334,
+      "gzip_sha256": "c7ea833159485801f00fe12e1df118ed30a1bfe4e9e6f1bdbc84213ac94aaedb",
+      "source_bytes": 632,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/inputs-after-model.supervision.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/inputs-after-model.supervision.json"
+      ],
+      "source_sha256": "fd0cc0ddf25428c74e617e0e5db79d8d0fc8fe8b20f3ec72c8460397df5bab54"
+    },
+    {
+      "file": "172-snapshot.json.gz",
+      "gzip_bytes": 7144,
+      "gzip_sha256": "f8fca60936dbc3cd2803567b669a0744896b328aa184abf4a3c7c7be37953efa",
+      "source_bytes": 73892,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/snapshot.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/snapshot.json"
+      ],
+      "source_sha256": "fda2a7dbe77acea59a56f5f6808f87fde9c2dd0621adcccc22902b30588d8a09"
+    },
+    {
+      "file": "173-apps.command.json.gz",
+      "gzip_bytes": 194,
+      "gzip_sha256": "789f1946f41bbfa9d405e1b93fc86543673ecb0b357b1c488065e2bdb6f90c43",
+      "source_bytes": 250,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/apps.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-before/apps.command.json"
+      ],
+      "source_sha256": "ff0c49f72c901772299ec0482d4c9ec701534df105c013f4f80a180925e8c364"
+    },
+    {
+      "file": "174-kernel-messages.command.json.gz",
+      "gzip_bytes": 148,
+      "gzip_sha256": "0273714268f28a2097b969b705104b0681fd0d1f30d92b12d5a7a2c47c23b71f",
+      "source_bytes": 179,
+      "source_path": "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/kernel-messages.command.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002/readiness/telemetry-post/kernel-messages.command.json"
+      ],
+      "source_sha256": "ffaa78e6d5c58052415faa891ad9f1f4ccb3f5c8fba5cfc650bd6f0855efbaf6"
+    },
+    {
+      "file": "halo-profile002-evidence-before-review-index.json.gz",
+      "gzip_bytes": 20434,
+      "gzip_sha256": "857a549b0350b30b7e40dd5d2d61ca26d1432d13c92c79bba9419ec4e10d251b",
+      "source_bytes": 102151,
+      "source_path": "/tmp/halo-profile002-evidence-before-review-index.json",
+      "source_paths": [
+        "/tmp/halo-profile002-evidence-before-review-index.json"
+      ],
+      "source_sha256": "97e9e70788afc3b92dd1373fd757a061183b45fc8c8e5a18553d665d292d430e"
+    },
+    {
+      "file": "halo-gemma-sft-profile002-evidence-archive-independent-review.json.gz",
+      "gzip_bytes": 1137,
+      "gzip_sha256": "1ab5c7e5847e8fa3ed705320e491f568b3e1dddba5d49b4dc895c1b07fe146dc",
+      "source_bytes": 2324,
+      "source_path": "/tmp/halo-gemma-sft-profile002-evidence-archive-independent-review.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile002-evidence-archive-independent-review.json"
+      ],
+      "source_sha256": "310f2e94033b8083d469f11f96b6f56d50ee7ad5d4bac8c4cb17228dfd70038f"
+    }
+  ],
+  "missing_html_diagnosis_sha256": "2c520f374310de34b0cb4eb5cc5b3ce7b3e1ed16c74ce481193a2caa3b788ec3",
+  "original_protocol_status": "failed_missing_optional_HTML",
+  "prepared_manifest_sha256": "81ff77f85df7ee05aa688264699cf8429acbf91ab400d86e31d9587cc5025f03",
+  "privacy": {
+    "counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer": 0,
+      "github": 0,
+      "hf": 0,
+      "jwt": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0
+    },
+    "scope": "Nine targeted credential-shape patterns only; not a general scanner or privacy certificate."
+  },
+  "schema": 1,
+  "scope": "Final retained profile002 metadata/logs and exact post-terminal recovery of recording plus two small operator tables; original outer protocol remains failed, although11-update recording checks passed.",
+  "totals": {
+    "gzip_bytes": 957073,
+    "payloads": 176,
+    "raw_bytes": 5185492,
+    "source_aliases": 323
+  }
+}

@@ -1,0 +1,820 @@
+{
+  "checkpoint_review_append_scope": "Independent review980717b0 covers the preceding47 staging payloads, CPU84 and ledger. This additional review payload and index/totals delta were byte-verified by root.",
+  "excluded": [
+    "Live run output/controller/result/console/stdout/stderr, active Volume state, profiles or traces.",
+    "Model/data/canonical/Arrow/cache/trajectory/auth bodies, bytecode, bundles, raw scanner findings.",
+    "Broader public-source proof and original001/CPU probe logs already owned by linked immutable archives."
+  ],
+  "files": [
+    {
+      "file": "audit-and-source/final-source/changes.diff.gz",
+      "gzip_bytes": 22550,
+      "gzip_sha256": "11c0b69229df40c824681a534ad56fc652af101bcd3e8dea209353bd47dcf2af",
+      "source_bytes": 66817,
+      "source_categories": [
+        "Reviewed final source or complete817-line initial delta; aliases deduplicated",
+        "Original preapproval source/handoff preserved; old pending bindings/protocol remain historical"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-src/changes.diff",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-src/changes.diff",
+        "/tmp/halo-gemma-sft-profile-002-before-root-approval/changes.diff"
+      ],
+      "source_sha256": "fab4d0d177c9a1e7ed8bdb92507d567a48857697c6aa735448795bfa1ca3c421"
+    },
+    {
+      "file": "audit-and-source/halo-gemma-sft-profile-002-controls.json.gz",
+      "gzip_bytes": 1178,
+      "gzip_sha256": "e2f84cce1aabf7702c578e2533f89a54d08de3828616b931a607ec919d03f9da",
+      "source_bytes": 3835,
+      "source_categories": [
+        "Reviewed fixed metadata/control/approval/prelaunch observation; no live controller/console/results"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-controls.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-controls.json"
+      ],
+      "source_sha256": "ef7e688bcec9f4367e0c0ebeef9e2684b36c9209fbc59782f4e5e6f394715656"
+    },
+    {
+      "file": "audit-and-source/halo-gemma-sft-profile-002-controls.py.gz",
+      "gzip_bytes": 5880,
+      "gzip_sha256": "668a189b9bb064a59d64a55739f37bda8c5c0f0e897fb8284a9bf648df14342c",
+      "source_bytes": 16555,
+      "source_categories": [
+        "Reviewed fixed metadata/control/approval/prelaunch observation; no live controller/console/results"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-controls.py",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-controls.py"
+      ],
+      "source_sha256": "c61c37d2cca0d146b6625617f74e1be0955fb77bd033a4e86e02715279419d69"
+    },
+    {
+      "file": "audit-and-source/halo-gemma-sft-profile002-final-freeze-independent-review.json.gz",
+      "gzip_bytes": 3537,
+      "gzip_sha256": "4e9295277e8baa57b54cc0c32a29116e5e1e6381869cfc6b84a12adb80efcd61",
+      "source_bytes": 8108,
+      "source_categories": [
+        "Reviewed fixed metadata/control/approval/prelaunch observation; no live controller/console/results"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile002-final-freeze-independent-review.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile002-final-freeze-independent-review.json"
+      ],
+      "source_sha256": "d05be1226a07f52aceb2156cb99622fe084daab3e4482b88dc149d70ab76cf01"
+    },
+    {
+      "file": "audit-and-source/halo-gemma-sft-profile002-independent-source-review.json.gz",
+      "gzip_bytes": 4587,
+      "gzip_sha256": "6c92bb33f42041fae97235d015d65628a78da02dd9b0e1c0ced891f1ce4f7561",
+      "source_bytes": 9532,
+      "source_categories": [
+        "Reviewed fixed metadata/control/approval/prelaunch observation; no live controller/console/results"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile002-independent-source-review.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile002-independent-source-review.json"
+      ],
+      "source_sha256": "b0cd35c601f188c721527a96360d0ac99c14c2bbb5315d91747f45996b73eabd"
+    },
+    {
+      "file": "audit-and-source/halo-gemma-sft-profile002-root-final-run-review.json.gz",
+      "gzip_bytes": 626,
+      "gzip_sha256": "f22d2cf252dd68d8ed1dad6beeb0c70e35edc396ea5b5d14df551031d9cd5aae",
+      "source_bytes": 1016,
+      "source_categories": [
+        "Reviewed fixed metadata/control/approval/prelaunch observation; no live controller/console/results"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile002-root-final-run-review.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile002-root-final-run-review.json"
+      ],
+      "source_sha256": "a4590d70f49908704751e6bf5650f129f430c36beb789275d041a426d64f22e1"
+    },
+    {
+      "file": "audit-and-source/halo-gemma-sft-profile002-root-gate-independent-review.json.gz",
+      "gzip_bytes": 1863,
+      "gzip_sha256": "3c16b23bf61035c7a30c4f86a5e8ad7d175b646439e18f8b34f512903c0207ca",
+      "source_bytes": 4029,
+      "source_categories": [
+        "Reviewed fixed metadata/control/approval/prelaunch observation; no live controller/console/results"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile002-root-gate-independent-review.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile002-root-gate-independent-review.json"
+      ],
+      "source_sha256": "7021e5aac7b5c124c26af34a049bf704392041889831a5251c6ad689f5ea64b3"
+    },
+    {
+      "file": "audit-and-source/halo-gemma-sft-profile002-root-source-approval.json.gz",
+      "gzip_bytes": 1397,
+      "gzip_sha256": "0636d553598291d37706a4fa0e41998d8c00185c2d3e7ca683ae74b0cb237189",
+      "source_bytes": 2998,
+      "source_categories": [
+        "Reviewed fixed metadata/control/approval/prelaunch observation; no live controller/console/results"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile002-root-source-approval.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile002-root-source-approval.json"
+      ],
+      "source_sha256": "10c0cdf2b917bc17a796200a51510974dc4cefca5ea3d76210c3bc40982cc56d"
+    },
+    {
+      "file": "audit-and-source/halo-modal-apps-before-sft-profile002.json.gz",
+      "gzip_bytes": 436,
+      "gzip_sha256": "a4c779db49d808f6b82ff29ee66c2d88630978c6bdf8445c7fbb12987f188d91",
+      "source_bytes": 1370,
+      "source_categories": [
+        "Reviewed fixed metadata/control/approval/prelaunch observation; no live controller/console/results"
+      ],
+      "source_path": "/tmp/halo-modal-apps-before-sft-profile002.json",
+      "source_paths": [
+        "/tmp/halo-modal-apps-before-sft-profile002.json"
+      ],
+      "source_sha256": "5cfcc26fdab70dbc773fc4a86a946df68aefce2c6f2a655b08e1a631904667fc"
+    },
+    {
+      "file": "audit-and-source/halo-modal-billing-before-sft-profile002.json.gz",
+      "gzip_bytes": 257,
+      "gzip_sha256": "562a7e056c79a73ad9299a89609cae3efaa8a48f9dca95caac157d1fb08d8897",
+      "source_bytes": 459,
+      "source_categories": [
+        "Reviewed fixed metadata/control/approval/prelaunch observation; no live controller/console/results"
+      ],
+      "source_path": "/tmp/halo-modal-billing-before-sft-profile002.json",
+      "source_paths": [
+        "/tmp/halo-modal-billing-before-sft-profile002.json"
+      ],
+      "source_sha256": "ec25b065da326cda710232888a326d178ab9411c7532e81a458be3065631b240"
+    },
+    {
+      "file": "audit-and-source/preserved-preapproval/bindings.json.gz",
+      "gzip_bytes": 855,
+      "gzip_sha256": "0e1ee08fde7deda031ab66c5f50a5e3f40a49df2340f8a7bb29da8a29d763883",
+      "source_bytes": 2085,
+      "source_categories": [
+        "Original preapproval source/handoff preserved; old pending bindings/protocol remain historical"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-before-root-approval/bindings.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-before-root-approval/bindings.json"
+      ],
+      "source_sha256": "939819e8b3799254b2c6aa7beed376e7576a8cd901ac3fafc24cabc720e247f4"
+    },
+    {
+      "file": "audit-and-source/preserved-preapproval/original-handoff.json.gz",
+      "gzip_bytes": 1764,
+      "gzip_sha256": "b520a2fb2aa9418fa4b19b041367774a2cdd89427c46f77e1bff52fa4304e08d",
+      "source_bytes": 5189,
+      "source_categories": [
+        "Original preapproval source/handoff preserved; old pending bindings/protocol remain historical",
+        "Reviewed fixed metadata/control/approval/prelaunch observation; no live controller/console/results"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-before-root-approval/original-handoff.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-before-root-approval/original-handoff.json",
+        "/tmp/halo-gemma-sft-profile-002-handoff.json"
+      ],
+      "source_sha256": "b071a396713527966c048b034485398a0613553b0f63b03708ce4b8f750874fd"
+    },
+    {
+      "file": "audit-and-source/preserved-preapproval/protocol.json.gz",
+      "gzip_bytes": 4967,
+      "gzip_sha256": "3eafea489b68697f84f11f7828cf36f4015628d84345c01a0ef85c863706ba96",
+      "source_bytes": 10084,
+      "source_categories": [
+        "Original preapproval source/handoff preserved; old pending bindings/protocol remain historical"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-before-root-approval/protocol.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-before-root-approval/protocol.json"
+      ],
+      "source_sha256": "c669450dbd75745b604f10fa935589b5b8269bd48b893fffa3dafe931df6b5ed"
+    },
+    {
+      "file": "executed-payload/admission-clarification.json.gz",
+      "gzip_bytes": 545,
+      "gzip_sha256": "27ff9ed2ac03710d5098de80eeb448e5f79de771b57ebf45bbfa9a73e8d91738",
+      "source_bytes": 908,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence",
+        "Reviewed final source or complete817-line initial delta; aliases deduplicated",
+        "Original preapproval source/handoff preserved; old pending bindings/protocol remain historical",
+        "Reviewed fixed metadata/control/approval/prelaunch observation; no live controller/console/results"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/admission-clarification.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/admission-clarification.json",
+        "/tmp/halo-gemma-sft-profile-002-src/admission-clarification.json",
+        "/tmp/halo-gemma-sft-profile-002-before-root-approval/admission-clarification.json",
+        "/tmp/halo-gemma-sft-profile002-root-admission-clarification.json"
+      ],
+      "source_sha256": "0b5d8974935977b6c3d33695dd396e8929e541a528f37608b8631541feb48a74"
+    },
+    {
+      "file": "executed-payload/bindings.json.gz",
+      "gzip_bytes": 761,
+      "gzip_sha256": "c019c718a45bdd98a3478fa875f30dbdbd1ea4745ac9dbb4965c590b79da1f6c",
+      "source_bytes": 1972,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence",
+        "Reviewed final source or complete817-line initial delta; aliases deduplicated"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/bindings.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/bindings.json",
+        "/tmp/halo-gemma-sft-profile-002-src/bindings.json"
+      ],
+      "source_sha256": "36d6f2eae9dbf8ccce599f911994dd593d55f5bb4fa197e9cf34ae3e4cdfbeae"
+    },
+    {
+      "file": "executed-payload/collectives.py.gz",
+      "gzip_bytes": 4764,
+      "gzip_sha256": "756d22fff7066e716a7878c797fbcddc2904f94ad33f50420e4ec9660d3e5b41",
+      "source_bytes": 14713,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence",
+        "Reviewed final source or complete817-line initial delta; aliases deduplicated",
+        "Original preapproval source/handoff preserved; old pending bindings/protocol remain historical"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/collectives.py",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/collectives.py",
+        "/tmp/halo-gemma-sft-profile-002-src/collectives.py",
+        "/tmp/halo-gemma-sft-profile-002-before-root-approval/collectives.py"
+      ],
+      "source_sha256": "ab44016e0569ed1e037dfb03c78795d0d9c45385b2f74811ed6a185a3d8d8ecf"
+    },
+    {
+      "file": "executed-payload/controller.py.gz",
+      "gzip_bytes": 6793,
+      "gzip_sha256": "0148a278c71dec9cad3ea18371f2fcad736780c89c177d56f43d3530d04b2318",
+      "source_bytes": 22521,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence",
+        "Reviewed final source or complete817-line initial delta; aliases deduplicated",
+        "Original preapproval source/handoff preserved; old pending bindings/protocol remain historical"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/controller.py",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/controller.py",
+        "/tmp/halo-gemma-sft-profile-002-src/controller.py",
+        "/tmp/halo-gemma-sft-profile-002-before-root-approval/controller.py"
+      ],
+      "source_sha256": "f9401b3ccfbf00a0d247e7332b80c60361e71aafbb9ae86646fd73fcff59dda4"
+    },
+    {
+      "file": "executed-payload/cpu-artifacts.json.gz",
+      "gzip_bytes": 1303,
+      "gzip_sha256": "83ef7301ee52204f816bf40a85c54191538d4f5fda82cc151680422333734586",
+      "source_bytes": 5101,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/cpu-artifacts.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/cpu-artifacts.json"
+      ],
+      "source_sha256": "9cb1ffa73c0b3b736a723393917a852ea59e1cd41d8d6fe735871feabd6a5ee8"
+    },
+    {
+      "file": "executed-payload/cpu-audit.json.gz",
+      "gzip_bytes": 4542,
+      "gzip_sha256": "6b5eff895bef489f1154f9ac58642d1caa3c5dce35024cc2b6cb694a7d1bcbcc",
+      "source_bytes": 10953,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/cpu-audit.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/cpu-audit.json"
+      ],
+      "source_sha256": "6553bc76c5db948c1c45bf527811fb9410c0197bfd2570ddd629b7b837943f34"
+    },
+    {
+      "file": "executed-payload/cpu-controller.json.gz",
+      "gzip_bytes": 2307,
+      "gzip_sha256": "f8b68a4df3d38a5f08bf649504cd689673b0ff8f7f22be37b03b3a8f900570eb",
+      "source_bytes": 6035,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/cpu-controller.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/cpu-controller.json"
+      ],
+      "source_sha256": "0b944cede03b37d172e33297724a8f399e1ebb1d2af12751c7ce37c051eca5c8"
+    },
+    {
+      "file": "executed-payload/cpu-data.json.gz",
+      "gzip_bytes": 1654,
+      "gzip_sha256": "ba86ffbc64a3d4ff49ae2370829375159c4749b661bbef3657ff86ee45037ac2",
+      "source_bytes": 5684,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/cpu-data.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/cpu-data.json"
+      ],
+      "source_sha256": "5f7bcd3a094ee26801ec30f423fc529ca92597b2ba82a3ad64d49a710fb63c9e"
+    },
+    {
+      "file": "executed-payload/cpu-final.json.gz",
+      "gzip_bytes": 514,
+      "gzip_sha256": "d85491abb7f340617b531c8a18d0cf4fe951822e1e421d678a5871a0d82e6423",
+      "source_bytes": 1455,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/cpu-final.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/cpu-final.json"
+      ],
+      "source_sha256": "2d984d5c26af5bc0b301b8f3b6eb8cfab43cdfe58eac1666478b54182277a577"
+    },
+    {
+      "file": "executed-payload/cpu-manifest.json.gz",
+      "gzip_bytes": 266931,
+      "gzip_sha256": "cad65ba0b0971d056f4fc962b41afc73bb9021e9fb516f98cd4cbdee0b871ccc",
+      "source_bytes": 815126,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/cpu-manifest.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/cpu-manifest.json"
+      ],
+      "source_sha256": "cd03ff2ce0aab2a7474e58953cc11961c73627e9a5a7ccac945f6b16b20fbf80"
+    },
+    {
+      "file": "executed-payload/cpu-model.json.gz",
+      "gzip_bytes": 2447,
+      "gzip_sha256": "5b8cf50de11e9d8eaac77dd5a4496a390dc2aa02a31052bfeb79467cffdfa3d8",
+      "source_bytes": 8488,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/cpu-model.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/cpu-model.json"
+      ],
+      "source_sha256": "62cb44d8e7c7fe5ee2911067694cc68728088e1e6c4c2e232a1c748c77ea1f03"
+    },
+    {
+      "file": "executed-payload/cpu-result.json.gz",
+      "gzip_bytes": 3392,
+      "gzip_sha256": "93f17274e80ce9eb1fc959656fdb9fe03c89a160a955dae48b91d55ff023d212",
+      "source_bytes": 12502,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/cpu-result.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/cpu-result.json"
+      ],
+      "source_sha256": "eee628515c67a4597262c54419e8c803f3c74164ef5e468be3ab02d947d3496c"
+    },
+    {
+      "file": "executed-payload/decision.json.gz",
+      "gzip_bytes": 952,
+      "gzip_sha256": "06723218254e941f5af49d6ddf4597cc00d9754c2f3690a7399fa584e09edb37",
+      "source_bytes": 1684,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence",
+        "Reviewed final source or complete817-line initial delta; aliases deduplicated",
+        "Original preapproval source/handoff preserved; old pending bindings/protocol remain historical",
+        "Reviewed fixed metadata/control/approval/prelaunch observation; no live controller/console/results"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/decision.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/decision.json",
+        "/tmp/halo-gemma-sft-profile-002-src/decision.json",
+        "/tmp/halo-gemma-sft-profile-002-before-root-approval/decision.json",
+        "/tmp/halo-gemma-sft-profile002-root-implementation-decision.json"
+      ],
+      "source_sha256": "83f1c393283a90668436696565775e721e91d6566d8e71d55944bec63af3eed3"
+    },
+    {
+      "file": "executed-payload/expected-inputs.json.gz",
+      "gzip_bytes": 7206,
+      "gzip_sha256": "4a5109241cea9fa4324619541c6241df203c5a53c823e22dde623eb63751fbec",
+      "source_bytes": 35636,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence",
+        "Reviewed final source or complete817-line initial delta; aliases deduplicated",
+        "Original preapproval source/handoff preserved; old pending bindings/protocol remain historical"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/expected-inputs.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/expected-inputs.json",
+        "/tmp/halo-gemma-sft-profile-002-src/expected-inputs.json",
+        "/tmp/halo-gemma-sft-profile-002-before-root-approval/expected-inputs.json"
+      ],
+      "source_sha256": "d1f0a169e84c8d773b258ea9bd82292ca76ebe7fa5583045215919fddf36aed5"
+    },
+    {
+      "file": "executed-payload/input_validator.py.gz",
+      "gzip_bytes": 6866,
+      "gzip_sha256": "6cafa239ce20e394c6b456bdd3626aef2d40a1ddcc3ac868f6a64e06dba47af7",
+      "source_bytes": 22041,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence",
+        "Reviewed final source or complete817-line initial delta; aliases deduplicated",
+        "Original preapproval source/handoff preserved; old pending bindings/protocol remain historical"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/input_validator.py",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/input_validator.py",
+        "/tmp/halo-gemma-sft-profile-002-src/input_validator.py",
+        "/tmp/halo-gemma-sft-profile-002-before-root-approval/input_validator.py"
+      ],
+      "source_sha256": "4c998cd807e1f3361eda602e9ecac168d5bc1e626c1b5099e7909f584ed8cfee"
+    },
+    {
+      "file": "executed-payload/ipc-artifacts.json.gz",
+      "gzip_bytes": 1990,
+      "gzip_sha256": "e844be5b25e1fcca42a74b193158c082ee25dc82550b3a8b1c22848d7ac49c09",
+      "source_bytes": 8035,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/ipc-artifacts.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/ipc-artifacts.json"
+      ],
+      "source_sha256": "c5c82bcee3ddcd4980e13d2672ef304057d5162b9e2b0dcad0d3c8e16ba75054"
+    },
+    {
+      "file": "executed-payload/ipc-audit.json.gz",
+      "gzip_bytes": 3715,
+      "gzip_sha256": "99a618b32194997363eb8577230b90024fd9015baafefa68bee006c3b79c6ebb",
+      "source_bytes": 19148,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/ipc-audit.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/ipc-audit.json"
+      ],
+      "source_sha256": "dfc2861ec9eb8d81888f981b6751dd2e0cfc0bb07148696ddd5baef3deb96cb5"
+    },
+    {
+      "file": "executed-payload/ipc-controller.json.gz",
+      "gzip_bytes": 2916,
+      "gzip_sha256": "a39af991c86e8fb8950e027b3247fb9df458a7d7c1f9c111b17a78ec4fb8aa4f",
+      "source_bytes": 8191,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/ipc-controller.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/ipc-controller.json"
+      ],
+      "source_sha256": "d1b622c1ffc7b4af97a9f2c91a83679486a3b5e987a20d8f7abd4f585dccc72d"
+    },
+    {
+      "file": "executed-payload/ipc-manifest.json.gz",
+      "gzip_bytes": 862,
+      "gzip_sha256": "6e5a93696de69d98f274fa308ecab7cd55fc545a609ddbb7efe085f0c0ce0541",
+      "source_bytes": 1461,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/ipc-manifest.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/ipc-manifest.json"
+      ],
+      "source_sha256": "6d89785bb4a4a6f58179197e77c867c2f15b7aa5123bb2e522eccde5fd8b5265"
+    },
+    {
+      "file": "executed-payload/ipc-preflight.json.gz",
+      "gzip_bytes": 852,
+      "gzip_sha256": "0a0ff37a2b4c56734fcb4db9c3af7d23204f755fd0134b27fd6e9acdf92888b7",
+      "source_bytes": 2734,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/ipc-preflight.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/ipc-preflight.json"
+      ],
+      "source_sha256": "cb7e5fb93f0e0e7e39e64078ad7fe3c0e2dc552d97188bbfcd6ba26450f393ca"
+    },
+    {
+      "file": "executed-payload/ipc-result.json.gz",
+      "gzip_bytes": 1720,
+      "gzip_sha256": "c3401c167e4dc462e2960c04b50d83500e05c7a284a96a44dfbf9e298e61f9b1",
+      "source_bytes": 12181,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/ipc-result.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/ipc-result.json"
+      ],
+      "source_sha256": "09b2c597c14bd2301b9f38e3abb320aab2043262b23a0b45ba99ded8df04cd81"
+    },
+    {
+      "file": "executed-payload/ipc_preflight.py.gz",
+      "gzip_bytes": 2316,
+      "gzip_sha256": "ccfafd0755f79e8cfba4406ad20c230d37fd9ed8546653c304d53b3980fda187",
+      "source_bytes": 6193,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence",
+        "Reviewed final source or complete817-line initial delta; aliases deduplicated",
+        "Original preapproval source/handoff preserved; old pending bindings/protocol remain historical"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/ipc_preflight.py",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/ipc_preflight.py",
+        "/tmp/halo-gemma-sft-profile-002-src/ipc_preflight.py",
+        "/tmp/halo-gemma-sft-profile-002-before-root-approval/ipc_preflight.py"
+      ],
+      "source_sha256": "da3b3dfa89a97f72b80f54484a05bfd15ce718b2fb5b0611664b671fec22ef93"
+    },
+    {
+      "file": "executed-payload/ipc_prerequisites.py.gz",
+      "gzip_bytes": 1545,
+      "gzip_sha256": "bce612e339226d3407a6fca7e6a571b42fa2473b5163c9bf03e0a3ef73471f06",
+      "source_bytes": 3523,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence",
+        "Reviewed final source or complete817-line initial delta; aliases deduplicated",
+        "Original preapproval source/handoff preserved; old pending bindings/protocol remain historical"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/ipc_prerequisites.py",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/ipc_prerequisites.py",
+        "/tmp/halo-gemma-sft-profile-002-src/ipc_prerequisites.py",
+        "/tmp/halo-gemma-sft-profile-002-before-root-approval/ipc_prerequisites.py"
+      ],
+      "source_sha256": "be2aeb0f3a13fb6b501e25937f93121ee39d30a99d73a65b7deb441c3af6f198"
+    },
+    {
+      "file": "executed-payload/nvlink_health.py.gz",
+      "gzip_bytes": 3787,
+      "gzip_sha256": "84ac069353b14f5af019f2ed708585dee1a8dc3ebe0781b0f02f4309978e59c7",
+      "source_bytes": 9782,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence",
+        "Reviewed final source or complete817-line initial delta; aliases deduplicated",
+        "Original preapproval source/handoff preserved; old pending bindings/protocol remain historical"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/nvlink_health.py",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/nvlink_health.py",
+        "/tmp/halo-gemma-sft-profile-002-src/nvlink_health.py",
+        "/tmp/halo-gemma-sft-profile-002-before-root-approval/nvlink_health.py"
+      ],
+      "source_sha256": "c262361b0e587ba7db4f82c1020b802114660d29b7ad8589ca79b6133d269f22"
+    },
+    {
+      "file": "executed-payload/nvml_probe.py.gz",
+      "gzip_bytes": 1495,
+      "gzip_sha256": "e9b288da2c412de34d0fd167b6c6715c2c8fbb4b989eba6bb5d235b75264bf82",
+      "source_bytes": 3938,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence",
+        "Reviewed final source or complete817-line initial delta; aliases deduplicated",
+        "Original preapproval source/handoff preserved; old pending bindings/protocol remain historical"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/nvml_probe.py",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/nvml_probe.py",
+        "/tmp/halo-gemma-sft-profile-002-src/nvml_probe.py",
+        "/tmp/halo-gemma-sft-profile-002-before-root-approval/nvml_probe.py"
+      ],
+      "source_sha256": "f55b3c6217730b9970b4a9df16ae9542d3a2e6a212dfe2e653abf805963e5494"
+    },
+    {
+      "file": "executed-payload/prerequisites.py.gz",
+      "gzip_bytes": 1957,
+      "gzip_sha256": "6510944c581e7425bf4a3de08c407c1d3cda67f7856b866d4ae33355a0ae0796",
+      "source_bytes": 5044,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence",
+        "Reviewed final source or complete817-line initial delta; aliases deduplicated",
+        "Original preapproval source/handoff preserved; old pending bindings/protocol remain historical"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/prerequisites.py",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/prerequisites.py",
+        "/tmp/halo-gemma-sft-profile-002-src/prerequisites.py",
+        "/tmp/halo-gemma-sft-profile-002-before-root-approval/prerequisites.py"
+      ],
+      "source_sha256": "30eff8df0e47917d6b1f086325528e0331bf65a38315f70b9a647fd6c4c0a0d9"
+    },
+    {
+      "file": "executed-payload/profile_contract.py.gz",
+      "gzip_bytes": 2945,
+      "gzip_sha256": "d932506f23091ffdd699079d3f69ac4b3eb320189c8a9ecb445c730559085180",
+      "source_bytes": 7615,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence",
+        "Reviewed final source or complete817-line initial delta; aliases deduplicated",
+        "Original preapproval source/handoff preserved; old pending bindings/protocol remain historical"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/profile_contract.py",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/profile_contract.py",
+        "/tmp/halo-gemma-sft-profile-002-src/profile_contract.py",
+        "/tmp/halo-gemma-sft-profile-002-before-root-approval/profile_contract.py"
+      ],
+      "source_sha256": "7178468b939b5a5e5affe3f8c931e22c277deb6402777e9da1e7b7a9ef149113"
+    },
+    {
+      "file": "executed-payload/protocol.json.gz",
+      "gzip_bytes": 5190,
+      "gzip_sha256": "a7fd89923bd0543881dd8d37c8184d1d7a08fa1f9d6a51a3f02f091b86ab37f7",
+      "source_bytes": 10550,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence",
+        "Reviewed final source or complete817-line initial delta; aliases deduplicated"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/protocol.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/protocol.json",
+        "/tmp/halo-gemma-sft-profile-002-src/protocol.json"
+      ],
+      "source_sha256": "7bf1d3412ffbff6fc5eb6b269248f96ca79156e0b85f2ad68deb69153967e724"
+    },
+    {
+      "file": "executed-payload/source-manifest.json.gz",
+      "gzip_bytes": 268581,
+      "gzip_sha256": "c1746d4519aabf1a55f4ae12c2e4539b56747bdcdd4897734dda2b0f614adf8f",
+      "source_bytes": 819693,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/source-manifest.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/source-manifest.json"
+      ],
+      "source_sha256": "81ff77f85df7ee05aa688264699cf8429acbf91ab400d86e31d9587cc5025f03"
+    },
+    {
+      "file": "executed-payload/telemetry.py.gz",
+      "gzip_bytes": 4937,
+      "gzip_sha256": "dbb8fb4b65088516a74efa7d82b49e006828069dbbb1e2b764eddc24a825e826",
+      "source_bytes": 15073,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence",
+        "Reviewed final source or complete817-line initial delta; aliases deduplicated",
+        "Original preapproval source/handoff preserved; old pending bindings/protocol remain historical"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/telemetry.py",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/telemetry.py",
+        "/tmp/halo-gemma-sft-profile-002-src/telemetry.py",
+        "/tmp/halo-gemma-sft-profile-002-before-root-approval/telemetry.py"
+      ],
+      "source_sha256": "ddfe9bd3d3c2724cf25b2f0c79e36f1835d35bcc6eacdf62ef0690116d9ecb7c"
+    },
+    {
+      "file": "executed-payload/worker.py.gz",
+      "gzip_bytes": 12804,
+      "gzip_sha256": "faa8274f5803527ce6c7bdb5f8aa2231f2ec7657a2c82d88ce7925527a4d235c",
+      "source_bytes": 41666,
+      "source_categories": [
+        "Frozen prepared payload or exact externally pinned manifest; no active run evidence",
+        "Reviewed final source or complete817-line initial delta; aliases deduplicated",
+        "Original preapproval source/handoff preserved; old pending bindings/protocol remain historical"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile-002-prepared/payload/worker.py",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile-002-prepared/payload/worker.py",
+        "/tmp/halo-gemma-sft-profile-002-src/worker.py",
+        "/tmp/halo-gemma-sft-profile-002-before-root-approval/worker.py"
+      ],
+      "source_sha256": "45ab1f89d637b48e70f6611a43f034dd195239a52d52750b9eaedf2b4ec08e16"
+    },
+    {
+      "file": "halo-gemma-sft-profile002-staging-before-root-audits-index.json.gz",
+      "gzip_bytes": 8154,
+      "gzip_sha256": "de1b28922a4a63dcf4260f36a608005571ff98bc471cfc9aa9558a8291e7fb48",
+      "source_bytes": 39102,
+      "source_categories": [
+        "root independent archive-byte verification or preserved prior index; no live outputs"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile002-staging-before-root-audits-index.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile002-staging-before-root-audits-index.json"
+      ],
+      "source_sha256": "bac8ad3c42379e14593a4eed401e6c0d03c115cc51920018349e32cdbb92303a"
+    },
+    {
+      "file": "halo-gemma-sft-profile002-staging-root-byte-audit.json.gz",
+      "gzip_bytes": 284,
+      "gzip_sha256": "c4a68903aa00dc0435593d266fb055f5c5e46cc797247aa20b33846ae88c680b",
+      "source_bytes": 386,
+      "source_categories": [
+        "root independent archive-byte verification or preserved prior index; no live outputs"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile002-staging-root-byte-audit.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile002-staging-root-byte-audit.json"
+      ],
+      "source_sha256": "9c7a4d2989c845765da8806280efa79c6df71f67b5311d3df603f76e6d331acf"
+    },
+    {
+      "file": "halo-unix-socket-probe001-root-byte-audit.json.gz",
+      "gzip_bytes": 284,
+      "gzip_sha256": "c4c37529c6883641d42a9070b15d0d2db51f2f0b7143f37ab94a942f24ff9641",
+      "source_bytes": 386,
+      "source_categories": [
+        "root independent archive-byte verification or preserved prior index; no live outputs"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe001-root-byte-audit.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe001-root-byte-audit.json"
+      ],
+      "source_sha256": "d79690ada45622fe04c33b4e1972f0f51183a079722789afd55c0ab12a9fa3e3"
+    },
+    {
+      "file": "halo-profile002-checkpoint-independent-review.json.gz",
+      "gzip_bytes": 1907,
+      "gzip_sha256": "66b0ef6d6910abe4202e5447bac4a22917c379e290ae391b351d9ddc4bf6e9e2",
+      "source_bytes": 4008,
+      "source_categories": [
+        "independent checkpoint review; no live-run outputs"
+      ],
+      "source_path": "/tmp/halo-profile002-checkpoint-independent-review.json",
+      "source_paths": [
+        "/tmp/halo-profile002-checkpoint-independent-review.json"
+      ],
+      "source_sha256": "980717b0d8870fa4a241cb9906bb8ddac73bcddd6186bfa96510f04543df13bf"
+    }
+  ],
+  "interpretation": [
+    "Source review b0cd, root gate review7021 and final prepared freeze d05 verify unchanged public db5/3246source/74kit, accepted CPU and IPC receipt bindings and mandatory full live checks. These are source/freeze results, not actual profile002 correctness, completed update, throughput or memory gain.",
+    "Corrected geometry derives wire2816 with no hidden_padded suffix from pinned alignment256; the original001 incorrect3072 witness and failed run remain unchanged in prior archives. New failure-tail checks retain original error and store secondary health holds. Neither correction retroactively passes001.",
+    "Fresh /tmp/hp2 is limited to generic TMPDIR, with4GiB guest-free floor and2GiB regular-file cooperative ceiling; all explicit bulk caches remain on Volume. Same-container CPU write/socket/DataLoader gate must pass before model hashing/loading. Prior CPU evidence does not certify this new GPU allocation.",
+    "Reviewed root source metadata permits local preparation; the separately retained final run decision covers at most one bounded instrumented11-update diagnostic with no retry. Exact resource/time limits are2B300/16CPU/256GiB,gVisor,provider1200/worker1140, minimum600 complete-command admission and240 post reserve.600 is a budget guard, not measured/predicted completion.",
+    "Thirty-four source-bound stdlib controls include an actual-main regression exposing old geometry rejection, premodelIPC ordering, failure-health secondary holds preserving primary exceptions, heartbeat cadence and cooperative local bounds. They are not image/GPU/SFT runtime evidence.",
+    "Prelaunch retained account census has zero listed tasks and prior diagnostic apps stopped. Billing reports27.68921608 metered and zero billed after credits; this is an account observation, not wallet/available credit or an isolated invoice. Separate declared cap10 and nominal full1200-second runtime8.798688 exclude provisioning/storage/egress.",
+    "All active controller/result/console/stdout/Volume/profiler contents are excluded. No public release, final reproduction, SFT readiness, A/B gain, total-device memory or continuous allocation-ownership claim is made."
+  ],
+  "prepared_manifest_sha256": "81ff77f85df7ee05aa688264699cf8429acbf91ab400d86e31d9587cc5025f03",
+  "provenance": {
+    "alias_rule": "One deterministic payload per unique original byte identity; every prepared logical filename/source path is retained in aliases. Historical CPU/IPC receipts are included because they are actual frozen prepared inputs, not new runtime proof. Prior broader old-run source/log bodies are linked instead of copied.",
+    "final_freeze_review_sha256": "d05be1226a07f52aceb2156cb99622fe084daab3e4482b88dc149d70ab76cf01",
+    "prepared_manifest_files": 1,
+    "prepared_payloads": 30,
+    "prior_immutable_archives": [
+      {
+        "index": "../gemma-sft-profile-001-staging/index.json",
+        "sha256": "73ac9a1248afda062e72cf508a47644f39d7ee6a7646f849a87deae44e59af6f"
+      },
+      {
+        "index": "../gemma-sft-profile-001-failure/index.json",
+        "sha256": "1427d5ae4507cd61e3371964ad3780dd45decf23443f4ab6c83978e3a566de73"
+      },
+      {
+        "index": "../cpu-unix-socket-probe-001/index.json",
+        "sha256": "05394ab89af40d0d3ccbd7a5877bfba57c9f49f861994746bddbd884159dca9b"
+      }
+    ],
+    "reviewed_source_sha256": "b0cd35c601f188c721527a96360d0ac99c14c2bbb5315d91747f45996b73eabd",
+    "root_gate_review_sha256": "7021e5aac7b5c124c26af34a049bf704392041889831a5251c6ad689f5ea64b3",
+    "root_source_approval_sha256": "10c0cdf2b917bc17a796200a51510974dc4cefca5ea3d76210c3bc40982cc56d"
+  },
+  "root_audit_append": {
+    "prior_index_sha256": "bac8ad3c42379e14593a4eed401e6c0d03c115cc51920018349e32cdbb92303a",
+    "scope": "Preserve original44-payload index and append root byte audits for it and the84-payload CPU IPC archive. Prior compressed payloads unchanged; no live source/run output."
+  },
+  "run_id": "gemma-sft-profile-002",
+  "schema": 1,
+  "scope": "Exact30 prepared payloads plus manifest, final reviewed source and original preapproval history, controls, reviews, root decisions and prelaunch provider/billing observations only. Active workload evidence is excluded.",
+  "status": "frozen_staging_only_no_actual_run_result_claim",
+  "totals": {
+    "gzip_bytes": 689115,
+    "largest_gzip_bytes": 268581,
+    "largest_source_bytes": 819693,
+    "original_source_path_occurrences": 82,
+    "payloads": 48,
+    "source_bytes": 2115605
+  },
+  "verification": {
+    "all_files_under_decimal_10MB": true,
+    "all_original_alias_and_decompressed_hashes_sizes_match": true,
+    "exact_regular_file_set_no_symlinks": true,
+    "gzip_filename": "",
+    "gzip_mtime": 0,
+    "privacy": {
+      "pattern_counts": {
+        "aws_access_id": 0,
+        "baseten": 0,
+        "bearer_value": 0,
+        "github": 0,
+        "hf": 0,
+        "modal": 0,
+        "openai": 0,
+        "pem_private_key": 0,
+        "swarm_or_jwt": 0
+      },
+      "scope": "Nine targeted credential-shape byte patterns, count-only. Not a general scanner or complete privacy certificate."
+    }
+  }
+}

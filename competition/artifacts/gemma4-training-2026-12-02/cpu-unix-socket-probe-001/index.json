@@ -1,0 +1,1261 @@
+{
+  "app_id": "ap-NZjFDRCzkzaV45UUCKi1tv",
+  "excluded": [
+    "Old run logs/source bodies already archived, except the new count-interpretation correction linked to immutable prior archive indexes.",
+    "Raw model/data/Arrow/cache/trace bodies, auth, native sessions, raw scanner candidates or binaries.",
+    "Standalone audit-builder/archiver implementation scripts; review receipts and executed workload source are included."
+  ],
+  "files": [
+    {
+      "file": "artifacts.json.gz",
+      "gzip_bytes": 1990,
+      "gzip_sha256": "e844be5b25e1fcca42a74b193158c082ee25dc82550b3a8b1c22848d7ac49c09",
+      "source_bytes": 8035,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/artifacts.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/artifacts.json"
+      ],
+      "source_sha256": "c5c82bcee3ddcd4980e13d2672ef304057d5162b9e2b0dcad0d3c8e16ba75054"
+    },
+    {
+      "file": "audit-and-source/executed-payload/bind_child.py.gz",
+      "gzip_bytes": 1348,
+      "gzip_sha256": "43a386a9cf347429d6bc19577827343e6a7946b46413177d41c5fdb664ca280d",
+      "source_bytes": 3444,
+      "source_categories": [
+        "Executed frozen prepared payload or exact manifest alias",
+        "Reviewed source/design/protocol or reuse diff; exact prepared aliases deduplicated"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001-prepared/payload/bind_child.py",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001-prepared/payload/bind_child.py",
+        "/tmp/halo-unix-socket-probe-001-src/bind_child.py"
+      ],
+      "source_sha256": "e9374eb4a6e9488104e3674daebc33e3e301d978b477d339ba78dbd8cb511795"
+    },
+    {
+      "file": "audit-and-source/executed-payload/controller.py.gz",
+      "gzip_bytes": 5065,
+      "gzip_sha256": "b13d368ff66e6f90a165a9c640752c1524e2ea7448570b8468bbd080c92dc9b3",
+      "source_bytes": 16773,
+      "source_categories": [
+        "Executed frozen prepared payload or exact manifest alias",
+        "Reviewed source/design/protocol or reuse diff; exact prepared aliases deduplicated"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001-prepared/payload/controller.py",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001-prepared/payload/controller.py",
+        "/tmp/halo-unix-socket-probe-001-src/controller.py"
+      ],
+      "source_sha256": "f6b0645ee4aaebe394db4513a5f8f22ba8ff09ca6b67db7abb81e33a3194dcf4"
+    },
+    {
+      "file": "audit-and-source/executed-payload/loader_child.py.gz",
+      "gzip_bytes": 1872,
+      "gzip_sha256": "52c327bf44f43ad20399c71333eda1231182c9e2bcca28f968c1087f728e49c8",
+      "source_bytes": 4872,
+      "source_categories": [
+        "Executed frozen prepared payload or exact manifest alias",
+        "Reviewed source/design/protocol or reuse diff; exact prepared aliases deduplicated"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001-prepared/payload/loader_child.py",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001-prepared/payload/loader_child.py",
+        "/tmp/halo-unix-socket-probe-001-src/loader_child.py"
+      ],
+      "source_sha256": "7cb683b4fc614dd249d5e1a57c3dfc60e9bb518e92cac2f06036ac85d7535d36"
+    },
+    {
+      "file": "audit-and-source/executed-payload/protocol.json.gz",
+      "gzip_bytes": 4568,
+      "gzip_sha256": "9441bd218ff1bc5009709fb02ebf3a12c2aa935f84b67f526c8308c769317616",
+      "source_bytes": 10134,
+      "source_categories": [
+        "Executed frozen prepared payload or exact manifest alias",
+        "Reviewed source/design/protocol or reuse diff; exact prepared aliases deduplicated"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001-prepared/payload/protocol.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001-prepared/payload/protocol.json",
+        "/tmp/halo-unix-socket-probe-001-src/protocol.json"
+      ],
+      "source_sha256": "45908c7943976c3b250d5f36b46d9dd27876de9646ff35a938efc2170e06e65b"
+    },
+    {
+      "file": "audit-and-source/executed-payload/worker.py.gz",
+      "gzip_bytes": 5292,
+      "gzip_sha256": "dff01ac582dcbdb5657732501606b552830016744d03de7b491f1d86bc00ceb7",
+      "source_bytes": 15314,
+      "source_categories": [
+        "Executed frozen prepared payload or exact manifest alias",
+        "Reviewed source/design/protocol or reuse diff; exact prepared aliases deduplicated"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001-prepared/payload/worker.py",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001-prepared/payload/worker.py",
+        "/tmp/halo-unix-socket-probe-001-src/worker.py"
+      ],
+      "source_sha256": "28e57eac3a3f1152c3bc4d06d151ec75a91ddd052e3e27b4838dfbfc932a865c"
+    },
+    {
+      "file": "audit-and-source/halo-gemma-sft-profile001-traceback-count-correction.json.gz",
+      "gzip_bytes": 1504,
+      "gzip_sha256": "40f7eae0e7bd5e7eb64a75bd32e8047a404f9d2b21fe7a0dd332c5008d0983d0",
+      "source_bytes": 3045,
+      "source_categories": [
+        "Control/review/plan/provider billing or correction receipt; source-only future plan is not an allocation"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile001-traceback-count-correction.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile001-traceback-count-correction.json"
+      ],
+      "source_sha256": "bff2f886243c883e241ae3d3551baf40bddb5050b407424da34dade57e9f3038"
+    },
+    {
+      "file": "audit-and-source/halo-gemma-sft-profile002-minimal-delta-plan.json.gz",
+      "gzip_bytes": 4330,
+      "gzip_sha256": "df58d9d5c9a28550121d317404473cbe0a3315e14fa8a86e9659fcf02daf3da8",
+      "source_bytes": 9192,
+      "source_categories": [
+        "Control/review/plan/provider billing or correction receipt; source-only future plan is not an allocation"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile002-minimal-delta-plan.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile002-minimal-delta-plan.json"
+      ],
+      "source_sha256": "47fe0158dd283b1603a44568d07a6edb1ce63f7feb02026f475f182c071da948"
+    },
+    {
+      "file": "audit-and-source/halo-gemma-sft-profile002-root-implementation-decision.json.gz",
+      "gzip_bytes": 952,
+      "gzip_sha256": "06723218254e941f5af49d6ddf4597cc00d9754c2f3690a7399fa584e09edb37",
+      "source_bytes": 1684,
+      "source_categories": [
+        "Control/review/plan/provider billing or correction receipt; source-only future plan is not an allocation"
+      ],
+      "source_path": "/tmp/halo-gemma-sft-profile002-root-implementation-decision.json",
+      "source_paths": [
+        "/tmp/halo-gemma-sft-profile002-root-implementation-decision.json"
+      ],
+      "source_sha256": "83f1c393283a90668436696565775e721e91d6566d8e71d55944bec63af3eed3"
+    },
+    {
+      "file": "audit-and-source/halo-modal-apps-after-unix-socket-probe001.json.gz",
+      "gzip_bytes": 436,
+      "gzip_sha256": "a4c779db49d808f6b82ff29ee66c2d88630978c6bdf8445c7fbb12987f188d91",
+      "source_bytes": 1370,
+      "source_categories": [
+        "Control/review/plan/provider billing or correction receipt; source-only future plan is not an allocation"
+      ],
+      "source_path": "/tmp/halo-modal-apps-after-unix-socket-probe001.json",
+      "source_paths": [
+        "/tmp/halo-modal-apps-after-unix-socket-probe001.json"
+      ],
+      "source_sha256": "5cfcc26fdab70dbc773fc4a86a946df68aefce2c6f2a655b08e1a631904667fc"
+    },
+    {
+      "file": "audit-and-source/halo-modal-apps-before-unix-socket-probe001.json.gz",
+      "gzip_bytes": 391,
+      "gzip_sha256": "b08608e0cbb22d1b3a8429f2f6127638df206d9abb678b44fa965acfe9c5ee4e",
+      "source_bytes": 1134,
+      "source_categories": [
+        "Control/review/plan/provider billing or correction receipt; source-only future plan is not an allocation"
+      ],
+      "source_path": "/tmp/halo-modal-apps-before-unix-socket-probe001.json",
+      "source_paths": [
+        "/tmp/halo-modal-apps-before-unix-socket-probe001.json"
+      ],
+      "source_sha256": "c9b777eaa47c82247d9040e36ef4ed0668d05270fc07c9d29edd10806c852e2e"
+    },
+    {
+      "file": "audit-and-source/halo-modal-billing-after-unix-socket-probe001.json.gz",
+      "gzip_bytes": 257,
+      "gzip_sha256": "562a7e056c79a73ad9299a89609cae3efaa8a48f9dca95caac157d1fb08d8897",
+      "source_bytes": 459,
+      "source_categories": [
+        "Control/review/plan/provider billing or correction receipt; source-only future plan is not an allocation"
+      ],
+      "source_path": "/tmp/halo-modal-billing-after-unix-socket-probe001.json",
+      "source_paths": [
+        "/tmp/halo-modal-billing-after-unix-socket-probe001.json"
+      ],
+      "source_sha256": "ec25b065da326cda710232888a326d178ab9411c7532e81a458be3065631b240"
+    },
+    {
+      "file": "audit-and-source/halo-modal-billing-before-unix-socket-probe001.json.gz",
+      "gzip_bytes": 257,
+      "gzip_sha256": "947c8277971327a8377389bb61e9a9878f6a122256245b6516c58f6d74c4067d",
+      "source_bytes": 459,
+      "source_categories": [
+        "Control/review/plan/provider billing or correction receipt; source-only future plan is not an allocation"
+      ],
+      "source_path": "/tmp/halo-modal-billing-before-unix-socket-probe001.json",
+      "source_paths": [
+        "/tmp/halo-modal-billing-before-unix-socket-probe001.json"
+      ],
+      "source_sha256": "5d4a8adcd2f51428ac4b4d9029eb4d7ae9720943449d5af3df1dc86938c22584"
+    },
+    {
+      "file": "audit-and-source/halo-unix-socket-probe-001-controls.json.gz",
+      "gzip_bytes": 982,
+      "gzip_sha256": "1efd7495049d93a76b3147dc0b34fe0604bde9be1f0b32bb4fd31594e191b2b9",
+      "source_bytes": 3096,
+      "source_categories": [
+        "Control/review/plan/provider billing or correction receipt; source-only future plan is not an allocation"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001-controls.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001-controls.json"
+      ],
+      "source_sha256": "7cc0b19b5da870654c4dccd6d87ed24b2c2920f04198fc1b87981e93a4e29b83"
+    },
+    {
+      "file": "audit-and-source/halo-unix-socket-probe-001-controls.py.gz",
+      "gzip_bytes": 3196,
+      "gzip_sha256": "169bec57e51ec6b410a486087646f9c1bcecbe0537366a8ece493c021f0ab05c",
+      "source_bytes": 8756,
+      "source_categories": [
+        "Control/review/plan/provider billing or correction receipt; source-only future plan is not an allocation"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001-controls.py",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001-controls.py"
+      ],
+      "source_sha256": "8f6018c945bd127e26a200e565dec8bca616deec3321af8bbc491b987b471dc3"
+    },
+    {
+      "file": "audit-and-source/halo-unix-socket-probe-001-design-initial.json.gz",
+      "gzip_bytes": 1298,
+      "gzip_sha256": "7dcfb7a2369636098f92fca2a0bc25d0e1e07d94650d2cecc1e75966fa93b58d",
+      "source_bytes": 2249,
+      "source_categories": [
+        "Control/review/plan/provider billing or correction receipt; source-only future plan is not an allocation"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001-design-initial.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001-design-initial.json"
+      ],
+      "source_sha256": "e18c01f6067da3d788ef6c50b6c98d90d9f3b1969850862a111ba06bfdefa9aa"
+    },
+    {
+      "file": "audit-and-source/halo-unix-socket-probe-001-handoff.json.gz",
+      "gzip_bytes": 716,
+      "gzip_sha256": "72acc9fbecd4e523d28fa876deb6df8bf733224ec1338c6676741f49c44b118d",
+      "source_bytes": 1433,
+      "source_categories": [
+        "Control/review/plan/provider billing or correction receipt; source-only future plan is not an allocation"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001-handoff.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001-handoff.json"
+      ],
+      "source_sha256": "b8bede209f4be4a725fcca53429f12acacbf0de45eca92b27c640a4e5b1cc6af"
+    },
+    {
+      "file": "audit-and-source/halo-unix-socket-probe001-audit-criteria.json.gz",
+      "gzip_bytes": 1724,
+      "gzip_sha256": "0ff0e67afebba7d4c491506bbc0e282a967435a47f47392a09f5fcbd9aecde04",
+      "source_bytes": 3183,
+      "source_categories": [
+        "Control/review/plan/provider billing or correction receipt; source-only future plan is not an allocation"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe001-audit-criteria.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe001-audit-criteria.json"
+      ],
+      "source_sha256": "ca4af3a0fddc9d02e30863ee2f335b6e01bcc6753e8cc78a6129280c9de4812f"
+    },
+    {
+      "file": "audit-and-source/halo-unix-socket-probe001-console.json.gz",
+      "gzip_bytes": 2978,
+      "gzip_sha256": "dc2bab370d901bfe53e7427d66c09ef52f2d31ef094d33840a8fee4ac3ee22e6",
+      "source_bytes": 8391,
+      "source_categories": [
+        "Control/review/plan/provider billing or correction receipt; source-only future plan is not an allocation"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe001-console.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe001-console.json"
+      ],
+      "source_sha256": "d65d20adbe30639faa0827f68b9d27ce545aac422b7fffcf4835dfe33aa7b323"
+    },
+    {
+      "file": "audit-and-source/halo-unix-socket-probe001-independent-audit.json.gz",
+      "gzip_bytes": 3715,
+      "gzip_sha256": "99a618b32194997363eb8577230b90024fd9015baafefa68bee006c3b79c6ebb",
+      "source_bytes": 19148,
+      "source_categories": [
+        "Control/review/plan/provider billing or correction receipt; source-only future plan is not an allocation"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe001-independent-audit.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe001-independent-audit.json"
+      ],
+      "source_sha256": "dfc2861ec9eb8d81888f981b6751dd2e0cfc0bb07148696ddd5baef3deb96cb5"
+    },
+    {
+      "file": "audit-and-source/halo-unix-socket-probe001-independent-source-review.json.gz",
+      "gzip_bytes": 2932,
+      "gzip_sha256": "b6d888ddaeafbbd1663083b1d38531e1b628141a43cc136e987997f0f20e0ead",
+      "source_bytes": 5785,
+      "source_categories": [
+        "Control/review/plan/provider billing or correction receipt; source-only future plan is not an allocation"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe001-independent-source-review.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe001-independent-source-review.json"
+      ],
+      "source_sha256": "24e3d893277d2f72156a0be2b062a0920e807565d55f9ff84e041f5da684b7b0"
+    },
+    {
+      "file": "audit-and-source/halo-unix-socket-probe001-root-run-review.json.gz",
+      "gzip_bytes": 452,
+      "gzip_sha256": "444a7c9875f52666391b54251fcce8d48428225501d239387f192a31b424d5b8",
+      "source_bytes": 707,
+      "source_categories": [
+        "Control/review/plan/provider billing or correction receipt; source-only future plan is not an allocation"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe001-root-run-review.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe001-root-run-review.json"
+      ],
+      "source_sha256": "0626f545a0e9d777c3114a8ee3ee3d8dec4ada53b6160b1cca8434c6662b0ab9"
+    },
+    {
+      "file": "audit-and-source/source/controller-reuse.diff.gz",
+      "gzip_bytes": 6039,
+      "gzip_sha256": "a7661ae7bb99b0bddc3d2885391c7331b6bb1ef96e8a28c43a99b769ab5fdf39",
+      "source_bytes": 19517,
+      "source_categories": [
+        "Reviewed source/design/protocol or reuse diff; exact prepared aliases deduplicated"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001-src/controller-reuse.diff",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001-src/controller-reuse.diff"
+      ],
+      "source_sha256": "2cb9b9083d7ad7f1152f1d7a253ce16f7c61ac4887aa7afa352cc869cd825385"
+    },
+    {
+      "file": "audit-and-source/source/design.json.gz",
+      "gzip_bytes": 662,
+      "gzip_sha256": "8cb7820fa036cfe22341eb4304fbe975aadfca8f6862cc76005fcdd8b2c4dead",
+      "source_bytes": 1051,
+      "source_categories": [
+        "Reviewed source/design/protocol or reuse diff; exact prepared aliases deduplicated"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001-src/design.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001-src/design.json"
+      ],
+      "source_sha256": "092de824bc3aed7b54f45512feb8b428a11844c07d871a6760b1d219bcc09ec5"
+    },
+    {
+      "file": "controller.json.gz",
+      "gzip_bytes": 2916,
+      "gzip_sha256": "a39af991c86e8fb8950e027b3247fb9df458a7d7c1f9c111b17a78ec4fb8aa4f",
+      "source_bytes": 8191,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/controller.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/controller.json"
+      ],
+      "source_sha256": "d1b622c1ffc7b4af97a9f2c91a83679486a3b5e987a20d8f7abd4f585dccc72d"
+    },
+    {
+      "file": "local-equivalent-bind.json.gz",
+      "gzip_bytes": 215,
+      "gzip_sha256": "454859dc35d5ab5c6e09b6a36bc9572ed97a60e493d5e681430790c2221d8420",
+      "source_bytes": 438,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-equivalent-bind.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-equivalent-bind.json"
+      ],
+      "source_sha256": "6a1f1c5f9fe88fe531a317cb32543b595f81fbd2cc9a8fffcc1747cc0b12b35b"
+    },
+    {
+      "file": "local-equivalent-bind.stderr.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-equivalent-bind.stderr.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-equivalent-bind.stderr.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "local-equivalent-bind.stdout.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-equivalent-bind.stdout.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-equivalent-bind.stdout.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "local-equivalent-bind.supervision.json.gz",
+      "gzip_bytes": 297,
+      "gzip_sha256": "f464f3d68ccf96a50eb6fdb377484d808231a44c194b1bd7a08575e67c82447e",
+      "source_bytes": 512,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-equivalent-bind.supervision.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-equivalent-bind.supervision.json"
+      ],
+      "source_sha256": "bf4e299a280c8789a857f0ee8f6547ab7519b3191c81a15f374bf12b64ea1b26"
+    },
+    {
+      "file": "local-equivalent-loader.json.gz",
+      "gzip_bytes": 323,
+      "gzip_sha256": "479666c56f51d18f1c6227116dfbb808d1720c0ffe7fcad3fd0ef072b8d816e6",
+      "source_bytes": 615,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-equivalent-loader.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-equivalent-loader.json"
+      ],
+      "source_sha256": "a0c8076b0942898ec58fdd50395ceecfc43bfd6522b16e2eb34dcc8ca37231e3"
+    },
+    {
+      "file": "local-equivalent-loader.stderr.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-equivalent-loader.stderr.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-equivalent-loader.stderr.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "local-equivalent-loader.stdout.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-equivalent-loader.stdout.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-equivalent-loader.stdout.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "local-equivalent-loader.supervision.json.gz",
+      "gzip_bytes": 308,
+      "gzip_sha256": "6379821f7a65f756ef530f3c89950393ca00183f4abe68787cb6db4283606c47",
+      "source_bytes": 570,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-equivalent-loader.supervision.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-equivalent-loader.supervision.json"
+      ],
+      "source_sha256": "1bc3bfc7d47f4bd229cb1a8ce5018360c484d04d12f5a82d369c80c87a842173"
+    },
+    {
+      "file": "local-equivalent-socket-events.jsonl.gz",
+      "gzip_bytes": 169,
+      "gzip_sha256": "9fcc5a8a7bf67d1de4eb9cc7f0bd9ad339db4bdb88f7844c8fcd2da9abceff0c",
+      "source_bytes": 544,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-equivalent-socket-events.jsonl",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-equivalent-socket-events.jsonl"
+      ],
+      "source_sha256": "4fe4e40f9e890938bef0f08ab826dbfdf6e4a29b33c11f389df145dd48e8f434"
+    },
+    {
+      "file": "local-long-bind.json.gz",
+      "gzip_bytes": 281,
+      "gzip_sha256": "eaff8d7e81e43df8c2c7f0ca3a6c2dddacb484d2a6a0c228e3ebfc06bbd18586",
+      "source_bytes": 704,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-long-bind.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-long-bind.json"
+      ],
+      "source_sha256": "6c86958362c627ca6c9f6e438539ef4049da0eea71efbad3d17d683ec763be36"
+    },
+    {
+      "file": "local-long-bind.stderr.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-long-bind.stderr.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-long-bind.stderr.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "local-long-bind.stdout.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-long-bind.stdout.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-long-bind.stdout.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "local-long-bind.supervision.json.gz",
+      "gzip_bytes": 295,
+      "gzip_sha256": "93edf6779d2ad28a5a4710384c26a59a646d49b716a725db041d1cfc99606575",
+      "source_bytes": 578,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-long-bind.supervision.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-long-bind.supervision.json"
+      ],
+      "source_sha256": "4f03ba2ee1a1f0938dc3608c00a74cfa7ec7e4e314c1a8d873c1ade6a5c4f367"
+    },
+    {
+      "file": "local-long-loader.json.gz",
+      "gzip_bytes": 589,
+      "gzip_sha256": "3ad6728410c5d57906c5b39d4a2f23fabe2b6a2a4287f5ad2378b56a01c19e67",
+      "source_bytes": 1543,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-long-loader.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-long-loader.json"
+      ],
+      "source_sha256": "0e7f88e4a9a0c62417c3938e7bc80043a3497ba2bb9bd4ae7d214328a4e80585"
+    },
+    {
+      "file": "local-long-loader.stderr.log.gz",
+      "gzip_bytes": 596,
+      "gzip_sha256": "278ca03b88a0022a450c35ec798f1c28ee90f8feb8268b579b84a185a6243de2",
+      "source_bytes": 6784,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-long-loader.stderr.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-long-loader.stderr.log"
+      ],
+      "source_sha256": "2ce9ee867af3b7a2681e0a825047f71ae45d22d2e3391ad19a0e122772553490"
+    },
+    {
+      "file": "local-long-loader.stdout.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-long-loader.stdout.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-long-loader.stdout.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "local-long-loader.supervision.json.gz",
+      "gzip_bytes": 304,
+      "gzip_sha256": "b103c3b27467b4dac88e0304dc94a3c49695dda39daa80cbaafd730414e5313a",
+      "source_bytes": 550,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-long-loader.supervision.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-long-loader.supervision.json"
+      ],
+      "source_sha256": "37b8f24c2207df5a34a2eec7b435732ec8b965e3262128cd5c7e9b48f09e6a18"
+    },
+    {
+      "file": "local-long-socket-events.jsonl.gz",
+      "gzip_bytes": 263,
+      "gzip_sha256": "12bb71513d7deeadb6f3148cc8ff89c0ab8281230fa10e9647f517a7405c6b69",
+      "source_bytes": 2000,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-long-socket-events.jsonl",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-long-socket-events.jsonl"
+      ],
+      "source_sha256": "298f401890e482244741a366c322a70baf670eea6bebd679eb6f44c66a081584"
+    },
+    {
+      "file": "local-short-bind.json.gz",
+      "gzip_bytes": 436,
+      "gzip_sha256": "64d59e6a3140cdc8c511dc5fa9d34150b4e4f101c9a5500a72a5f766d3346ab5",
+      "source_bytes": 2589,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-short-bind.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-short-bind.json"
+      ],
+      "source_sha256": "9f0786e73466516886fa9e60cd56d00719958b8e4099c001ec65e106de8c50df"
+    },
+    {
+      "file": "local-short-bind.stderr.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-short-bind.stderr.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-short-bind.stderr.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "local-short-bind.stdout.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-short-bind.stdout.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-short-bind.stdout.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "local-short-bind.supervision.json.gz",
+      "gzip_bytes": 290,
+      "gzip_sha256": "8138213224edaecc16a745723ab4f3fc4217279ef64e99d573021460f70329d6",
+      "source_bytes": 484,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-short-bind.supervision.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-short-bind.supervision.json"
+      ],
+      "source_sha256": "ee94a986f203a0d63d284bbc968213b34457d9de630f89188543fa9e4d7b4a41"
+    },
+    {
+      "file": "local-short-loader.json.gz",
+      "gzip_bytes": 312,
+      "gzip_sha256": "9dba4da6bd4e60808ebc83306794e6a82b112638efca9bac3afeffb256064eaa",
+      "source_bytes": 541,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-short-loader.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-short-loader.json"
+      ],
+      "source_sha256": "d957e5cd974526dd66ffd7fb48cf5291263dd21de89ac690eb99e6ef3ddb8551"
+    },
+    {
+      "file": "local-short-loader.stderr.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-short-loader.stderr.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-short-loader.stderr.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "local-short-loader.stdout.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-short-loader.stdout.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-short-loader.stdout.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "local-short-loader.supervision.json.gz",
+      "gzip_bytes": 298,
+      "gzip_sha256": "015f152a2fc0c37dc27b9971e36e873bf127c2364b0a9183e4c1c97ac396cc79",
+      "source_bytes": 546,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-short-loader.supervision.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-short-loader.supervision.json"
+      ],
+      "source_sha256": "c0c4064313444f40c4da29cdc6148454fb9066dff409e9cdb90c0047111b6bcd"
+    },
+    {
+      "file": "local-short-socket-events.jsonl.gz",
+      "gzip_bytes": 162,
+      "gzip_sha256": "026dda11cb01012a0861840b1d11a1d53e4c607352842f25a178f2bda5b8ec0b",
+      "source_bytes": 402,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/local-short-socket-events.jsonl",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/local-short-socket-events.jsonl"
+      ],
+      "source_sha256": "f9fca1bbe342ec9f6aef06d0ad90e4e0cfc962883f65574617d4223db5094056"
+    },
+    {
+      "file": "preflight.json.gz",
+      "gzip_bytes": 852,
+      "gzip_sha256": "0a0ff37a2b4c56734fcb4db9c3af7d23204f755fd0134b27fd6e9acdf92888b7",
+      "source_bytes": 2734,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/preflight.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/preflight.json"
+      ],
+      "source_sha256": "cb7e5fb93f0e0e7e39e64078ad7fe3c0e2dc552d97188bbfcd6ba26450f393ca"
+    },
+    {
+      "file": "result.json.gz",
+      "gzip_bytes": 1720,
+      "gzip_sha256": "c3401c167e4dc462e2960c04b50d83500e05c7a284a96a44dfbf9e298e61f9b1",
+      "source_bytes": 12181,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/result.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/result.json"
+      ],
+      "source_sha256": "09b2c597c14bd2301b9f38e3abb320aab2043262b23a0b45ba99ded8df04cd81"
+    },
+    {
+      "file": "sandbox.stderr.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/sandbox.stderr.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/sandbox.stderr.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "sandbox.stdout.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/sandbox.stdout.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/sandbox.stdout.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "source-manifest.json.gz",
+      "gzip_bytes": 862,
+      "gzip_sha256": "6e5a93696de69d98f274fa308ecab7cd55fc545a609ddbb7efe085f0c0ce0541",
+      "source_bytes": 1461,
+      "source_categories": [
+        "All final retained CPU socket probe originals",
+        "Executed frozen prepared payload or exact manifest alias"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/source-manifest.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/source-manifest.json",
+        "/tmp/halo-unix-socket-probe-001-prepared/payload/source-manifest.json"
+      ],
+      "source_sha256": "6d89785bb4a4a6f58179197e77c867c2f15b7aa5123bb2e522eccde5fd8b5265"
+    },
+    {
+      "file": "volume-equivalent-bind.json.gz",
+      "gzip_bytes": 311,
+      "gzip_sha256": "f62df3270689270d89935c492a2bcd6e1c6aa39bc8db329bbba840818d132a24",
+      "source_bytes": 923,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-equivalent-bind.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-equivalent-bind.json"
+      ],
+      "source_sha256": "233b4b788806929e1bb05f97f9254b80876df1ea07e73015ca248fb997e88eec"
+    },
+    {
+      "file": "volume-equivalent-bind.stderr.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-equivalent-bind.stderr.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-equivalent-bind.stderr.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "volume-equivalent-bind.stdout.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-equivalent-bind.stdout.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-equivalent-bind.stdout.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "volume-equivalent-bind.supervision.json.gz",
+      "gzip_bytes": 299,
+      "gzip_sha256": "bbf0c29817ba7d621161b6e0a5d573d7fbdd7011156bf6d72beffdee9ff124cc",
+      "source_bytes": 514,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-equivalent-bind.supervision.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-equivalent-bind.supervision.json"
+      ],
+      "source_sha256": "1079aa26804ca72c22775c344f2078abcb703e7ddc2861fb7a77a29b67b63fdb"
+    },
+    {
+      "file": "volume-equivalent-loader.json.gz",
+      "gzip_bytes": 604,
+      "gzip_sha256": "9a8a71025fb4a094e1a9f5dd919287d3aab0e73dbdc84e1c52df0c87c6edcaef",
+      "source_bytes": 1399,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-equivalent-loader.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-equivalent-loader.json"
+      ],
+      "source_sha256": "09ae886aea4e24124695893933278386c839b0a41b75b6a63537630969291bb7"
+    },
+    {
+      "file": "volume-equivalent-loader.stderr.log.gz",
+      "gzip_bytes": 585,
+      "gzip_sha256": "ef4a772f403397ef0ffdc097b176bdc4b2c08abfc41f0e34adb65018d108fcf1",
+      "source_bytes": 6808,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-equivalent-loader.stderr.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-equivalent-loader.stderr.log"
+      ],
+      "source_sha256": "e2a770787c6c0c4cb41389c4b7150f41689d44c980ac4d45a0b3f2dd3fd00946"
+    },
+    {
+      "file": "volume-equivalent-loader.stdout.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-equivalent-loader.stdout.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-equivalent-loader.stdout.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "volume-equivalent-loader.supervision.json.gz",
+      "gzip_bytes": 307,
+      "gzip_sha256": "c748d107028801b331319eddb05652bcd5fce4487585edb2d0924c69a6b11cd8",
+      "source_bytes": 565,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-equivalent-loader.supervision.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-equivalent-loader.supervision.json"
+      ],
+      "source_sha256": "3d93c03796612b2733a42438b7ac583723a07ef6dd8ac49aa89dec8965c89f77"
+    },
+    {
+      "file": "volume-equivalent-socket-events.jsonl.gz",
+      "gzip_bytes": 321,
+      "gzip_sha256": "825fdcffd5856eb6a236a8e73496e19d0c566c59ec62a5d642d35f1a6eb4c52c",
+      "source_bytes": 1580,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-equivalent-socket-events.jsonl",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-equivalent-socket-events.jsonl"
+      ],
+      "source_sha256": "a5a9140e8a689674529431babbe98fb5424665ced648f9915ec3b9f5d2df5755"
+    },
+    {
+      "file": "volume-long-bind.json.gz",
+      "gzip_bytes": 369,
+      "gzip_sha256": "240524baf3e449f7599856a7345a3bb4fe6624c23043e2c4321779e32df6df4a",
+      "source_bytes": 1457,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-long-bind.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-long-bind.json"
+      ],
+      "source_sha256": "504e631cfaad966c67058481486832045b31354a944350a881c750433fb7895f"
+    },
+    {
+      "file": "volume-long-bind.stderr.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-long-bind.stderr.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-long-bind.stderr.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "volume-long-bind.stdout.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-long-bind.stdout.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-long-bind.stdout.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "volume-long-bind.supervision.json.gz",
+      "gzip_bytes": 292,
+      "gzip_sha256": "6daab53c7deb28b7b041b00d46b8ae72ccb2647581102cc30d37d293ded9b741",
+      "source_bytes": 580,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-long-bind.supervision.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-long-bind.supervision.json"
+      ],
+      "source_sha256": "dafd44a5f367d60e03c35025e3a5bf789d3aa6566e4787b97d5357a34539e1b3"
+    },
+    {
+      "file": "volume-long-loader.json.gz",
+      "gzip_bytes": 602,
+      "gzip_sha256": "5874699b174b3707b0bd6298719a7d7526a256ce6dfcd737c811bd9b2deedc2b",
+      "source_bytes": 1542,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-long-loader.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-long-loader.json"
+      ],
+      "source_sha256": "9fa2848e24022a4739c8dc2dabfc344d362f565f935765fe630aa7b4d8697a8d"
+    },
+    {
+      "file": "volume-long-loader.stderr.log.gz",
+      "gzip_bytes": 610,
+      "gzip_sha256": "d6ba7cbf23e5d55bd92e81e402eb56cabe9c8c9201a04f3d9f35de53e39c6bd0",
+      "source_bytes": 6784,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-long-loader.stderr.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-long-loader.stderr.log"
+      ],
+      "source_sha256": "6ed8a7cfa7b43ba282806ecdb1182ebec80a9c0bd3e82ef6a33a7eb6f4fa9801"
+    },
+    {
+      "file": "volume-long-loader.stdout.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-long-loader.stdout.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-long-loader.stdout.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "volume-long-loader.supervision.json.gz",
+      "gzip_bytes": 306,
+      "gzip_sha256": "6867980cca8a7114f0ab131b6bfcfccc6e1d83bf439e92ad7119773322891a57",
+      "source_bytes": 559,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-long-loader.supervision.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-long-loader.supervision.json"
+      ],
+      "source_sha256": "6c3f74ec527b48bfd973013d69db67344e1087f609d59f21e0b5c003df40c79c"
+    },
+    {
+      "file": "volume-long-socket-events.jsonl.gz",
+      "gzip_bytes": 314,
+      "gzip_sha256": "9c703515dfeda073a981574bc666332534d14b7c922b19570aebff79fbb0c22f",
+      "source_bytes": 2144,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-long-socket-events.jsonl",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-long-socket-events.jsonl"
+      ],
+      "source_sha256": "606d2087ebac132752ddb56aa972f104d54af6d61a48ad61bcc4745586977695"
+    },
+    {
+      "file": "volume-short-bind.json.gz",
+      "gzip_bytes": 641,
+      "gzip_sha256": "77c293f8d337413e61e4e941bb76389e3f396ec207618638f6092ea27432faac",
+      "source_bytes": 5628,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-short-bind.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-short-bind.json"
+      ],
+      "source_sha256": "fba53841471bd3c07aa857bc5675dbbfd787741ebf74030a68f8e168f7fc0bb4"
+    },
+    {
+      "file": "volume-short-bind.stderr.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-short-bind.stderr.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-short-bind.stderr.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "volume-short-bind.stdout.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-short-bind.stdout.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-short-bind.stdout.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "volume-short-bind.supervision.json.gz",
+      "gzip_bytes": 292,
+      "gzip_sha256": "6be0295ba38e66fecca6c1ee3f141b9c2f19f88317c20195209f3ba079d02079",
+      "source_bytes": 490,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-short-bind.supervision.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-short-bind.supervision.json"
+      ],
+      "source_sha256": "6a896775234c186a6a054c6e4067cde5c6c309cc8b2dc8279f963f4350e9dcc0"
+    },
+    {
+      "file": "volume-short-loader.json.gz",
+      "gzip_bytes": 316,
+      "gzip_sha256": "143df490186e45935e8481358b0ef7413522a18fc41b3916fc9027882440a7e3",
+      "source_bytes": 549,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-short-loader.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-short-loader.json"
+      ],
+      "source_sha256": "197352e83c3ecae9b470f14ba3b0ee7560dc22912ae1890ea51fe6283522d570"
+    },
+    {
+      "file": "volume-short-loader.stderr.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-short-loader.stderr.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-short-loader.stderr.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "volume-short-loader.stdout.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-short-loader.stdout.log",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-short-loader.stdout.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "volume-short-loader.supervision.json.gz",
+      "gzip_bytes": 307,
+      "gzip_sha256": "bfd675329afefdaff7f9c6bbfffa1e5fe27435f24a10b2ccce290acdcdeb0d96",
+      "source_bytes": 560,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-short-loader.supervision.json",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-short-loader.supervision.json"
+      ],
+      "source_sha256": "9804de77fe2bb3dfb252210792400d042da65effc8546f9520acb3ad5a712fb2"
+    },
+    {
+      "file": "volume-short-socket-events.jsonl.gz",
+      "gzip_bytes": 205,
+      "gzip_sha256": "1c6401eddde604f0f326c40bdd460eaf3eb14a781513cffa31939cab59b40d4b",
+      "source_bytes": 484,
+      "source_categories": [
+        "All final retained CPU socket probe originals"
+      ],
+      "source_path": "/tmp/halo-unix-socket-probe-001/volume-short-socket-events.jsonl",
+      "source_paths": [
+        "/tmp/halo-unix-socket-probe-001/volume-short-socket-events.jsonl"
+      ],
+      "source_sha256": "17a3fa83b6162c3523241c5b8251488edd2c9f2b0177872289193246e7150903"
+    }
+  ],
+  "interpretation": [
+    "Diagnostic capture passed in 33.218562877 seconds, all 12 subprocess stages returned zero with no parent cleanup signals or tracked leftovers. Terminal zero and explicit App.stop completed. Root-retained fresh inventory shows this App stopped with zero tasks; reviewer made no provider query.",
+    "All 21 direct observations and 18 multiprocessing bind events are retained. Three DataLoader operations passed and three failed with observed bind errors followed by five-second queue timeouts. All twelve child-worker exit codes are zero. Capture completion is not an operation or SFT readiness verdict.",
+    "Short Volume sockets and the short Volume DataLoader passed. Symbolic supplied paths of 95/107 bytes resolving to 131/143 bytes failed EINVAL22, while resolved-spelling 95/107-byte direct paths on the same Volume passed. Equal 48-byte local TMPDIR yielded successful 80-byte listeners; the Volume path yielded supplied80/resolved116-byte listeners and EINVAL22. These observations strongly support alias-expanded path length behavior in this gVisor allocation, not blanket lack of Volume socket support.",
+    "Original failed SFT listener address is unrecorded. Equal-length/component controls are prospective mechanism evidence, not proof of that historical address, exclusive cause, SFT correctness, GPU fit or successful profiling. No automatic retry, runtime change or protected Halo fix follows.",
+    "Traceback correction bff2 qualifies the earlier failed-profile audit without modifying it: stdout has four OSError22 occurrences and stderr four; unique underlying event count is unknown. Matching text proves neither duplication nor eight distinct events. Original staging and failure archives remain unchanged.",
+    "Before/after account meter observations are 27.67921608 and 27.68921608 with zero billed after credits. Their 0.01000000 account-level difference is not an isolated job invoice, wallet balance or final charge. Separate CPU planning cap0.10 and nominal runtime0.03966 exclude extras.",
+    "Plan47fe and the root decision authorize source implementation only for a possible profile002 successor. Proposed resource/budget changes require separately reviewed final sources, controls, exact prepared bytes and a new root run decision. This archive establishes no profile002 allocation or result."
+  ],
+  "prepared_manifest_sha256": "6d89785bb4a4a6f58179197e77c867c2f15b7aa5123bb2e522eccde5fd8b5265",
+  "provenance": {
+    "alias_rule": "All runtime logical names remain distinct. Additional byte-identical prepared/source files use original-source aliases; no original source path or size/hash is omitted.",
+    "all_final_local_originals": 61,
+    "controller_retained_hashes": 60,
+    "executed_payload_files": 5,
+    "independent_actual_audit_sha256": "dfc2861ec9eb8d81888f981b6751dd2e0cfc0bb07148696ddd5baef3deb96cb5",
+    "independent_source_review_sha256": "24e3d893277d2f72156a0be2b062a0920e807565d55f9ff84e041f5da684b7b0",
+    "prior_failed_profile_archives": [
+      {
+        "index": "../gemma-sft-profile-001-staging/index.json",
+        "sha256": "73ac9a1248afda062e72cf508a47644f39d7ee6a7646f849a87deae44e59af6f"
+      },
+      {
+        "index": "../gemma-sft-profile-001-failure/index.json",
+        "sha256": "1427d5ae4507cd61e3371964ad3780dd45decf23443f4ab6c83978e3a566de73"
+      }
+    ],
+    "remote_artifact_payloads": 57
+  },
+  "run_id": "unix-socket-probe-001",
+  "sandbox_id": "sb-FpR90KzbwON4JFgzkT12m8",
+  "schema": 1,
+  "scope": "All 61 final local originals plus frozen source, preparation aliases, controls, independent/root reviews, future source-only plan and account-level provider/billing metadata. No model/data/cache or private trajectory/finding values.",
+  "status": "independently_audited_CPU_diagnostic_capture_complete_not_SFT_readiness",
+  "totals": {
+    "gzip_bytes": 71585,
+    "largest_gzip_bytes": 6039,
+    "largest_source_bytes": 19517,
+    "original_source_path_occurrences": 90,
+    "payloads": 84,
+    "source_bytes": 225764
+  },
+  "verification": {
+    "all_original_alias_bytes_and_decompressed_sizes_sha256_match": true,
+    "all_payload_and_archive_files_under_decimal_10MB": true,
+    "exact_file_set_regular_files_no_symlinks": true,
+    "gzip_filename": "",
+    "gzip_mtime": 0,
+    "privacy": {
+      "pattern_counts": {
+        "aws_access_id": 0,
+        "baseten": 0,
+        "bearer_value": 0,
+        "github": 0,
+        "hf": 0,
+        "modal": 0,
+        "openai": 0,
+        "pem_private_key": 0,
+        "swarm_or_jwt": 0
+      },
+      "qualification": "Nine targeted credential-shaped byte patterns on originals/decompressed bytes, count-only. Not a general scanner, universal secret-free or privacy-complete certificate."
+    }
+  }
+}
