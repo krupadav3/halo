@@ -1,0 +1,39 @@
+{
+  "scope": "Private development disclosure inventory; no trajectory export or publication. Model IDs describe recorded configuration, not attestation of an internal serving revision.",
+  "root": {
+    "agent": "Codex",
+    "recorded_model_ids": [
+      "gpt-6.1-sol"
+    ],
+    "version": "0.171.0-alpha.13.2",
+    "coordinator_reasoning": [
+      "high",
+      "xhigh"
+    ],
+    "three_children_reasoning": "high",
+    "provenance": "Read-only local runtime database and selected session_meta/turn_context fields; no message content inspected.",
+    "local_discovery_sha256": "7e6f666c6f08117452bec7e46b15e6ef9fdd13e5edcfbaa92b036ab0a8d06cc4",
+    "trajectory_state": "Native sessions retained locally, not yet redacted/scanned/exported. Child files contain inherited parent history."
+  },
+  "krupa": {
+    "agent": "Claude Code",
+    "version": "2.1.330",
+    "reported_main_model": "claude-sonnet-5-5",
+    "reported_two_read_only_child_agents_model": "claude-haiku-5-5",
+    "reported_separate_initial_setup_model": "claude-sonnet-4-6",
+    "provenance": "Teammate report in SwarmChat #halo-team message319, 2026-12-03T04:48:08.156Z; she reports reading assistant-message model fields. Not independently inspected by root.",
+    "external_clients_only": {
+      "Modal": "1.7.0 on local Python3.11.9, outside Halo image",
+      "swarmchat": "0.1.0",
+      "Tailscale": "version not reported"
+    },
+    "reported_published_code_reuse": "None in her diffs; batching and tests written during this project.",
+    "trajectory_state": "Teammate reports native originals retained locally and unshared."
+  },
+  "remaining": [
+    "Confirm final manifest agent list after source/reuse review.",
+    "Prepare separate sanitized project-only JSONL copies, scan using the competition-required secret scanner, retain values-free scan receipts and SHA256/size manifest.",
+    "Review inherited history and relevant setup sessions before export; preserve substantive agent evidence and mark redactions.",
+    "Participant final publishing instructions remain required; no public upload authorized."
+  ]
+}

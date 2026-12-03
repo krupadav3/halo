@@ -58,7 +58,7 @@ run:
   config: "scripts/benchmarks/reference/configs/preparation-fineweb-edu.yaml"        # path of the configuration it uses, if any
   gpus: 1           # GPUs it needs, 1 to 8, on one node
   hardware: "RTX 6000 PRO"      # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
-  minutes: null     # how long the command takes on that hardware
+  minutes: 1.5     # 87.8327 s complete cold command, rounded upward to the next 0.1 minute
 
 # ------------------------------------------------------------------------------------------------------------
 # 3. What you measured                                                                          (every track)
@@ -163,8 +163,8 @@ writeup: ""         # address of your writeup on your HuggingFace Space or on Lo
                     # a "Platforms used" section.
 artifacts: ["competition/artifacts/gemma4-training-2026-12-02"]       # paths with logs, traces or profiles
 agents: []          # coding agents used: - {name: "Claude Code", model: "..."}
-notes: "Development submission, final_review false. Eligible-host paired rehearsal used exact db5 versus signed source 21f486dd96fb5ccf833d2f3d27476765192aebb6. The result block is copied unchanged from that official report, with template seed:null retained. Both CPU VM development comparisons and all failed diagnostics are retained in artifacts. Final exact-command timing and public-clone reproduction remain pending."
-limitations: "CPU preparation only; no SFT step-time, GPU compute or GPU-memory claim. The GPU-host run used a verified candidate Git bundle and empty HF caches, not a final public-clone reproduction. run.minutes stays null until the exact single measure command is separately cold-timed. Cgroup CPU accounting and OCI digest were unavailable. Agent model disclosures, published reuse review, sanitized trajectories and public writeup remain incomplete."
+notes: "Development submission, final_review false. Eligible-host paired rehearsal used exact db5 versus signed source 21f486dd96fb5ccf833d2f3d27476765192aebb6. The result block is copied unchanged from that official report, with template seed:null retained. Both CPU VM development comparisons and all failed diagnostics are retained in artifacts. Cold command rehearsal 002 used exact db5 and stable d339163d from clean worktrees with a verified candidate Git bundle and separate empty caches. Complete CLI times were 87.832691974 s and 69.543647245 s; run.minutes: 1.5 rounds the slower time upward without changing the five-repeat result."
+limitations: "CPU preparation only; no SFT step-time, GPU compute or GPU-memory claim. Cold timing used a verified candidate Git bundle. Final public-fork clone, read-only rerun and four actual command executions remain pending. Cgroup CPU accounting and OCI digest were unavailable. Agent model disclosures, published reuse review, sanitized trajectories and public writeup remain incomplete."
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.

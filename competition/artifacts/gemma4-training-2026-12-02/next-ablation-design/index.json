@@ -9,5 +9,16 @@
     "source_bytes": 22722,
     "source_sha256": "a1c5117e93061f1374372066179a4713be4fa812e8a372089003280d8f58183f",
     "source": "/tmp/halo-tokenizer-batching-second-ablation-design.json"
-  }
+  },
+  "additional_research": [
+    {
+      "scope": "Rejected separate Parquet-loader hypothesis; read-only primary-source and 12-log analysis, no code, API runtime comparison, microprofile or speedup claim.",
+      "path": "halo-datasets501-parquet-rejected-hypothesis.json.gz",
+      "source": "/tmp/halo-datasets501-parquet-audit/research.json",
+      "source_bytes": 24543,
+      "source_sha256": "ddc4234535c4bd72328d8e4bd9aa7249a5d2cf273c76878bf292dd1d77f855df",
+      "bytes": 5665,
+      "sha256": "7c6288cfd62d019e218b65b110052c7a4eabad05d15a8d57b36229e6b95e5e67"
+    }
+  ]
 }

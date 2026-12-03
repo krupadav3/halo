@@ -1,0 +1,166 @@
+{
+  "base_commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+  "source_commit": "d339163d71b4e91c00aecb07dd98f9386dc01754",
+  "performance_candidate_commit": "21f486dd96fb5ccf833d2f3d27476765192aebb6",
+  "scope": "Passed metadata-only image validation of the stable cold timing draft. No model/data/test rerun, new optimization score or final release approval.",
+  "outcome": "Independent audit passed: controller and embedded validator pins match, all 13 input fields are byte-identical to originals, the original printed result block, template seed:null and both acknowledgments remain intact, and numeric run.minutes 1.5 is derived from separate cold CLI receipts. Function result returned zero, context closed, explicit App.stop completed, and a later read-only provider query showed stopped with zero tasks.",
+  "qualifications": [
+    "Exact runtime input.json, result.json and receipt.json originals are preserved. Final controller, frozen review inventory, patches, precheck/static/lifecycle reviews and candidate metadata files are preserved as separate gzip payloads.",
+    "The performance result remains the original five-repeat db5 versus21f report. Separate db5 versus stable d339 cold timings support run.minutes only; one-shot cold rates are not substituted for the score.",
+    "The original printed result block is byte-exact except the existing template seed:null exception. Both participant acknowledgment paragraphs are unchanged; final_review remains false.",
+    "The five pinned cold JSON inputs and both exact bare-command supervisor receipts produce ceil(maximum_seconds/6)/10 equal to numeric1.5. No model/test run is part of this validator.",
+    "Provider cleanup evidence is the exact matching target row from a read-only AppList; unrelated app rows are omitted. Stopped/zero tasks is an observation at that time and does not establish invoice settlement.",
+    "Final public-fork clone, read-only rerun, four actual command invocations, agent-model disclosures/reuse review, public writeup and sanitized trajectories remain pending.",
+    "Image tag, builder and resolved Modal image ID are retained; OCI registry digest remains null.",
+    "Scratch patch and review files are evidence; their presence does not apply the patch or authorize release."
+  ],
+  "payloads": {
+    "audit-and-source/halo-cold-metadata-validation001-embedded-identity.json.gz": {
+      "bytes": 172,
+      "sha256": "17f76d9b5f059532af770c11f73f906085137bf74bff3b90c7953c97b5a2f30e",
+      "source": "/tmp/halo-cold-metadata-validation001-embedded-identity.json",
+      "source_bytes": 220,
+      "source_sha256": "c66f6540d79e7e29b20b5f493794a9df955d3b8cc5073392f7fd7c15977e7abc"
+    },
+    "audit-and-source/halo-cold-metadata-validation001-independent-audit.json.gz": {
+      "bytes": 2333,
+      "sha256": "28d0bcae603c900a75a4f98504e4028ff76802f5d0491620b804e09a76f00723",
+      "source": "/tmp/halo-cold-metadata-validation001-independent-audit.json",
+      "source_bytes": 5763,
+      "source_sha256": "69386f4502ec06d76fde3931f17bebe88bce26b02dbdc44791ff47edb2296cfb"
+    },
+    "audit-and-source/halo-cold-metadata-validation001-provider-cleanup.json.gz": {
+      "bytes": 407,
+      "sha256": "57cd369363f4269caafd2a452d7cb84dae24a5d1316e87974e047bc3cf93ac42",
+      "source": "/tmp/halo-cold-metadata-validation001-provider-cleanup.json",
+      "source_bytes": 612,
+      "source_sha256": "91be0011f34a2b0344f58385e1aa20e631ce951e6140b0394e202676fe8a888e"
+    },
+    "frozen-review/candidate/competition/SUBMISSION.md.gz": {
+      "bytes": 1481,
+      "sha256": "b82692130e75dfe874fadb2157b6c388885600558812c397e7d73a6a30b84a36",
+      "source": "/tmp/halo-stable-cold-metadata-draft/candidate/competition/SUBMISSION.md",
+      "source_bytes": 2838,
+      "source_sha256": "f13cd45c8cf962e914914b8f4f43c6dee2b23b1c091d4d7282166f7418998ede"
+    },
+    "frozen-review/candidate/competition/submission.yaml.gz": {
+      "bytes": 5320,
+      "sha256": "3f45e4add7ecff70010d1698440e731e7d23d96c454df3a0743efaaccf312877",
+      "source": "/tmp/halo-stable-cold-metadata-draft/candidate/competition/submission.yaml",
+      "source_bytes": 14282,
+      "source_sha256": "97950eaa6bfbbb4d8de30073f3d1b9289c19074c0d6c2722adcd80ec71b852d5"
+    },
+    "frozen-review/extension-static-review.json.gz": {
+      "bytes": 474,
+      "sha256": "229c6b0bbabb7586affcd4cf9300c1bc9432cfe23d7efb261f172b4fb1124a89",
+      "source": "/tmp/halo-stable-cold-metadata-draft/extension-static-review.json",
+      "source_bytes": 736,
+      "source_sha256": "5396dbbe0726b733d7e3eecab72353b9f089d7e4969bfbf528c4b7df0143e277"
+    },
+    "frozen-review/freeze.json.gz": {
+      "bytes": 773,
+      "sha256": "5d3915fdf131ba06a4808910f296985b2a23ff472ca6d8fce39dead0105232bd",
+      "source": "/tmp/halo-stable-cold-metadata-draft/freeze.json",
+      "source_bytes": 1793,
+      "source_sha256": "3af4d00ab77be4476a2cec5a7e6fc151ecab806b21f8b4ea224ae4d88a93809d"
+    },
+    "frozen-review/lifecycle-fix.patch.gz": {
+      "bytes": 390,
+      "sha256": "a0350faafe1f4488f5b5ca96fb81ca7dd149b125f081ed3db346073993c2bb74",
+      "source": "/tmp/halo-stable-cold-metadata-draft/lifecycle-fix.patch",
+      "source_bytes": 847,
+      "source_sha256": "6de4e662ea603bcd1fc5481b4a70d9a7272192f51da5270aa612a184760a3cfb"
+    },
+    "frozen-review/lifecycle-review.json.gz": {
+      "bytes": 1684,
+      "sha256": "bf70482fe0e831607b33b37d5231c4f527e7da4a2312ddb635d63a6f51a90a94",
+      "source": "/tmp/halo-stable-cold-metadata-draft/lifecycle-review.json",
+      "source_bytes": 4281,
+      "source_sha256": "4f032e57a277879d4e3571d8dc0f1e75e40fb728ed3b779133702b5d3dc43e6c"
+    },
+    "frozen-review/metadata-validation.py.gz": {
+      "bytes": 7713,
+      "sha256": "3385b693cd6a0f9e6ee0f8474ce9943d740ba16d3af1e518b53225f04d9e8b81",
+      "source": "/tmp/halo-stable-cold-metadata-draft/metadata-validation.py",
+      "source_bytes": 22503,
+      "source_sha256": "753ea18e22e8dde875223b4ff9cd5caa726bdda874c8194e797eb033eddc4ca3"
+    },
+    "frozen-review/precheck.json.gz": {
+      "bytes": 515,
+      "sha256": "ab29e2000b1e966f1d1a7847c00d420639e7915bc9d8183e9a668cbeff54c9b5",
+      "source": "/tmp/halo-stable-cold-metadata-draft/precheck.json",
+      "source_bytes": 863,
+      "source_sha256": "ae118a89d78b4fb5ada4ae3fd8a8b3c5c60f7306d32d56428433f7d2056f32dd"
+    },
+    "frozen-review/stable-cold-metadata.patch.gz": {
+      "bytes": 1731,
+      "sha256": "fd06a8455e0d346c7456426faa2ad7366846d798287d0b3a286483d5ac6b0eba",
+      "source": "/tmp/halo-stable-cold-metadata-draft/stable-cold-metadata.patch",
+      "source_bytes": 4757,
+      "source_sha256": "7ad6dc9daa83d2b881e3f565d8178e39084453969aca97928f60a2cb088dfc5f"
+    },
+    "frozen-review/validation-plan.json.gz": {
+      "bytes": 3662,
+      "sha256": "7dd5c9073b20e0bbc3f369486f0c7589191ee7d49bcab351f452f02a4b9f5d17",
+      "source": "/tmp/halo-stable-cold-metadata-draft/validation-plan.json",
+      "source_bytes": 11192,
+      "source_sha256": "67db6ccfce901917c65dc4d0d5fb5c9b5d0689aaf7ff3db7aaac1676f12d11c0"
+    },
+    "frozen-review/validator-extension.patch.gz": {
+      "bytes": 4107,
+      "sha256": "7709553290e85f11cf53ab7110a163d50afda1fa88955a7cfe6d2d39bf58215d",
+      "source": "/tmp/halo-stable-cold-metadata-draft/validator-extension.patch",
+      "source_bytes": 11199,
+      "source_sha256": "879b47035c66118f4da9853b74b10c94a61a3b432a7151108078e8d5d5a8b957"
+    },
+    "frozen-review/voice-scan.txt.gz": {
+      "bytes": 278,
+      "sha256": "f3e732ae73c996e1cf26aa07e314ea7fca97ce1b3d8d11fbaa8126b84effc037",
+      "source": "/tmp/halo-stable-cold-metadata-draft/voice-scan.txt",
+      "source_bytes": 472,
+      "source_sha256": "cdee5d886b523d636a3899a6c627935a2d00d53aa527fe0bac2ba652ca2c8680"
+    },
+    "input.json.gz": {
+      "bytes": 39342,
+      "sha256": "4960891772f2db526c764ece08f6e749ad80f92e979200784fc4493d7e724d29",
+      "source": "/tmp/halo-stable-cold-metadata-validation-001/input.json",
+      "source_bytes": 135343,
+      "source_sha256": "a5736323078a9519fd6aa7e24a3862e6524e795ecb93e58bf94959ac3ce2253d"
+    },
+    "receipt.json.gz": {
+      "bytes": 1236,
+      "sha256": "0b9cc430d3fb1c45e240b9f48234f4307198b63e71485ef170d9ee2615e338a9",
+      "source": "/tmp/halo-stable-cold-metadata-validation-001/receipt.json",
+      "source_bytes": 2151,
+      "source_sha256": "535398859b599d70fc8831deb3abfffe4a8a3fd647d7864f79210db2b247e4d8"
+    },
+    "result.json.gz": {
+      "bytes": 1266,
+      "sha256": "3db483a938ff168fc5562a916e5e95decf1883f1ec3fe6a361ee087d22872708",
+      "source": "/tmp/halo-stable-cold-metadata-validation-001/result.json",
+      "source_bytes": 2178,
+      "source_sha256": "7e7be7f52a3ee16b324ba43e1639738364b23389bb76f40ea1894ee2e2ed980c"
+    }
+  },
+  "verification": {
+    "payload_count": 18,
+    "runtime_original_files": 3,
+    "source_bytes": 222030,
+    "stored_bytes": 72884,
+    "maximum_stored_payload_bytes": 39342,
+    "deterministic_gzip_mtime": 0,
+    "all_roundtrips_byte_identical": true,
+    "credential_pattern_counts": {
+      "aws_access_key": 0,
+      "huggingface_token": 0,
+      "github_token": 0,
+      "github_fine_grained_token": 0,
+      "openai_token": 0,
+      "modal_token_value": 0,
+      "private_key": 0,
+      "bearer_value": 0,
+      "assigned_credential_value": 0
+    },
+    "credential_scan_scope": "Targeted patterns over all original text payloads and index, counts only; not a general secret-scanner certification."
+  }
+}

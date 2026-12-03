@@ -25,7 +25,7 @@ On the official Halo image, from each clean checkout:
 python scripts/benchmarks/reference/compare.py measure gemma4-26b-a4b-data-processing-cpu16
 ```
 
-The paired cold-cache rehearsal used a verified candidate Git bundle. Exact one-sided command timing and final public-clone reproduction remain pending; run.minutes is unset.
+The exact command completed from separate clean db5cca3f and d339163d worktrees on one RTX PRO 6000 host, with the GPU hidden from both CPU workloads. Each worktree used fresh caches; the candidate came from a verified Git bundle. `run.minutes: 1.5` rounds the slower complete command upward. The four-command budget is a projection; four actual invocations remain pending.
 
 ## What it builds on
 
@@ -33,7 +33,7 @@ The baseline is official Halo db5cca3f. Its reference kit, fixed FineWeb-Edu sam
 
 ## Limits
 
-This result concerns CPU preparation. No SFT step-time or GPU-memory gain is claimed. Cgroup CPU accounting and an OCI image digest were unavailable. The public branch, writeup and sanitized trajectories are pending; final_review is false.
+This result concerns CPU preparation. No SFT step-time or GPU-memory gain is claimed. Cgroup CPU accounting and an OCI image digest were unavailable. The public branch, final public-fork clone, read-only rerun, agent-model disclosures, published reuse review, writeup and sanitized trajectories remain pending; final_review is false.
 
 ## Acknowledgment
 
