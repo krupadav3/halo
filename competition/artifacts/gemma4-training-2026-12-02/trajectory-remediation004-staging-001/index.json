@@ -1,0 +1,85 @@
+{
+  "archive_audit_scope": "Included independent archive review covers the preceding index a377d54f58b35782f4b64fddb242c2e927ba2a535d870850176d55797d3aa31c and its original payloads, before adding the review receipt.",
+  "files": [
+    {
+      "file": "halo-trajectory-remediation004.py.gz",
+      "gzip_bytes": 12896,
+      "gzip_sha256": "111f290dcba89d011d590ff7090179d6cd65f80a757e31d67cb2401c886c081b",
+      "source_bytes": 52730,
+      "source_sha256": "498f1468a86a2bde34eb4ffdb2d63b8e2e312a9a347ea2bba564f14b9b3a8b8a"
+    },
+    {
+      "file": "halo-trajectory-remediation004.diff.gz",
+      "gzip_bytes": 9689,
+      "gzip_sha256": "e4bf4024555302d1198dee15e821b95fe5eb8d5317c135d4ea20e62d208f64d2",
+      "source_bytes": 39126,
+      "source_sha256": "363fa5bd95e225ec3f01acf93d1914c33ffa4127dd46fd3083e5910fddaa1ef5"
+    },
+    {
+      "file": "halo-trajectory-remediation004-protocol.json.gz",
+      "gzip_bytes": 6013,
+      "gzip_sha256": "9276a5c81f0947eb05943ed014caa2659ad0f3b84655b1c82f293de6d123adf5",
+      "source_bytes": 13891,
+      "source_sha256": "b1f8370ae96a17ce9d7c92eb686409fc1d50dffae15ec0e7db436d173622c7da"
+    },
+    {
+      "file": "halo-trajectory-remediation004-protocol-before-marker-wording.json.gz",
+      "gzip_bytes": 5946,
+      "gzip_sha256": "69c83d6de0dbfa23e6460dc60883d6e3d58d595da6d4859ae3c9354ad8dbac6a",
+      "source_bytes": 13696,
+      "source_sha256": "894553e063610b119fc823382e177195ff39d5663ceeffd5752aeb461f985faa"
+    },
+    {
+      "file": "halo-trajectory-remediation004-protocol-marker-wording.diff.gz",
+      "gzip_bytes": 811,
+      "gzip_sha256": "2e34012a7a43bfd24088f769899e93fd1f0331a3b1e2ef98d1dc98686bbe95eb",
+      "source_bytes": 1638,
+      "source_sha256": "d0ed9a3f2db5bc07f65981082b43d4615feb8a039085c8292608660cf76fa77f"
+    },
+    {
+      "file": "halo-trajectory-remediation004-independent-review-final.json.gz",
+      "gzip_bytes": 2136,
+      "gzip_sha256": "c77b96c1b9b081b0b7dec068fc137530890d9cc25780ae6e1bf917b15bd98369",
+      "source_bytes": 4260,
+      "source_sha256": "b6dfb0748c689cc5d0a73d20ada23b6459b0ca0df2622fc72f05808bc47c3d30"
+    },
+    {
+      "file": "halo-trajectory-remediation004-root-review.json.gz",
+      "gzip_bytes": 985,
+      "gzip_sha256": "c7bcb114c5bfff37a68ef29cd0171b13c360faff9146f7e6cb677e5c5f1634bf",
+      "source_bytes": 1686,
+      "source_sha256": "c11af3f1331503385ba77c5f60b4639c3e994c08d8386221a4758b97280bfa66"
+    },
+    {
+      "file": "halo-trajectory-remediation004-root-controls.json.gz",
+      "gzip_bytes": 458,
+      "gzip_sha256": "7b078c02a2b4e82974c9220bdfde6c5693c4f2d24a7a9711e9e991468e8bfd8b",
+      "source_bytes": 965,
+      "source_sha256": "d1a5bc297d27d2bb6ce3ef2b25f590f82d263d8ad0c36856b41a41e58460dc18"
+    },
+    {
+      "file": "halo-trajectory-remediation004-preflight-001--result.json.gz",
+      "gzip_bytes": 398,
+      "gzip_sha256": "b9be272336cc431c31ef1fd087c0f2f54c49f11cf1b3a61982f153dfa0582230",
+      "source_bytes": 628,
+      "source_sha256": "188adc21ae623c14a5cba848d3f49e214c3b932bf75f00fba4bad8faddf5cc87"
+    },
+    {
+      "file": "halo-trajectory-remediation004-blocked-native-shape.json.gz",
+      "gzip_bytes": 346,
+      "gzip_sha256": "02fb7f02a2e927633f5bc1ab6d71b102d44f5e3c01f71724317be84e0b7238ac",
+      "source_bytes": 1607,
+      "source_sha256": "c6c476d9f70b44934edf7886def017902d8f69ed204eb288f453c30ea55dd317"
+    },
+    {
+      "file": "halo-trajectory-remediation004-staging001-independent-audit.json.gz",
+      "gzip_bytes": 1171,
+      "gzip_sha256": "49a419a59fb7c7e9fc9def8ee8cf3366042216c3b5dd73918b0419c5bdebfad8",
+      "source_bytes": 2109,
+      "source_sha256": "8ba3a87336690c7677198cecb070f2949f33e9e90c3c4b2ff3f800c0e6f9a002"
+    }
+  ],
+  "purpose": "Retain reviewed sanitation source,26 fabricated controls and blocked count-only preflight. No private session bodies or finding values.",
+  "schema": 1,
+  "status": "first_private_mapping_preflight_failed_no_export004"
+}
