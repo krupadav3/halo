@@ -1,0 +1,21 @@
+{
+  "base_commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+  "payloads": {
+    "halo-native-warning-checkpoint-review.json.gz": {
+      "bytes": 2537,
+      "sha256": "e6a695e9e990944988a3d7da7e470d68d57214c21852c5a160d05ed072b8c981",
+      "source": "/tmp/halo-native-warning-checkpoint-review.json",
+      "source_bytes": 5429,
+      "source_sha256": "0207464d6b8e37a6c269423f0ed6117fb3886a455be5ba046b46a713e9ca11d3"
+    },
+    "halo-native-warning-test-fix-review.json.gz": {
+      "bytes": 1767,
+      "sha256": "2fa20bf7be79d8be4aa2273f80c3f0173eabb8683c6ebdfa8a16108bf07e2922",
+      "source": "/tmp/halo-native-warning-test-fix-review.json",
+      "source_bytes": 3839,
+      "source_sha256": "8123cf8fbdf06509d1a618f8b02f190df029a3c1335d63073d7e0f6a09a8a311"
+    }
+  },
+  "scope": "Independent review of preserved failed validation and warning-test-only correction; corrected test runtime validation remains pending.",
+  "source_commit": "1f4058e144c057cf62467af38d334866032ea0ae"
+}

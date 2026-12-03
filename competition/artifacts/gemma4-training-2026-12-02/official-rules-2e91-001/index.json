@@ -1,0 +1,14 @@
+{
+  "base_commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+  "payloads": {
+    "halo-official-2e91-rules-review.json.gz": {
+      "bytes": 796,
+      "sha256": "907dc454a5b9b720402cdd5faafd9375467e60c0af1abae21f238d5d9869a24c",
+      "source": "/tmp/halo-official-2e91-rules-review.json",
+      "source_bytes": 1479,
+      "source_sha256": "acaa4878205196d8a31d8f819346fe93599bd20354ffc16cbc76237d1e1a5d47"
+    }
+  },
+  "reviewed_official_tip": "2e91de0e3aab1387d608845ecc3ec119c7924775",
+  "scope": "Read-only organizer update review; retain db5 and Gemma five-repeat protocol, no merge or helper execution."
+}

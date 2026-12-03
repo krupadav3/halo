@@ -15,7 +15,7 @@ Raw-text tokenization now drops rejected rows inside its mapping pass, removing 
 
 ## Result
 
-The official five-repeat comparison measured 3,629.9 baseline and 4,341.4 candidate input rows/s, a 19.6% gain. Both commits ran in one job on 16 pinned CPUs of an RTX PRO 6000 host; the GPU was unused. Every repeat passed the input, output-digest, cold-launch and whole-launch checks. The execution ledger retains the two earlier CPU VM development comparisons and failed diagnostics.
+The official five-repeat comparison measured 3,629.9 baseline and 4,341.4 candidate input rows/s, a 19.6% gain. Both commits ran in one job on 16 pinned CPUs of an RTX PRO 6000 host; the GPU was unused. Every repeat passed the input, output-digest, cold-launch and whole-launch checks. The execution ledger retains the two earlier CPU VM development comparisons and failed diagnostics. Separate discarded-mask, HF-batching and native-ID experiments stayed within noise and are excluded.
 
 ## How to reproduce
 
@@ -33,7 +33,7 @@ The baseline is official Halo db5cca3f. Its reference kit, fixed FineWeb-Edu sam
 
 ## Limits
 
-This result concerns CPU preparation. No SFT step-time or GPU-memory gain is claimed. Cgroup CPU accounting and an OCI image digest were unavailable. The public branch, final public-fork clone, read-only rerun, published reuse review, writeup and sanitized trajectories remain pending; final_review is false.
+This result concerns CPU preparation. No SFT step-time or GPU-memory gain is claimed. The archived native implementation passed correctness checks but established no additional gain and remains on its separate branch. Cgroup CPU accounting and an OCI image digest were unavailable. The public branch, final public-fork clone, read-only rerun, published reuse review, writeup and sanitized trajectories remain pending; final_review is false.
 
 ## Acknowledgment
 

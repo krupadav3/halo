@@ -1,0 +1,687 @@
+{
+  "base_commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+  "comparison_base_commit": "d339163d71b4e91c00aecb07dd98f9386dc01754",
+  "decision": "Correctness/non-regression prerequisite only. No performance promotion, model weights, officialdb5-to-combined score, cold-command or final public-fork reproduction established.",
+  "historical_evidence_repository_paths": [
+    "competition/artifacts/gemma4-training-2026-12-02/native-text-tests-001/index.json",
+    "competition/artifacts/gemma4-training-2026-12-02/native-text-tests-002/index.json",
+    "competition/artifacts/gemma4-training-2026-12-02/native-conventions-lifecycle-003/index.json"
+  ],
+  "interpretation_corrections": [
+    "Actual finishing-oracle coverage is24 =2*2*3*2. The retained earlier static harness review mistakenly said48. Its original bytes remain unchanged; the final independent runtime audit explicitly corrects the count.",
+    "The intentional live-leftover control has a genuine forced-cleanup error and a distinct expected-negative flag. This does not waive forced cleanup for actual runtime commands."
+  ],
+  "omitted": [
+    {
+      "advertised_heads": [
+        "8ec3c93d9de7c6eb1be319b43dcb8dc17aaf9b13 refs/heads/codex/training-native-text-ids"
+      ],
+      "bytes": 10486540,
+      "reason": "Git bundle over10MB excluded from evidence archive; exact pin/ref in executed manifest plus frozen review retained.",
+      "sha256": "005f1ebeb92dae950bdfb3c6fd1c3438a260c5bed62312be4ac189df7867f791",
+      "source": "/tmp/halo-native-gemma-equivalence-001-prepared/payload/candidate.bundle"
+    }
+  ],
+  "outcome": "All required runtime stages and independent audit passed; terminal0 and explicit App.stop. Five exact Arrow dataset pairs,24 finishing-oracle cases and6 RSS ceilings. Original expected live-leftover control failure preserved.",
+  "payloads": {
+    "artifacts.json.gz": {
+      "bytes": 2453,
+      "purpose": "final received original",
+      "sha256": "1958f51bcd20a9d7449d9e40fb2b0a3afcfb43cf62bc024eb2bb5c4bfe878ca3",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/artifacts.json",
+      "source_bytes": 7587,
+      "source_sha256": "4bd732b4736d3827e66be0ce7b2973c1c95d22879adfc167594babb5f8df772f"
+    },
+    "audit-and-source/controller.py.gz": {
+      "bytes": 5036,
+      "purpose": "frozen executed payload source",
+      "sha256": "b51bb10f25a18d1fd0de13d4c8d454badd9569b2ebe980be99f75fcd13b571f1",
+      "source": "/tmp/halo-native-gemma-equivalence-001-prepared/payload/controller.py",
+      "source_bytes": 15779,
+      "source_sha256": "42deb1c4fedebe431091a735629a49c9414d46ba1ddee4f99785f6de593a82c7"
+    },
+    "audit-and-source/equivalence.py.gz": {
+      "bytes": 8495,
+      "purpose": "frozen executed payload source",
+      "sha256": "fc87cf6665a2169f63d66ebaea578d8ea48603a31bdc60cd223bbd2fd27949ce",
+      "source": "/tmp/halo-native-gemma-equivalence-001-prepared/payload/equivalence.py",
+      "source_bytes": 28494,
+      "source_sha256": "c41038095bf644a271a1fe211faebd21a7e4b8125642ca9a2bf7c6c2400b78e5"
+    },
+    "audit-and-source/halo-native-cpu-checkpoint-independent-review.json.gz": {
+      "bytes": 1894,
+      "purpose": "original review receipt; historical status/limits preserved",
+      "sha256": "5b353f559997fcd98b6c4e1b1ec2e671e54850eef1a18eec4b5f546cda8801c9",
+      "source": "/tmp/halo-native-cpu-checkpoint-independent-review.json",
+      "source_bytes": 4868,
+      "source_sha256": "b71c1be8bd4b7b40ff86170eb032f2d1339814fda55893f90a9e4affd6cbacfc"
+    },
+    "audit-and-source/halo-native-cpu-checkpoint-size-review.json.gz": {
+      "bytes": 196,
+      "purpose": "original review receipt; historical status/limits preserved",
+      "sha256": "f3e93344b3088f2f1642aefeac00a7f2c40f243671efcbf694d831724d9f4e6b",
+      "source": "/tmp/halo-native-cpu-checkpoint-size-review.json",
+      "source_bytes": 242,
+      "source_sha256": "c3ba861d0ac90f4e3d337eba400527a9be015e360012f7f059dc71f265501dd8"
+    },
+    "audit-and-source/halo-native-full-equivalence-harness-review.json.gz": {
+      "bytes": 3934,
+      "purpose": "Original complete static harness review; its finishing-case count48 is preserved unchanged and must be corrected to actual24 in final runtime audit/index interpretation",
+      "sha256": "b2919be5d77159de460a85fa173fc958f90d9123f974d2e80d19f0b4f73c7907",
+      "source": "/tmp/halo-native-full-equivalence-harness-review.json",
+      "source_bytes": 9106,
+      "source_sha256": "9ab45903e6079e50ac0291a4cef167295860432039e3ac8bfddcca8026a76b12"
+    },
+    "audit-and-source/halo-native-gemma001-final-freeze-review.json.gz": {
+      "bytes": 4475,
+      "purpose": "original review receipt; historical status/limits preserved",
+      "sha256": "4d4fb0414ffe2386e21e4cfb332c21bc153eaf624bb949c05f9aee9d27e45734",
+      "source": "/tmp/halo-native-gemma001-final-freeze-review.json",
+      "source_bytes": 11639,
+      "source_sha256": "66c7b421d2fd4d023c2322f104de19976f265f230559514340e52b54f05a69ec"
+    },
+    "audit-and-source/halo-native-gemma001-independent-audit.json.gz": {
+      "bytes": 10910,
+      "purpose": "Final independently passed runtime audit, exact agreed four-primary-receipt binding, explicit24 finishing-case correction and scope limits",
+      "sha256": "275411e56052bb01e989ab6b1b61277b2f86e75b4927d502012bbb2d5da500bf",
+      "source": "/tmp/halo-native-gemma001-independent-audit.json",
+      "source_bytes": 50739,
+      "source_sha256": "d5e5c5147ba09b80e20fa9783c15d8bd0771dec9bb7aff4611fb38995cd45c3e"
+    },
+    "audit-and-source/halo-native-gemma001-protocol-review.json.gz": {
+      "bytes": 5133,
+      "purpose": "original review receipt; historical status/limits preserved",
+      "sha256": "ae8cb8c0a48da30d67a045170beed7e8ef8e6cecd614ec6226f566fed095ba2c",
+      "source": "/tmp/halo-native-gemma001-protocol-review.json",
+      "source_bytes": 12053,
+      "source_sha256": "bc06546e6d29a9ea3d46fea9944fce6c7bf6ef26efdcc5f4d2a039d2b71c05db"
+    },
+    "audit-and-source/metadata.py.gz": {
+      "bytes": 1774,
+      "purpose": "frozen executed payload source",
+      "sha256": "7224936e586e80629351c180bd11cb2d26b253a3401c6ecb06e507c4a736e03b",
+      "source": "/tmp/halo-native-gemma-equivalence-001-prepared/payload/metadata.py",
+      "source_bytes": 4145,
+      "source_sha256": "8cefdf7c410e76d026b1a3d986fa35c92f08ff9b7e7e1787841b3d7de68f52bb"
+    },
+    "audit-and-source/worker.py.gz": {
+      "bytes": 6659,
+      "purpose": "frozen executed payload source",
+      "sha256": "2671389a99b5a74ae01a2a857533e700f0a45705ed94d8e695e5d26c6d62af84",
+      "source": "/tmp/halo-native-gemma-equivalence-001-prepared/payload/worker.py",
+      "source_bytes": 20502,
+      "source_sha256": "2fe8d0c937ab1426c68d6142f85c8ba98fcf930104d93bef121994cd3da1c5c2"
+    },
+    "checks-head-config.log.gz": {
+      "bytes": 567,
+      "purpose": "final received original",
+      "sha256": "4a0aa34f051cf3b0eff75dba29b3059ac8fada78ea4400e896dc2398181f5521",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/checks-head-config.log",
+      "source_bytes": 941,
+      "source_sha256": "abec4f5e4ce9fdfbe8de92626dab7507be2aed3f8ba5cfb6e8cf472177627710"
+    },
+    "checks-head-receipt.json.gz": {
+      "bytes": 2258,
+      "purpose": "final received original",
+      "sha256": "b35e64f3675489023808e941ce5d6d540ca2687c90b5982c68423caab403883f",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/checks-head-receipt.json",
+      "source_bytes": 85567,
+      "source_sha256": "ec22004af8daf0cf755ba117bce95b4b1fc96cf020e1eb2d197be42c8e07aba8"
+    },
+    "checks-head.log.gz": {
+      "bytes": 3755,
+      "purpose": "final received original",
+      "sha256": "c711afd4312a104fcccd6ee7495c615293d7f655e6821016d2e1f1db85c051ad",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/checks-head.log",
+      "source_bytes": 131528,
+      "source_sha256": "20b1fb71dfd1150989d6bb2c3812a16cd8e96b112189548176d3b242bae75e05"
+    },
+    "clean-before-base.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/clean-before-base.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "clean-before-head.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/clean-before-head.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "clone.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/clone.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "compare-head.log.gz": {
+      "bytes": 1243,
+      "purpose": "final received original",
+      "sha256": "697cda783c331583b2614e685eef982df26761b3f9c95b3e48602eaf7f655c27",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/compare-head.log",
+      "source_bytes": 4302,
+      "source_sha256": "abbf2d0df46d429eaa89d27e07d537f92c54a3d82874964f611857cf71f5d7fb"
+    },
+    "control-intentional-live-leftover-negative.log.gz": {
+      "bytes": 86,
+      "purpose": "final received original",
+      "sha256": "6ae1979c1234d297722d8227dc6ede355e0c9f67550c15e017118d3533f87ff5",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/control-intentional-live-leftover-negative.log",
+      "source_bytes": 68,
+      "source_sha256": "3c6b1cf8995290287926203950e1497ae4b9e6ece1727dfe76dcd65eb4dfc18e"
+    },
+    "control-natural.log.gz": {
+      "bytes": 60,
+      "purpose": "final received original",
+      "sha256": "35ee73553c17d45ad35e3c64c5f394d8e88c3181dd1b164aa38bd1ca6693e890",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/control-natural.log",
+      "source_bytes": 41,
+      "source_sha256": "1a482a86bc9ae55c0df10453029772f88de06485387d89e1ff6987db0d7a6af3"
+    },
+    "control-zombie.log.gz": {
+      "bytes": 77,
+      "purpose": "final received original",
+      "sha256": "553acfaa3699b3048f1555d6f94ed3aeb5d3b5601d48ec117d17b31cb882e072",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/control-zombie.log",
+      "source_bytes": 65,
+      "source_sha256": "d3442990faf47089edaa9a2657464a8cf997402eda39563bee4ce619ad975f4c"
+    },
+    "controller.json.gz": {
+      "bytes": 3402,
+      "purpose": "final received original",
+      "sha256": "3907e7d1ba950c177ed7a6a4d2fa0ec55b6a973d910ca96569f6f031f3f4782a",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/controller.json",
+      "source_bytes": 7918,
+      "source_sha256": "fb7849e98bda5bc14134f5fbf4e4435665602954ffdbf492b274365c74a08c24"
+    },
+    "equivalence-result.json.gz": {
+      "bytes": 1269,
+      "purpose": "final received original",
+      "sha256": "40866b3223aa09b52d8807ced1b4b8fd89ff612c8dea30f33be1df0ff9f67aad",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/equivalence-result.json",
+      "source_bytes": 5463,
+      "source_sha256": "0ad1c3af7800f3d7e0edd9aa6215fe29de78ba7116839ba31172eed5fb9b3c28"
+    },
+    "experimental-metadata.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/experimental-metadata.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fetch-bundle.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/fetch-bundle.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "halo-diff.log.gz": {
+      "bytes": 87,
+      "purpose": "final received original",
+      "sha256": "a434d5587d54a7d8bbf26bdbdd9d0e258705d44d2f1ce9c884f56798a3ddbf54",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/halo-diff.log",
+      "source_bytes": 107,
+      "source_sha256": "66f4b5f0135950002a37ac371077198a06cb095d472bb0314bcdb8df2b5a690d"
+    },
+    "head-base.log.gz": {
+      "bytes": 60,
+      "purpose": "final received original",
+      "sha256": "7f0cbeec9d9ffa6d323f878e70b737f5ab2b2a5d086e11d611154e305d419b8f",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/head-base.log",
+      "source_bytes": 41,
+      "source_sha256": "1075ce0d47e6ac2243cc1d714a9f45060e83b960bee5c5cd6499278cb8ca7465"
+    },
+    "head-head.log.gz": {
+      "bytes": 59,
+      "purpose": "final received original",
+      "sha256": "558b20cb8c29ae3fffd9e520a55129a3115bc64d48f84f2dd4ef272e38ab7853",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/head-head.log",
+      "source_bytes": 41,
+      "source_sha256": "c36c483892e02bd327ca9b6c118ce269e31f8b111584b25e774863b54696a2f9"
+    },
+    "immutable-diff.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/immutable-diff.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "metadata-result.json.gz": {
+      "bytes": 146,
+      "purpose": "final received original",
+      "sha256": "ef46e62d4193d434b2857367c310a1a60affd6a7d3f17b348394cc541d3d48e4",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/metadata-result.json",
+      "source_bytes": 165,
+      "source_sha256": "bc00484689e5d9de88f4542eef171b5953d1918eab53177958d99c613775b050"
+    },
+    "pip-after.log.gz": {
+      "bytes": 4283,
+      "purpose": "final received original",
+      "sha256": "1f52350b56b707717cbf937ad5340b6e04f79d1a1d556d95dbfe26aafc736783",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/pip-after.log",
+      "source_bytes": 9233,
+      "source_sha256": "e29ba19e29ee0e1deb19c32824c9824041147dfe28ba201c4ad12c3842d79677"
+    },
+    "pip-before.log.gz": {
+      "bytes": 4283,
+      "purpose": "final received original",
+      "sha256": "1f52350b56b707717cbf937ad5340b6e04f79d1a1d556d95dbfe26aafc736783",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/pip-before.log",
+      "source_bytes": 9233,
+      "source_sha256": "e29ba19e29ee0e1deb19c32824c9824041147dfe28ba201c4ad12c3842d79677"
+    },
+    "produce-base-packed-config.log.gz": {
+      "bytes": 571,
+      "purpose": "final received original",
+      "sha256": "105112b12e45bd138c630ffd08140952cfc18e7d1563ff5ab3685bda30af8b92",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/produce-base-packed-config.log",
+      "source_bytes": 958,
+      "source_sha256": "892363a181244643516ce06705e104d08506457b91e2cf3d19162af46947992f"
+    },
+    "produce-base-packed-dataset-files.json.gz": {
+      "bytes": 654,
+      "purpose": "final received original",
+      "sha256": "c9d082e1c8cc4ce3727f66b8e9e98dee9f78d0d31570b9443f4b2b1225715b45",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/produce-base-packed-dataset-files.json",
+      "source_bytes": 1923,
+      "source_sha256": "c10049c748eb6be63b79bf2daf2aca946cb811806456ce51e04778ea234462b6"
+    },
+    "produce-base-packed-receipt.json.gz": {
+      "bytes": 1162,
+      "purpose": "final received original",
+      "sha256": "25ec95825188c3ab4a8571f7c56f00ef7e11dbf8d35f5baf19f9742e28a40a80",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/produce-base-packed-receipt.json",
+      "source_bytes": 2470,
+      "source_sha256": "f1f7de024aa46e22acc662e046e4a4e95a2e808f7957ce9e9fbd3c6b37fba2f0"
+    },
+    "produce-base-packed.log.gz": {
+      "bytes": 2641,
+      "purpose": "final received original",
+      "sha256": "8c60d55f85daa52c9844a01de2266d23899e4f054c92042462c1d01244a0a6e1",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/produce-base-packed.log",
+      "source_bytes": 13077,
+      "source_sha256": "17a0b150840d88de65f65701bfb978afa07e5f9552ce19da29b3413c3ee62d9d"
+    },
+    "produce-base-unpacked-config.log.gz": {
+      "bytes": 572,
+      "purpose": "final received original",
+      "sha256": "2a8b24e077cac8ced2425ce5533630abc6d0315549a232ef879465efbfd80baf",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/produce-base-unpacked-config.log",
+      "source_bytes": 960,
+      "source_sha256": "1aa5d78c5c1d2c873f7d4443c1468ec2560248dcb8cd9c4c015575e76c9adb08"
+    },
+    "produce-base-unpacked-dataset-files.json.gz": {
+      "bytes": 262,
+      "purpose": "final received original",
+      "sha256": "646277f805787752beaa898c03e36777ae15a22ca3bec1e0d189d0a60dac7ba3",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/produce-base-unpacked-dataset-files.json",
+      "source_bytes": 442,
+      "source_sha256": "9a6bca9d40942c333c2f87835898871adaba23035d4f84d7d8b92cd8a5617d51"
+    },
+    "produce-base-unpacked-receipt.json.gz": {
+      "bytes": 1105,
+      "purpose": "final received original",
+      "sha256": "9345f9d749e16d5f4af9fc5889a81a19db9b46316751aff4a84646d8c6790239",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/produce-base-unpacked-receipt.json",
+      "source_bytes": 2329,
+      "source_sha256": "0c98592b1cf549cac05df760bcf706fa8ade69542cd3c2ab6f0ded9016b8c32f"
+    },
+    "produce-base-unpacked.log.gz": {
+      "bytes": 2413,
+      "purpose": "final received original",
+      "sha256": "726a064d2b78311f83b3df2e035ece3f01c6f42387fee0deb4e04f7f333e35ce",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/produce-base-unpacked.log",
+      "source_bytes": 10498,
+      "source_sha256": "a496f59cf2de441a47740c36ca62a0a9681a50a8fa1ac25830435cf787d42178"
+    },
+    "produce-head-packed-config.log.gz": {
+      "bytes": 571,
+      "purpose": "final received original",
+      "sha256": "eab3ad862a5b0c3b6551d4d42bc0a39be730bee870a21721babc9e21ac236cb9",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/produce-head-packed-config.log",
+      "source_bytes": 958,
+      "source_sha256": "b7fbd7560c88465094c222366c3036a3861a56927bb6bdb57a64b819aa359869"
+    },
+    "produce-head-packed-dataset-files.json.gz": {
+      "bytes": 655,
+      "purpose": "final received original",
+      "sha256": "904329a43392760cac0fb9708a47bce9fff84ac7849adbc4a30277084fc468cb",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/produce-head-packed-dataset-files.json",
+      "source_bytes": 1923,
+      "source_sha256": "d273d1a22dda84914baaa56eabd23d3ffb3b1aa7f781a80e16eb0120250f0303"
+    },
+    "produce-head-packed-receipt.json.gz": {
+      "bytes": 1211,
+      "purpose": "final received original",
+      "sha256": "6f029e47718830868aa5d3e5a8b9e25b2c3fc95558e38a8d993f65a6aa82d57f",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/produce-head-packed-receipt.json",
+      "source_bytes": 2584,
+      "source_sha256": "f7ebde7fd91f4363a55cdbbe198a307aef56d26275822ede022f4a4f6f09db36"
+    },
+    "produce-head-packed.log.gz": {
+      "bytes": 2640,
+      "purpose": "final received original",
+      "sha256": "c3673a6cf9918d7375ccb0a1c4af8b4680ce430fe0c7efcb0878f26082707ff5",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/produce-head-packed.log",
+      "source_bytes": 13193,
+      "source_sha256": "86ed278f8bb1094e4421ab7dce98ac585ed3df5acd8fe5ed05cbb768674f2bd2"
+    },
+    "produce-head-unpacked-config.log.gz": {
+      "bytes": 572,
+      "purpose": "final received original",
+      "sha256": "44db1b16db5f2fcc100663fc09aca229e63b5551b398e46381264858118e1ac4",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/produce-head-unpacked-config.log",
+      "source_bytes": 960,
+      "source_sha256": "9f38e418a8ab5251c75556a9579afb9c81699090a03bdf00577643c175ad9882"
+    },
+    "produce-head-unpacked-dataset-files.json.gz": {
+      "bytes": 261,
+      "purpose": "final received original",
+      "sha256": "180786f16cc00801bddb9c4b4cf54120616c3171a4039756f6208f01a3be16f3",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/produce-head-unpacked-dataset-files.json",
+      "source_bytes": 442,
+      "source_sha256": "6341d1bc07e145aeb96cb0443925a50566da4ca81846d7e644ad62268a1ed194"
+    },
+    "produce-head-unpacked-receipt.json.gz": {
+      "bytes": 1155,
+      "purpose": "final received original",
+      "sha256": "95332ca34c900d0c1efa0b93973e40323131bee0c8a374d6d5d6776471fe563f",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/produce-head-unpacked-receipt.json",
+      "source_bytes": 2443,
+      "source_sha256": "d88d1360977ceab2fd28a6c528205d0b213757ee053f944cb2fe0dfe79b0a88e"
+    },
+    "produce-head-unpacked.log.gz": {
+      "bytes": 2436,
+      "purpose": "final received original",
+      "sha256": "5b3d0760728aaa2d830973c0824c92849ee3c997c2224a4e8aaaccc5aa6622ae",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/produce-head-unpacked.log",
+      "source_bytes": 10743,
+      "source_sha256": "2359bceb399ae307b05631e6320f9d78fc7f99dd3aacfb22cdf9cb0ab11c9e6d"
+    },
+    "report.json.gz": {
+      "bytes": 9387,
+      "purpose": "final received original",
+      "sha256": "67a36fc6509300c11371f8fdab38ff87f3e86e41b100b493ee90c4d96c4960bc",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/report.json",
+      "source_bytes": 67049,
+      "source_sha256": "f77c2446e22ed43f82cf7ca0fb02b76cd9027d4a1700f3a9976a81cb06c037a7"
+    },
+    "rss-base-production-output.json.gz": {
+      "bytes": 684,
+      "purpose": "final received original",
+      "sha256": "2b1b7a63416080d71e75807430c66f7c4c265e7c9eb06c49652e5f4b310655e7",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/rss-base-production-output.json",
+      "source_bytes": 177273,
+      "source_sha256": "35f892a4d60665b4e18ca8f4b25faf0908dabb8bcd0e59dcba2e16ae22545e0b"
+    },
+    "rss-base-receipt.json.gz": {
+      "bytes": 998,
+      "purpose": "final received original",
+      "sha256": "07ae23ac98ff216077f87986563188691f1eed61e0d7cbcceebe8b28354d2849",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/rss-base-receipt.json",
+      "source_bytes": 1903,
+      "source_sha256": "6e576f760be48e7d63ac9e9b0addb70e0e4e4dd82acbf2f23ae38ecc41e0a75b"
+    },
+    "rss-base.log.gz": {
+      "bytes": 1243,
+      "purpose": "final received original",
+      "sha256": "b31c1f1c4a16ba30af9080c06ffbdb1a4b1e33b5bc9516accf2f1fef5f9a8042",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/rss-base.log",
+      "source_bytes": 4302,
+      "source_sha256": "9872266d784e076872e0dc704279fdd6b95bdc1a47705914fb2cf19e9618dc9b"
+    },
+    "rss-head-production-output.json.gz": {
+      "bytes": 684,
+      "purpose": "final received original",
+      "sha256": "2b1b7a63416080d71e75807430c66f7c4c265e7c9eb06c49652e5f4b310655e7",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/rss-head-production-output.json",
+      "source_bytes": 177273,
+      "source_sha256": "35f892a4d60665b4e18ca8f4b25faf0908dabb8bcd0e59dcba2e16ae22545e0b"
+    },
+    "rss-head-receipt.json.gz": {
+      "bytes": 1049,
+      "purpose": "final received original",
+      "sha256": "99f9921ad31beed20cdcb3e701d1198369dbdfefe3f782efd0b690617d7741cf",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/rss-head-receipt.json",
+      "source_bytes": 2016,
+      "source_sha256": "4e94eec0a151cfc5ec96dfa665f2e90e0aecd1c6471bf3c4cf4abaf6f7a4d5b7"
+    },
+    "rss-head.log.gz": {
+      "bytes": 1243,
+      "purpose": "final received original",
+      "sha256": "5106bb88079d75719a70fd10ca1a1bc770e7e2d531fc9f38e2f1dc0ef2fb026c",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/rss-head.log",
+      "source_bytes": 4302,
+      "source_sha256": "115f60142e991d8ad3a346e7f8662f95c3b4a204c31205a5f7b3de30e489fcb5"
+    },
+    "sandbox.stderr.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/sandbox.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sandbox.stdout.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/sandbox.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "source-base-after.json.gz": {
+      "bytes": 209545,
+      "purpose": "final received original",
+      "sha256": "31b9684074d57fdd816a18776449ecf1e215e9887564c7bd53fe52f56bcf0bc1",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/source-base-after.json",
+      "source_bytes": 726791,
+      "source_sha256": "52866017a20c1817037b9f70f9566658936dfa805337246ad46d1715af0a8b8f"
+    },
+    "source-base-before.json.gz": {
+      "bytes": 209545,
+      "purpose": "final received original",
+      "sha256": "31b9684074d57fdd816a18776449ecf1e215e9887564c7bd53fe52f56bcf0bc1",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/source-base-before.json",
+      "source_bytes": 726791,
+      "source_sha256": "52866017a20c1817037b9f70f9566658936dfa805337246ad46d1715af0a8b8f"
+    },
+    "source-head-after.json.gz": {
+      "bytes": 233950,
+      "purpose": "final received original",
+      "sha256": "eed741b3d348dcf6a6b66efb8c0e5faf25a79ea85f11635e69454c8dd0010427",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/source-head-after.json",
+      "source_bytes": 874645,
+      "source_sha256": "6bbfc76cd924af2b6e7c42880af489d25442bc3670056213278d05fc60fa4102"
+    },
+    "source-head-before.json.gz": {
+      "bytes": 233950,
+      "purpose": "final received original",
+      "sha256": "eed741b3d348dcf6a6b66efb8c0e5faf25a79ea85f11635e69454c8dd0010427",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/source-head-before.json",
+      "source_bytes": 874645,
+      "source_sha256": "6bbfc76cd924af2b6e7c42880af489d25442bc3670056213278d05fc60fa4102"
+    },
+    "source-manifest.json.gz": {
+      "bytes": 1010,
+      "purpose": "final received original",
+      "sha256": "62f2372575c3238865559a7c9491dc5266853b83805722622df364e448bf4bd5",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/source-manifest.json",
+      "source_bytes": 1802,
+      "source_sha256": "176b47c7487d8093431eda3701ab305b718de9f935b6c14a7ce87bb4d317578d"
+    },
+    "stage-tokenizers.log.gz": {
+      "bytes": 2155,
+      "purpose": "final received original",
+      "sha256": "5c132a5b893c9ae32f39c89906ed744421d1f83017751e3a2c415b267a86acfa",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/stage-tokenizers.log",
+      "source_bytes": 9215,
+      "source_sha256": "3edc4e74840f644b4f89f6063d892390765a385014049fda2eff8031876f002a"
+    },
+    "staged-inputs.json.gz": {
+      "bytes": 2827,
+      "purpose": "final received original",
+      "sha256": "6c4eb261da1bcadceaee37c6b0bb83e0669847f0dc480e322b9903a6773d52c4",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/staged-inputs.json",
+      "source_bytes": 7435,
+      "source_sha256": "f9d0db5bfc258115c76ba4531cb6cc0ff67ef153d0b7dc0c8b984b1de45326fa"
+    },
+    "stock-data-fetch.log.gz": {
+      "bytes": 502,
+      "purpose": "final received original",
+      "sha256": "3d162fee2610d01a6074c8301957951025cb5a30b1fa57680aba1897625db12e",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/stock-data-fetch.log",
+      "source_bytes": 868,
+      "source_sha256": "37b2c07ae077041afcc0262c458cadd2f67936b52ac339ed65f207f037958acc"
+    },
+    "tests-diff.log.gz": {
+      "bytes": 62,
+      "purpose": "final received original",
+      "sha256": "99a4b693802a51aee8a8458dadf2e1a33e434ef2e2ef6a2440de5edbd9989005",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/tests-diff.log",
+      "source_bytes": 44,
+      "source_sha256": "6ffa55a96bf6575ade52265ecee5a2c899be265431fcb2adca620ef9b254a429"
+    },
+    "upstream-immutable-diff.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/upstream-immutable-diff.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "verify-bundle.log.gz": {
+      "bytes": 195,
+      "purpose": "final received original",
+      "sha256": "aaf128ba81d93821695b052548429f7ef03fef775434ad555652c58bba1aff94",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/verify-bundle.log",
+      "source_bytes": 261,
+      "source_sha256": "45cee6e51ae450ed23ea1f4d43e731d8df5c7a064968ce70fe914c49e5a4feae"
+    },
+    "worktree-base.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/worktree-base.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "worktree-head.log.gz": {
+      "bytes": 20,
+      "purpose": "final received original",
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source": "/tmp/halo-root-native-gemma-equivalence-001/worktree-head.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "provenance": {
+    "builder": "2025.06",
+    "executed_sources": {
+      "candidate.bundle": "005f1ebeb92dae950bdfb3c6fd1c3438a260c5bed62312be4ac189df7867f791",
+      "controller.py": "42deb1c4fedebe431091a735629a49c9414d46ba1ddee4f99785f6de593a82c7",
+      "equivalence.py": "c41038095bf644a271a1fe211faebd21a7e4b8125642ca9a2bf7c6c2400b78e5",
+      "metadata.py": "8cefdf7c410e76d026b1a3d986fa35c92f08ff9b7e7e1787841b3d7de68f52bb",
+      "worker.py": "2fe8d0c937ab1426c68d6142f85c8ba98fcf930104d93bef121994cd3da1c5c2"
+    },
+    "final_independent_audit": {
+      "bytes": 50739,
+      "sha256": "d5e5c5147ba09b80e20fa9783c15d8bd0771dec9bb7aff4611fb38995cd45c3e",
+      "source": "/tmp/halo-native-gemma001-independent-audit.json",
+      "status": "passed"
+    },
+    "final_independent_audit_count": 1,
+    "frozen_executed_source_count": 4,
+    "frozen_source_manifest_sha256": "176b47c7487d8093431eda3701ab305b718de9f935b6c14a7ce87bb4d317578d",
+    "image": "public.ecr.aws/whitecircle/halo:blackwell-1.3.0",
+    "local_original_count": 60,
+    "prior_review_receipt_count": 5,
+    "registry_digest": null,
+    "resolved_modal_image_id": "im-2kr3FoUodefcf0CDsk2iXq",
+    "run_id": "native-gemma-equivalence-001",
+    "verified_primary_receipts": {
+      "controller.json": {
+        "bytes": 7918,
+        "sha256": "fb7849e98bda5bc14134f5fbf4e4435665602954ffdbf492b274365c74a08c24"
+      },
+      "equivalence-result.json": {
+        "bytes": 5463,
+        "sha256": "0ad1c3af7800f3d7e0edd9aa6215fe29de78ba7116839ba31172eed5fb9b3c28"
+      },
+      "report.json": {
+        "bytes": 67049,
+        "sha256": "f77c2446e22ed43f82cf7ca0fb02b76cd9027d4a1700f3a9976a81cb06c037a7"
+      },
+      "source-manifest.json": {
+        "bytes": 1802,
+        "sha256": "176b47c7487d8093431eda3701ab305b718de9f935b6c14a7ce87bb4d317578d"
+      }
+    }
+  },
+  "qualifications": [
+    "Full100k five dataset pairs were compared by the in-image comparator across every value/order/features/schema. Large Arrow/model-tokenizer/sample bodies remain on Volume; retained local originals include their hashes and receipts, not a separate host replay.",
+    "RSS ceilings compare RUSAGE_SELF and completed-child lifetime maxima separately, including imports/provenance. They are not simultaneous aggregate process-tree peaks or pure API memory peaks and establish no memory reduction.",
+    "Three pinned deterministic native BPE family checks are positive execution/semantic evidence on their fixtures, not universal support for arbitrary tokenizers or a model-weight inference/training certificate.",
+    "Published image version, builder and resolved provider image ID are recorded; OCI registry digest remains unavailable.",
+    "Verified private Git bundle/source rehearsal is not a final public-fork/read-only clean-host reproduction. Officialdb5-to-combined measurement and exact cold/public command reproduction remain pending.",
+    "Historical warning-observer and lifecycle failures remain unchanged in the linked prior archives; CPU002 live-versus-zombie state is still unproven."
+  ],
+  "runtime_test_source_commit": "20c8c7be7081a7cb5a20aa57f8ce0bd48818a2b4",
+  "scope": "Independently audited CPU-only full100k Gemma tokenization/packing equivalence, focused real BPE family execution checks and same-scope production-only RSS ceilings. No throughput or memory reduction claim.",
+  "source_commit": "8ec3c93d9de7c6eb1be319b43dcb8dc17aaf9b13",
+  "verification": {
+    "all_roundtrips_byte_identical": true,
+    "credential_pattern_counts_decompressed": {
+      "assigned_credential_value": 0,
+      "aws_access_key": 0,
+      "bearer_value": 0,
+      "github_fine_grained_token": 0,
+      "github_token": 0,
+      "huggingface_token": 0,
+      "modal_token_value": 0,
+      "openai_token": 0,
+      "private_key": 0
+    },
+    "credential_pattern_counts_index": {
+      "assigned_credential_value": 0,
+      "aws_access_key": 0,
+      "bearer_value": 0,
+      "github_fine_grained_token": 0,
+      "github_token": 0,
+      "huggingface_token": 0,
+      "modal_token_value": 0,
+      "openai_token": 0,
+      "private_key": 0
+    },
+    "credential_pattern_counts_originals": {
+      "assigned_credential_value": 0,
+      "aws_access_key": 0,
+      "bearer_value": 0,
+      "github_fine_grained_token": 0,
+      "github_token": 0,
+      "huggingface_token": 0,
+      "modal_token_value": 0,
+      "openai_token": 0,
+      "private_key": 0
+    },
+    "credential_scan_scope": "Nine targeted patterns on every original/decompressed payload plus final index, counts only; not general secret-scanner certification.",
+    "deterministic_gzip_mtime": 0,
+    "gzip_filename_header_absent": true,
+    "maximum_original_payload_bytes": 874645,
+    "maximum_stored_payload_bytes": 233950,
+    "original_files_all_present": true,
+    "payload_count": 70,
+    "source_bytes": 4142385,
+    "stored_bytes": 1000724
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "base_commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+  "comparison_base_commit": "d339163d71b4e91c00aecb07dd98f9386dc01754",
+  "source_commit": "20c8c7be7081a7cb5a20aa57f8ce0bd48818a2b4",
+  "scope": "Convention-only lifecycle verification with explicit supervisor controls; no repeated data/Ruff, full-Gemma or performance claim.",
+  "outcome": "Three distinct lifecycle controls passed, including one explicitly expected live-leftover failure. Real conventions770passed/4152subtests returned0 without forced signals;33 exited adopted children reaped, final group empty. Pip snapshots byte-identical, source unchanged, terminal0 and explicit App.stop retained.",
+  "decision": "Together with retained CPU002 data/lint/metadata passes on unchanged source20c, closes composite CPU validation. Full-Gemma exactness/memory and later full-pipeline measurement still gate promotion; historical CPU002 states remain unproven.",
+  "qualifications": [
+    "Data/Ruff were intentionally not rerun by this conventions-only packet. Their priorCPU002 passing results are separate retained evidence on same source20c; this report does not relabel that earlier failed lifecycle run as passed.",
+    "Conventions quiet log has no per-passing-node XML/JUnit. Complete770-pass summary and full exit0 observed; no newly invented node-level records.",
+    "Designated negative control correctly used SIGTERM and produced a narrowly verified expected failure. It must not be hidden or confused with actual suite behavior.",
+    "Passing lifecycle diagnostic is a prerequisite for a future reviewed/frozen full-Gemma protocol, not proof of full100k equivalence, peak-memory safety or any pipeline speed/memory gain.",
+    "OCI digest is explicitly unavailable; source pins and published version tag recorded."
+  ],
+  "omitted": [
+    {
+      "path": "/tmp/halo-native-conventions-lifecycle-003-prepared/payload/candidate.bundle",
+      "reason": "Frozen Git bundle retained locally, excluded from repository evidence. Its SHA256 and sole advertised source ref are retained."
+    }
+  ],
+  "payloads": {
+    "artifacts.json.gz": {
+      "bytes": 1078,
+      "sha256": "635e9fb762bb47b6dd8907482e9bc9672b3609c9beea0285c3588242634947ba",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/artifacts.json",
+      "source_bytes": 3525,
+      "source_sha256": "4bd38ff3fbe16144ce4383c81af1578e91b52819edaa2566874343b4114fe7c6"
+    },
+    "audit-and-source/controller.py.gz": {
+      "bytes": 4899,
+      "sha256": "c9f4505b92eff40059d79b53f9b47b46302deb2ccd0dd88f3a3f234c177eb516",
+      "source": "/tmp/halo-native-conventions-lifecycle-003-prepared/payload/controller.py",
+      "source_bytes": 15518,
+      "source_sha256": "2df13ca5b187f3a63c60977000dbc04161f818c4a07c7fb409af0fbbe82e9dcf"
+    },
+    "audit-and-source/halo-native-conventions003-independent-audit.json.gz": {
+      "bytes": 5377,
+      "sha256": "a3bf4a6b171079af1898644872eefb79a27c747573c33da6413215c73e15ebc9",
+      "source": "/tmp/halo-native-conventions003-independent-audit.json",
+      "source_bytes": 21718,
+      "source_sha256": "a3a221358a5ead920d02e243f0a53f4d36cef61af1f1b950ae6018c9803b5c5d"
+    },
+    "audit-and-source/halo-native-conventions003-local-freeze-review.json.gz": {
+      "bytes": 415,
+      "sha256": "2726cfbd1b48f53d10041e5f5b774c6eb261fc46ca08c314e374e10525967342",
+      "source": "/tmp/halo-native-conventions003-local-freeze-review.json",
+      "source_bytes": 632,
+      "source_sha256": "6497c98a460e23508648818ca153ee79a894e16ba4dd5179b1c65a0156978c51"
+    },
+    "audit-and-source/halo-native-conventions003-protocol-review.json.gz": {
+      "bytes": 3418,
+      "sha256": "2f85a97bc344f44d7c4ac900832da89e3761c9a07f93939133ced3aacf646d87",
+      "source": "/tmp/halo-native-conventions003-protocol-review.json",
+      "source_bytes": 7207,
+      "source_sha256": "f56b8773ae862f5943532b18b9e3a88a6ba6d04497720040486657ce6ad8adb2"
+    },
+    "audit-and-source/metadata.py.gz": {
+      "bytes": 1774,
+      "sha256": "bacfbb7fa2000f11cb4217de399a1398a8ac8bf7dfa0f822016488e7b0062768",
+      "source": "/tmp/halo-native-conventions-lifecycle-003-prepared/payload/metadata.py",
+      "source_bytes": 4145,
+      "source_sha256": "8cefdf7c410e76d026b1a3d986fa35c92f08ff9b7e7e1787841b3d7de68f52bb"
+    },
+    "audit-and-source/worker.py.gz": {
+      "bytes": 5686,
+      "sha256": "a3c52d111a35254c6fc2993f39058f71106c8df5ea0868e5b259c57994385020",
+      "source": "/tmp/halo-native-conventions-lifecycle-003-prepared/payload/worker.py",
+      "source_bytes": 16771,
+      "source_sha256": "cfb6f6225c894bde203591aedde30e63787d10e5c19f901e7a250a4d1e6bf8bf"
+    },
+    "clean-before-base.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/clean-before-base.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "clean-before-head.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/clean-before-head.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "clone.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/clone.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "control-intentional-live-leftover-negative.log.gz": {
+      "bytes": 86,
+      "sha256": "5cae7dbb6ed2ab07e50a92aaa24e804211169abcef71ad5ba26f58ac06cb2099",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/control-intentional-live-leftover-negative.log",
+      "source_bytes": 68,
+      "source_sha256": "0b1dce81ba93bf33ecfbd601586746d45d08141b00d8d84b775649a0e349747c"
+    },
+    "control-natural.log.gz": {
+      "bytes": 60,
+      "sha256": "c9d58b80e0ab1af1255c24eafc7f65ab92ff3d041f0bf0ab21f5d9ce206199f4",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/control-natural.log",
+      "source_bytes": 41,
+      "source_sha256": "429fb0f2c58645fa70a6eb21a39c11d9c92a7806d065f8e01b2f9116260b5772"
+    },
+    "control-zombie.log.gz": {
+      "bytes": 77,
+      "sha256": "b9aa2b458831c7b2b316abf86ed54ea78fd76b3ec42db8f8761becceab10edac",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/control-zombie.log",
+      "source_bytes": 65,
+      "source_sha256": "0f3349b0f010c932125e6d0bf11297e895936ffcebb69005df6d8e80c7f0bc72"
+    },
+    "controller.json.gz": {
+      "bytes": 2050,
+      "sha256": "701b86522fec9af4d3ccae6c335302bae662f137af63c8aa6fb7e257fbe71424",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/controller.json",
+      "source_bytes": 4846,
+      "source_sha256": "a69c366c50b03551ec96f4275607003a8f27d6eec979eb786394abf28ffeb9da"
+    },
+    "experimental-metadata.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/experimental-metadata.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fetch-bundle.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/fetch-bundle.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "halo-diff.log.gz": {
+      "bytes": 87,
+      "sha256": "495c7f1ec8f0fe4458428045886a75a67cfdb61776ff0bb3689dac9e725885ad",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/halo-diff.log",
+      "source_bytes": 107,
+      "source_sha256": "66f4b5f0135950002a37ac371077198a06cb095d472bb0314bcdb8df2b5a690d"
+    },
+    "head-base.log.gz": {
+      "bytes": 60,
+      "sha256": "be9565fdcc600f8b6febc2b1e7c75d2ddc04ed576ebba8f90f499f8e50b18d26",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/head-base.log",
+      "source_bytes": 41,
+      "source_sha256": "1075ce0d47e6ac2243cc1d714a9f45060e83b960bee5c5cd6499278cb8ca7465"
+    },
+    "head-head.log.gz": {
+      "bytes": 59,
+      "sha256": "0c045ab4360159450295ebeca41f9c59cc80a7c3d650837aeff3f4bcd0ffe3cd",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/head-head.log",
+      "source_bytes": 41,
+      "source_sha256": "bca6460566314c21ba7bb3f15ab8d894ae0b0c5d816ff26525466ba64b8558c2"
+    },
+    "hub-seed.log.gz": {
+      "bytes": 963,
+      "sha256": "908548ea1ac2ecd2754ddad8848366e6ce7bfd8fa3faf71e9b7b850e49bb0676",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/hub-seed.log",
+      "source_bytes": 11188,
+      "source_sha256": "f272c06ed0840446cebf1567363c6cb2d3e2848523e7b16f6cd4927823411b4a"
+    },
+    "immutable-diff.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/immutable-diff.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "metadata-result.json.gz": {
+      "bytes": 146,
+      "sha256": "d6280bb4c896c3a7294bb2eafd4551b227d957059f3306ec86afccc8a4ab3871",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/metadata-result.json",
+      "source_bytes": 165,
+      "source_sha256": "bc00484689e5d9de88f4542eef171b5953d1918eab53177958d99c613775b050"
+    },
+    "pip-after.log.gz": {
+      "bytes": 4283,
+      "sha256": "100183ba0ad5736ffdc1569f24a0c8ee51f477edb5b8121299049c23a5eb3cad",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/pip-after.log",
+      "source_bytes": 9233,
+      "source_sha256": "e29ba19e29ee0e1deb19c32824c9824041147dfe28ba201c4ad12c3842d79677"
+    },
+    "pip-before.log.gz": {
+      "bytes": 4283,
+      "sha256": "100183ba0ad5736ffdc1569f24a0c8ee51f477edb5b8121299049c23a5eb3cad",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/pip-before.log",
+      "source_bytes": 9233,
+      "source_sha256": "e29ba19e29ee0e1deb19c32824c9824041147dfe28ba201c4ad12c3842d79677"
+    },
+    "pytest-conventions.log.gz": {
+      "bytes": 2158,
+      "sha256": "63fac5b28eb97672be6f0444a0261fac4948916f1fd0fd7040f90c5764f1b0eb",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/pytest-conventions.log",
+      "source_bytes": 12866,
+      "source_sha256": "393b55bca46ba88afbc7764754ef9ab6ec9d73125dc3af858114cb2b05ae577b"
+    },
+    "report.json.gz": {
+      "bytes": 8503,
+      "sha256": "bbdd2eeb97acbe1f1c095c0d4d2d7bc995242becade0bd5a342b8af87b50fa33",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/report.json",
+      "source_bytes": 58830,
+      "source_sha256": "744088638071ccc8c59e8b6c426734ec49c4eaaa817cb50411f21dd8cde36eb1"
+    },
+    "sandbox.stderr.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/sandbox.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sandbox.stdout.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/sandbox.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "source-base-after.json.gz": {
+      "bytes": 209545,
+      "sha256": "7ef36002313b1116a6bcdea10bf206297126aecdc4f96a7576ab247be900bf78",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/source-base-after.json",
+      "source_bytes": 726791,
+      "source_sha256": "52866017a20c1817037b9f70f9566658936dfa805337246ad46d1715af0a8b8f"
+    },
+    "source-base-before.json.gz": {
+      "bytes": 209545,
+      "sha256": "7ef36002313b1116a6bcdea10bf206297126aecdc4f96a7576ab247be900bf78",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/source-base-before.json",
+      "source_bytes": 726791,
+      "source_sha256": "52866017a20c1817037b9f70f9566658936dfa805337246ad46d1715af0a8b8f"
+    },
+    "source-head-after.json.gz": {
+      "bytes": 232189,
+      "sha256": "621ed7c19059e7f109a51cbaa8b241e0a86ac6af5e0ae2b67a7e09e09297d91f",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/source-head-after.json",
+      "source_bytes": 859221,
+      "source_sha256": "562d5e2d98812456cf947928bd5ab647fe1e6b4e95a8b67cfcfd00f3b93cb4be"
+    },
+    "source-head-before.json.gz": {
+      "bytes": 232189,
+      "sha256": "621ed7c19059e7f109a51cbaa8b241e0a86ac6af5e0ae2b67a7e09e09297d91f",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/source-head-before.json",
+      "source_bytes": 859221,
+      "source_sha256": "562d5e2d98812456cf947928bd5ab647fe1e6b4e95a8b67cfcfd00f3b93cb4be"
+    },
+    "source-manifest.json.gz": {
+      "bytes": 781,
+      "sha256": "bca0f3f5232c395883ccc8b34ec7c88dc4bbd6fd706cc4e83f20bb592dc85dfc",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/source-manifest.json",
+      "source_bytes": 1306,
+      "source_sha256": "45ba38119fcf07e370fbf665e46b1923232c8d19776f76f5f817cb906150429f"
+    },
+    "tests-diff.log.gz": {
+      "bytes": 62,
+      "sha256": "b0784eb430097ebfb72f921568b7313c000ed5959049820f049a682bf9bed2ee",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/tests-diff.log",
+      "source_bytes": 44,
+      "source_sha256": "6ffa55a96bf6575ade52265ecee5a2c899be265431fcb2adca620ef9b254a429"
+    },
+    "verify-bundle.log.gz": {
+      "bytes": 198,
+      "sha256": "e395bdc4c5db812a86b947d6717ff4db527974fa5dbde5c981743386dbad2c65",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/verify-bundle.log",
+      "source_bytes": 261,
+      "source_sha256": "0f003158269c7bee99651adf08ec3de3e6d48f17319ca1a180a9d570a9d7e020"
+    },
+    "worktree-base.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/worktree-base.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "worktree-head.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-root-native-conventions-lifecycle-003/worktree-head.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "verification": {
+    "payload_count": 37,
+    "source_bytes": 3349875,
+    "stored_bytes": 930171,
+    "maximum_stored_payload_bytes": 232189,
+    "deterministic_gzip_mtime": 0,
+    "all_roundtrips_byte_identical": true,
+    "credential_pattern_counts": {
+      "aws_access_key": 0,
+      "huggingface_token": 0,
+      "github_token": 0,
+      "github_fine_grained_token": 0,
+      "openai_token": 0,
+      "modal_token_value": 0,
+      "private_key": 0,
+      "bearer_value": 0,
+      "assigned_credential_value": 0
+    },
+    "credential_scan_scope": "Targeted patterns on every original payload and index; not general secret-scanner certification."
+  }
+}

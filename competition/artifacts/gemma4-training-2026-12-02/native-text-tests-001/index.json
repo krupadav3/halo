@@ -1,0 +1,337 @@
+{
+  "base_commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+  "comparison_base_commit": "d339163d71b4e91c00aecb07dd98f9386dc01754",
+  "source_commit": "1f4058e144c057cf62467af38d334866032ea0ae",
+  "scope": "CPU-only prototype validation, failed warning observation test; no performance score or promotion.",
+  "outcome": "Ruff check and format and actual YAML metadata passed. Data171=170passed/1failed plus47subtests; warning capture fails in scalar oracle before native path. Conventions and pip-after not reached. Terminal1 and explicit App.stop retained.",
+  "decision": "Preserve this failed run. Correct the warning observation fixture, freeze new signed source and separately validate; no automatic retry or performance promotion.",
+  "qualifications": [
+    "No real pinned Gemma full-corpus pipeline equivalence or whole-pipeline/performance result here.",
+    "No convention results because execution stopped at data-suite failure.",
+    "No pip-after receipt; before snapshot confirms installed versions and planned commands contain no install, but before/after installed package equality is not established.",
+    "Quiet pytest output lacks per-passing-node records; passing new cases inferred from immutable collected test source, all171 completion, sole named failed node and zero skip/error summary. No JUnit artifact exists.",
+    "Payload registry tag is immutable-version named but OCI digest explicitly unavailable."
+  ],
+  "omitted": [
+    {
+      "path": "/tmp/halo-native-text-tests-001-prepared/payload/candidate.bundle",
+      "reason": "Frozen Git bundle retained locally, excluded from repository evidence. Its SHA256 and sole advertised source ref are retained."
+    }
+  ],
+  "payloads": {
+    "artifacts.json.gz": {
+      "bytes": 988,
+      "sha256": "459aa1a392e95f04bde991ead6024e9cb5848e7a7aa652c1305630e42b762486",
+      "source": "/tmp/halo-root-native-text-tests-001/artifacts.json",
+      "source_bytes": 3226,
+      "source_sha256": "300365a22dd8c33449eab3cc7265c2ea34d8d78fb2b56c0e9d98eef16d29dfd8"
+    },
+    "audit-and-source/controller.py.gz": {
+      "bytes": 4935,
+      "sha256": "77f80b6d93b020e9aefa264b40622a15b9046bba590e5b9dcf6e55528b4b588d",
+      "source": "/tmp/halo-native-text-tests-001-prepared/payload/controller.py",
+      "source_bytes": 15489,
+      "source_sha256": "6ff5cadff2be2a27f6c351cfc2d3d06ac10456a0579037d8a746ca170695c69e"
+    },
+    "audit-and-source/halo-native-draft-independent-review.json.gz": {
+      "bytes": 3360,
+      "sha256": "6fcec8458a19f86ff89af0f163a9ead327c88f610dd7fd8ca3bcae29d7344938",
+      "source": "/tmp/halo-native-draft-independent-review.json",
+      "source_bytes": 7951,
+      "source_sha256": "3df41d7bc1d75de441bdf51e30460416c8fc384001d62ffeae8e46b132781494"
+    },
+    "audit-and-source/halo-native-full-tokenizer-equivalence-protocol.json.gz": {
+      "bytes": 5068,
+      "sha256": "0af29f9d347871ac7a3697a9ca4ad65d3c107f946c535e726b8749bc05c7e89f",
+      "source": "/tmp/halo-native-full-tokenizer-equivalence-protocol.json",
+      "source_bytes": 11160,
+      "source_sha256": "adb949c4fea21a2774d6989daa2e55f55fc41e8af64be4547fbf2b4325aebd19"
+    },
+    "audit-and-source/halo-native-offset-production-design.json.gz": {
+      "bytes": 10739,
+      "sha256": "0c7f86c94f6484181a96fcbd887c19ad050972c02e02d1df5d3f04f0ecde96c2",
+      "source": "/tmp/halo-native-offset-production-design.json",
+      "source_bytes": 28663,
+      "source_sha256": "0d4ccf4788818d45ac2171ce0e8fd159b8fb807d48f38b7b543a1276c8da133e"
+    },
+    "audit-and-source/halo-native-production-adversarial-review.json.gz": {
+      "bytes": 6343,
+      "sha256": "2b6ac1292046e818ac9b11f3de96a8db55e7a9b1c4e3ff0d75fe80b5083c9cae",
+      "source": "/tmp/halo-native-production-adversarial-review.json",
+      "source_bytes": 15917,
+      "source_sha256": "c1e0eb249c456dcfd4de76184507e51c491c5c2a2f43c8b1a5399c6257a6501d"
+    },
+    "audit-and-source/halo-native-production-implementation-review.json.gz": {
+      "bytes": 4057,
+      "sha256": "d21ea80b16e3b57476dfd590f933a9fd97106f0c72bc131ebca054829481aaeb",
+      "source": "/tmp/halo-native-production-implementation-review.json",
+      "source_bytes": 9308,
+      "source_sha256": "64d005d69eee03fd4922bfb84fed3f44fb3ec4a68e19fd2b5afd89549d774496"
+    },
+    "audit-and-source/halo-native-tests001-final-freeze-review.json.gz": {
+      "bytes": 1389,
+      "sha256": "a147f821d59d7b123f0b828b4e49e3e32b96f7a7995d2dc6d9aca13590e54025",
+      "source": "/tmp/halo-native-tests001-final-freeze-review.json",
+      "source_bytes": 2854,
+      "source_sha256": "de076cf55fa7d677703f3f9bc4258422a1e6e0ecb88996e030679af447292eb6"
+    },
+    "audit-and-source/halo-native-tests001-protocol-review.json.gz": {
+      "bytes": 3214,
+      "sha256": "53ab97ec661123ebcb74a5705c40ca3e2ba8631f6d933f7736f246370eb2972b",
+      "source": "/tmp/halo-native-tests001-protocol-review.json",
+      "source_bytes": 6898,
+      "source_sha256": "54d1f5c1c323c6677ba68dcbfb3269fa8c8f58bf895ec7c01a19791435e1e223"
+    },
+    "audit-and-source/halo-native-text-encoding-tests-handoff.json.gz": {
+      "bytes": 1325,
+      "sha256": "94ae1c91d5883e2f2c895d56b24ba9f9b413c9b2494c01e664fcc12c282ffa46",
+      "source": "/tmp/halo-native-text-encoding-tests-handoff.json",
+      "source_bytes": 2517,
+      "source_sha256": "fa52bacf8ea6f43c7f43da4a5761fe1390bccba12ebd4bd25bb7fe54e1a20075"
+    },
+    "audit-and-source/halo-native-text-tests001-independent-audit.json.gz": {
+      "bytes": 5393,
+      "sha256": "4f13119def7991ae0d6f319ebec4623110e1d628abd38a8a634a570b586d6250",
+      "source": "/tmp/halo-native-text-tests001-independent-audit.json",
+      "source_bytes": 19868,
+      "source_sha256": "326bc96c35bc023d1bcef9969be79cdc3a79b28891ace42d6c38261499fe280a"
+    },
+    "audit-and-source/halo-native-text-tests001-local-freeze-review.json.gz": {
+      "bytes": 609,
+      "sha256": "1210d37a73ab63bcf5a9dbce38ce72cf39fd0dc1695406a0e0c9287d84b77039",
+      "source": "/tmp/halo-native-text-tests001-local-freeze-review.json",
+      "source_bytes": 1010,
+      "source_sha256": "6493d4c614049e0ec75d2558880936657bf7cd92bfced05f682664f5d6a01b78"
+    },
+    "audit-and-source/metadata.py.gz": {
+      "bytes": 1774,
+      "sha256": "bacfbb7fa2000f11cb4217de399a1398a8ac8bf7dfa0f822016488e7b0062768",
+      "source": "/tmp/halo-native-text-tests-001-prepared/payload/metadata.py",
+      "source_bytes": 4145,
+      "source_sha256": "8cefdf7c410e76d026b1a3d986fa35c92f08ff9b7e7e1787841b3d7de68f52bb"
+    },
+    "audit-and-source/worker.py.gz": {
+      "bytes": 4457,
+      "sha256": "799230ae5441955b45cb26a3873ae281b05c344d8c44ff6423b46947cef7cd08",
+      "source": "/tmp/halo-native-text-tests-001-prepared/payload/worker.py",
+      "source_bytes": 12106,
+      "source_sha256": "c467225bc28e98d58f4887eadcaa6658aa1ee1af1d9faa9adf1e20d967717aff"
+    },
+    "clean-before-base.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-root-native-text-tests-001/clean-before-base.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "clean-before-head.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-root-native-text-tests-001/clean-before-head.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "clone.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-root-native-text-tests-001/clone.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "controller.json.gz": {
+      "bytes": 1969,
+      "sha256": "871328d04bfbad7131ec2ee461471d11438f22b4b00e4f24b49c7cc74c05e965",
+      "source": "/tmp/halo-root-native-text-tests-001/controller.json",
+      "source_bytes": 4605,
+      "source_sha256": "fec54349059ea5dc8a94d80ab3fa4ff3bb78c97983a0b7d60f8ae4d5ac7573da"
+    },
+    "experimental-metadata.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-root-native-text-tests-001/experimental-metadata.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fetch-bundle.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-root-native-text-tests-001/fetch-bundle.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "halo-diff.log.gz": {
+      "bytes": 87,
+      "sha256": "495c7f1ec8f0fe4458428045886a75a67cfdb61776ff0bb3689dac9e725885ad",
+      "source": "/tmp/halo-root-native-text-tests-001/halo-diff.log",
+      "source_bytes": 107,
+      "source_sha256": "66f4b5f0135950002a37ac371077198a06cb095d472bb0314bcdb8df2b5a690d"
+    },
+    "head-base.log.gz": {
+      "bytes": 60,
+      "sha256": "be9565fdcc600f8b6febc2b1e7c75d2ddc04ed576ebba8f90f499f8e50b18d26",
+      "source": "/tmp/halo-root-native-text-tests-001/head-base.log",
+      "source_bytes": 41,
+      "source_sha256": "1075ce0d47e6ac2243cc1d714a9f45060e83b960bee5c5cd6499278cb8ca7465"
+    },
+    "head-head.log.gz": {
+      "bytes": 59,
+      "sha256": "c8c4cb9b2cae90ae09abfe09f7a30aec6503824f5bdf38b1fb5a689d251674a6",
+      "source": "/tmp/halo-root-native-text-tests-001/head-head.log",
+      "source_bytes": 41,
+      "source_sha256": "ee37d64fea9df7835238f3bb134aabe2f14f9491dfc4b785d0063f2eab07c836"
+    },
+    "hub-seed.log.gz": {
+      "bytes": 993,
+      "sha256": "416903f4c4bbd8549d4a7ad81ed4ee25e32017bc751da91b4e4ab4aa7210c447",
+      "source": "/tmp/halo-root-native-text-tests-001/hub-seed.log",
+      "source_bytes": 11418,
+      "source_sha256": "7258c64f154c72d224068ed1e6a5acbbb50d05d867e73f59e61e2ef6d1526a5c"
+    },
+    "immutable-diff.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-root-native-text-tests-001/immutable-diff.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "metadata-result.json.gz": {
+      "bytes": 146,
+      "sha256": "d6280bb4c896c3a7294bb2eafd4551b227d957059f3306ec86afccc8a4ab3871",
+      "source": "/tmp/halo-root-native-text-tests-001/metadata-result.json",
+      "source_bytes": 165,
+      "source_sha256": "bc00484689e5d9de88f4542eef171b5953d1918eab53177958d99c613775b050"
+    },
+    "pip-before.log.gz": {
+      "bytes": 4283,
+      "sha256": "100183ba0ad5736ffdc1569f24a0c8ee51f477edb5b8121299049c23a5eb3cad",
+      "source": "/tmp/halo-root-native-text-tests-001/pip-before.log",
+      "source_bytes": 9233,
+      "source_sha256": "e29ba19e29ee0e1deb19c32824c9824041147dfe28ba201c4ad12c3842d79677"
+    },
+    "pytest-data.log.gz": {
+      "bytes": 1922,
+      "sha256": "5b28e168fc3648264f5b66605467e76c3d8242de6c2185e86fa25b9e0318d16b",
+      "source": "/tmp/halo-root-native-text-tests-001/pytest-data.log",
+      "source_bytes": 7412,
+      "source_sha256": "dd1c35f56366111e29849d16b9c7efaf0cd69174968191749e8abdce63211ab2"
+    },
+    "report.json.gz": {
+      "bytes": 6385,
+      "sha256": "7bd167dd4a7c674d2131e4b08d9afeb688538de5081c9b53c47a9dcdcd939dbb",
+      "source": "/tmp/halo-root-native-text-tests-001/report.json",
+      "source_bytes": 21775,
+      "source_sha256": "a2c8a8ba4b0458c1ff16714b065e4a6159c8086e9127a1462bef6bfc43ab3508"
+    },
+    "ruff-check.log.gz": {
+      "bytes": 39,
+      "sha256": "7162964741fdb747d7ab27df2d1a1b64fa0636c4b7fe50ea8493de14cb62cbd4",
+      "source": "/tmp/halo-root-native-text-tests-001/ruff-check.log",
+      "source_bytes": 19,
+      "source_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    "ruff-format.log.gz": {
+      "bytes": 49,
+      "sha256": "db46795bde0523109da3952c2f5b59798a9c0388a0d2e3e8cddc351980abb57a",
+      "source": "/tmp/halo-root-native-text-tests-001/ruff-format.log",
+      "source_bytes": 29,
+      "source_sha256": "6fbde5d22b3f131a389e8dd85abfe8e64ce58161ce7a17506247da242b3401e0"
+    },
+    "sandbox.stderr.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-root-native-text-tests-001/sandbox.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sandbox.stdout.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-root-native-text-tests-001/sandbox.stdout.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "source-base-after.json.gz": {
+      "bytes": 209545,
+      "sha256": "7ef36002313b1116a6bcdea10bf206297126aecdc4f96a7576ab247be900bf78",
+      "source": "/tmp/halo-root-native-text-tests-001/source-base-after.json",
+      "source_bytes": 726791,
+      "source_sha256": "52866017a20c1817037b9f70f9566658936dfa805337246ad46d1715af0a8b8f"
+    },
+    "source-base-before.json.gz": {
+      "bytes": 209545,
+      "sha256": "7ef36002313b1116a6bcdea10bf206297126aecdc4f96a7576ab247be900bf78",
+      "source": "/tmp/halo-root-native-text-tests-001/source-base-before.json",
+      "source_bytes": 726791,
+      "source_sha256": "52866017a20c1817037b9f70f9566658936dfa805337246ad46d1715af0a8b8f"
+    },
+    "source-head-after.json.gz": {
+      "bytes": 230519,
+      "sha256": "c4c189c87a56c46af0012b9af236ae90bee0bb9cf73ece35481c727390a0a78c",
+      "source": "/tmp/halo-root-native-text-tests-001/source-head-after.json",
+      "source_bytes": 849828,
+      "source_sha256": "f5f5e93650c753741677cfb0aadf89fdb1411b3a5d179133610cecb06a0be97a"
+    },
+    "source-head-before.json.gz": {
+      "bytes": 230519,
+      "sha256": "c4c189c87a56c46af0012b9af236ae90bee0bb9cf73ece35481c727390a0a78c",
+      "source": "/tmp/halo-root-native-text-tests-001/source-head-before.json",
+      "source_bytes": 849828,
+      "source_sha256": "f5f5e93650c753741677cfb0aadf89fdb1411b3a5d179133610cecb06a0be97a"
+    },
+    "source-manifest.json.gz": {
+      "bytes": 773,
+      "sha256": "1417223d5bb14cde408c0647f3482162ce29d70a5e2e5eaec3e802665345703f",
+      "source": "/tmp/halo-root-native-text-tests-001/source-manifest.json",
+      "source_bytes": 1289,
+      "source_sha256": "da294369a6e6a543757e925cc7c02cdf52ed2c8e954a8c9681ded471df8fa09e"
+    },
+    "tests-diff.log.gz": {
+      "bytes": 62,
+      "sha256": "b0784eb430097ebfb72f921568b7313c000ed5959049820f049a682bf9bed2ee",
+      "source": "/tmp/halo-root-native-text-tests-001/tests-diff.log",
+      "source_bytes": 44,
+      "source_sha256": "6ffa55a96bf6575ade52265ecee5a2c899be265431fcb2adca620ef9b254a429"
+    },
+    "verify-bundle.log.gz": {
+      "bytes": 198,
+      "sha256": "8f32a3c9c6f2cc2624d30ebe54f42684dd7cd82617caaf3ab4575551f1f50318",
+      "source": "/tmp/halo-root-native-text-tests-001/verify-bundle.log",
+      "source_bytes": 261,
+      "source_sha256": "0c5b2908a92d45d83dd2ad25d080584112850f0984302dbe91d44e9c6af9926b"
+    },
+    "worktree-base.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-root-native-text-tests-001/worktree-base.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "worktree-head.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-root-native-text-tests-001/worktree-head.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "verification": {
+    "payload_count": 42,
+    "source_bytes": 3350789,
+    "stored_bytes": 951004,
+    "maximum_stored_payload_bytes": 230519,
+    "deterministic_gzip_mtime": 0,
+    "all_roundtrips_byte_identical": true,
+    "credential_pattern_counts": {
+      "aws_access_key": 0,
+      "huggingface_token": 0,
+      "github_token": 0,
+      "github_fine_grained_token": 0,
+      "openai_token": 0,
+      "modal_token_value": 0,
+      "private_key": 0,
+      "bearer_value": 0,
+      "assigned_credential_value": 0
+    },
+    "credential_scan_scope": "Targeted patterns on every original payload and index; not general secret-scanner certification."
+  }
+}
