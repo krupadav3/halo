@@ -1,0 +1,338 @@
+{
+  "archive_audit_scope": "Included independent archive audit covers original46payloads and index5398 before addition of its own receipt.",
+  "files": [
+    {
+      "file": "halo-trajectory-native-event-carrier-review.json.gz",
+      "gzip_bytes": 3233,
+      "gzip_sha256": "318cd87a6d8932c51a4064275cf551490d1ddfaf5801673b50ea6b2aa41a5451",
+      "source_bytes": 8247,
+      "source_sha256": "c79a691d167c50847129236b46de8cd30dcc13ad26cab0454bd8147a3e4c9f4a"
+    },
+    {
+      "file": "halo-trajectory-native-turnitem-inventory.json.gz",
+      "gzip_bytes": 1739,
+      "gzip_sha256": "14e838d6e13bb5f1275ba2deb4f167ffcb3dfc10c81a7c8a27a19f4a3d5a8c55",
+      "source_bytes": 8027,
+      "source_sha256": "95cba90e30e035e118663f10cd9ce6efc0350e3ad2cae2190dcb1ffc047a6ae7"
+    },
+    {
+      "file": "halo-trajectory-native-extension-inventory.json.gz",
+      "gzip_bytes": 953,
+      "gzip_sha256": "bf45d9564c908257cd20013b3e3fb14a04820c8eb2cd81ced3921217ce554147",
+      "source_bytes": 2705,
+      "source_sha256": "59dbcf38ba60d1745e23e38a0f75e7852537ed5506ba24fdde753ccdebec98ff"
+    },
+    {
+      "file": "halo-trajectory-native-reasoning-marker-inventory.json.gz",
+      "gzip_bytes": 420,
+      "gzip_sha256": "9d30232217fd34cdee171237b4ba82c3a45ad03f5dba9cba76691f332f4df2cc",
+      "source_bytes": 1372,
+      "source_sha256": "9add8aac08a5e2254de4bd60b479dbe383bccabc33f28cb431a1bf612657279d"
+    },
+    {
+      "file": "halo-trajectory-remediation004-public-event-shape.json.gz",
+      "gzip_bytes": 290,
+      "gzip_sha256": "185c91d928cc94a03d53bea0d7699ae7096d9a78231c2a3bbdb7122be9a34ce7",
+      "source_bytes": 407,
+      "source_sha256": "75e92fb0133e4c408bfc20d4aa3c9e207a2a2ae8451c4b1d21c4240329696c2c"
+    },
+    {
+      "file": "halo-trajectory-remediation004-public-event-finite-tags.json.gz",
+      "gzip_bytes": 256,
+      "gzip_sha256": "e7aec9b63ac217be8e38883cba88e70bbed5c1349be4400d7ffa0028d9f0a557",
+      "source_bytes": 538,
+      "source_sha256": "b898ffa2fd8f2b7772f35149e45b7865b32ce2edcfe38e8aed6135968a516c5f"
+    },
+    {
+      "file": "halo-trajectory-remediation004-public-turnitem-shape.json.gz",
+      "gzip_bytes": 448,
+      "gzip_sha256": "439ff0f213699582d448b3c6f9f15dfcae3be5d23b521d7350e1db7cbb0e21ec",
+      "source_bytes": 1062,
+      "source_sha256": "6f0850116c162dfecb4a6fc5a68af832a400f2dfe03a916cf7da6b745b201026"
+    },
+    {
+      "file": "halo-trajectory-platform-redactor-004-plan.json.gz",
+      "gzip_bytes": 2916,
+      "gzip_sha256": "89953fb3f014ecb57f60f5d2ddb5cf626ce97d2815bdbb85460f4ae69228b205",
+      "source_bytes": 6590,
+      "source_sha256": "3e9d5cc89ead46c024ba37ecd48eea27eb447850fa842d2dc5d7903e70179ce5"
+    },
+    {
+      "file": "halo-trajectory-platform-redactor-004.py.gz",
+      "gzip_bytes": 11632,
+      "gzip_sha256": "88bd86ad326b9e35d5e37474b56d107e85c8a66595b1a45063001c90ff5c76d2",
+      "source_bytes": 55317,
+      "source_sha256": "8e426961c881b791dd647a439cda36a27bb821fa735d1b667bd279b1da99e702"
+    },
+    {
+      "file": "halo-trajectory-platform-redactor-004.diff.gz",
+      "gzip_bytes": 4513,
+      "gzip_sha256": "0f44e4daee56f374f186e0f3ef4c97f5c4d01620b6ddd238a120407f37932c3c",
+      "source_bytes": 16830,
+      "source_sha256": "38c30e4de52786e24a72c4e9f308af1438c278815ce9b0b707054aa3aebd0281"
+    },
+    {
+      "file": "halo-trajectory-platform-redactor-004-protocol.json.gz",
+      "gzip_bytes": 4338,
+      "gzip_sha256": "d4d0110868e1a23a12c858d280a18bb7edb1b2e0a599294f9c11a016cecf1531",
+      "source_bytes": 10192,
+      "source_sha256": "dbee6734f8298452f50d8f9ca0f39cacf865d30d85ad03dccfaa3e02b9627b90"
+    },
+    {
+      "file": "halo-trajectory-platform-redactor-004-independent-review.json.gz",
+      "gzip_bytes": 1985,
+      "gzip_sha256": "204d47fa029dc4195fc7ba8ed0c1c6a238af627d93eaa1bbf7a2c8fed1dee609",
+      "source_bytes": 4046,
+      "source_sha256": "85657128995decaa4d0fb1422b525bc0ed8f8f09d1c39bae8453080efd445781"
+    },
+    {
+      "file": "halo-trajectory-platform-redactor004-root-controls.json.gz",
+      "gzip_bytes": 537,
+      "gzip_sha256": "dfc7fc7d841465aa3d3b3c2230e9a404628bdfbd6d4c1fbcac56cb2fb40ec336",
+      "source_bytes": 1171,
+      "source_sha256": "c05ad5468cb12217a4948ed33230e666a9bdbcf2774211b568cfc80bb78ae761"
+    },
+    {
+      "file": "halo-trajectory-platform-context-candidates-005.json.gz",
+      "gzip_bytes": 104780,
+      "gzip_sha256": "b10b8dc98ba81683789bd1532fce0ac87d6e93dde85c42610ba05e76f4ecc8c6",
+      "source_bytes": 4525773,
+      "source_sha256": "a1e6afd32c39c76f9b4f9186c5efc655f7b0d2adb159dac2beb0f70c522c7094"
+    },
+    {
+      "file": "halo-trajectory-platform-context-preflight005-run.json.gz",
+      "gzip_bytes": 173,
+      "gzip_sha256": "bacb438fd5dc8a4992018f2cde1e169d3a9de4bb624c6f3640deee3bd9720035",
+      "source_bytes": 196,
+      "source_sha256": "33b0acee90d13e848277b5c7d036fde5920955e639ee78021bb70e4e69cb695c"
+    },
+    {
+      "file": "halo-trajectory-platform004-root-write-review.json.gz",
+      "gzip_bytes": 757,
+      "gzip_sha256": "af59868c5051672b6008363fce0f3b5a9cfdca4ac428a83616b0de9dc29b4257",
+      "source_bytes": 1160,
+      "source_sha256": "cfcd6f33c00179c91270c590449f110238769580dab16cb282c810c3b28a4674"
+    },
+    {
+      "file": "halo-trajectory-platform004-run-001.json.gz",
+      "gzip_bytes": 887,
+      "gzip_sha256": "6f91dea4d4711f0c42b41e5360787028a5205894da100114776ff192e964f9f6",
+      "source_bytes": 2295,
+      "source_sha256": "7b8faa53f6e9140468c4557fab33e81fdeaabc8f95152448c34cdfd5828a85f0"
+    },
+    {
+      "file": "halo-trajectory-export004-audit.py.gz",
+      "gzip_bytes": 5205,
+      "gzip_sha256": "54786e1a8b596edac7afa0721252660f830cd4099f062790ee08fad384efdb9e",
+      "source_bytes": 16507,
+      "source_sha256": "ea8ed41f970f80aa6d4412478ed876bb0fed9820d04699292b49c23c84dad702"
+    },
+    {
+      "file": "halo-trajectory-export004-audit.diff.gz",
+      "gzip_bytes": 1401,
+      "gzip_sha256": "1cb1bae42ce780929dd9f2a5ef0313d5fedb26c0c77f816fee791b14a82fe4f8",
+      "source_bytes": 3578,
+      "source_sha256": "c8d7be6a3a71c66f9f5ef3e689bca6fb40e9e4b82cfff98871c3c46dc5bfc639"
+    },
+    {
+      "file": "halo-trajectory-export004-audit-controls.json.gz",
+      "gzip_bytes": 111,
+      "gzip_sha256": "bac3d7cfd9dafa464965c0f49424890e484af19984a6c8c4639332bcbfe373b7",
+      "source_bytes": 109,
+      "source_sha256": "f2700e0c529cd8d04066aab03f30ae837e17ac69cbe3da1949d8b5ab425c0c6c"
+    },
+    {
+      "file": "halo-trajectory-export004-audit-run.json.gz",
+      "gzip_bytes": 157,
+      "gzip_sha256": "b4dd3eba030d665ff2ac2e6ffd78574e09923849ced2de3790b5ea3c33bc3f9c",
+      "source_bytes": 185,
+      "source_sha256": "a57485abe0b0bd52924f10a45eaf3b630362b84aae71f977f5dadaeb4c9b46ef"
+    },
+    {
+      "file": "halo-trajectory-export004-independent-audit.json.gz",
+      "gzip_bytes": 1965,
+      "gzip_sha256": "441a5dfb822c8a3b952d8aaceae4147730d725d681032fa813e9ce1b3ed19bff",
+      "source_bytes": 5744,
+      "source_sha256": "5f5348b1a6cfb3f3b0901b7667aa66c3a37abf883e9860f05cb20a70fd2f67d4"
+    },
+    {
+      "file": "halo-trajectory-native004-delta-audit.py.gz",
+      "gzip_bytes": 4312,
+      "gzip_sha256": "22e4fff84cf471c1f85cc5cf6656839e609d9ea1760885fd8e1b8201f396bbca",
+      "source_bytes": 13294,
+      "source_sha256": "a5ec69ce94177a2a481e0c20ac9888b490665056a462feb4dfdbcaf57d5c69b8"
+    },
+    {
+      "file": "halo-trajectory-native004-delta-controls.json.gz",
+      "gzip_bytes": 188,
+      "gzip_sha256": "fff66206e936264c7b96d45286132c0d285a193af86342dff3d3998bd1f67d57",
+      "source_bytes": 287,
+      "source_sha256": "a5166822ac2dae01b862d90b2be194b077c4d7aa2d16abc14bd1cf2c2ce84369"
+    },
+    {
+      "file": "halo-trajectory-native004-delta-run-001-failure.json.gz",
+      "gzip_bytes": 476,
+      "gzip_sha256": "0796afb02c37d5c470c9f908363d46148a9cde826eeb4478223ff7919c27e0c9",
+      "source_bytes": 1064,
+      "source_sha256": "15d7b9120ed1088addf0644b8fc888111875932ff4f6294cac040273ed34df4c"
+    },
+    {
+      "file": "halo-trajectory-native004-delta-run-002.json.gz",
+      "gzip_bytes": 167,
+      "gzip_sha256": "9c795e328b61fe9bd09e2acbb5a51585d57b80d1e07fe213f6e386994fcad3fc",
+      "source_bytes": 195,
+      "source_sha256": "571361daa1a8d8f04acb9273a689bfe8f36eb936c3b7cb3d52f7a08501ab465a"
+    },
+    {
+      "file": "halo-trajectory-native004-delta-audit.json.gz",
+      "gzip_bytes": 1934,
+      "gzip_sha256": "6a75163cba6d58361b3741365cf9bc180cf704de07d70a2ae21916907f08c969",
+      "source_bytes": 5637,
+      "source_sha256": "1f05bd7debc56c3c091639ae6553d1021037c2c6031a316bc4494b09b33c75fe"
+    },
+    {
+      "file": "halo-native004-auditor-historical-fix.diff.gz",
+      "gzip_bytes": 944,
+      "gzip_sha256": "68f2ba811618cc044e900553bcc78f3d0b63a44f5bc01679f382cdea9ec4d3b4",
+      "source_bytes": 2697,
+      "source_sha256": "ac75b27f1b2c0129efb47224c19e9f95811d1257fda195442a3341bae1c61d73"
+    },
+    {
+      "file": "halo-trajectory-export004-auditors-protocol.json.gz",
+      "gzip_bytes": 2108,
+      "gzip_sha256": "b2aaed4f17db61b959ea1396941d32667c78a47bbc222bcbcd2223126e829a62",
+      "source_bytes": 4318,
+      "source_sha256": "c11c2fefee0d9a768b4483d47b4a6744fd34780f9e883fcbe3c3e64cabd201a4"
+    },
+    {
+      "file": "halo-trajectory-export004-auditors-independent-static-review-001.json.gz",
+      "gzip_bytes": 1435,
+      "gzip_sha256": "c8a736ad848646696d2499c192db86528e7efce2e1e5f52208bb457c7415d38a",
+      "source_bytes": 2924,
+      "source_sha256": "7a0a2a1c9ec3b6fae29219a8488511c3650e4bad80983a8062dd61a3e87d360d"
+    },
+    {
+      "file": "halo-trajectory-export004-auditors-independent-static-review-final.json.gz",
+      "gzip_bytes": 1788,
+      "gzip_sha256": "da11b0ecdc80b9c7e90c1ec7adb41f4ff2b596f4f57450b4ea0ca92fd4c951c7",
+      "source_bytes": 3826,
+      "source_sha256": "b0fcf01471f5673f8b66e250f96742f0ae4043ae0070e7a5b261c1e67f85fa9c"
+    },
+    {
+      "file": "halo-trajectory-native-context004-scan.py.gz",
+      "gzip_bytes": 7427,
+      "gzip_sha256": "def05f1a74ac4a3ea6cf9d40055536ea2e2584ec274f540b899c3eb24d78e70d",
+      "source_bytes": 26501,
+      "source_sha256": "0f557f7fdb99d6223d82ce400deefcd78d718132efe23c6624e4da5c25f37f40"
+    },
+    {
+      "file": "halo-trajectory-native-context004-scan.diff.gz",
+      "gzip_bytes": 3784,
+      "gzip_sha256": "0cc94e3f0b853b3d5a7f42573398513b92c2a7ce6f89ad5ca9c490b103ee57c8",
+      "source_bytes": 12911,
+      "source_sha256": "8311f90e43877c84eea80847989438aafc41a5eb795ee157000951cd9eb17faf"
+    },
+    {
+      "file": "halo-trajectory-native-context004-scan-protocol.json.gz",
+      "gzip_bytes": 4362,
+      "gzip_sha256": "acfc8784e6b4b6ac50033413d532390611970383c2af9c063df4cad8a54aa55e",
+      "source_bytes": 10888,
+      "source_sha256": "38d07226c12eb258a4522b8298ad58f1ef4bf0d478e2db99fed3cf8aa5db8b44"
+    },
+    {
+      "file": "halo-trajectory-native-context004-scan-audit-pins.diff.gz",
+      "gzip_bytes": 723,
+      "gzip_sha256": "34033e0529bd10f7506b009d30215f7e1f3458bc4c127bf6a171264fae14bbca",
+      "source_bytes": 1607,
+      "source_sha256": "3846dd6fa64393eb8f6488dd91d408e6278d1c490dd9ca6b3cc64aa3eb284cb3"
+    },
+    {
+      "file": "halo-trajectory-native-context004-scan-audit-timing-wording.diff.gz",
+      "gzip_bytes": 1030,
+      "gzip_sha256": "ff1dbcc4ef8d2f46f24bcdfc470e0c2583317f0938db8b234b7729e354a29cec",
+      "source_bytes": 2130,
+      "source_sha256": "13243c8d2eec2ddb52b93858371f404ea83035b1fe6d0a261403ba1ea1a365da"
+    },
+    {
+      "file": "halo-trajectory-native-context004-scan-protocol-before-audit-timing-wording.json.gz",
+      "gzip_bytes": 4273,
+      "gzip_sha256": "d43c59afe5767cc5022a031973e3938f858542796b4a718577e5358a9d60f5fa",
+      "source_bytes": 10590,
+      "source_sha256": "7455b5eb3fc5c26c19b8b77f8b6db2fc65a174012f6bc4db1f791dbaadfb3940"
+    },
+    {
+      "file": "halo-trajectory-native-context004-scan-independent-review.json.gz",
+      "gzip_bytes": 1678,
+      "gzip_sha256": "85a452c948f26206c6cdd7013b74b3979848c2e71ea40ebce5f5f9c86652bd0b",
+      "source_bytes": 3395,
+      "source_sha256": "0ff6accbf94b0012e3058ed8bb0693d5b95ead6cb4dc4a65ff6bcbbe4f38ec19"
+    },
+    {
+      "file": "halo-trajectory-native-context004-scan-controls.json.gz",
+      "gzip_bytes": 141,
+      "gzip_sha256": "846d6270e9ac9027de8d23fab857e3b0dd93060b25b3c0805752a99d9fd1558d",
+      "source_bytes": 173,
+      "source_sha256": "481c324fcd8388aa7058f6bf12dcb27e13896b304ad2d8a031c69a9a9cd3f9ad"
+    },
+    {
+      "file": "halo-trajectory-native-context004-scan-001--result.json.gz",
+      "gzip_bytes": 1810,
+      "gzip_sha256": "d6bcb24062318cecb2dc992aed73d6a12cbc583d76c0a1d79ff85d08cf7aeceb",
+      "source_bytes": 6138,
+      "source_sha256": "5dd63b5449741d4948225f6643952a56120b32774b858cb5631b870b6c8638a5"
+    },
+    {
+      "file": "halo-trajectory-native-context004-scan-001-independent-audit.json.gz",
+      "gzip_bytes": 1909,
+      "gzip_sha256": "fe4c745e0d7d600740e4060300b8ae77031ba61a791f203d1f0c9b1f24222317",
+      "source_bytes": 3885,
+      "source_sha256": "f9d5ff38d7a721e4663b3ce62e7d5cc8e9c75bafe685735a327abd1a312d6829"
+    },
+    {
+      "file": "before-historical-fix/native.py.gz",
+      "gzip_bytes": 4244,
+      "gzip_sha256": "72a9cf1f74ae1dafd1122f2982c83b9ab495f75f1339672e1a1b226a3e40019d",
+      "source_bytes": 12973,
+      "source_sha256": "3d3c93a5369e472d483e7c9ce4eb77a62da8dc0beda9365e1b71222443e68618"
+    },
+    {
+      "file": "before-historical-fix/protocol.json.gz",
+      "gzip_bytes": 1766,
+      "gzip_sha256": "ba554c351ce14d6b99ac69d9b034b65ac7c021a0fca7352fe898553a3f389da8",
+      "source_bytes": 3562,
+      "source_sha256": "2e2f1535aba1febd0ae06b0bb2fee9ae0b3331dedf9804d13c6d5cb2ec8a0d4e"
+    },
+    {
+      "file": "before-actual-audit-pins/halo-trajectory-native-context004-scan-protocol.json.gz",
+      "gzip_bytes": 3822,
+      "gzip_sha256": "b6ddad510d86a81fdc8e49101ac9fd84f7ef4cea561b148e99561cb013852c33",
+      "source_bytes": 8904,
+      "source_sha256": "eda902ce2962194141fe45e8937c97ab8b85fc47bfd97a6b62fc7a7766030a90"
+    },
+    {
+      "file": "before-actual-audit-pins/halo-trajectory-native-context004-scan.diff.gz",
+      "gzip_bytes": 3727,
+      "gzip_sha256": "a9de3251cd48a4af0a810d2db064facb2beede3081897e1a737a2502ce93ede1",
+      "source_bytes": 12853,
+      "source_sha256": "1d0ca14c3d868ed5e736bf0e353944397b8cd272521ff9dbc4ac5672b12deaef"
+    },
+    {
+      "file": "before-actual-audit-pins/halo-trajectory-native-context004-scan.py.gz",
+      "gzip_bytes": 7366,
+      "gzip_sha256": "ddc610992339649dde85c9b037b2676707f270c4d8e82a27fe309c29d119d448",
+      "source_bytes": 26443,
+      "source_sha256": "8d569b7a5a5901bb9d295df6110c8df497cf3f31033857a9b0e8f8b7f4b7ed4b"
+    },
+    {
+      "file": "halo-trajectory-native-turnitem-004-archive-independent-audit.json.gz",
+      "gzip_bytes": 1293,
+      "gzip_sha256": "0efd72b9860fd2376a3cf0fd43145ba850e280eca6341db981eb41ba2c572c39",
+      "source_bytes": 2782,
+      "source_sha256": "0fd80fe5ca95164ea9be5141ed4e2105ac02c5f7be50ad61d2c425820c8b1e41"
+    }
+  ],
+  "manifest_sha256": "b3acf6e746f89949384c8937daf43f535216959a4b886a6957741df817e7bde7",
+  "purpose": "Public-schema source references, sanitation tools and count/ordinal-only evidence; no native role/event JSONL, candidate values, auth files or scanner binary.",
+  "schema": 1,
+  "status": "private_context004_exact_audits_passed_general_scan128_unresolved"
+}
