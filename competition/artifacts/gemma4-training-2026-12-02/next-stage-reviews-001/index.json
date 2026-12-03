@@ -1,0 +1,92 @@
+{
+  "files": [
+    {
+      "file": "halo-trajectory-context003-diagnostic.py.gz",
+      "gzip_bytes": 8794,
+      "gzip_sha256": "6b995146daf2795ae41e1fa54d87a185850a330ab3d5c1c4d3dac2547e7444e7",
+      "source_bytes": 32635,
+      "source_sha256": "19887cc48667643405e2530580655bf723fdf382c306f91d65f6e184adb2ba69"
+    },
+    {
+      "file": "halo-trajectory-context003-diagnostic-protocol.json.gz",
+      "gzip_bytes": 3048,
+      "gzip_sha256": "4c67c10dbf155521bab3169dc97bb1ee80118616ffa0859cf2c898595d8965a5",
+      "source_bytes": 6481,
+      "source_sha256": "fb271903f7913e66f2bb8282ced7ce049f9224cc7a231000c56825f0aadc6695"
+    },
+    {
+      "file": "halo-trajectory-context003-diagnostic-controls.json.gz",
+      "gzip_bytes": 442,
+      "gzip_sha256": "5b43ab1ef333df733e0735582d37d796a5a1e3ad96da7f1ddc313c5883762a99",
+      "source_bytes": 809,
+      "source_sha256": "8db0f1e6f5c0c4d823f9ea57bc7d5d8c7816edee76a0b94e991072b6cfebea9d"
+    },
+    {
+      "file": "halo-trajectory-context003-diagnostic-independent-review.json.gz",
+      "gzip_bytes": 1901,
+      "gzip_sha256": "90aa3e6ce059a2d08404ffa4046bb2228613901f0b661ebce9fdd6e272c8e2e8",
+      "source_bytes": 3612,
+      "source_sha256": "0a295ce7fcda46da52eeb3ab5f58552e6383b33412ff66073f73a6fe60381d0f"
+    },
+    {
+      "file": "halo-trajectory-context003-diagnostic-001--result.json.gz",
+      "gzip_bytes": 11333,
+      "gzip_sha256": "e089e617b958dc5cd027563a70307852e75b2d0f7dd487dc9e404b40c9468e23",
+      "source_bytes": 952444,
+      "source_sha256": "17c87a2dc39c0c98210a9929ac3d68c7484456acc18cd79cc5701d0f6a3869ce"
+    },
+    {
+      "file": "halo-trajectory-multipart-same-record-design.json.gz",
+      "gzip_bytes": 4332,
+      "gzip_sha256": "1229d485f33d76d6c9c2e588995af18993de63bb36cee9a4fcf677f0da042027",
+      "source_bytes": 11142,
+      "source_sha256": "4f7ac5e51f02a46a965c8159c0f4fb232c2d85410a3f61e6df0b03b6d01278f7"
+    },
+    {
+      "file": "halo-trajectory-multipart-same-record-independent-review.json.gz",
+      "gzip_bytes": 1680,
+      "gzip_sha256": "96d175408e5f24bc22eec5bccc3f528ae5d506bf763ffb10d1dc9b4916a5cc55",
+      "source_bytes": 3368,
+      "source_sha256": "fd08892267d4bb18253d8f8c62a7b8c9163eead07434f38b7ff7850cbc529549"
+    },
+    {
+      "file": "halo-trajectory-remediation004-mechanism-plan.json.gz",
+      "gzip_bytes": 2189,
+      "gzip_sha256": "60e91a1db277fb5cf9581a53a5e7af9285c1e5198764a4e139d2f6de3cdeef86",
+      "source_bytes": 4521,
+      "source_sha256": "34b65c8e45010ed302bd3d2f25d36c126afec30802df2842fe1d7155160bbe46"
+    },
+    {
+      "file": "halo-training-performance-frontier-review.json.gz",
+      "gzip_bytes": 5172,
+      "gzip_sha256": "84a7a8dbf11514d0a17d610684fbbaa604b7138ac4956fb4988e396bf4b4cd05",
+      "source_bytes": 10627,
+      "source_sha256": "7b5b84a6bda2da7e08e3f10354542e315427cae2812e6cd98b4f2c36d6cdb113"
+    },
+    {
+      "file": "halo-deepep-validation-stage-assessment.json.gz",
+      "gzip_bytes": 3506,
+      "gzip_sha256": "7c40917c4f60b3b31eb1a3ee37d39b8c71b4878977e68c81aba424845c72483a",
+      "source_bytes": 7113,
+      "source_sha256": "1a59e0b61f7f96dd11df20c65e84729e7348d7ebd6c60e2c943a91d1a0236967"
+    },
+    {
+      "file": "halo-modal-billing-summary-2026-12-001.json.gz",
+      "gzip_bytes": 428,
+      "gzip_sha256": "b7557891f41e25924f0b3f6d711bfcc23f06f26512c20a791e76b11c6a7d84e0",
+      "source_bytes": 761,
+      "source_sha256": "eb711e32cc221fd9cfe4b17ee8adea758945fae0a9758abb877cbf905e6e912d"
+    },
+    {
+      "file": "halo-next-stage-reviews-001-independent-audit.json.gz",
+      "gzip_bytes": 637,
+      "gzip_sha256": "9cc1b832ace46213b32b40cbf1642e86fcacf5e6e2f68c77535705b9281e2e85",
+      "source_bytes": 1656,
+      "source_sha256": "e317305f0105f9190d44bec91b96ccd2c2171bc656557872b25b6dcfb691a57f"
+    }
+  ],
+  "independent_audit_scope": "The included audit covers the original eleven payloads and index27656ffb before addition of the audit receipt itself.",
+  "purpose": "Reviewed count-only diagnostics and the next bounded training-readiness design. No private session bodies or finding values. No new provider job.",
+  "schema": 1,
+  "status": "reviewed_design_not_training_result"
+}
