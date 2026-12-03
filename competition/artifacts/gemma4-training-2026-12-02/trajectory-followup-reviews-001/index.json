@@ -1,0 +1,1250 @@
+{
+  "excluded": [
+    "All native/event JSONL or private export bodies",
+    "All bundles/ZIP/images/executable binaries/raw traces/pickles/model/data/cache/auth/finding values",
+    "Full team-message transcripts and arbitrary runtime metadata",
+    "Unprovided/pending receipts listed separately"
+  ],
+  "external_source_references": [],
+  "files": [
+    {
+      "file": "audit-and-source/halo-current-agent-model-metadata-check.json.gz",
+      "gzip_bytes": 395,
+      "gzip_sha256": "d02546802fd56982b227b04f74a043def4f94e6d620235bd7693ad4e2ce6df08",
+      "source_bytes": 1526,
+      "source_categories": [
+        "Root metadata-only current bounded-prefix agent model receipt; no native session bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-current-agent-model-metadata-check.json"
+      ],
+      "source_sha256": "18ad54318f251c61d1514f8f57f8fa3c65adccc3a9542338ee82bbaff6b54837"
+    },
+    {
+      "file": "audit-and-source/halo-krupa-bundle-integrity-review-20261203.json.gz",
+      "gzip_bytes": 2491,
+      "gzip_sha256": "652815eaae683cf26decf27a52917616d5ec2ffd427688fd02ed342751478949",
+      "source_bytes": 7957,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-bundle-integrity-review-20261203.json"
+      ],
+      "source_sha256": "dad469c5e630451c0f4e96d1ad9a4fa538f9b0e2ea0e971670d250a0fec609d4"
+    },
+    {
+      "file": "audit-and-source/halo-krupa-reconstructed-wrapper-static-review.json.gz",
+      "gzip_bytes": 473,
+      "gzip_sha256": "2637d8ecd2f94f9e01815494988417a7345bfa04f2cacebb993cea94dc894ca0",
+      "source_bytes": 717,
+      "source_categories": [
+        "Supplied labeled pre-sed reconstruction or static-only review; original executed pre-sed bytes unavailable; no execution"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-reconstructed-wrapper-static-review.json"
+      ],
+      "source_sha256": "f72fec43ea4c4d544246c65c7ec90ab75d28a79fc18c108fc3ece26c7d2fd12a"
+    },
+    {
+      "file": "audit-and-source/halo-krupa-repair-v3-independent-review.json.gz",
+      "gzip_bytes": 3710,
+      "gzip_sha256": "28593f8d466a9295fc81c6b1e16ade2c285c75d9d2822fcfa11be31eba3eee49",
+      "source_bytes": 8437,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-repair-v3-independent-review.json"
+      ],
+      "source_sha256": "7735018d2726c1c14c6b47108d67d68568ef5b550414d78b1b610be94170662f"
+    },
+    {
+      "file": "audit-and-source/halo-krupa-repair-v3-root-preflight-authorization.json.gz",
+      "gzip_bytes": 1551,
+      "gzip_sha256": "745ca90c46bdc7b301a2845e4cf8bd9bec683f4cb5971fa3472ccb96c6246884",
+      "source_bytes": 3818,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-repair-v3-root-preflight-authorization.json"
+      ],
+      "source_sha256": "a5af30cfe66665a271dab0a0bf27f011ff99d3e634c453d152ee902cc3f83847"
+    },
+    {
+      "file": "audit-and-source/halo-krupa-repair006-wrapper-failure-interpretation.json.gz",
+      "gzip_bytes": 1701,
+      "gzip_sha256": "3927cb7cd991d3a825bb79000a89c31b536f0978b22b974a8f942fa7d68ad028",
+      "source_bytes": 4396,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-repair006-wrapper-failure-interpretation.json"
+      ],
+      "source_sha256": "519b0746a56b4636874bf3fd700bd7549b10f2ccca3a23d7edae176f23a73113"
+    },
+    {
+      "file": "audit-and-source/halo-krupa-sanitizer-v3-reconstructed-verified.py.gz",
+      "gzip_bytes": 4025,
+      "gzip_sha256": "598d1fff61ef61233e658b370e12f17f23c8fbf160d6d4eaa11790583668bdee",
+      "source_bytes": 11801,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-sanitizer-v3-reconstructed-verified.py"
+      ],
+      "source_sha256": "a7ed1f4af10e3aaa0f5faed1cd4898730782410375c0994eac35eb4e5044cb92"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-remediation005-handoff.json.gz",
+      "gzip_bytes": 696,
+      "gzip_sha256": "271915a501a26fd4b7c80f58671fa1bbb9f8e961f3ff7d286d7fcccf1b406899",
+      "source_bytes": 1498,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-remediation005-handoff.json"
+      ],
+      "source_sha256": "8f34875865c0d6f73a42f25595d48a85b8fd8f670876d8b94da02d25f69cfd7f"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-remediation005-independent-review.json.gz",
+      "gzip_bytes": 3120,
+      "gzip_sha256": "7b7136bc3d666fbd7ce9d9fc37190feba2f597cad1d843f055abe7d21183c34c",
+      "source_bytes": 6651,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-remediation005-independent-review.json"
+      ],
+      "source_sha256": "6b03c8a0dd68948a1c9db6d5e7b2afe550dce14299145562eaaa0d77978ad497"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-remediation005-preflight-001-console.json.gz",
+      "gzip_bytes": 409,
+      "gzip_sha256": "4a944470b9ad9d05139e3e35956f63f160a3861cb94f1c76f512aba6521fd754",
+      "source_bytes": 676,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-remediation005-preflight-001-console.json"
+      ],
+      "source_sha256": "b4e2bcf054a9d269200fe93cbe763ca628a1a225ae4a4dc87addc82807e982b6"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-remediation005-preflight-001-console.stderr.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization",
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization",
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization",
+        "Independent45 portable fabricated controls;3 Windows checks explicitly skipped",
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-remediation005-preflight-001-console.stderr",
+        "/tmp/halo-trajectory-remediation006-preflight-001-console.stderr",
+        "/tmp/halo-trajectory-remediation006-root-controls.stderr",
+        "/private/tmp/halo-krupa-repair-v3-portable-rijo7u0k/fabricated-stderr.log",
+        "/tmp/halo-krupa-review-bundles-20261203/export-review-bundle-001/receipts/denial-trufflehog-stdout.txt"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-remediation005-protocol.json.gz",
+      "gzip_bytes": 5463,
+      "gzip_sha256": "a7d7d96c42f0281f60cc902a11bb332680a24bc76a58b12a522ffc95893805af",
+      "source_bytes": 13180,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization",
+        "Original source/failure/metadata before006 extension"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-remediation005-protocol.json",
+        "/tmp/halo-trajectory-remediation006-preserved005/halo-trajectory-remediation005-protocol.json"
+      ],
+      "source_sha256": "1fb85fbe45dbea6cecdf873869ae21b3db3de1f916710eabf600032759199a9b"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-remediation005-root-controls.json.gz",
+      "gzip_bytes": 758,
+      "gzip_sha256": "3e5b52a04f776a0592abbe9c5e111e21cade72983e4bebec8c54eca2340e01a5",
+      "source_bytes": 1707,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-remediation005-root-controls.json"
+      ],
+      "source_sha256": "2ee0d95f82ce4f5a01cc54d242e76f63af115bdb5c06ffa88e5f60f21d465026"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-remediation005-root-preflight-review.json.gz",
+      "gzip_bytes": 775,
+      "gzip_sha256": "b48680003f93316db941f32730809af73db5a7e65e34f49c0959a0ac4b66f701",
+      "source_bytes": 1254,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-remediation005-root-preflight-review.json"
+      ],
+      "source_sha256": "34b8a080afca47ae74ee7bc1722a0b6096c40825f77baa795521c5f56b03fd53"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-remediation005-static-proof.json.gz",
+      "gzip_bytes": 714,
+      "gzip_sha256": "2b69991f2a7ff0d66af1826df36d10a4bd69c7906fb03734decefd1176f264c2",
+      "source_bytes": 1552,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-remediation005-static-proof.json"
+      ],
+      "source_sha256": "7ff1d7c0e1cc87f323cc389f591e422dc8faa5eb1967bd5f93c0fdf7fce2f235"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-remediation005.diff.gz",
+      "gzip_bytes": 8344,
+      "gzip_sha256": "f327f02c21b5e1474df00b7891269bea01c13b1e705ad15730e9cbe816d90742",
+      "source_bytes": 31701,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-remediation005.diff"
+      ],
+      "source_sha256": "f188c0f8ed6d89707d0b750f499602fc2bbae8a877b4636ef32f979f0924f804"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-remediation005.py.gz",
+      "gzip_bytes": 17449,
+      "gzip_sha256": "1f7c71af533b3003dd568eae33c15c0f22e7b47a80867a569831e89f43e10d36",
+      "source_bytes": 74032,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization",
+        "Original source/failure/metadata before006 extension"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-remediation005.py",
+        "/tmp/halo-trajectory-remediation006-preserved005/halo-trajectory-remediation005.py"
+      ],
+      "source_sha256": "e5f54a728a5cfcb4e65f6956196d3f602c245a68dfdbc57c900c5fd1625e8c99"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-remediation006-handoff.json.gz",
+      "gzip_bytes": 1081,
+      "gzip_sha256": "a08205972f8184da1b7c54f63ce0355246f4e0903575048c4b894aba0d47b9fc",
+      "source_bytes": 2777,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-remediation006-handoff.json"
+      ],
+      "source_sha256": "65e64c298630704ac0cef3334130ca098ab6a9a3547f6f8d9c2af4429b258a2d"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-remediation006-independent-review.json.gz",
+      "gzip_bytes": 3039,
+      "gzip_sha256": "78161aa410001f7af758e9b76acad18cd615a343fb5ef5ecc5599c4a0c0e08d1",
+      "source_bytes": 6892,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-remediation006-independent-review.json"
+      ],
+      "source_sha256": "aaa88a0acc1a16b444f4dc52b53bc799de735ae383265f59c0fc84314a27780d"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-remediation006-preflight-001-console.json.gz",
+      "gzip_bytes": 408,
+      "gzip_sha256": "ee46f2f0a2466722f66cb40110224b4af7e35e2c27617e1f30e6f6bbcf0ced69",
+      "source_bytes": 676,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-remediation006-preflight-001-console.json"
+      ],
+      "source_sha256": "417dfcb9759c98e6849337d28c4fe2ba616ba11887f54c1cdbdd6bf5b0846523"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-remediation006-protocol.json.gz",
+      "gzip_bytes": 4891,
+      "gzip_sha256": "a65b0d1ecefa7a83487858475a71cbf85ff46653d44c9a9f81a76c0ba19c3ebb",
+      "source_bytes": 12428,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-remediation006-protocol.json"
+      ],
+      "source_sha256": "2afd47b03bb4c2486a1985ebb1e452016b7be0969ae452ab7c8ccfb6dbbc9e00"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-remediation006-root-controls.json.gz",
+      "gzip_bytes": 1014,
+      "gzip_sha256": "bd83a2c5ba3d2e579581478f15094680100ee6a5e58df671d3d79f1c8155bf8a",
+      "source_bytes": 2590,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-remediation006-root-controls.json"
+      ],
+      "source_sha256": "c3a0c44a920d953a12776c082393693f61ad0d931aba7d2a144706f4e8f6a9e1"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-remediation006-root-preflight-authorization.json.gz",
+      "gzip_bytes": 604,
+      "gzip_sha256": "a4f1d38d375f9fcabefc4d429b4429afdf2e19eb88dd2c4b8d44c6b9fd1059fe",
+      "source_bytes": 923,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-remediation006-root-preflight-authorization.json"
+      ],
+      "source_sha256": "53809d798e578d5446d8160342939e85ab71bd998f9d3b6e5fac05ff14beeb99"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-remediation006-root-source-review.json.gz",
+      "gzip_bytes": 686,
+      "gzip_sha256": "d7f413bfd8e6bd4f296415d6521de63d65d92e2573d581a58ffafcb295990b4e",
+      "source_bytes": 1124,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-remediation006-root-source-review.json"
+      ],
+      "source_sha256": "763de6ada762a7b0b65694dbfe743f2d214ee60d2c7ab99bfa2bbc781c417b27"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-remediation006-static-proof.json.gz",
+      "gzip_bytes": 1024,
+      "gzip_sha256": "c7e69df3ccb1b1ca805ba974155435b3d2c828e20837cd4326bef33b0d289b47",
+      "source_bytes": 2560,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-remediation006-static-proof.json"
+      ],
+      "source_sha256": "6436e2954104d5a5438a7bf5bf58899ab67da5d940beb43772d0472f542f55ea"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-remediation006.diff.gz",
+      "gzip_bytes": 5471,
+      "gzip_sha256": "fd95bd9731ae28e8ad2d3ab595630cfe736c20847833e38fe02e7d927e93b0ff",
+      "source_bytes": 22115,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-remediation006.diff"
+      ],
+      "source_sha256": "7eb23fe52c3f9929b42eb67eaf67cb1f52b002363575ede9eee79804bcec8bbe"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory-remediation006.py.gz",
+      "gzip_bytes": 20068,
+      "gzip_sha256": "cc81ea3535fbfbbb0fad46c804cde8c50352abdc8e7d4159227daa2ac399a582",
+      "source_bytes": 89340,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-remediation006.py"
+      ],
+      "source_sha256": "de5fe1a4d01b38f8b3865d10adccddce90efe5728bae37303f94323efdba688b"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory005-protected-shape-only-002.json.gz",
+      "gzip_bytes": 594,
+      "gzip_sha256": "e4945f356c3c6beb7314fa1bc851835210a676e065cd7f69f0cf15846c25899a",
+      "source_bytes": 1228,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization",
+        "Original source/failure/metadata before006 extension"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory005-protected-shape-only-002.json",
+        "/tmp/halo-trajectory-remediation006-preserved005/halo-trajectory005-protected-shape-only-002.json"
+      ],
+      "source_sha256": "df4511306882a0652241d4c5513983d21164ae9f91e19fe0862a0d22ae4c25aa"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory005-protected-shape-only-002.py.gz",
+      "gzip_bytes": 1609,
+      "gzip_sha256": "b45b42566482432d4a56277295690144079c1ae636353223aea481f1e1c9ce41",
+      "source_bytes": 3711,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory005-protected-shape-only-002.py"
+      ],
+      "source_sha256": "64286155a7681969530c224b234940a8482001bb51d41dd1f0dac9bacf3d92ac"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory005-protected-shape-only.json.gz",
+      "gzip_bytes": 558,
+      "gzip_sha256": "bbd42a1f4f8219f1c30e6792e38bee13bde223d068b1651a67e6894793aa8dce",
+      "source_bytes": 1212,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory005-protected-shape-only.json"
+      ],
+      "source_sha256": "c3bc45c28591c81a928c60fb56598bd2e7081815e4515fc53ed9877b37a960a4"
+    },
+    {
+      "file": "audit-and-source/halo-trajectory005-protected-shape-only.py.gz",
+      "gzip_bytes": 1580,
+      "gzip_sha256": "f1830805a1471cd6231a7fa7067e0c33d4905b7bf23fa270a845b0b14abd999e",
+      "source_bytes": 3667,
+      "source_categories": [
+        "Root typed-mapper evidence and metadata-only teammate review/reconstruction/authorization"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory005-protected-shape-only.py"
+      ],
+      "source_sha256": "7e29ad61111131bdb1f2bafa2bb48c83e84b5f2cd652bb39cc9076d02478b5c8"
+    },
+    {
+      "file": "audit-and-source/run_repair_006_wrapper.pre-sed.RECONSTRUCTED.py.gz",
+      "gzip_bytes": 2108,
+      "gzip_sha256": "ede0a810f77599da58938148fae37fc6b493a8e8aafaeb02e88c91ec16cfee9c",
+      "source_bytes": 5369,
+      "source_categories": [
+        "Supplied labeled pre-sed reconstruction or static-only review; original executed pre-sed bytes unavailable; no execution"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/run_repair_006_wrapper.pre-sed.RECONSTRUCTED.py"
+      ],
+      "source_sha256": "05d6989a5bfc0f484296869b163d5aa38871393400b5711d082de8bbab793aaf"
+    },
+    {
+      "file": "failed-root005-preflight/result.json.gz",
+      "gzip_bytes": 409,
+      "gzip_sha256": "7b93a82e967e940a43a85640f5689fcf650d1dc725290a0a2883b9b0af062f90",
+      "source_bytes": 640,
+      "source_categories": [
+        "Original failed actual mapper005 observation245384",
+        "Original source/failure/metadata before006 extension"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-remediation005-preflight-001/result.json",
+        "/tmp/halo-trajectory-remediation006-preserved005/failed005-result.json"
+      ],
+      "source_sha256": "245384567528b18f510c55bbac632b02daf75ce9c40f37b8dcb49a0e53e82fcc"
+    },
+    {
+      "file": "failed-root006-preflight/result.json.gz",
+      "gzip_bytes": 407,
+      "gzip_sha256": "d654524d4da5ffb0de894b14040eb2ed3b9561265fa54f5ddebcfcd2c6d1a522",
+      "source_bytes": 640,
+      "source_categories": [
+        "Original failed actual mapper006 observatione6b684; no006 copy"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-remediation006-preflight-001/result.json"
+      ],
+      "source_sha256": "e6b684015bbd7f95f2773c8af4fee2930390a03aa89a0908c1b2ac00b544c8cd"
+    },
+    {
+      "file": "independent-portable-replay/fabricated-controls.json.gz",
+      "gzip_bytes": 1548,
+      "gzip_sha256": "d32f109960a835a830989f35a8975d28c7f14cbe76d4fc0a75e4719d0d1ea8f4",
+      "source_bytes": 8884,
+      "source_categories": [
+        "Independent45 portable fabricated controls;3 Windows checks explicitly skipped"
+      ],
+      "source_paths": [
+        "/private/tmp/halo-krupa-repair-v3-portable-rijo7u0k/fabricated-controls.json"
+      ],
+      "source_sha256": "efef0e7f86b9a1ed5f706030263e091ffe81e331b4534ed1b39f73e1f27f4228"
+    },
+    {
+      "file": "independent-portable-replay/fabricated-stdout.log.gz",
+      "gzip_bytes": 1091,
+      "gzip_sha256": "d028e96a5bb53e4ba4ee4353dbe00543028ec2f7ef46b77a13e36205c5c8f312",
+      "source_bytes": 5064,
+      "source_categories": [
+        "Independent45 portable fabricated controls;3 Windows checks explicitly skipped"
+      ],
+      "source_paths": [
+        "/private/tmp/halo-krupa-repair-v3-portable-rijo7u0k/fabricated-stdout.log"
+      ],
+      "source_sha256": "a10f74e193d557bc603ba20cb7244e967b11035f98ab3c6edc96c918a2274964"
+    },
+    {
+      "file": "independent-portable-replay/independent-portable-replay.json.gz",
+      "gzip_bytes": 629,
+      "gzip_sha256": "1ff43bb47a819edbcedea6ef667916ba4146d7a3a3c59c5f22ad417028fc0451",
+      "source_bytes": 1055,
+      "source_categories": [
+        "Independent45 portable fabricated controls;3 Windows checks explicitly skipped"
+      ],
+      "source_paths": [
+        "/private/tmp/halo-krupa-repair-v3-portable-rijo7u0k/independent-portable-replay.json"
+      ],
+      "source_sha256": "8eb6badc5013f141b3f716e1351f15a437f47625610ea58834236eee0c516e6a"
+    },
+    {
+      "file": "independent-portable-replay/plan.json.gz",
+      "gzip_bytes": 1015,
+      "gzip_sha256": "1733ac5281ac74d5d272fff674cdb34c1381d1550683ddf482c21bc89f48013d",
+      "source_bytes": 1956,
+      "source_categories": [
+        "Independent45 portable fabricated controls;3 Windows checks explicitly skipped"
+      ],
+      "source_paths": [
+        "/private/tmp/halo-krupa-repair-v3-portable-rijo7u0k/plan.json"
+      ],
+      "source_sha256": "daf360441e0003ab53bb55ddd58fba39eb3cee2ba909cd47071f015fd4267eb9"
+    },
+    {
+      "file": "independent-portable-replay/portable-harness.diff.gz",
+      "gzip_bytes": 578,
+      "gzip_sha256": "b6bfc53091e88d669ffa96544ded8690203200adcba9494b141205952880007b",
+      "source_bytes": 1332,
+      "source_categories": [
+        "Independent45 portable fabricated controls;3 Windows checks explicitly skipped"
+      ],
+      "source_paths": [
+        "/private/tmp/halo-krupa-repair-v3-portable-rijo7u0k/portable-harness.diff"
+      ],
+      "source_sha256": "f84969d0b28a199d3d1708b3cfda6254c41c48a009c1cea26bc289997df02bad"
+    },
+    {
+      "file": "krupa-export-review-bundle-001/SHA256SUMS.txt.gz",
+      "gzip_bytes": 1732,
+      "gzip_sha256": "b7ba7ddbb7c9a733b2854d7be8db6f49c335c4001582f3a6af58624de67a2d34",
+      "source_bytes": 3993,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/export-review-bundle-001/SHA256SUMS.txt"
+      ],
+      "source_sha256": "ce48fdbc96c17036dfa48c62666679e1e863fd38d026ad22f3a86262182ad20c"
+    },
+    {
+      "file": "krupa-export-review-bundle-001/receipts/audit-004-005-001.json.gz",
+      "gzip_bytes": 559,
+      "gzip_sha256": "5ec05b5f4cb4960f5cfcf8b9273ef0cc635d45068168280fc677a026a59c049b",
+      "source_bytes": 2646,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/export-review-bundle-001/receipts/audit-004-005-001.json"
+      ],
+      "source_sha256": "65e407ddcc34c017716310d8a0a67dd70a2443ab7a5d82100a8633bc2703b8f6"
+    },
+    {
+      "file": "krupa-export-review-bundle-001/receipts/control-missing.json.gz",
+      "gzip_bytes": 337,
+      "gzip_sha256": "81dd7d57d8f50bf6a9b0a27e6fc5ebb7f6f73560aea3d19e2d0124486d25d1c4",
+      "source_bytes": 570,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/export-review-bundle-001/receipts/control-missing.json"
+      ],
+      "source_sha256": "3d79f12a6420ad91453a2da12f5969dfa72ab1c9e669c2318825373a718f0de7"
+    },
+    {
+      "file": "krupa-export-review-bundle-001/receipts/control-negative.json.gz",
+      "gzip_bytes": 338,
+      "gzip_sha256": "67df006543162f9e9c9959fd92bd77da77228830aaa8ab69b3b621c0a5b851f2",
+      "source_bytes": 571,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/export-review-bundle-001/receipts/control-negative.json"
+      ],
+      "source_sha256": "4c765802283eaf6ef1623b89eb1edf234320aa99a430712eb646eff7d487f13b"
+    },
+    {
+      "file": "krupa-export-review-bundle-001/receipts/control-positive.json.gz",
+      "gzip_bytes": 446,
+      "gzip_sha256": "2ed6d935014e0eef02f7fa608fa60f8bfbf51e699accffe59f844b933b8a481d",
+      "source_bytes": 898,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/export-review-bundle-001/receipts/control-positive.json"
+      ],
+      "source_sha256": "2b316579fccbca198995c591ff1b2e9590a7db0d5538c7b5a738063f41f4391b"
+    },
+    {
+      "file": "krupa-export-review-bundle-001/receipts/denial-and-cleanup.json.gz",
+      "gzip_bytes": 756,
+      "gzip_sha256": "49d3426f6f68ce4e264fb8b27488297d2dad0a4a39be68bb63ad665354114299",
+      "source_bytes": 1275,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/export-review-bundle-001/receipts/denial-and-cleanup.json"
+      ],
+      "source_sha256": "dd82c27125d151372f21892273749c9f11a7c7b4cbfaffed5fc71e55d7f51cf7"
+    },
+    {
+      "file": "krupa-export-review-bundle-001/receipts/denial-trufflehog-stderr.txt.gz",
+      "gzip_bytes": 581,
+      "gzip_sha256": "73746119be585950acb0bb4b2fb4c4f53cf0142c47a04a8dbd14cf67f8015e61",
+      "source_bytes": 1392,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/export-review-bundle-001/receipts/denial-trufflehog-stderr.txt"
+      ],
+      "source_sha256": "9879b60057580ce3d3e12c4d2fefeb486aa2a006bb866a1b84e079c55ab61c0c"
+    },
+    {
+      "file": "krupa-export-review-bundle-001/receipts/export004-001.json.gz",
+      "gzip_bytes": 551,
+      "gzip_sha256": "190aa9f8eebc34bb99acb12ba48d4d6e416f940143eb3b34a43ed6a42794a051",
+      "source_bytes": 1594,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/export-review-bundle-001/receipts/export004-001.json"
+      ],
+      "source_sha256": "0bd50f5b94c64049878aaab405f866303dfa95e300d9b0d9c9afc6a75b8124d1"
+    },
+    {
+      "file": "krupa-export-review-bundle-001/receipts/export004-classify-001.stripped.json.gz",
+      "gzip_bytes": 508,
+      "gzip_sha256": "e528ba2c67a3faf80004acfc7dff2734a3dcfc2515b47c6da29e8dfa8b05acbe",
+      "source_bytes": 2019,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/export-review-bundle-001/receipts/export004-classify-001.stripped.json"
+      ],
+      "source_sha256": "610bed05a1c176d2ae89e925669e2e45fb24af11ddf672172fbd0415f1827583"
+    },
+    {
+      "file": "krupa-export-review-bundle-001/receipts/export005-001.json.gz",
+      "gzip_bytes": 475,
+      "gzip_sha256": "7fe45d1b4449ce612e98c5d86c0ad3541b9529439a72c91473730256b641dafa",
+      "source_bytes": 1053,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/export-review-bundle-001/receipts/export005-001.json"
+      ],
+      "source_sha256": "e804daeaadd4abe149cd833ec14948bc246f8db5e8827b68add5e86abf05ef57"
+    },
+    {
+      "file": "krupa-export-review-bundle-001/scripts/audit_004_005.py.gz",
+      "gzip_bytes": 1570,
+      "gzip_sha256": "9c1d678565c575f032b2b918f85d5babe539cb04cf18b5ab6de536e5f4a755ee",
+      "source_bytes": 4273,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/export-review-bundle-001/scripts/audit_004_005.py"
+      ],
+      "source_sha256": "a7b36e5d6299f1c47f5fce8704312af0f20930bbc6e9898be61e3f94844f2548"
+    },
+    {
+      "file": "krupa-export-review-bundle-001/scripts/classify_findings.py.gz",
+      "gzip_bytes": 1466,
+      "gzip_sha256": "59790d36446e422a490bfb4fda471a2f339b92717151eed19d89bc422384901d",
+      "source_bytes": 3308,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/export-review-bundle-001/scripts/classify_findings.py"
+      ],
+      "source_sha256": "82be54141ed4287509a0f5520f610dfd522112c4e68642a8de863003b1271aa3"
+    },
+    {
+      "file": "krupa-export-review-bundle-001/scripts/redact_findings.py.gz",
+      "gzip_bytes": 1311,
+      "gzip_sha256": "91a5f97f583ca8b16ed006efc09e2a1811097fdb2ab630d8ee05b9ec6422e011",
+      "source_bytes": 2884,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/export-review-bundle-001/scripts/redact_findings.py"
+      ],
+      "source_sha256": "d6a62e632e524b4a6dd9397ad8af8a1f881dd49f4cc55f95db49f36696c827a0"
+    },
+    {
+      "file": "krupa-export-review-bundle-001/scripts/scan_count_only.py.gz",
+      "gzip_bytes": 1439,
+      "gzip_sha256": "03061e38691a6e8823f89249be399f19fe99b3b388215215a55c478542254f3b",
+      "source_bytes": 3281,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/export-review-bundle-001/scripts/scan_count_only.py"
+      ],
+      "source_sha256": "f29a051ca724a81686d3c98bba4602d284b6a439dff13d1a7fa433f6dee0db25"
+    },
+    {
+      "file": "krupa-repair-review-bundle-001/SHA256SUMS.txt.gz",
+      "gzip_bytes": 246,
+      "gzip_sha256": "4101dc14ce3e8ed1670ea782965a0f9f37869ebcb17c22ca5a2a30c0e4e421e5",
+      "source_bytes": 348,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/repair-review-bundle-001/SHA256SUMS.txt"
+      ],
+      "source_sha256": "0cab72b1b3faa7314ecce9f72436dad5015932464ea4847e92b5e605cbe45ed9"
+    },
+    {
+      "file": "krupa-repair-review-bundle-001/audit_repair.py.gz",
+      "gzip_bytes": 1737,
+      "gzip_sha256": "107a024ece89d57a3fd05bafb75f316b36f6d6250a3107cfa8756630c18d7bae",
+      "source_bytes": 4772,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies",
+        "Exact staged original sources plus separately named portable harness"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/repair-review-bundle-001/audit_repair.py",
+        "/private/tmp/halo-krupa-repair-v3-portable-rijo7u0k/source/audit_repair.py"
+      ],
+      "source_sha256": "863994982acc8aaefb45c1a2368e2ee617edc19ff1414d40bc0fd4d965f99424"
+    },
+    {
+      "file": "krupa-repair-review-bundle-001/controls-repair-001.json.gz",
+      "gzip_bytes": 496,
+      "gzip_sha256": "eb014669eebde9ed24a84939d783f6f05864ad5ed04d9e3d74e8f5797cf6a493",
+      "source_bytes": 3035,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/repair-review-bundle-001/controls-repair-001.json"
+      ],
+      "source_sha256": "c971bdcaba14a6a6f605b3d25c1983b088b78d1faca895ac71a97ec0f5ea9710"
+    },
+    {
+      "file": "krupa-repair-review-bundle-001/controls_repair.py.gz",
+      "gzip_bytes": 2433,
+      "gzip_sha256": "44aabfdd98cf5404f66e2d8068c664a30e9a43e49df9c1098dae91e1dbd79f4e",
+      "source_bytes": 6907,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/repair-review-bundle-001/controls_repair.py"
+      ],
+      "source_sha256": "f9748c03a001f632cf0b65ea3d7b6c0704bebf5e7a0e901101c7482a21e72b16"
+    },
+    {
+      "file": "krupa-repair-review-bundle-001/repair_queued_images.py.gz",
+      "gzip_bytes": 1954,
+      "gzip_sha256": "c51b01338d13a4b560e883064e9d13c7d1ac5340e3ffdd4b692986d265bf046e",
+      "source_bytes": 5166,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/repair-review-bundle-001/repair_queued_images.py"
+      ],
+      "source_sha256": "6ee6f257dc8caa58b5f947c9f4211b9ab9211a574b813cd4eacefc1b3c2d52ff"
+    },
+    {
+      "file": "krupa-repair-v2-review-bundle-001/SHA256SUMS.txt.gz",
+      "gzip_bytes": 346,
+      "gzip_sha256": "b31816e0080e63814da4b74f96308a61cb9795094f728d8bfde65568e7980aa0",
+      "source_bytes": 542,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/repair-v2-review-bundle-001/SHA256SUMS.txt"
+      ],
+      "source_sha256": "40918ca45d135332391d738c980ee5b5d470bb10be03772c68716efd9f1a509b"
+    },
+    {
+      "file": "krupa-repair-v2-review-bundle-001/audit_repair_v2.py.gz",
+      "gzip_bytes": 2415,
+      "gzip_sha256": "842cc65540a48dcb4dd5de65f1bf15a580a697ce2eb298ae31ca1c8c720a6009",
+      "source_bytes": 7281,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/repair-v2-review-bundle-001/audit_repair_v2.py"
+      ],
+      "source_sha256": "87a86b11c3bb18e5d1f68d86d826b92e372540d4d38540c34db71e0e77356a02"
+    },
+    {
+      "file": "krupa-repair-v2-review-bundle-001/controls-repair-v2-001.json.gz",
+      "gzip_bytes": 1030,
+      "gzip_sha256": "c83bc16527a44640f2ba170ba1fb167e9e07a715e849a1afcbd1bfc873fd79af",
+      "source_bytes": 7359,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/repair-v2-review-bundle-001/controls-repair-v2-001.json"
+      ],
+      "source_sha256": "811df291e3c285cd0c502dde21e0e18e8c1f116900d2fcc12644dc2e0a6557ab"
+    },
+    {
+      "file": "krupa-repair-v2-review-bundle-001/controls-repair-v2-002.json.gz",
+      "gzip_bytes": 1047,
+      "gzip_sha256": "ba7e7a04af578d3f1e2b0f22bcb2483e864948e6d803a192a93129e9dae8d7b3",
+      "source_bytes": 8101,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/repair-v2-review-bundle-001/controls-repair-v2-002.json"
+      ],
+      "source_sha256": "2d19b187850edb194b3bd05b060b996ff72af90cd59010945b74df8a4f4083a5"
+    },
+    {
+      "file": "krupa-repair-v2-review-bundle-001/controls_repair_v2.py.gz",
+      "gzip_bytes": 3833,
+      "gzip_sha256": "f78d11910af66bc9128ea5390462e814e2801bd7d2c680310eff178d872ff27c",
+      "source_bytes": 13058,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/repair-v2-review-bundle-001/controls_repair_v2.py"
+      ],
+      "source_sha256": "b295d2dc55c068af856e15dd2abc1a0ad5d140bc9cc2813fc75cdbb8c156dfe8"
+    },
+    {
+      "file": "krupa-repair-v2-review-bundle-001/repair_queued_images_v2.py.gz",
+      "gzip_bytes": 2942,
+      "gzip_sha256": "7662fe7916db129d7e1a39a0076ee3410e8a8e1d7b880d91c04b910f012b023d",
+      "source_bytes": 8607,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/repair-v2-review-bundle-001/repair_queued_images_v2.py"
+      ],
+      "source_sha256": "a7a79136c304b8977cde99670658bbf9867742bb7c1f07e094f96e19cd826612"
+    },
+    {
+      "file": "krupa-repair-v2-review-bundle-001/roundtrip_check_v2.py.gz",
+      "gzip_bytes": 1758,
+      "gzip_sha256": "cc52a0c3947d5dec51ac2d8a751a2770c809b3951fcf0e0a2894f6ecd263b6ce",
+      "source_bytes": 4473,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/repair-v2-review-bundle-001/roundtrip_check_v2.py"
+      ],
+      "source_sha256": "a528cb081c06de9dc6d9eda8713e8c7c52b62787cc55a3ae95e1d3b61b2ec7c4"
+    },
+    {
+      "file": "krupa-repair-v3-review-bundle-001/SHA256SUMS.txt.gz",
+      "gzip_bytes": 393,
+      "gzip_sha256": "df66abf6b28d5b0ad1372dcf6d1966f27555d2257de01186a47011ca3e4fc64b",
+      "source_bytes": 621,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/repair-v3-review-bundle-001/SHA256SUMS.txt"
+      ],
+      "source_sha256": "6674f111230b7a9dcc3aa2fd08159037d18ef05c01923a2c3831841ec64c2062"
+    },
+    {
+      "file": "krupa-repair-v3-review-bundle-001/audit-v2-to-v3.diff.gz",
+      "gzip_bytes": 1548,
+      "gzip_sha256": "afc46ae53e734ca47849c7122b78f7a1af13f75a2adf9fc934da4f4f306f3a62",
+      "source_bytes": 3887,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies",
+        "Exact staged original sources plus separately named portable harness"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/repair-v3-review-bundle-001/audit-v2-to-v3.diff",
+        "/private/tmp/halo-krupa-repair-v3-portable-rijo7u0k/source/audit-v2-to-v3.diff"
+      ],
+      "source_sha256": "ebe1c12ea928705fb2e3212025e1cbebc818221b39201d2e4f86050a0822d86c"
+    },
+    {
+      "file": "krupa-repair-v3-review-bundle-001/audit_repair_v3.py.gz",
+      "gzip_bytes": 2644,
+      "gzip_sha256": "a6dda5d2bfaa5f1a19e029cd8b586353b03bb25fddf539314bb01e15aee61b43",
+      "source_bytes": 8042,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies",
+        "Exact staged original sources plus separately named portable harness"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/repair-v3-review-bundle-001/audit_repair_v3.py",
+        "/private/tmp/halo-krupa-repair-v3-portable-rijo7u0k/source/audit_repair_v3.py"
+      ],
+      "source_sha256": "00ecf61404c73178c4886f45414e943defce697dd38e1f024dec99695847ba1a"
+    },
+    {
+      "file": "krupa-repair-v3-review-bundle-001/controls-repair-v3-001.json.gz",
+      "gzip_bytes": 1582,
+      "gzip_sha256": "8a9212e7149b68076c36c76e9e109a54ff44ec16833e392fd8782cc05a7ccab6",
+      "source_bytes": 9308,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies",
+        "Exact staged original sources plus separately named portable harness"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/repair-v3-review-bundle-001/controls-repair-v3-001.json",
+        "/private/tmp/halo-krupa-repair-v3-portable-rijo7u0k/source/controls-repair-v3-001.json"
+      ],
+      "source_sha256": "c91c307f688b77c5782689e25a213a49df28e84946ef8ff7bb84c65307e09646"
+    },
+    {
+      "file": "krupa-repair-v3-review-bundle-001/controls_repair_v3.py.gz",
+      "gzip_bytes": 4784,
+      "gzip_sha256": "8d6102ddfd9f9cacc512a412ae62eb67b5d1e6c178fdd30c03292bd7ff27f830",
+      "source_bytes": 16983,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies",
+        "Exact staged original sources plus separately named portable harness"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/repair-v3-review-bundle-001/controls_repair_v3.py",
+        "/private/tmp/halo-krupa-repair-v3-portable-rijo7u0k/source/controls_repair_v3.py"
+      ],
+      "source_sha256": "45f4527ea9f2096a5eb9d53538685f782635b7d1fd3f0fc1a4a8119b0b123195"
+    },
+    {
+      "file": "krupa-repair-v3-review-bundle-001/repair-v2-to-v3.diff.gz",
+      "gzip_bytes": 2268,
+      "gzip_sha256": "af43224c8c648e4f7ec64ad696cf8d8f29c8d5c4bd6272a083d5ae43bc0a60ed",
+      "source_bytes": 6272,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies",
+        "Exact staged original sources plus separately named portable harness"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/repair-v3-review-bundle-001/repair-v2-to-v3.diff",
+        "/private/tmp/halo-krupa-repair-v3-portable-rijo7u0k/source/repair-v2-to-v3.diff"
+      ],
+      "source_sha256": "63a4a5a8f43942836b0b3db98bdb26851e53b8e08b358576ee065aee032cb24c"
+    },
+    {
+      "file": "krupa-repair-v3-review-bundle-001/repair_queued_images_v3.py.gz",
+      "gzip_bytes": 3423,
+      "gzip_sha256": "55c2c03b6a0dd601d6b6b02b9853ecde571489e35171b6d10bb869aa9df4e63e",
+      "source_bytes": 10256,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies",
+        "Exact staged original sources plus separately named portable harness"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/repair-v3-review-bundle-001/repair_queued_images_v3.py",
+        "/private/tmp/halo-krupa-repair-v3-portable-rijo7u0k/source/repair_queued_images_v3.py"
+      ],
+      "source_sha256": "af6f5a754409edd12d35d4aaf08068fdca6c0e1a2de4714f2f76b0e24168ae4d"
+    },
+    {
+      "file": "krupa-repair-v3-review-bundle-001/roundtrip_check_v3.py.gz",
+      "gzip_bytes": 1761,
+      "gzip_sha256": "da261204996c465937d3cdebc83da0063c30ff63e98ffdaad49bb6bd0360009d",
+      "source_bytes": 4447,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies",
+        "Exact staged original sources plus separately named portable harness"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/repair-v3-review-bundle-001/roundtrip_check_v3.py",
+        "/private/tmp/halo-krupa-repair-v3-portable-rijo7u0k/source/roundtrip_check_v3.py"
+      ],
+      "source_sha256": "2483b588226170e3db80dcade46c6503c297cf2d9efb20deeea0ef38dee870e9"
+    },
+    {
+      "file": "krupa-repair005-006/audit-005-006-001.json.gz",
+      "gzip_bytes": 872,
+      "gzip_sha256": "9926a92bdce362f0905e65b664e09d5077c75913f86618b0929596426e8413d2",
+      "source_bytes": 2824,
+      "source_categories": [
+        "Supplied reconstructed/current wrapper and unchanged failed wrapper/paired receipts"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/audit-005-006-001.json"
+      ],
+      "source_sha256": "07b5a02b264f1959eec15d43037ec12c825d5ecda8eae093b1c86563dc3ee948"
+    },
+    {
+      "file": "krupa-repair005-006/preflight-005-001.json.gz",
+      "gzip_bytes": 386,
+      "gzip_sha256": "a5e8a4baafbf629f6f29717d572d21c960f3910cdc0b44ed123cba77d33ebd24",
+      "source_bytes": 2702,
+      "source_categories": [
+        "Supplied reconstructed/current wrapper and unchanged failed wrapper/paired receipts"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/preflight-005-001.json"
+      ],
+      "source_sha256": "8b4c302a42bc2b0a7fd322658c84c3014b41a7f96b829ab66c3942aa9783d968"
+    },
+    {
+      "file": "krupa-repair005-006/repair-005-006-run-001.json.gz",
+      "gzip_bytes": 1421,
+      "gzip_sha256": "ee8ca87172e9627b17bba438de33b473a90350c250cf6eec829fbaf61c15b26e",
+      "source_bytes": 3958,
+      "source_categories": [
+        "Supplied reconstructed/current wrapper and unchanged failed wrapper/paired receipts"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/repair-005-006-run-001.json"
+      ],
+      "source_sha256": "8ac4f767a264208d009f6370fbd357a2021b4ab8cb779de83bec38d553d4f9db"
+    },
+    {
+      "file": "krupa-repair005-006/run_repair_006_wrapper.py.gz",
+      "gzip_bytes": 2118,
+      "gzip_sha256": "bb5b92fdba095aa219e8b2b3864a1587a41bf86596b8d98ce0935b160433ef0c",
+      "source_bytes": 5390,
+      "source_categories": [
+        "Supplied reconstructed/current wrapper and unchanged failed wrapper/paired receipts"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/run_repair_006_wrapper.py"
+      ],
+      "source_sha256": "f6f78c6081919c3c466e2cb07d1c69a98cf7c7aa42f249228dca85ee3560e839"
+    },
+    {
+      "file": "krupa-roundtrip-review-bundle-001/SHA256SUMS.txt.gz",
+      "gzip_bytes": 200,
+      "gzip_sha256": "31854f893a450e953c2cb210f5fd6730f2f3f385e5012283444c21aad2cd9be4",
+      "source_bytes": 267,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/roundtrip-review-bundle-001/SHA256SUMS.txt"
+      ],
+      "source_sha256": "c2004ea11cd40fb325ce9d649796d9205cc9c20358d15693a42354291dadabfc"
+    },
+    {
+      "file": "krupa-roundtrip-review-bundle-001/controls-roundtrip-002.json.gz",
+      "gzip_bytes": 131,
+      "gzip_sha256": "385acf93de4fe69eef0b398e74ce286a4646fd94cdc854d0c5a1359124b9aab8",
+      "source_bytes": 220,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/roundtrip-review-bundle-001/controls-roundtrip-002.json"
+      ],
+      "source_sha256": "2353b3d2821cf03e149f82c350dac835c193921919a52b577f3e0effd80ef6b7"
+    },
+    {
+      "file": "krupa-roundtrip-review-bundle-001/controls_roundtrip.py.gz",
+      "gzip_bytes": 1094,
+      "gzip_sha256": "4d29cc684e902cb46c113a79a748c3e4648a3415b7f1f1aeb31babb04ff12087",
+      "source_bytes": 2646,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/roundtrip-review-bundle-001/controls_roundtrip.py"
+      ],
+      "source_sha256": "3357edfa6b9fbb34c59c1a56b68d425af444dfe3c68c5a67b8e77c88e1ee0361"
+    },
+    {
+      "file": "krupa-roundtrip-review-bundle-001/roundtrip_check.py.gz",
+      "gzip_bytes": 1503,
+      "gzip_sha256": "1490c7909aacdfda4ede46e4cb26958f5f53934f8863a308e17d6288b085b265",
+      "source_bytes": 3791,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/roundtrip-review-bundle-001/roundtrip_check.py"
+      ],
+      "source_sha256": "f4c440914c1eeea9cf1f75266c8a180a01a8b6ebfc49b15461c04a0b3e971f7a"
+    },
+    {
+      "file": "krupa-v4-review-bundle-001/SHA256SUMS.txt.gz",
+      "gzip_bytes": 296,
+      "gzip_sha256": "976a5890ae95268136a29ea0c24ded0decd33714534a54a171a8c48a1c7ce68f",
+      "source_bytes": 438,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/v4-review-bundle-001/SHA256SUMS.txt"
+      ],
+      "source_sha256": "e2696b006ffed6924a5c9bde56d005456eecc7dbaa65e729c085ec5b9d10299d"
+    },
+    {
+      "file": "krupa-v4-review-bundle-001/controls-v4-001.json.gz",
+      "gzip_bytes": 463,
+      "gzip_sha256": "b88374d78df81b61f8ed8cfe44124fde25bf02722d19b0fce2e444e5617d5b53",
+      "source_bytes": 2770,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/v4-review-bundle-001/controls-v4-001.json"
+      ],
+      "source_sha256": "c6ad78c763684475811d2b71e485662ec853136dcc118742863e828ba8aff9b3"
+    },
+    {
+      "file": "krupa-v4-review-bundle-001/controls-v4-v3-falsifier-001.json.gz",
+      "gzip_bytes": 432,
+      "gzip_sha256": "f7ef03256d5708a2412bb68c5a05c3019885917b5dee326f86c7fc5b33a5816e",
+      "source_bytes": 2366,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/v4-review-bundle-001/controls-v4-v3-falsifier-001.json"
+      ],
+      "source_sha256": "c988d541183b62d33500f3a1583bb9e6d3ab604e32af78c1259770b5e27fded2"
+    },
+    {
+      "file": "krupa-v4-review-bundle-001/controls_v4.py.gz",
+      "gzip_bytes": 2403,
+      "gzip_sha256": "461ee9badc75dc79760f930b9983686515510618a574ccbf0c503c23a0dd80a1",
+      "source_bytes": 6952,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/v4-review-bundle-001/controls_v4.py"
+      ],
+      "source_sha256": "047019e15eacdfb5c5d5c84c7fb9d23ac94ebb6a56cea3bc0eb342c5bd8fe51e"
+    },
+    {
+      "file": "krupa-v4-review-bundle-001/sanitize_sessions_v4.py.gz",
+      "gzip_bytes": 4445,
+      "gzip_sha256": "df9305cfd2c9b360671b10a115588ba71c6f46029826bbe58f39393aa6d576ed",
+      "source_bytes": 13732,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/v4-review-bundle-001/sanitize_sessions_v4.py"
+      ],
+      "source_sha256": "cee9341e39456dabd1c8debc88e9ae2a550b829504f0c67480cbc5fe32d2bc65"
+    },
+    {
+      "file": "krupa-v4-review-bundle-001/v3-to-v4.diff.gz",
+      "gzip_bytes": 1951,
+      "gzip_sha256": "d1d7b5cedb18073b2ff2d140eee5a8552240733cd9db6605f5c3d84f8e251de4",
+      "source_bytes": 4697,
+      "source_categories": [
+        "Downloaded source/count-only metadata attachment; no private native bodies"
+      ],
+      "source_paths": [
+        "/tmp/halo-krupa-review-bundles-20261203/v4-review-bundle-001/v3-to-v4.diff"
+      ],
+      "source_sha256": "1cbd51fd79c1221e33c9318d699bb1b2d5d0a99977a4cc87230946e0f6019d44"
+    },
+    {
+      "file": "portable-source/controls_repair_v3_portable.py.gz",
+      "gzip_bytes": 4693,
+      "gzip_sha256": "3e5bdb46c06c4b9c531d42f751717de554e6b00d060c5bec57a7faf57fd57fab",
+      "source_bytes": 16342,
+      "source_categories": [
+        "Exact staged original sources plus separately named portable harness"
+      ],
+      "source_paths": [
+        "/private/tmp/halo-krupa-repair-v3-portable-rijo7u0k/source/controls_repair_v3_portable.py"
+      ],
+      "source_sha256": "a2eccbd3884c84495a23b82936fa2cf832de003103c30d988211acb1cb3a427b"
+    }
+  ],
+  "interpretation": [
+    "Root mapper005 source/failure is preserved. Its preflight failed safely with22 emitted observations, not a complete128-candidate result; no root005 copy followed. Corrected metadata witness index4959 is physicalL4960 FileChange; initial shape-only001 examined precedingL4959 and remains explicitly limited.",
+    "Root mapper006 adds finite FileChange text carriers; original rules and128 expected set remain.52 fabricated groups and peer review passed, but actual006 preflight failed after25 emitted observations at protected zero-based record4967/physical4968; callback failure led to scanner-9 with zero stderr, no006 copy. Failure is preserved, all128 unresolved; no copy follows this archive.",
+    "Krupa handoff includes source/count/ordinal metadata only. Initial full-v4 rebuild and raw-global redactor are preserved as rejected/shelved approaches; they are not endorsed for future snapshots. Repairv1/v2 failures and corrected falsifiers, v3 review/control replay and no-write authorization are preserved.",
+    "Krupa005 to006 image-only repair receipts report4594 records and exactly twoL628 omissions. Paired audittrue/script exits0 do not retroactively pass the original wrapperacceptfalse: its identical-line count includes one trailing LF segment per file. The separate interpretation explains the exact five-segment mismatch without rewriting receipts.",
+    "Original pre-sed executed wrapper bytes remain unavailable. A labeled pre-sed reconstruction was supplied in515 and is included with its static-only review; root reports the only diff is the ARGS line22 matching the claimed fix. The reconstruction review was static only; root/reviewer did not execute it. Previously disclosed unauthorized replay is not erased, and exact original execution provenance is not independently established. No private Windows JSONL body replay was performed by reviewer.",
+    "Teammate executable-specific denial/control evidence and earlier scan counts are retained qualifications, not a fresh universal network/privacy certificate. No actual candidate values, private native/event JSONL, auth, binary, images or ZIP bodies are included. No public-release or zero-finding claim.",
+    "Supplied/labeled pre-sed reconstruction and its static-only review are included; original executed pre-sed bytes remain unavailable. Only final Krupa006 scan receipt is pending/excluded; no missing scan success is inferred."
+  ],
+  "prior_archives_unchanged": {
+    "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/profile002-trace-analysis-001/index.json": "ac1ea2b67bc121ad0e0d4438a207c65f754af294dad0dc51a8a928aeee511410"
+  },
+  "run_id": "trajectory-followup-reviews-001",
+  "schema": 1,
+  "scope": "Exact frozen allowlisted source and bounded CPU metadata only; raw-byte dedup retains every source alias.",
+  "source_plan_sha256": "b5bb92ae6c26bb03f64dba1d7c72fae6175d14f615d871a3ef91526b9c5ae282",
+  "status": "private_mapping_and_teammate_repair_followup_not_public_release",
+  "totals": {
+    "external_reference_aliases": 0,
+    "gzip_bytes": 175623,
+    "payloads": 88,
+    "source_bytes": 575403,
+    "source_path_aliases": 104
+  },
+  "verification": {
+    "gzip_filename": "",
+    "gzip_mtime": 0,
+    "known_fabricated_source_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    },
+    "pattern_scope": "Correctly escaped byte regexes with fabricated positive/negative controls; no universal secret-free/privacy certificate.",
+    "source_aliases_exact": true,
+    "targeted_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    },
+    "unexpected_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    }
+  }
+}

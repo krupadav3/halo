@@ -1,0 +1,139 @@
+{
+  "status": "root_independent_actual_archive_bytes_passed",
+  "scope": "Every gzip/header/rawhash/size/sourcealias/exactset and all externalpriorrefs reverified; nine controlled regexes replayed against every rawalias. No native session/trace/model/data/pickle/auth bodies included.",
+  "archives": [
+    {
+      "name": "profile002-trace-targets-001",
+      "index_sha256": "53a981ddacc29a65cb8d91a289ae2e54bf9287628d8f05bfb249342b8f6b872b",
+      "payloads": 30,
+      "aliases": 41,
+      "external_aliases": 7,
+      "stored_bytes": 114269,
+      "targeted_counts": {
+        "modal": 0,
+        "baseten": 0,
+        "hf": 0,
+        "openai": 0,
+        "github": 0,
+        "aws_access_id": 0,
+        "pem_private_key": 0,
+        "bearer_value": 0,
+        "swarm_or_jwt": 0
+      },
+      "known_fabricated_counts": {
+        "modal": 0,
+        "baseten": 0,
+        "hf": 0,
+        "openai": 0,
+        "github": 0,
+        "aws_access_id": 0,
+        "pem_private_key": 0,
+        "bearer_value": 0,
+        "swarm_or_jwt": 0
+      }
+    },
+    {
+      "name": "profiler-html-guard-tests-001-003",
+      "index_sha256": "c1afc039cac6f10dc576678b7017fa626995528f65a92e12ef0358682b18f22a",
+      "payloads": 131,
+      "aliases": 242,
+      "external_aliases": 0,
+      "stored_bytes": 1454729,
+      "targeted_counts": {
+        "modal": 0,
+        "baseten": 0,
+        "hf": 0,
+        "openai": 0,
+        "github": 0,
+        "aws_access_id": 0,
+        "pem_private_key": 0,
+        "bearer_value": 0,
+        "swarm_or_jwt": 0
+      },
+      "known_fabricated_counts": {
+        "modal": 0,
+        "baseten": 0,
+        "hf": 0,
+        "openai": 0,
+        "github": 0,
+        "aws_access_id": 0,
+        "pem_private_key": 0,
+        "bearer_value": 0,
+        "swarm_or_jwt": 0
+      }
+    },
+    {
+      "name": "profiling-followup-supplement-001",
+      "index_sha256": "e33b0856221a5272a8c1af428263c549ff54e82f5789d31e916b62790190d39e",
+      "payloads": 49,
+      "aliases": 60,
+      "external_aliases": 5,
+      "stored_bytes": 182925,
+      "targeted_counts": {
+        "modal": 0,
+        "baseten": 0,
+        "hf": 0,
+        "openai": 0,
+        "github": 0,
+        "aws_access_id": 0,
+        "pem_private_key": 1,
+        "bearer_value": 0,
+        "swarm_or_jwt": 0
+      },
+      "known_fabricated_counts": {
+        "aws_access_id": 0,
+        "baseten": 0,
+        "bearer_value": 0,
+        "github": 0,
+        "hf": 0,
+        "modal": 0,
+        "openai": 0,
+        "pem_private_key": 1,
+        "swarm_or_jwt": 0
+      }
+    },
+    {
+      "name": "trajectory-followup-reviews-001",
+      "index_sha256": "ed0e2272e466e8defb2b9d90bf5e147ba68eaafa85d822824a978f9f66772691",
+      "payloads": 88,
+      "aliases": 104,
+      "external_aliases": 0,
+      "stored_bytes": 233104,
+      "targeted_counts": {
+        "modal": 0,
+        "baseten": 0,
+        "hf": 0,
+        "openai": 0,
+        "github": 0,
+        "aws_access_id": 0,
+        "pem_private_key": 0,
+        "bearer_value": 0,
+        "swarm_or_jwt": 0
+      },
+      "known_fabricated_counts": {
+        "aws_access_id": 0,
+        "baseten": 0,
+        "bearer_value": 0,
+        "github": 0,
+        "hf": 0,
+        "modal": 0,
+        "openai": 0,
+        "pem_private_key": 0,
+        "swarm_or_jwt": 0
+      }
+    }
+  ],
+  "total_stored_bytes": 1985027,
+  "limit": "KnownonePEMheader under source1296 fixture retained; no unexpected pattern match; not universalprivacycertificate.",
+  "root_source_reviews": {
+    "initial_archives": "73b65027a2f64724e7379b38306e54f3354d36341133b4f3fc3295ae9ae2628d",
+    "supplement": "e684b15df7412169b6c08c16d63d44e366e30b488876e7ccfd6cc567272680b0"
+  },
+  "independent_evidence_audits": {
+    "profiler_CPU003": "2a8185cd92e1f607233db536ae14f4c6514e2aee469c7db9e1041193dd7e36cc",
+    "census": "6919952071eda57abd5bae05e5ba195f17403bc38fb318036857389d44b9235c",
+    "two_archive_checkpoint_only": "37427d4770798395e87e0cadf3eb1d7b9eecaa3ca7c9a43c0291b35e12bfcdbc"
+  },
+  "review_boundary": "Root independently checked all four current archives and their inputs. Fresh peer37427 covers firsttwoarchives and its ledger snapshot only; laterauxiliary bytes are covered by rootreview, not silently attributed to that peer.",
+  "selected_runtime_and_manifest": "No new Halo/runtime/kit/dependency/manifest/description changes in this checkpoint; profilerfix0ba6ac67 stays on separate privatebranch."
+}

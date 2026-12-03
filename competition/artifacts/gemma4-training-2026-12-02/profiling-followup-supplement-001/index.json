@@ -1,0 +1,784 @@
+{
+  "excluded": [
+    "All native/event JSONL or private export bodies",
+    "All bundles/ZIP/images/executable binaries/raw traces/pickles/model/data/cache/auth/finding values",
+    "Full team-message transcripts and arbitrary runtime metadata",
+    "Unprovided/pending receipts listed separately"
+  ],
+  "external_source_references": [
+    {
+      "prior_file": "executed-payload/analyze.py.gz",
+      "prior_gzip_sha256": "356a3b73c04f72f6d9f49a61ec1c205b9a40b58d4ad597ced4b7c9dc02f7f7eb",
+      "prior_index_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/profile002-trace-analysis-001/index.json",
+      "prior_index_sha256": "ac1ea2b67bc121ad0e0d4438a207c65f754af294dad0dc51a8a928aeee511410",
+      "source_bytes": 16951,
+      "source_category": "Exact executed frozen CPU packet",
+      "source_path": "/tmp/halo-profile002-grad-census-001-prepared/payload/analyze.py",
+      "source_sha256": "f3041d07e19d11f3ff838cf8d209e38ce28aa1f19a94bc47edb8c0b4bec9e9a6"
+    },
+    {
+      "prior_file": "run/inputs.json.gz",
+      "prior_gzip_sha256": "600510463199b1d6a69a1273d5bef8215aa9c1e94c7ef93c4fd0c3369bb4b6a1",
+      "prior_index_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/profile002-trace-analysis-001/index.json",
+      "prior_index_sha256": "ac1ea2b67bc121ad0e0d4438a207c65f754af294dad0dc51a8a928aeee511410",
+      "source_bytes": 954,
+      "source_category": "Exact executed frozen CPU packet",
+      "source_path": "/tmp/halo-profile002-grad-census-001-prepared/payload/inputs.json",
+      "source_sha256": "846c8d8e888f6b999a466068aaf90be031d5c3631e6a4d350cfcf72cebfd0e1f"
+    },
+    {
+      "prior_file": "run/inputs.json.gz",
+      "prior_gzip_sha256": "600510463199b1d6a69a1273d5bef8215aa9c1e94c7ef93c4fd0c3369bb4b6a1",
+      "prior_index_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/profile002-trace-analysis-001/index.json",
+      "prior_index_sha256": "ac1ea2b67bc121ad0e0d4438a207c65f754af294dad0dc51a8a928aeee511410",
+      "source_bytes": 954,
+      "source_category": "Exact terminal CPU census retained metadata",
+      "source_path": "/tmp/halo-profile002-grad-census-001/inputs.json",
+      "source_sha256": "846c8d8e888f6b999a466068aaf90be031d5c3631e6a4d350cfcf72cebfd0e1f"
+    },
+    {
+      "prior_file": "executed-payload/analyze.py.gz",
+      "prior_gzip_sha256": "356a3b73c04f72f6d9f49a61ec1c205b9a40b58d4ad597ced4b7c9dc02f7f7eb",
+      "prior_index_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/profile002-trace-analysis-001/index.json",
+      "prior_index_sha256": "ac1ea2b67bc121ad0e0d4438a207c65f754af294dad0dc51a8a928aeee511410",
+      "source_bytes": 16951,
+      "source_category": "Reviewed census source packet",
+      "source_path": "/tmp/halo-profile002-grad-census-001-src/analyze.py",
+      "source_sha256": "f3041d07e19d11f3ff838cf8d209e38ce28aa1f19a94bc47edb8c0b4bec9e9a6"
+    },
+    {
+      "prior_file": "run/inputs.json.gz",
+      "prior_gzip_sha256": "600510463199b1d6a69a1273d5bef8215aa9c1e94c7ef93c4fd0c3369bb4b6a1",
+      "prior_index_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/profile002-trace-analysis-001/index.json",
+      "prior_index_sha256": "ac1ea2b67bc121ad0e0d4438a207c65f754af294dad0dc51a8a928aeee511410",
+      "source_bytes": 954,
+      "source_category": "Reviewed census source packet",
+      "source_path": "/tmp/halo-profile002-grad-census-001-src/inputs.json",
+      "source_sha256": "846c8d8e888f6b999a466068aaf90be031d5c3631e6a4d350cfcf72cebfd0e1f"
+    }
+  ],
+  "files": [
+    {
+      "file": "audit-and-source/halo-aggregate-l2-falsifier-protocol.json.gz",
+      "gzip_bytes": 7768,
+      "gzip_sha256": "7c6de9869923affdfa0cecdc6f8a1e9c6bea2cd45400d9facbf4a5d3012a6594",
+      "source_bytes": 18013,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-aggregate-l2-falsifier-protocol.json"
+      ],
+      "source_sha256": "1104703f28997cf2da6d0ec3734d98052ce672ca94e41ab8d355c82af0e116c7"
+    },
+    {
+      "file": "audit-and-source/halo-archive-guard-and-targets001.py.gz",
+      "gzip_bytes": 3898,
+      "gzip_sha256": "5b8576040e90dc747379301c932feb14480c3b924e38a65ba5e2659cc862a4c8",
+      "source_bytes": 11253,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-archive-guard-and-targets001.py"
+      ],
+      "source_sha256": "1296d04d45f0575c1c74ac6a6bd2b5b34a6e41f0e5c3bfe94114eae6d8db1f72"
+    },
+    {
+      "file": "audit-and-source/halo-checkpoint-current-history-size.json.gz",
+      "gzip_bytes": 535,
+      "gzip_sha256": "064365ebbff2de230fc657854c83d4a39c14f26fc2027edd5ab1f5db13c7dbd5",
+      "source_bytes": 916,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-checkpoint-current-history-size.json"
+      ],
+      "source_sha256": "ae16619f34fb995dc727173266ac701b1ee2e4ce59a4cbe88903754c4bfe908a"
+    },
+    {
+      "file": "audit-and-source/halo-checkpoint-current-history-size.py.gz",
+      "gzip_bytes": 1490,
+      "gzip_sha256": "fe0ad29c5a11c6dd64e2547ede793238f57a7941a1b92ae1b65c885aac945ee1",
+      "source_bytes": 3231,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-checkpoint-current-history-size.py"
+      ],
+      "source_sha256": "519cbcce6fb91cbfcc752d88cb99f22c9f098bab7c6c009b55cfa4ed6b9bcecb"
+    },
+    {
+      "file": "audit-and-source/halo-checkpoint-selected-history-size.json.gz",
+      "gzip_bytes": 589,
+      "gzip_sha256": "2b4c7c3d3f885964f45f9adbebd2f6036eff60ef234ddb69ed2bbd65cd13ca76",
+      "source_bytes": 1002,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-checkpoint-selected-history-size.json"
+      ],
+      "source_sha256": "03baacf0affd895c8a0bee4bd14c91a54f4fc48eeb5823b4b89759f0d03f1145"
+    },
+    {
+      "file": "audit-and-source/halo-checkpoint-selected-history-size.py.gz",
+      "gzip_bytes": 1538,
+      "gzip_sha256": "358813b5c9b231f8ee63e4f205edfe008bda584264632b792e6af707122ea088",
+      "source_bytes": 3327,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-checkpoint-selected-history-size.py"
+      ],
+      "source_sha256": "005fca8ee98cf1490217bfe809b562811c9d76f6fc4fb377e85166e96bdc2185"
+    },
+    {
+      "file": "audit-and-source/halo-followup-archive-initial-dryrun-failure.json.gz",
+      "gzip_bytes": 680,
+      "gzip_sha256": "e7121def358f34d4e0545838861ec083785f3799df8cbf3005befd5877745fed",
+      "source_bytes": 1153,
+      "source_categories": [
+        "Preserved actual failed initial dryrun; normalized count-only tool observation"
+      ],
+      "source_paths": [
+        "/tmp/halo-followup-archive-initial-dryrun-failure.json"
+      ],
+      "source_sha256": "c7b36ff5bea6596b12f38d847f4acc9aa7126c2939d0692116179c7312332911"
+    },
+    {
+      "file": "audit-and-source/halo-guard-and-targets-archive-handoff.json.gz",
+      "gzip_bytes": 1395,
+      "gzip_sha256": "1c8e670b39a6771c2c7feacd747317c776f8acd25a4284b47e0e151cd1dc93f4",
+      "source_bytes": 3386,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-guard-and-targets-archive-handoff.json"
+      ],
+      "source_sha256": "2656f1417372658914a506a3b7d45d5a53c9bc9f809dbd42bfa15b9ce6b79a0e"
+    },
+    {
+      "file": "audit-and-source/halo-guard-and-targets-archive-plan.json.gz",
+      "gzip_bytes": 13316,
+      "gzip_sha256": "6a5ed803936d44e738ac198054882438aa0044ab86d26ada33de63a33c11017e",
+      "source_bytes": 104397,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-guard-and-targets-archive-plan.json"
+      ],
+      "source_sha256": "945675995fa01ccd3a8efa44a8562ef5fae435eab379eeba5ef621051e646e37"
+    },
+    {
+      "file": "audit-and-source/halo-guard-and-targets-archive-root-actual-review.json.gz",
+      "gzip_bytes": 361,
+      "gzip_sha256": "87d2eb6fcdf73b1ecb0771d65d3f5cb546747d86369747872e1557ef28e646be",
+      "source_bytes": 646,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-guard-and-targets-archive-root-actual-review.json"
+      ],
+      "source_sha256": "cf1377a5967f73d6e4979b3f1f017022cd5e45248ea2a879a2ee0eb2c7daa11d"
+    },
+    {
+      "file": "audit-and-source/halo-guard-and-targets-archive-root-source-review.json.gz",
+      "gzip_bytes": 676,
+      "gzip_sha256": "40eda7d88b3c3c6530afd18ea0fdadf3c5efa27cc8ca623043f20e98bbf6ed45",
+      "source_bytes": 1130,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-guard-and-targets-archive-root-source-review.json"
+      ],
+      "source_sha256": "73b65027a2f64724e7379b38306e54f3354d36341133b4f3fc3295ae9ae2628d"
+    },
+    {
+      "file": "audit-and-source/halo-guard-and-targets-archive-written-001.json.gz",
+      "gzip_bytes": 745,
+      "gzip_sha256": "85a92adb8746faa460f7962d029d35ee955840f2120ec511ebeab1768d2cc0bf",
+      "source_bytes": 1442,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-guard-and-targets-archive-written-001.json"
+      ],
+      "source_sha256": "25ae3797384f83d79af30c7a7a1e5af0c6f207f78ac97c1c9256a3547a869082"
+    },
+    {
+      "file": "audit-and-source/halo-guard-targets-checkpoint-actual-counts.json.gz",
+      "gzip_bytes": 512,
+      "gzip_sha256": "df9f69d0810bc7f2ff3ff53714002864dc95b49f572cdc237eda98f4b10a892a",
+      "source_bytes": 2632,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-guard-targets-checkpoint-actual-counts.json"
+      ],
+      "source_sha256": "3d7090032e8df6803b63ed60265cffb3081104ca06440f9bfa89af00aee2fb30"
+    },
+    {
+      "file": "audit-and-source/halo-guard-targets-checkpoint-independent-review.json.gz",
+      "gzip_bytes": 3346,
+      "gzip_sha256": "6eeaa2310ee6d6b34a15cd14f2cf1120b673881d8d5d5944ed68de5fff709bf6",
+      "source_bytes": 10049,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-guard-targets-checkpoint-independent-review.json"
+      ],
+      "source_sha256": "37427d4770798395e87e0cadf3eb1d7b9eecaa3ca7c9a43c0291b35e12bfcdbc"
+    },
+    {
+      "file": "audit-and-source/halo-guard-targets-independent-size-check.json.gz",
+      "gzip_bytes": 9171,
+      "gzip_sha256": "5e9e5667265d6250a25d0862c6654dc9f2404c94156751137d31c9cf34e42610",
+      "source_bytes": 41671,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-guard-targets-independent-size-check.json"
+      ],
+      "source_sha256": "bf439b1fa37e67e8b65898dc196202948efa35a8a2ef42647b81d50224597635"
+    },
+    {
+      "file": "audit-and-source/halo-guard-targets-independent-size-check.py.gz",
+      "gzip_bytes": 1142,
+      "gzip_sha256": "ca19d9f92f079e527ce5f38c3234fb8f79398cd264bd1b420eeb71b832f9261f",
+      "source_bytes": 2167,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-guard-targets-independent-size-check.py"
+      ],
+      "source_sha256": "8bdd60237318a25b0011f539b7a40a05f965f944a41347d4d378e80bc1f70702"
+    },
+    {
+      "file": "audit-and-source/halo-guard-targets-readonly-archive-check.json.gz",
+      "gzip_bytes": 734,
+      "gzip_sha256": "edbeadc350c08c5326f655b9b6e382c9f7c75080e68ace0adf708733973b6476",
+      "source_bytes": 2194,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-guard-targets-readonly-archive-check.json"
+      ],
+      "source_sha256": "8a685d7fa83f09c63e681849a2dab146bafdf9a886c221656c651782558919ce"
+    },
+    {
+      "file": "audit-and-source/halo-guard-targets-readonly-archive-check.py.gz",
+      "gzip_bytes": 1401,
+      "gzip_sha256": "5701910a3a6501251a5693d430e018721bca075e3696c8043b0a7f50a5959086",
+      "source_bytes": 3210,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-guard-targets-readonly-archive-check.py"
+      ],
+      "source_sha256": "57f8c58b606d456a4843517586d43a8cf4e5f621fe09ea5e2de44263830cf477"
+    },
+    {
+      "file": "audit-and-source/halo-modal-apps-after-grad-census001.json.gz",
+      "gzip_bytes": 502,
+      "gzip_sha256": "e9c040c49d28bfcb7dd31a4ef02645320081ae8ab9fbdafe47941aa3a4a3b70e",
+      "source_bytes": 1872,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-modal-apps-after-grad-census001.json"
+      ],
+      "source_sha256": "2769629c9ce755e1727778f7ffdbbab57c450a8806f7ff3403326150abbe7e87"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-grad-census-001-controls.json.gz",
+      "gzip_bytes": 846,
+      "gzip_sha256": "97569dc31c158ceccc2cd4cce7c39579f4522786d9227e7f31ce8138177d0ece",
+      "source_bytes": 1762,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes",
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census-001-controls.json",
+        "/tmp/halo-profile002-grad-census-001-root-controls.json"
+      ],
+      "source_sha256": "36144950d2b4be39beda5a310f6f6cef1f215ea36b933f54149823cc7c690a40"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-grad-census-001-controls.py.gz",
+      "gzip_bytes": 3013,
+      "gzip_sha256": "823a51835ae280c41c4a31dd3fae886d1e71920ff2c64068e594897c067960be",
+      "source_bytes": 8607,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census-001-controls.py"
+      ],
+      "source_sha256": "0e7cd8719390c49cb8bfef19e71a8b26de183daf493ef3ef966b8f6f0ec36562"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-grad-census-001-handoff.json.gz",
+      "gzip_bytes": 1229,
+      "gzip_sha256": "e9eb3fa4d35141b1c5f1871e8e11ed1e1f8a11c8ba8a8f68099599666d3622ec",
+      "source_bytes": 2708,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census-001-handoff.json"
+      ],
+      "source_sha256": "c4dc0af3e38686581e24c47c7b10f18a0d089a9f8d807bf02d43495f02a32782"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-grad-census-001-reuse.diff.gz",
+      "gzip_bytes": 15368,
+      "gzip_sha256": "5d8e2f378934c10c8358a3287728fd1257847de244af6a93bac0c0f1f40895c8",
+      "source_bytes": 46396,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census-001-reuse.diff"
+      ],
+      "source_sha256": "f5f578f34088165ac972372f7331e533dd448a5aeaf949d113206f6aa9e39fee"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-grad-census-001-root-final-run-review.json.gz",
+      "gzip_bytes": 405,
+      "gzip_sha256": "f0afd2478f698a5e3a05f110e4888224d0dc6a6ca1da88f8d7f51ba17f69fd4e",
+      "source_bytes": 766,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census-001-root-final-run-review.json"
+      ],
+      "source_sha256": "105db04aa2522d84adeac9cda49fdcd1bac7d98f854598eb1f2846ac00bd4f29"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-grad-census-001-root-source-review.json.gz",
+      "gzip_bytes": 1483,
+      "gzip_sha256": "670fd0012b1fd79569464db9e69f138d4d10576185736fda10bd0f856f380412",
+      "source_bytes": 2851,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census-001-root-source-review.json"
+      ],
+      "source_sha256": "196e2613d9c9f727e5ad5bc99bdd6ced0f9176c9aec263f6f1979d7d888401e3"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-grad-census-001-static-review.json.gz",
+      "gzip_bytes": 909,
+      "gzip_sha256": "e2fb8608a792d8b1e06067f4d3afb796a85825415eb9b3b180f8dba8e6c8ca3e",
+      "source_bytes": 1915,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census-001-static-review.json"
+      ],
+      "source_sha256": "cbe77f33b2e6d0b978e06abf51096c067bb442b4daa49309bb47bbcef8abf089"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-grad-census001-console.json.gz",
+      "gzip_bytes": 1626,
+      "gzip_sha256": "80c603468367a3687c5b3a8b785a0e213df01d086475fb2ecc55b903b0e72517",
+      "source_bytes": 3364,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census001-console.json"
+      ],
+      "source_sha256": "d9545589dc42613b7442e9c524e8ffc12cec4750c330cac929248a280db425ae"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-grad-census001-console.stderr.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes",
+        "Exact terminal CPU census retained metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census001-console.stderr",
+        "/tmp/halo-profile002-grad-census-001/sandbox.stderr.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-grad-census001-independent-audit.json.gz",
+      "gzip_bytes": 3606,
+      "gzip_sha256": "895b0b8765313e0bb6f1d71b8fd0b5437376b8af2bf0f7f91d8ef672eb98d58d",
+      "source_bytes": 7943,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census001-independent-audit.json"
+      ],
+      "source_sha256": "6919952071eda57abd5bae05e5ba195f17403bc38fb318036857389d44b9235c"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-grad-norm-opportunity-audit.json.gz",
+      "gzip_bytes": 7209,
+      "gzip_sha256": "4d36d50a6b63ed089b18dcd129f3f5e04aa2f646b9be5669b66f40f44a62a5db",
+      "source_bytes": 21960,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-norm-opportunity-audit.json"
+      ],
+      "source_sha256": "467a6edd2112dd78e0b9c418cc9699cf7b6f8306abc319a1ca97c685230447c6"
+    },
+    {
+      "file": "audit-and-source/halo-torch211-ForeachReduceOp.cu.gz",
+      "gzip_bytes": 5049,
+      "gzip_sha256": "8edebba648f9f2ad37125776eee9c3155c29e2f814092a37c611af9174f70449",
+      "source_bytes": 23956,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-torch211-ForeachReduceOp.cu"
+      ],
+      "source_sha256": "ad3da201ad9ed92f69abf6a4482c4982baf42df34d842af5d3bdfdbec101f21f"
+    },
+    {
+      "file": "audit-and-source/halo-torch211-ForeachUtils.h.gz",
+      "gzip_bytes": 3657,
+      "gzip_sha256": "edb317d253dbf9b7567992711d6edf1f85f225af5a74f64016938baf7167531b",
+      "source_bytes": 14102,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-torch211-ForeachUtils.h"
+      ],
+      "source_sha256": "04d26cd668567d9ef99f1989afa477f140ed5997495da29685a01c77dc122b3b"
+    },
+    {
+      "file": "audit-and-source/halo-torch211-MultiTensorApply.cuh.gz",
+      "gzip_bytes": 2891,
+      "gzip_sha256": "ac96aac1e3f2e1ab4248515459e139ee536572a4432cb9110824f1265dcd8549",
+      "source_bytes": 13935,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-torch211-MultiTensorApply.cuh"
+      ],
+      "source_sha256": "8842882c3b7bfc9400fd44e973c16abc7f8278fdd5db8cbd5f31caf68461d83a"
+    },
+    {
+      "file": "audit-and-source/halo-torch211-profiler-collection.cpp.gz",
+      "gzip_bytes": 15897,
+      "gzip_sha256": "054058e83f78e20ee4894231de694de67e59f4d24f7547bedd3aaaf941b8f05a",
+      "source_bytes": 59827,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-torch211-profiler-collection.cpp"
+      ],
+      "source_sha256": "05cfaab5c28cfa80027039a655e1935cedd612c441a7b2836b2064b824aa8bc5"
+    },
+    {
+      "file": "audit-and-source/halo-torch211-profiler-kineto.cpp.gz",
+      "gzip_bytes": 9876,
+      "gzip_sha256": "4c1f7a1f7e1d141b49de685ab29b84ee824236a975fe03f945f9bf720beecf70",
+      "source_bytes": 41000,
+      "source_categories": [
+        "Census44 controls/reviews, public-source proof, opportunity design, prior archive evidence and distinct size scopes"
+      ],
+      "source_paths": [
+        "/tmp/halo-torch211-profiler-kineto.cpp"
+      ],
+      "source_sha256": "73791a2d3d27bdeedd3643c9ac4ab12d48fb3d2438c2ebf87badfa5b29522849"
+    },
+    {
+      "file": "executed-payload/census.py.gz",
+      "gzip_bytes": 3363,
+      "gzip_sha256": "f2bf9120594787585f7890e0b4e8be7c2f2c10a51c41e78a435e33ddc98b6c1a",
+      "source_bytes": 10176,
+      "source_categories": [
+        "Exact executed frozen CPU packet",
+        "Reviewed census source packet"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census-001-prepared/payload/census.py",
+        "/tmp/halo-profile002-grad-census-001-src/census.py"
+      ],
+      "source_sha256": "77898ee758d634a56d45610be009b480646e611150cf363dd3304c10b209ca4f"
+    },
+    {
+      "file": "executed-payload/controller.py.gz",
+      "gzip_bytes": 5146,
+      "gzip_sha256": "3ed40c1b5f5a7b9180c5380a866623445ef991ac566a15802e8e2af065fcb117",
+      "source_bytes": 16947,
+      "source_categories": [
+        "Exact executed frozen CPU packet",
+        "Reviewed census source packet"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census-001-prepared/payload/controller.py",
+        "/tmp/halo-profile002-grad-census-001-src/controller.py"
+      ],
+      "source_sha256": "c3976e4fc0c8e28da6e8fb12d0e8f77f486617d7d05f5368114710cc1a08564e"
+    },
+    {
+      "file": "executed-payload/owners.json.gz",
+      "gzip_bytes": 1021,
+      "gzip_sha256": "d6a2817f591b0aed999d37c7eb13ad7a952d71b30e3a0656240c4ea78d485875",
+      "source_bytes": 4498,
+      "source_categories": [
+        "Exact executed frozen CPU packet",
+        "Exact terminal CPU census retained metadata",
+        "Reviewed census source packet"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census-001-prepared/payload/owners.json",
+        "/tmp/halo-profile002-grad-census-001/owners.json",
+        "/tmp/halo-profile002-grad-census-001-src/owners.json"
+      ],
+      "source_sha256": "71261590cf88535c7f714528b73733b73952a43a6874a0aa3ac3751504a67ed9"
+    },
+    {
+      "file": "executed-payload/protocol.json.gz",
+      "gzip_bytes": 4796,
+      "gzip_sha256": "5b175e8ae828b29173aebb5074444afd10aabf78e2d91cf836c27302ffeea4f4",
+      "source_bytes": 10563,
+      "source_categories": [
+        "Exact executed frozen CPU packet",
+        "Reviewed census source packet"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census-001-prepared/payload/protocol.json",
+        "/tmp/halo-profile002-grad-census-001-src/protocol.json"
+      ],
+      "source_sha256": "6f1dca2c089c2f32e72282b23f947c54a79d00f389040ea7430afa64e1c89a2c"
+    },
+    {
+      "file": "executed-payload/source-manifest.json.gz",
+      "gzip_bytes": 1054,
+      "gzip_sha256": "838ab8503fbd170fa416a5374fc2d63215812fdb7aa33fd3f3652d6c50331421",
+      "source_bytes": 1797,
+      "source_categories": [
+        "Exact executed frozen CPU packet",
+        "Exact terminal CPU census retained metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census-001-prepared/payload/source-manifest.json",
+        "/tmp/halo-profile002-grad-census-001/source-manifest.json"
+      ],
+      "source_sha256": "414ba43265328f9a225f7db7d6fd74b72234afcd00f09e05f297df1ee0c58a2b"
+    },
+    {
+      "file": "executed-payload/torch-proof.json.gz",
+      "gzip_bytes": 605,
+      "gzip_sha256": "75d779ea7e8c14a28fc299b72f29dbbe99e9050b793550cf5ab61c5cb9230004",
+      "source_bytes": 1455,
+      "source_categories": [
+        "Exact executed frozen CPU packet",
+        "Exact terminal CPU census retained metadata",
+        "Reviewed census source packet"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census-001-prepared/payload/torch-proof.json",
+        "/tmp/halo-profile002-grad-census-001/torch-proof.json",
+        "/tmp/halo-profile002-grad-census-001-src/torch-proof.json"
+      ],
+      "source_sha256": "6cc52882c172b1478bbab6360261722c9e193b73b739ec63c48f31206f763026"
+    },
+    {
+      "file": "executed-payload/worker.py.gz",
+      "gzip_bytes": 3397,
+      "gzip_sha256": "ca8b656a037f8070e8d8a9168d2d3bffc8b40696b60b68d5a08ac2ff77a3b174",
+      "source_bytes": 9697,
+      "source_categories": [
+        "Exact executed frozen CPU packet",
+        "Reviewed census source packet"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census-001-prepared/payload/worker.py",
+        "/tmp/halo-profile002-grad-census-001-src/worker.py"
+      ],
+      "source_sha256": "8fcaff4d5ce66a03efa5f4a68fcb6de0b5ab7b4e5529bad5c3d2580ae8238a87"
+    },
+    {
+      "file": "run/artifacts.json.gz",
+      "gzip_bytes": 487,
+      "gzip_sha256": "b0f8fe38208143a3eaf5cabab7359f78065c658c8e22e3a38415e70d0736f554",
+      "source_bytes": 1008,
+      "source_categories": [
+        "Exact terminal CPU census retained metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census-001/artifacts.json"
+      ],
+      "source_sha256": "b1730aa05356dea419ad3fff3a3a7f171efbfadbd7c559189c1994ebfd77face"
+    },
+    {
+      "file": "run/controller.json.gz",
+      "gzip_bytes": 1566,
+      "gzip_sha256": "a2286ff43222aed45e88f8348745cacf18cd36fda89ce040338abe3e99d3b8ce",
+      "source_bytes": 3159,
+      "source_categories": [
+        "Exact terminal CPU census retained metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census-001/controller.json"
+      ],
+      "source_sha256": "188149c584b58425176b6e83ff308ad9a9244208c38f7ee11d2ec01355c53805"
+    },
+    {
+      "file": "run/preflight.json.gz",
+      "gzip_bytes": 397,
+      "gzip_sha256": "5bd5b749afc1ed020627ccecfa7569e694d99e09cac76b040537a48ebbccaa11",
+      "source_bytes": 606,
+      "source_categories": [
+        "Exact terminal CPU census retained metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census-001/preflight.json"
+      ],
+      "source_sha256": "a38da046bc5701aa6d2a33bdfcdd940ad689bfb17423a7e3922e0045f070f85f"
+    },
+    {
+      "file": "run/rank0.json.gz",
+      "gzip_bytes": 808,
+      "gzip_sha256": "b02cc8618fde8b5ff4e210f95d0d4a18bc5b86b56d791f1784345d8f59d4710a",
+      "source_bytes": 3554,
+      "source_categories": [
+        "Exact terminal CPU census retained metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census-001/rank0.json"
+      ],
+      "source_sha256": "b236ed680d383325b9a952455be2e642aac2e719fc6e789b2e2ffa1cd45abe76"
+    },
+    {
+      "file": "run/rank1.json.gz",
+      "gzip_bytes": 802,
+      "gzip_sha256": "31aa726193971116b6fe8b2b6a51fc2900766de7a2ef5e142cfd701088aea219",
+      "source_bytes": 3548,
+      "source_categories": [
+        "Exact terminal CPU census retained metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census-001/rank1.json"
+      ],
+      "source_sha256": "f2ef2ea01f2ee6093997bb7a86e9796d1e7775da676e31635809e2034a50352b"
+    },
+    {
+      "file": "run/result.json.gz",
+      "gzip_bytes": 731,
+      "gzip_sha256": "b52f3fdc60ff0e8046499ead4c51f7d44ae59c73a1a36e1364b589c5efebf57a",
+      "source_bytes": 1304,
+      "source_categories": [
+        "Exact terminal CPU census retained metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census-001/result.json"
+      ],
+      "source_sha256": "2ed2373627cfa640ac543e8ba4296645278929939b2acb6ffc32e49b3cb90d79"
+    },
+    {
+      "file": "run/sandbox.stdout.log.gz",
+      "gzip_bytes": 107,
+      "gzip_sha256": "e113fbcf964a4bf3aa79a8b834ee9548330d60c04c1a377f2588ee0153068374",
+      "source_bytes": 135,
+      "source_categories": [
+        "Exact terminal CPU census retained metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-grad-census-001/sandbox.stdout.log"
+      ],
+      "source_sha256": "fa9890b052a02d5ebdf398a198c2126a94da7f53c94d17aeeb995cc4cb3e206a"
+    }
+  ],
+  "interpretation": [
+    "Gradient census capture passed, but all12 fixed owners report missing_or_unsupported_tensorlist; no ordered descriptors exported. It does not support a faithful synthetic norm workload, tensor-count inference or new optimization result.",
+    "This folder concerns the failed GPUprofile002 traces only. Original profile002 remains failed for its optional HTML contract and missing original post-source/package checks. No raw trace or pickle bodies are archived.",
+    "Actual12 fixed owners and545/59 launch counts derive from prior exact targeted summaries. Packing constants and public concrete-input default are source facts; effective runtime flag/cause of unavailable tensor metadata remain unknown. Dtype/device/placement/storage offset/alignment/bucket identity are not directly observed.",
+    "Original guard/target archive-builder/source/reviews and selected-history versus all-local-ref size reports are preserved. Only selected submission ancestry belongs to the selected submission bound; separate all-ref aggregate report exceeds100MB and must not be conflated with it.",
+    "Published runtime cap is not an invoice or wallet balance. No GPU/new training/performance gain or benchmark promotion follows.",
+    "Supplied/labeled pre-sed reconstruction and its static-only review are included; original executed pre-sed bytes remain unavailable. Only final Krupa006 scan receipt is pending/excluded; no missing scan success is inferred.",
+    "Initial supplemental dryrun failed on one known fabricated PEM-header literal in exact archivebuilder001 source1296d04d. Count-only failure is included; exact reconstructed first-source bytes remain separately under/tmp, excluded from this archive to avoid duplicating another literal detector control. Successor raw match1/known-control1/unexpected0 are disclosed; no blanket zero-match claim."
+  ],
+  "prior_archives_unchanged": {
+    "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/profile002-trace-analysis-001/index.json": "ac1ea2b67bc121ad0e0d4438a207c65f754af294dad0dc51a8a928aeee511410"
+  },
+  "run_id": "profiling-followup-supplement-001",
+  "schema": 1,
+  "scope": "Exact frozen allowlisted source and bounded CPU metadata only; raw-byte dedup retains every source alias.",
+  "source_plan_sha256": "b5bb92ae6c26bb03f64dba1d7c72fae6175d14f615d871a3ef91526b9c5ae282",
+  "status": "CPU_census_capture_passed_metadata_unusable_no_training_gain",
+  "totals": {
+    "external_reference_aliases": 5,
+    "gzip_bytes": 147163,
+    "payloads": 49,
+    "source_bytes": 533230,
+    "source_path_aliases": 60
+  },
+  "verification": {
+    "gzip_filename": "",
+    "gzip_mtime": 0,
+    "known_fabricated_source_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 1,
+      "swarm_or_jwt": 0
+    },
+    "pattern_scope": "Correctly escaped byte regexes with fabricated positive/negative controls; no universal secret-free/privacy certificate.",
+    "source_aliases_exact": true,
+    "targeted_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 1,
+      "swarm_or_jwt": 0
+    },
+    "unexpected_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    }
+  }
+}

@@ -1,0 +1,1975 @@
+{
+  "excluded": [
+    "All base.bundle and other Git bundles",
+    "Raw trace.gz and memory pickle/HTML bodies",
+    "Model/data/cache/native session/finding/auth bodies",
+    "Compiled bytecode and archive-builder source"
+  ],
+  "external_source_references": [],
+  "files": [
+    {
+      "file": "audit-and-source/halo-modal-apps-after-profiler-guard-tests001.json.gz",
+      "gzip_bytes": 442,
+      "gzip_sha256": "5ed6b73dac8a793398f9f95e63939793dd5274d240680ce9007b1537cf84bb26",
+      "source_bytes": 1372,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-modal-apps-after-profiler-guard-tests001.json"
+      ],
+      "source_sha256": "592d18ed57ae0becf726ddd32c156dd59ba337b5000e62aec83c71ae7e03cc16"
+    },
+    {
+      "file": "audit-and-source/halo-modal-apps-after-profiler-guard-tests002.json.gz",
+      "gzip_bytes": 476,
+      "gzip_sha256": "7cd9767190f07ff8ec4c1d3ede1edac13bfd1d2b1d16cfb539ab128ca0d3b8c4",
+      "source_bytes": 1616,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-modal-apps-after-profiler-guard-tests002.json"
+      ],
+      "source_sha256": "b65dd8f017e3b8c5d074ba372c19cfe0420505645126274e6838b6bacee72afc"
+    },
+    {
+      "file": "audit-and-source/halo-modal-apps-after-profiler-guard-tests003.json.gz",
+      "gzip_bytes": 505,
+      "gzip_sha256": "76a7671c4c27168344aede04d033b2c52b06e623ebcb25aade87a703a94cadc3",
+      "source_bytes": 1867,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-modal-apps-after-profiler-guard-tests003.json"
+      ],
+      "source_sha256": "9a5b65cd95618a33d055cba8e78261535f7bd4f41924123ff996ed00569c9569"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-guard-doc-links.txt.gz",
+      "gzip_bytes": 75,
+      "gzip_sha256": "8dc3de003cd4995ec98c6018741f7f37d84cf2cdf781a7ea78e13a44e0a59f8e",
+      "source_bytes": 60,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-guard-doc-links.txt"
+      ],
+      "source_sha256": "8c84711f66ebc752cd2c14feffcaef6e4dc77642302336219a86ccb02c230dd9"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-guard-voice.txt.gz",
+      "gzip_bytes": 519,
+      "gzip_sha256": "4c672fafb1434e61901f9966e43c1443dfa51f492da7ce5578f83358b5f059fb",
+      "source_bytes": 1428,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-guard-voice.txt"
+      ],
+      "source_sha256": "c4efd170708d3d58255342a80b167091d6f8b1ca82e31c0c47090fb1ff00bf72"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-implementation-handoff.json.gz",
+      "gzip_bytes": 1857,
+      "gzip_sha256": "321beb09666ad81ad1838d2350219274f55e731f038c6811516097f8966e8ab3",
+      "source_bytes": 3877,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-implementation-handoff.json"
+      ],
+      "source_sha256": "3aaa3c220ee4588550cc20eb026ee2cc69de4377aba05ddad1ea416ebe15cfbc"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-root-static-review.json.gz",
+      "gzip_bytes": 1412,
+      "gzip_sha256": "f78c216ce78651f55a2b7f818a37d60bc0d1b2a983e4a7e0799cfab826188b1c",
+      "source_bytes": 2681,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-root-static-review.json"
+      ],
+      "source_sha256": "ab94af3060b26f4d4391b2cf53c15a19d30d148c42af2c67dd312ea995a0f448"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-test-before-format.py.gz",
+      "gzip_bytes": 3537,
+      "gzip_sha256": "868e77a98fb8c1ab33bce27e273edb4cf4034fea5e75bb76e0333086e2c02a74",
+      "source_bytes": 14029,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt",
+        "Exact prepared executed packet excluding bundle",
+        "Unrun original blocked packet",
+        "Unrun insufficient-public-cache packet",
+        "Reviewed source packet001"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-test-before-format.py",
+        "/tmp/halo-profiler-html-guard-tests-001-prepared/payload/guard-tests.py",
+        "/tmp/halo-profiler-html-guard-tests-001-before-containment-fix/guard-tests.py",
+        "/tmp/halo-profiler-html-guard-tests-001-before-tokenizer-seed/guard-tests.py",
+        "/tmp/halo-profiler-html-guard-tests-001-src/guard-tests.py"
+      ],
+      "source_sha256": "6b7c7458ccbae8dde1f01308dd8cf32752a446d77c43a3aef5e439abfae9b455"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests-001-containment-fix.diff.gz",
+      "gzip_bytes": 2855,
+      "gzip_sha256": "a2893f8299f715a4542830e3234561e1c28c7fdcba72449af98a7a45e13a5ec3",
+      "source_bytes": 7319,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001-containment-fix.diff"
+      ],
+      "source_sha256": "9546753a894967412e448dede0fa57384b73f9797b8c1afd346e9e5a6cbdc5ed"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests-001-handoff.json.gz",
+      "gzip_bytes": 1093,
+      "gzip_sha256": "2c4e956668b6bcc0a3edd57e100f0d136808be087606a3edc0267d17f33e95e1",
+      "source_bytes": 2241,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt",
+        "Unrun original blocked packet"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001-handoff.json",
+        "/tmp/halo-profiler-html-guard-tests-001-before-containment-fix/handoff.json"
+      ],
+      "source_sha256": "d1fb45b31a62e77a06393caf94bf56365a6f95069ed2444f982a112814397af5"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests-001-successor-handoff.json.gz",
+      "gzip_bytes": 1336,
+      "gzip_sha256": "a7e12e54e28563794ca4c089b445c57e1d55e18156c27aaeca5515a5a3da101c",
+      "source_bytes": 2755,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt",
+        "Unrun insufficient-public-cache packet"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001-successor-handoff.json",
+        "/tmp/halo-profiler-html-guard-tests-001-before-tokenizer-seed/successor-handoff.json"
+      ],
+      "source_sha256": "d35af6cd81d4662d9065f18f9bb0250dfbedad59fdc40603ef826abc3af6a7c3"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests-001-tokenizer-seed-handoff.json.gz",
+      "gzip_bytes": 1410,
+      "gzip_sha256": "73f5b084d2c39ca578a5fcfdc96194e5f378af3f050f4085c94456cb56aff983",
+      "source_bytes": 2981,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001-tokenizer-seed-handoff.json"
+      ],
+      "source_sha256": "c68d3df1efaac062ad57fb6cd66b92ac3f9ae6b714fc40d803c71c065216b353"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests-001-tokenizer-seed.diff.gz",
+      "gzip_bytes": 5696,
+      "gzip_sha256": "5eedaae61217a33727d19b6e9c7c34367428f4344364ed79cf7e4cf75a844961",
+      "source_bytes": 14754,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001-tokenizer-seed.diff"
+      ],
+      "source_sha256": "82a3330dbec11cf60148cdaf4e16ab1a8b9095710468056acdefe8f6a9e543a0"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests-002-focused.diff.gz",
+      "gzip_bytes": 3523,
+      "gzip_sha256": "bb0d571507bf01ca26b43037253af1da7c328c126cd90b45491d9896e11e410a",
+      "source_bytes": 7905,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002-focused.diff"
+      ],
+      "source_sha256": "e3654d407ddbd85d702ce3551bd8a3139065339f689b97a0daac8c15224049b6"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests-002-handoff.json.gz",
+      "gzip_bytes": 847,
+      "gzip_sha256": "cc4902510eb907831458d236e5a656d6e226db84ea449bbc6dde9688d8d1f1bf",
+      "source_bytes": 1729,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002-handoff.json"
+      ],
+      "source_sha256": "1f1bd475f2afa90dbd9e293849ed26cd827d60de2639574861f9dc0391efb1a2"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests-003-controls.py.gz",
+      "gzip_bytes": 1481,
+      "gzip_sha256": "f10fd65031d6f12365d181dfb08db3177b33069ea8df0e8ab692326f412180a6",
+      "source_bytes": 4207,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003-controls.py"
+      ],
+      "source_sha256": "43937861f59083129348abf47fbbcf4aaac6e466a409f5c812d1a92ee704ee77"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests-003-handoff.json.gz",
+      "gzip_bytes": 1568,
+      "gzip_sha256": "efa2ab41adb6ec48ebf78795bb6c57eab821d59445130b1207627d619f6d3133",
+      "source_bytes": 3996,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003-handoff.json"
+      ],
+      "source_sha256": "2bd8ae60e643d74cf24e98483a6b30a33a0d5d5423b70bff422bd032aa71dcce"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests-003-static-proof.json.gz",
+      "gzip_bytes": 279,
+      "gzip_sha256": "553a464b7e3783ef90aaf5422e7e62676efd7a5fffe13822dda2d9aeec645cd1",
+      "source_bytes": 429,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003-static-proof.json"
+      ],
+      "source_sha256": "6503103e014ad1cfd5b7db9488424d9c09adf4ececa1bca1c2623888e38592f6"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests-003.diff.gz",
+      "gzip_bytes": 14372,
+      "gzip_sha256": "29c7e7ddc57e0898d858787b83928868f3397bc5b38ab7fa38801a4aa1423e53",
+      "source_bytes": 44441,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003.diff"
+      ],
+      "source_sha256": "efb7b55b1c891e7cfaab5850114d9ccaad3b156dcf4e2c7fd43b64341f35305a"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests001-console.json.gz",
+      "gzip_bytes": 2347,
+      "gzip_sha256": "2807be3c7104c4b6f289809acbf5247a0d1341e02e2886d978c54d80aedb5b89",
+      "source_bytes": 5683,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests001-console.json"
+      ],
+      "source_sha256": "bcdee2468b6871a42222c2e1e3fcf78c9087d55a6319ef452403d967c3aa1432"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests001-independent-source-review.json.gz",
+      "gzip_bytes": 3152,
+      "gzip_sha256": "971bdfe1b37ccb99ce94e74e80786222dd2ffff0668fecf1a2334c84989bbdf2",
+      "source_bytes": 6369,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests001-independent-source-review.json"
+      ],
+      "source_sha256": "30636a4dde10d5e0c55893754810e738ac6b41e1bc3fe1e98930bfceb2a2d41b"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests001-live01.json.gz",
+      "gzip_bytes": 8280,
+      "gzip_sha256": "90d06181f7e961ea9cfe51aaf63bf1e190f57c105281a0e5359e88a4976975b6",
+      "source_bytes": 55715,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt",
+        "Exact final retained attempt001 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests001-live01.json",
+        "/tmp/halo-profiler-html-guard-tests-001/result.json"
+      ],
+      "source_sha256": "1b71fbb17070265e7f432b9034886830c46fd7220da4d174e5f5aacd2e194e79"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests001-root-actual-review.json.gz",
+      "gzip_bytes": 704,
+      "gzip_sha256": "29c58510544163d26f36e1a7f90a75cd90ac1bb83691b6ef7d7ce7db943047fc",
+      "source_bytes": 1147,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests001-root-actual-review.json"
+      ],
+      "source_sha256": "00edf925fe3a144f04fbef5f00682c8bab03ff5e276b40b954c8efe5f672b228"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests001-root-final-run-review.json.gz",
+      "gzip_bytes": 801,
+      "gzip_sha256": "34645f463dc9e41b31949f445a66b6ca16caab7207a3141960a22c71ef5f562f",
+      "source_bytes": 1356,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests001-root-final-run-review.json"
+      ],
+      "source_sha256": "25ced1f01aac35ef10b3dfeabc4dd279662bbe01931e5415a4c9e09ad650fbe9"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests001-root-source-review.json.gz",
+      "gzip_bytes": 1489,
+      "gzip_sha256": "bfa748433739bacba0739f1486cdb8f3bf3a7637d2006bfba114d9b7c730fa27",
+      "source_bytes": 2856,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests001-root-source-review.json"
+      ],
+      "source_sha256": "e20a40ffd2ab805c33baa1097f20db411a5a913b84b11ed924f1b67f38a4e395"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests002-console.json.gz",
+      "gzip_bytes": 2640,
+      "gzip_sha256": "835243659735ee29d0aa4cda95754b60d38fdf9dd5151aa7954e9d0e18cb4cab",
+      "source_bytes": 6251,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests002-console.json"
+      ],
+      "source_sha256": "56cc8df423f3a97b1fcc894b958b8be262f7da8b6ee10d06a1f206a3297a1fbd"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests002-conventions-live01.log.gz",
+      "gzip_bytes": 178,
+      "gzip_sha256": "35bee8242ab1004281a5b5ba1da00e6f385de600efcc923df8dbaf316ac2f17c",
+      "source_bytes": 1959,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests002-conventions-live01.log"
+      ],
+      "source_sha256": "68bad514b6b5ead54ad4081ccad927d2dcdc0855b19f7ab4117459014b5f3b1c"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests002-failure-diagnosis.json.gz",
+      "gzip_bytes": 4674,
+      "gzip_sha256": "ad2b904a766b9be42d65bb45220fbebeeaf63faf6ceb6a14c1f9cfba5556913c",
+      "source_bytes": 16002,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests002-failure-diagnosis.json"
+      ],
+      "source_sha256": "633970cf97cfff6a9ee37cedccff56323f8c52387c8998d0855a935f997f3636"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests002-independent-delta-review.json.gz",
+      "gzip_bytes": 1569,
+      "gzip_sha256": "9451f004e365191264026a5378e533659eb9e4b196062c20ad52953f40ca9e4b",
+      "source_bytes": 3020,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests002-independent-delta-review.json"
+      ],
+      "source_sha256": "100858053a729d086f02b70e39b67b4a0c58e024e6e28871c99d1744f10f5118"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests002-live01.json.gz",
+      "gzip_bytes": 8336,
+      "gzip_sha256": "9b83fd85bdba43fdcd1e10678d5528a5f90cebbb8aa871ea670dee991040cbb1",
+      "source_bytes": 56460,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests002-live01.json"
+      ],
+      "source_sha256": "4ad8b28a7fe8a0ba380368ad7c013ddccaa4ddc9ce3eb3068f78aaa5928f7fec"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests002-live02.json.gz",
+      "gzip_bytes": 8487,
+      "gzip_sha256": "268b8cbec0c77d4c4dbebd19aadd4621663aa7ff4615ed4424e62da5e0407d36",
+      "source_bytes": 58119,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests002-live02.json"
+      ],
+      "source_sha256": "e8c9837eb544753a649b2fe219c2b113d19f25ebf3a14dd08d1ab4d310c3c02a"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests002-live03.json.gz",
+      "gzip_bytes": 9162,
+      "gzip_sha256": "da5d879b8418ad0ca1760c366cc917a0d121a86563b885ca73ea17661c7111af",
+      "source_bytes": 67066,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt",
+        "Exact final retained attempt002 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests002-live03.json",
+        "/tmp/halo-profiler-html-guard-tests-002/result.json"
+      ],
+      "source_sha256": "ab7a96f17360ad6f1ed20e2aa3e516d7b644e1139aaa71ba8fea9c2b5e663b5f"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests002-root-actual-review.json.gz",
+      "gzip_bytes": 1279,
+      "gzip_sha256": "eba12ee2bd746390c0f80507959f585a1c475b2d7bb7fc739b4e5eb8b60fe286",
+      "source_bytes": 3285,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests002-root-actual-review.json"
+      ],
+      "source_sha256": "1abf7bc630c36c83fcd2ffb0fbaae2f952eda1270ed80cabe58d82ba0d3b655d"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests002-root-final-run-review.json.gz",
+      "gzip_bytes": 825,
+      "gzip_sha256": "1fa28a763eafeaa623fbd09ba237377229468206e63d06faa8dfd58555ca0d36",
+      "source_bytes": 1425,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests002-root-final-run-review.json"
+      ],
+      "source_sha256": "80183cd3f4a224f0d136027c403d64172f07948e2856f531803dff40dc1bc985"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests003-console.json.gz",
+      "gzip_bytes": 3235,
+      "gzip_sha256": "d3c162240660d8926d2a4c7505690a08ce9cbdc346cdd0ebc2fe381f95b548d4",
+      "source_bytes": 7519,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests003-console.json"
+      ],
+      "source_sha256": "f755b28f09656846c644950db4814e96a3ee0d1434ad3db0a7ddac09ccb48435"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests003-independent-audit.json.gz",
+      "gzip_bytes": 3083,
+      "gzip_sha256": "580bd8752e8dd55d832787efc994733445cc4a740c25d2bf9a809483e022d208",
+      "source_bytes": 7489,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests003-independent-audit.json"
+      ],
+      "source_sha256": "2a8185cd92e1f607233db536ae14f4c6514e2aee469c7db9e1041193dd7e36cc"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests003-live01.json.gz",
+      "gzip_bytes": 10102,
+      "gzip_sha256": "d449da3119e4beac237d7fcc3a806a9fb24b5d9a418159db44eaf09b04ce0215",
+      "source_bytes": 74263,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests003-live01.json"
+      ],
+      "source_sha256": "4955bae3004148b4694b9ca5f575e9d32a4fa17a94ee98723ff4d56a2a679290"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests003-root-XML-validation.json.gz",
+      "gzip_bytes": 313,
+      "gzip_sha256": "5b61035692d4d3397adbff75a6f7543e54479e63340a9eba78380724e91bee31",
+      "source_bytes": 416,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests003-root-XML-validation.json"
+      ],
+      "source_sha256": "b98ea734336f6a7791b250db63eec517c19a7c97ff0d85b060e82a5957f4128c"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests003-root-controls.json.gz",
+      "gzip_bytes": 256,
+      "gzip_sha256": "6b9d8d11cdc135d80eb3afc50f018afdfd2c862cc68bb5f10dbfe0e6f7284111",
+      "source_bytes": 585,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests003-root-controls.json"
+      ],
+      "source_sha256": "c61b393cb8ead9ac00029c6832d9a45d8470c8baf36ef5b10e1a4a7065eff8cc"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests003-root-final-run-review.json.gz",
+      "gzip_bytes": 836,
+      "gzip_sha256": "f83005f9e4896e241962f7e49e36632de9c5e7358d9d53806c8e9fa79be5b44b",
+      "source_bytes": 1415,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests003-root-final-run-review.json"
+      ],
+      "source_sha256": "f36ae1ebb9a5d04032f67c67aa9e100bba433d99c5e8c329d82d7abbd324b6a0"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard-tests003-root-source-review.json.gz",
+      "gzip_bytes": 1863,
+      "gzip_sha256": "c91597e6e529c557067a2a238428dc059eac47c0617912a4636e36c38ac2e987",
+      "source_bytes": 4161,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests003-root-source-review.json"
+      ],
+      "source_sha256": "825d27603da4dacd472b274ff432fa5849b10e63aff1df092ffda27c4a2811a7"
+    },
+    {
+      "file": "audit-and-source/halo-profiler-html-guard.diff.gz",
+      "gzip_bytes": 2471,
+      "gzip_sha256": "4a9285be14d3cd772456b6a22cb4146ca20613ffd4b306ee78b2948409336037",
+      "source_bytes": 8564,
+      "source_categories": [
+        "Scoped review/controls/diagnosis/failed-live-or-final/provider receipt"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard.diff"
+      ],
+      "source_sha256": "920923ebc42d5c83fb3ea80f8ca2698cbb6e1b4dff1b5d177b95c35fd45889cb"
+    },
+    {
+      "file": "executed-payload-001/controller.py.gz",
+      "gzip_bytes": 5469,
+      "gzip_sha256": "a7cad2178ff77575ae0e7f9839611b4b2b3e7488a93e86e30c30074427cd1167",
+      "source_bytes": 18477,
+      "source_categories": [
+        "Exact prepared executed packet excluding bundle",
+        "Reviewed source packet001"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001-prepared/payload/controller.py",
+        "/tmp/halo-profiler-html-guard-tests-001-src/controller.py"
+      ],
+      "source_sha256": "087fa721c903546bcf3de0bd75e40d61eb7ab7b0f1d423b6a6c5dc6fd467fd3d"
+    },
+    {
+      "file": "executed-payload-001/guard-debugging.md.gz",
+      "gzip_bytes": 7177,
+      "gzip_sha256": "e3f4fe26be7c221bb453d0b9129970907db32cee1b6a1007d9c31b8f6c51c9e8",
+      "source_bytes": 16858,
+      "source_categories": [
+        "Exact prepared executed packet excluding bundle",
+        "Exact prepared executed packet excluding bundle",
+        "Exact prepared executed packet excluding bundle",
+        "Unrun original blocked packet",
+        "Unrun insufficient-public-cache packet",
+        "Reviewed source packet001",
+        "Reviewed source packet002",
+        "Reviewed source packet003"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001-prepared/payload/guard-debugging.md",
+        "/tmp/halo-profiler-html-guard-tests-002-prepared/payload/guard-debugging.md",
+        "/tmp/halo-profiler-html-guard-tests-003-prepared/payload/guard-debugging.md",
+        "/tmp/halo-profiler-html-guard-tests-001-before-containment-fix/guard-debugging.md",
+        "/tmp/halo-profiler-html-guard-tests-001-before-tokenizer-seed/guard-debugging.md",
+        "/tmp/halo-profiler-html-guard-tests-001-src/guard-debugging.md",
+        "/tmp/halo-profiler-html-guard-tests-002-src/guard-debugging.md",
+        "/tmp/halo-profiler-html-guard-tests-003-src/guard-debugging.md"
+      ],
+      "source_sha256": "235b42a901a9753ce9bc07d8f26618b2c2925bb939406af8d6771d03a9352133"
+    },
+    {
+      "file": "executed-payload-001/guard-profiling.py.gz",
+      "gzip_bytes": 2802,
+      "gzip_sha256": "6d091b73eb9435a9124d5dec943ce4816e36b749fc34f37ca358ce62db648852",
+      "source_bytes": 8901,
+      "source_categories": [
+        "Exact prepared executed packet excluding bundle",
+        "Exact prepared executed packet excluding bundle",
+        "Exact prepared executed packet excluding bundle",
+        "Unrun original blocked packet",
+        "Unrun insufficient-public-cache packet",
+        "Reviewed source packet001",
+        "Reviewed source packet002",
+        "Reviewed source packet003"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001-prepared/payload/guard-profiling.py",
+        "/tmp/halo-profiler-html-guard-tests-002-prepared/payload/guard-profiling.py",
+        "/tmp/halo-profiler-html-guard-tests-003-prepared/payload/guard-profiling.py",
+        "/tmp/halo-profiler-html-guard-tests-001-before-containment-fix/guard-profiling.py",
+        "/tmp/halo-profiler-html-guard-tests-001-before-tokenizer-seed/guard-profiling.py",
+        "/tmp/halo-profiler-html-guard-tests-001-src/guard-profiling.py",
+        "/tmp/halo-profiler-html-guard-tests-002-src/guard-profiling.py",
+        "/tmp/halo-profiler-html-guard-tests-003-src/guard-profiling.py"
+      ],
+      "source_sha256": "a2e422597445ada7c7d05e6c96d1634ccdf8def06ec7378d0a9c3947b2fbed4f"
+    },
+    {
+      "file": "executed-payload-001/protocol.json.gz",
+      "gzip_bytes": 4499,
+      "gzip_sha256": "2b56547125766f63d48376ce9397dc5679fca7ea41f719e1c4c333b60100dd8e",
+      "source_bytes": 10076,
+      "source_categories": [
+        "Exact prepared executed packet excluding bundle",
+        "Reviewed source packet001"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001-prepared/payload/protocol.json",
+        "/tmp/halo-profiler-html-guard-tests-001-src/protocol.json"
+      ],
+      "source_sha256": "771cb0eefed325d266d355e551a1847cd82d333c746cf5d4c31d64a120dd1d5e"
+    },
+    {
+      "file": "executed-payload-001/seed_tokenizers.py.gz",
+      "gzip_bytes": 1185,
+      "gzip_sha256": "25bade3f733d3520b5db37c65a85720e21c950059a1738bf2b043ae39d188acc",
+      "source_bytes": 2679,
+      "source_categories": [
+        "Exact prepared executed packet excluding bundle",
+        "Exact prepared executed packet excluding bundle",
+        "Reviewed source packet001",
+        "Reviewed source packet002"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001-prepared/payload/seed_tokenizers.py",
+        "/tmp/halo-profiler-html-guard-tests-002-prepared/payload/seed_tokenizers.py",
+        "/tmp/halo-profiler-html-guard-tests-001-src/seed_tokenizers.py",
+        "/tmp/halo-profiler-html-guard-tests-002-src/seed_tokenizers.py"
+      ],
+      "source_sha256": "f2162fd636d82eedfc819282e39ba505fb0437b3e07f0095a026838e6cf1cc3c"
+    },
+    {
+      "file": "executed-payload-001/source-manifest.json.gz",
+      "gzip_bytes": 1172,
+      "gzip_sha256": "1c95b09c2c0e239b50088f61e66661fe66d65b0459daab4942efe712b91d8ea1",
+      "source_bytes": 2128,
+      "source_categories": [
+        "Exact prepared executed packet excluding bundle",
+        "Exact final retained attempt001 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001-prepared/payload/source-manifest.json",
+        "/tmp/halo-profiler-html-guard-tests-001/source-manifest.json"
+      ],
+      "source_sha256": "37ff1f47f6fc6557404499403b7b7abac4ac9cdd6c1a56671c0237e8c580474c"
+    },
+    {
+      "file": "executed-payload-001/worker.py.gz",
+      "gzip_bytes": 7387,
+      "gzip_sha256": "00b42b33b0a4431be7a891142b99782fa2de088a0029f7443da2f06ce6712170",
+      "source_bytes": 23391,
+      "source_categories": [
+        "Exact prepared executed packet excluding bundle",
+        "Reviewed source packet001"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001-prepared/payload/worker.py",
+        "/tmp/halo-profiler-html-guard-tests-001-src/worker.py"
+      ],
+      "source_sha256": "6a497060ac6216515a73e1fd5f5329cd834bfa15f73573ff367aba25589c493c"
+    },
+    {
+      "file": "executed-payload-002/controller.py.gz",
+      "gzip_bytes": 5469,
+      "gzip_sha256": "57b73ee3aad8a13d164f892e66f3ee7df504a2ccfaef1fe06d3be8f07747eefd",
+      "source_bytes": 18477,
+      "source_categories": [
+        "Exact prepared executed packet excluding bundle",
+        "Reviewed source packet002"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002-prepared/payload/controller.py",
+        "/tmp/halo-profiler-html-guard-tests-002-src/controller.py"
+      ],
+      "source_sha256": "9b032bbe56a45a1fe2fbeb504aeff77c977a4168770846f8bd033d3b6655dac1"
+    },
+    {
+      "file": "executed-payload-002/guard-tests.py.gz",
+      "gzip_bytes": 3539,
+      "gzip_sha256": "6fef7d855e3c3660e845853b106e2c231253e947f1c98232fd0d40ecd9aad2ae",
+      "source_bytes": 14043,
+      "source_categories": [
+        "Exact prepared executed packet excluding bundle",
+        "Exact prepared executed packet excluding bundle",
+        "Reviewed source packet002",
+        "Reviewed source packet003"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002-prepared/payload/guard-tests.py",
+        "/tmp/halo-profiler-html-guard-tests-003-prepared/payload/guard-tests.py",
+        "/tmp/halo-profiler-html-guard-tests-002-src/guard-tests.py",
+        "/tmp/halo-profiler-html-guard-tests-003-src/guard-tests.py"
+      ],
+      "source_sha256": "d5b6c3109c78ef3fa5c1d68a00abaf8686c8adc4db5c36bc3b77856ef92ab4e0"
+    },
+    {
+      "file": "executed-payload-002/protocol.json.gz",
+      "gzip_bytes": 4793,
+      "gzip_sha256": "17bbd378a64ded1f42a83035b35960b44ee3c631f7cc27e6af0a880d03263bd8",
+      "source_bytes": 10768,
+      "source_categories": [
+        "Exact prepared executed packet excluding bundle",
+        "Reviewed source packet002"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002-prepared/payload/protocol.json",
+        "/tmp/halo-profiler-html-guard-tests-002-src/protocol.json"
+      ],
+      "source_sha256": "1e1950d93b3631ff3d82d8e9386df43f73f87dd98ebaafd47f3726d76127071e"
+    },
+    {
+      "file": "executed-payload-002/source-manifest.json.gz",
+      "gzip_bytes": 1173,
+      "gzip_sha256": "5f9d8e42fa1b750835f7eeeaff18eaa90a988001a83c29e625bb2417d053f5ac",
+      "source_bytes": 2128,
+      "source_categories": [
+        "Exact prepared executed packet excluding bundle",
+        "Exact final retained attempt002 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002-prepared/payload/source-manifest.json",
+        "/tmp/halo-profiler-html-guard-tests-002/source-manifest.json"
+      ],
+      "source_sha256": "f5b4e18e7228f3a5169e070ba8f236129885c0136ccc5e95106543970a218ea1"
+    },
+    {
+      "file": "executed-payload-002/worker.py.gz",
+      "gzip_bytes": 7386,
+      "gzip_sha256": "6cf8c9b33e83053c9a798f1a3cc46d91cd3ea1298904141b10d1807d5b611397",
+      "source_bytes": 23391,
+      "source_categories": [
+        "Exact prepared executed packet excluding bundle",
+        "Reviewed source packet002"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002-prepared/payload/worker.py",
+        "/tmp/halo-profiler-html-guard-tests-002-src/worker.py"
+      ],
+      "source_sha256": "63cdbd485cd1e620c03d13a8980f5266e67db508cd5a95dd292ca69623aea90b"
+    },
+    {
+      "file": "executed-payload-003/controller.py.gz",
+      "gzip_bytes": 5520,
+      "gzip_sha256": "2adbf66088786096f9f9e6b98ac2ea3e36a0250ac09da0a8081f79a7d30968df",
+      "source_bytes": 18566,
+      "source_categories": [
+        "Exact prepared executed packet excluding bundle",
+        "Reviewed source packet003"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003-prepared/payload/controller.py",
+        "/tmp/halo-profiler-html-guard-tests-003-src/controller.py"
+      ],
+      "source_sha256": "153520d9336f281d4126d859eebd50574a74df342ec6c39402345f37c407d10f"
+    },
+    {
+      "file": "executed-payload-003/failure-contract.json.gz",
+      "gzip_bytes": 730,
+      "gzip_sha256": "94d4a239338cd573e6b9c5ddf3ed57e01628cc47531f3551d1d370e03f60404b",
+      "source_bytes": 3149,
+      "source_categories": [
+        "Exact prepared executed packet excluding bundle",
+        "Reviewed source packet003"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003-prepared/payload/failure-contract.json",
+        "/tmp/halo-profiler-html-guard-tests-003-src/failure-contract.json"
+      ],
+      "source_sha256": "80a4dbaf550c5df4c74089177f3fd693712276c9e681c86cd4ba311fe03e31dd"
+    },
+    {
+      "file": "executed-payload-003/probe_threads.py.gz",
+      "gzip_bytes": 228,
+      "gzip_sha256": "3509ff683a2aaf13db9e20ee344e20b4790c7897f34428744efbc150bf4bba89",
+      "source_bytes": 331,
+      "source_categories": [
+        "Exact prepared executed packet excluding bundle",
+        "Reviewed source packet003"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003-prepared/payload/probe_threads.py",
+        "/tmp/halo-profiler-html-guard-tests-003-src/probe_threads.py"
+      ],
+      "source_sha256": "5a6c36443cefa08684fefd3feb06e78e6c2adbf8c9eb1a3ab129d37cc284da6b"
+    },
+    {
+      "file": "executed-payload-003/protocol.json.gz",
+      "gzip_bytes": 4090,
+      "gzip_sha256": "839ddb68df57c32423317c6ab0b75089151058f3aa0bc4d818d5dde24fd5d812",
+      "source_bytes": 9392,
+      "source_categories": [
+        "Exact prepared executed packet excluding bundle",
+        "Reviewed source packet003"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003-prepared/payload/protocol.json",
+        "/tmp/halo-profiler-html-guard-tests-003-src/protocol.json"
+      ],
+      "source_sha256": "98f478a0c205ddc126424e2cd4a13c32aa337b65bb3babebb7973b8cbf46c32e"
+    },
+    {
+      "file": "executed-payload-003/seed_tokenizers.py.gz",
+      "gzip_bytes": 1373,
+      "gzip_sha256": "a8523dd54690e934a2e1b0078d57b716a219bd5f84017cf69247401568efa0b4",
+      "source_bytes": 3247,
+      "source_categories": [
+        "Exact prepared executed packet excluding bundle",
+        "Reviewed source packet003"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003-prepared/payload/seed_tokenizers.py",
+        "/tmp/halo-profiler-html-guard-tests-003-src/seed_tokenizers.py"
+      ],
+      "source_sha256": "1c3863d120e1825286fb5344a7c09ff696a4f2e32e114c4538f3e653cd3e9f9c"
+    },
+    {
+      "file": "executed-payload-003/source-manifest.json.gz",
+      "gzip_bytes": 1302,
+      "gzip_sha256": "b2a96019193cf3d0c6c3f15443df5757053fbee8f793fb9b91a61a01145be2c2",
+      "source_bytes": 2361,
+      "source_categories": [
+        "Exact prepared executed packet excluding bundle",
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003-prepared/payload/source-manifest.json",
+        "/tmp/halo-profiler-html-guard-tests-003/source-manifest.json"
+      ],
+      "source_sha256": "79f5479d551470e3cd868322ab0e68a7e9a88a17d146efbeffefdb88171715ce"
+    },
+    {
+      "file": "executed-payload-003/worker.py.gz",
+      "gzip_bytes": 8588,
+      "gzip_sha256": "6f48118bf183db468af1f001db1b5180b7287b6c4d4ef113b5a2c6ca8759c93d",
+      "source_bytes": 27910,
+      "source_categories": [
+        "Exact prepared executed packet excluding bundle",
+        "Reviewed source packet003"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003-prepared/payload/worker.py",
+        "/tmp/halo-profiler-html-guard-tests-003-src/worker.py"
+      ],
+      "source_sha256": "fa43f3755f662d0c239994803781f122f9dcc9decadc043934b2815e1c770f4a"
+    },
+    {
+      "file": "preserved-before-containment/controller.py.gz",
+      "gzip_bytes": 5419,
+      "gzip_sha256": "bc433f01b94d50b8f1819234dab53791887f36bc8c4ca86f1cff2f32fe984c11",
+      "source_bytes": 18338,
+      "source_categories": [
+        "Unrun original blocked packet"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001-before-containment-fix/controller.py"
+      ],
+      "source_sha256": "f3b07b907b0e4430277ac11f50abeb13fb4a67338d586682cae195d24560e4f8"
+    },
+    {
+      "file": "preserved-before-containment/protocol.json.gz",
+      "gzip_bytes": 3111,
+      "gzip_sha256": "e853a298f82b4a7c59a77f785b4c5f06f4eaea66edb6c2fcdf47c25fdb7deeaa",
+      "source_bytes": 6656,
+      "source_categories": [
+        "Unrun original blocked packet"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001-before-containment-fix/protocol.json"
+      ],
+      "source_sha256": "87f66c388ed497fa13fed4188b5595a31f83a18c8138b7fedcbcd8836a8ad1eb"
+    },
+    {
+      "file": "preserved-before-containment/reuse.diff.gz",
+      "gzip_bytes": 10013,
+      "gzip_sha256": "b2b388d6fc622d92d1fecca0c2199d765f5cd58ba5ed82be4a73ab68f9ead94f",
+      "source_bytes": 35059,
+      "source_categories": [
+        "Unrun original blocked packet"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001-before-containment-fix/reuse.diff"
+      ],
+      "source_sha256": "64f60e6f725c198b4b01de038aa0a3cb86109b0100d531587067d2cda643894f"
+    },
+    {
+      "file": "preserved-before-containment/worker.py.gz",
+      "gzip_bytes": 6357,
+      "gzip_sha256": "c8e9b03c60484224a69919f76374fbeb1119db85a9755ab56be51672bb1b77c7",
+      "source_bytes": 19915,
+      "source_categories": [
+        "Unrun original blocked packet"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001-before-containment-fix/worker.py"
+      ],
+      "source_sha256": "f19ac580c6f1a2e6384bb0ba9afe13cf91ac3268a1f0e62fb58b58135e8dcd1a"
+    },
+    {
+      "file": "preserved-before-provenance/halo-profiler-html-guard-tests-002-focused.diff.gz",
+      "gzip_bytes": 3289,
+      "gzip_sha256": "8c772dc38067bc76e9d69a7811dfa1d38d1fad263e8d4fed0c3a77995af9f141",
+      "source_bytes": 7622,
+      "source_categories": [
+        "Unrun overbroad historical path replacement preserved"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002-before-provenance-fix/halo-profiler-html-guard-tests-002-focused.diff"
+      ],
+      "source_sha256": "a11064b8350ab9d18489cd8de522cf932b9e12c1c5a2a6f907fff76509194ad1"
+    },
+    {
+      "file": "preserved-before-provenance/halo-profiler-html-guard-tests-002-handoff.json.gz",
+      "gzip_bytes": 813,
+      "gzip_sha256": "7ae92d2fe767eb51873e7f17aa368a57e45997132a7d6b3d6f71f69dc42f989f",
+      "source_bytes": 1628,
+      "source_categories": [
+        "Unrun overbroad historical path replacement preserved"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002-before-provenance-fix/halo-profiler-html-guard-tests-002-handoff.json"
+      ],
+      "source_sha256": "384c7b110fdb44323dc03aa274677b93eeed6e4fbd50ca36451e1fc6510716c9"
+    },
+    {
+      "file": "preserved-before-provenance/protocol.json.gz",
+      "gzip_bytes": 4682,
+      "gzip_sha256": "c795a72828141ef491467196ef73f5f9bbf710ce616dcf70d20a1c1ac5682b44",
+      "source_bytes": 10535,
+      "source_categories": [
+        "Unrun overbroad historical path replacement preserved"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002-before-provenance-fix/protocol.json"
+      ],
+      "source_sha256": "ebf38565f06a66b60d8a3fa3b0b3c9104a4cb11524a9d198017d9bdde55a5b03"
+    },
+    {
+      "file": "preserved-before-public-seed/controller.py.gz",
+      "gzip_bytes": 5428,
+      "gzip_sha256": "de978a9f678c38215b1eb59ae20d21915b60c061fb9380b9d713e622dd71e7ac",
+      "source_bytes": 18394,
+      "source_categories": [
+        "Unrun insufficient-public-cache packet"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001-before-tokenizer-seed/controller.py"
+      ],
+      "source_sha256": "fe2214e9e080abb24d971c753b7d9811888098bee216d37c20bc4f3f2fb536c0"
+    },
+    {
+      "file": "preserved-before-public-seed/protocol.json.gz",
+      "gzip_bytes": 3557,
+      "gzip_sha256": "ec62b3d7ac3d60be3088293246399b4fcb2e1e734938a62b6b307470265c097c",
+      "source_bytes": 7713,
+      "source_categories": [
+        "Unrun insufficient-public-cache packet"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001-before-tokenizer-seed/protocol.json"
+      ],
+      "source_sha256": "4393fbc073f1dabf1ebbe3130c90fb8be846b557b3519fdff2b53121feaddaed"
+    },
+    {
+      "file": "preserved-before-public-seed/reuse.diff.gz",
+      "gzip_bytes": 10302,
+      "gzip_sha256": "754443523b330052a5afd7cc8bf97b704b455aacbef4b00800524ed1bad2fdcf",
+      "source_bytes": 36355,
+      "source_categories": [
+        "Unrun insufficient-public-cache packet"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001-before-tokenizer-seed/reuse.diff"
+      ],
+      "source_sha256": "529678e0d5c4e2f80552d0a32060afbe54d467710fa231e866f40e1d0a44c439"
+    },
+    {
+      "file": "preserved-before-public-seed/worker.py.gz",
+      "gzip_bytes": 6656,
+      "gzip_sha256": "55eaf5d8e1fade0f1289648560ccb1ee101bba3cc124f597da154b0602fb4ee5",
+      "source_bytes": 21094,
+      "source_categories": [
+        "Unrun insufficient-public-cache packet"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001-before-tokenizer-seed/worker.py"
+      ],
+      "source_sha256": "86274ac1babfdf6dc6797e06f573b1b03a02d130143f08cbb2f68d7833dfc695"
+    },
+    {
+      "file": "run-001/artifacts.json.gz",
+      "gzip_bytes": 1168,
+      "gzip_sha256": "3c2c253aff46314dc9514dbcf712539531a2b43b8ae5b8fdf61db8c0004faee6",
+      "source_bytes": 4162,
+      "source_categories": [
+        "Exact final retained attempt001 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001/artifacts.json"
+      ],
+      "source_sha256": "24ccbfdf7e3db404322510b12caa1d78a8f1e7076b2c213ad4d8e056796b8fe9"
+    },
+    {
+      "file": "run-001/bundle-heads.log.gz",
+      "gzip_bytes": 93,
+      "gzip_sha256": "39616ec6d0807dea1a597ee658915931cec146dad172ca0a045b2cca478d9a40",
+      "source_bytes": 78,
+      "source_categories": [
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001/bundle-heads.log",
+        "/tmp/halo-profiler-html-guard-tests-002/bundle-heads.log",
+        "/tmp/halo-profiler-html-guard-tests-003/bundle-heads.log"
+      ],
+      "source_sha256": "d1d849508e1539ad2bda36a62e784aaabfcd499c20e18d37bac979dd60a82b3a"
+    },
+    {
+      "file": "run-001/clean-base.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt003 evidence",
+        "Exact final retained attempt003 evidence",
+        "Exact final retained attempt003 evidence",
+        "Exact final retained attempt003 evidence",
+        "Exact final retained attempt003 evidence",
+        "Exact final retained attempt003 evidence",
+        "Exact final retained attempt003 evidence",
+        "Exact final retained attempt003 evidence",
+        "Exact final retained attempt003 evidence",
+        "Exact final retained attempt003 evidence",
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001/clean-base.log",
+        "/tmp/halo-profiler-html-guard-tests-001/clean-control.log",
+        "/tmp/halo-profiler-html-guard-tests-001/clean-head.log",
+        "/tmp/halo-profiler-html-guard-tests-001/clone.log",
+        "/tmp/halo-profiler-html-guard-tests-001/fetch-bundle.log",
+        "/tmp/halo-profiler-html-guard-tests-001/sandbox.stderr.log",
+        "/tmp/halo-profiler-html-guard-tests-001/sandbox.stdout.log",
+        "/tmp/halo-profiler-html-guard-tests-001/status-base.log",
+        "/tmp/halo-profiler-html-guard-tests-001/worktree-base.log",
+        "/tmp/halo-profiler-html-guard-tests-001/worktree-control.log",
+        "/tmp/halo-profiler-html-guard-tests-001/worktree-head.log",
+        "/tmp/halo-profiler-html-guard-tests-002/clean-base.log",
+        "/tmp/halo-profiler-html-guard-tests-002/clean-control.log",
+        "/tmp/halo-profiler-html-guard-tests-002/clean-head.log",
+        "/tmp/halo-profiler-html-guard-tests-002/clone.log",
+        "/tmp/halo-profiler-html-guard-tests-002/fetch-bundle.log",
+        "/tmp/halo-profiler-html-guard-tests-002/sandbox.stderr.log",
+        "/tmp/halo-profiler-html-guard-tests-002/sandbox.stdout.log",
+        "/tmp/halo-profiler-html-guard-tests-002/status-base.log",
+        "/tmp/halo-profiler-html-guard-tests-002/worktree-base.log",
+        "/tmp/halo-profiler-html-guard-tests-002/worktree-control.log",
+        "/tmp/halo-profiler-html-guard-tests-002/worktree-head.log",
+        "/tmp/halo-profiler-html-guard-tests-003/clean-base.log",
+        "/tmp/halo-profiler-html-guard-tests-003/clean-control.log",
+        "/tmp/halo-profiler-html-guard-tests-003/clean-head.log",
+        "/tmp/halo-profiler-html-guard-tests-003/clone.log",
+        "/tmp/halo-profiler-html-guard-tests-003/fetch-bundle.log",
+        "/tmp/halo-profiler-html-guard-tests-003/sandbox.stderr.log",
+        "/tmp/halo-profiler-html-guard-tests-003/sandbox.stdout.log",
+        "/tmp/halo-profiler-html-guard-tests-003/status-base.log",
+        "/tmp/halo-profiler-html-guard-tests-003/worktree-base.log",
+        "/tmp/halo-profiler-html-guard-tests-003/worktree-control.log",
+        "/tmp/halo-profiler-html-guard-tests-003/worktree-head.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "run-001/control-intentional-live-leftover-negative.log.gz",
+      "gzip_bytes": 86,
+      "gzip_sha256": "f11952fa9d61cff87318aebb0ee8a46f0db37374cb1033cce5c95fa998aa4b85",
+      "source_bytes": 68,
+      "source_categories": [
+        "Exact final retained attempt001 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001/control-intentional-live-leftover-negative.log"
+      ],
+      "source_sha256": "5e1ae230d5fed804eef61b9ca0f4ddd6655e540df1cb3792341edf1d3fb321e4"
+    },
+    {
+      "file": "run-001/control-natural.log.gz",
+      "gzip_bytes": 60,
+      "gzip_sha256": "a37959ea54c2d8c25d15deb4494ee5a332f7c3b5d537ea941e3fc7985b6e6458",
+      "source_bytes": 41,
+      "source_categories": [
+        "Exact final retained attempt001 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001/control-natural.log"
+      ],
+      "source_sha256": "567b2d42de241acbe388ec61623c2d1fc9821c6d263faa43f284386078ceb2d1"
+    },
+    {
+      "file": "run-001/control-zombie.log.gz",
+      "gzip_bytes": 77,
+      "gzip_sha256": "544070a51f4acabe0eee9518c63802503cf4aa82d076cc0146917462188c35db",
+      "source_bytes": 65,
+      "source_categories": [
+        "Exact final retained attempt001 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001/control-zombie.log"
+      ],
+      "source_sha256": "8deddfa0536dc670724bf000200d6c93a75d3ed179bfbe1015db57bd9f72b070"
+    },
+    {
+      "file": "run-001/controller.json.gz",
+      "gzip_bytes": 2285,
+      "gzip_sha256": "1bef4cbf697b5cd131c76d511ce4374637c72c1c752f2ac8943902f1fc6c2510",
+      "source_bytes": 5475,
+      "source_categories": [
+        "Exact final retained attempt001 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001/controller.json"
+      ],
+      "source_sha256": "6e931ea1eb619f45ab31b73b32f022c390b76891e41013481eb9813c1518317c"
+    },
+    {
+      "file": "run-001/format.log.gz",
+      "gzip_bytes": 108,
+      "gzip_sha256": "b4d128d483aa8eceeaf44e533441233c813ef04d1a2c3d47642da85ecdaba680",
+      "source_bytes": 119,
+      "source_categories": [
+        "Exact final retained attempt001 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001/format.log"
+      ],
+      "source_sha256": "59e84e464935f8233e77ce07adaa37e205e8d4e58464ced0266c75ce8ba3d268"
+    },
+    {
+      "file": "run-001/head-base.log.gz",
+      "gzip_bytes": 59,
+      "gzip_sha256": "3d72cb296c6642c3ed7ee3a94ad6e3ec161711a24481ec65b51814bda098c679",
+      "source_bytes": 41,
+      "source_categories": [
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt003 evidence",
+        "Exact final retained attempt003 evidence",
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001/head-base.log",
+        "/tmp/halo-profiler-html-guard-tests-001/head-control.log",
+        "/tmp/halo-profiler-html-guard-tests-001/head-head.log",
+        "/tmp/halo-profiler-html-guard-tests-002/head-base.log",
+        "/tmp/halo-profiler-html-guard-tests-002/head-control.log",
+        "/tmp/halo-profiler-html-guard-tests-002/head-head.log",
+        "/tmp/halo-profiler-html-guard-tests-003/head-base.log",
+        "/tmp/halo-profiler-html-guard-tests-003/head-control.log",
+        "/tmp/halo-profiler-html-guard-tests-003/head-head.log"
+      ],
+      "source_sha256": "b532e5c41cd7b17da7806ec00b1f8730ec0dcad4d25f7b58fa630a2ff3fd195d"
+    },
+    {
+      "file": "run-001/pip-before.log.gz",
+      "gzip_bytes": 4283,
+      "gzip_sha256": "1f52350b56b707717cbf937ad5340b6e04f79d1a1d556d95dbfe26aafc736783",
+      "source_bytes": 9233,
+      "source_categories": [
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt003 evidence",
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001/pip-before.log",
+        "/tmp/halo-profiler-html-guard-tests-002/pip-before.log",
+        "/tmp/halo-profiler-html-guard-tests-003/pip-after.log",
+        "/tmp/halo-profiler-html-guard-tests-003/pip-before.log"
+      ],
+      "source_sha256": "e29ba19e29ee0e1deb19c32824c9824041147dfe28ba201c4ad12c3842d79677"
+    },
+    {
+      "file": "run-001/public-tokenizer-seed.log.gz",
+      "gzip_bytes": 389,
+      "gzip_sha256": "84e99ddbad2d3fcf111574cd22176d8eca2fc233ad6a137210a6a4df4fd4e6af",
+      "source_bytes": 1150,
+      "source_categories": [
+        "Exact final retained attempt001 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001/public-tokenizer-seed.log"
+      ],
+      "source_sha256": "e3c9185c14fbe75e0651cd0f136315e8dc9a767ab266d4e2d21adbd585c7b33f"
+    },
+    {
+      "file": "run-001/ruff.log.gz",
+      "gzip_bytes": 39,
+      "gzip_sha256": "f3af4d142827f5aad2eb0c72d556d325488a57fb6219aac10afeb51085667d53",
+      "source_bytes": 19,
+      "source_categories": [
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001/ruff.log",
+        "/tmp/halo-profiler-html-guard-tests-002/ruff.log",
+        "/tmp/halo-profiler-html-guard-tests-003/ruff.log"
+      ],
+      "source_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    {
+      "file": "run-001/source-base-after.json.gz",
+      "gzip_bytes": 193078,
+      "gzip_sha256": "e7b59df67d2bc5a23e1b8922700d2f25803481386b85f8b2d5290ba74bb264ed",
+      "source_bytes": 632617,
+      "source_categories": [
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt003 evidence",
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001/source-base-after.json",
+        "/tmp/halo-profiler-html-guard-tests-001/source-base-before.json",
+        "/tmp/halo-profiler-html-guard-tests-002/source-base-after.json",
+        "/tmp/halo-profiler-html-guard-tests-002/source-base-before.json",
+        "/tmp/halo-profiler-html-guard-tests-003/source-base-after.json",
+        "/tmp/halo-profiler-html-guard-tests-003/source-base-before.json"
+      ],
+      "source_sha256": "ebbf0708529d1caf59843ddc40b53d247aaae632def25e15d3690333a255485d"
+    },
+    {
+      "file": "run-001/source-control-after.json.gz",
+      "gzip_bytes": 193078,
+      "gzip_sha256": "739e6898e0c366c90346ecbbbbef995bac579154f316cb61b925476087da737f",
+      "source_bytes": 632617,
+      "source_categories": [
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt001 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001/source-control-after.json",
+        "/tmp/halo-profiler-html-guard-tests-001/source-control-before.json"
+      ],
+      "source_sha256": "9aa01889e1b5b9dd751df95fb51cb56595591490e1c86bc2a4b02c68c2613cdf"
+    },
+    {
+      "file": "run-001/source-head-after.json.gz",
+      "gzip_bytes": 193078,
+      "gzip_sha256": "d2eef92f4642c243386378ecd6637e6f88e567e39622eb2ea3b7cc5db5090f89",
+      "source_bytes": 632617,
+      "source_categories": [
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt001 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001/source-head-after.json",
+        "/tmp/halo-profiler-html-guard-tests-001/source-head-before.json"
+      ],
+      "source_sha256": "df5309abe0bbd41aee14bed637ff08e9e16080fd5581fcce05303538248d701f"
+    },
+    {
+      "file": "run-001/status-control.log.gz",
+      "gzip_bytes": 70,
+      "gzip_sha256": "77db1bbe2f2a33a29e45d74540412ebabcdf007e902459f2ca681218a5f80419",
+      "source_bytes": 52,
+      "source_categories": [
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001/status-control.log",
+        "/tmp/halo-profiler-html-guard-tests-002/status-control.log",
+        "/tmp/halo-profiler-html-guard-tests-003/status-control.log"
+      ],
+      "source_sha256": "e5aaab3804897897bb08cb76a2573911cb4402d13dbce9c044f3dfd0f0a2e77c"
+    },
+    {
+      "file": "run-001/status-head.log.gz",
+      "gzip_bytes": 109,
+      "gzip_sha256": "25dc21c0c97fead79ab9205d03abfb13211f02aedcca5e894347703d20d9e578",
+      "source_bytes": 122,
+      "source_categories": [
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001/status-head.log",
+        "/tmp/halo-profiler-html-guard-tests-002/status-head.log",
+        "/tmp/halo-profiler-html-guard-tests-003/status-head.log"
+      ],
+      "source_sha256": "48c00f96c593e788a14606c352b7a193434460203dbee8c470e5324bf4402972"
+    },
+    {
+      "file": "run-001/tokenizer-seed.json.gz",
+      "gzip_bytes": 1102,
+      "gzip_sha256": "0d59bcac1ac77bab048dd86648b5853bb6b8a0747db3f61a01e8ddfc218006bd",
+      "source_bytes": 2709,
+      "source_categories": [
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt002 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001/tokenizer-seed.json",
+        "/tmp/halo-profiler-html-guard-tests-002/tokenizer-seed.json"
+      ],
+      "source_sha256": "66474f48a1453b2e59b5e80d6506b2d4cd2b4629240345cf3315d2f3fce8746a"
+    },
+    {
+      "file": "run-001/verify-bundle.log.gz",
+      "gzip_bytes": 190,
+      "gzip_sha256": "9dc8db683e5965b18adfe46c2677782e85dfb3a55ffdff91a230c9723a89576c",
+      "source_bytes": 251,
+      "source_categories": [
+        "Exact final retained attempt001 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001/verify-bundle.log",
+        "/tmp/halo-profiler-html-guard-tests-002/verify-bundle.log",
+        "/tmp/halo-profiler-html-guard-tests-003/verify-bundle.log"
+      ],
+      "source_sha256": "b1de2183b44fa8027e67e0df661e6e181fe55303d941f41628afc7ab05efce23"
+    },
+    {
+      "file": "run-002/artifacts.json.gz",
+      "gzip_bytes": 1498,
+      "gzip_sha256": "3679ce8090dacf8048c79e1d912438aeea4e16dcf652536beb01bcda0aaab3b0",
+      "source_bytes": 4951,
+      "source_categories": [
+        "Exact final retained attempt002 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002/artifacts.json"
+      ],
+      "source_sha256": "dc0550676ef59ab22deee7129761bc002a0622a0f46dd9048999e1121df6da1c"
+    },
+    {
+      "file": "run-002/baseline-control.xml.gz",
+      "gzip_bytes": 822,
+      "gzip_sha256": "dc4093e435651bffbca9072ec9d469953b190c6d91f65254405e1e2f1e40ec94",
+      "source_bytes": 1985,
+      "source_categories": [
+        "Exact final retained attempt002 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002/baseline-control.xml"
+      ],
+      "source_sha256": "770e2e33c22c885f309b6e6ebec78023ba2645c6d7e6fffd6d6381f8506005fa"
+    },
+    {
+      "file": "run-002/baseline-expected-failure.log.gz",
+      "gzip_bytes": 1084,
+      "gzip_sha256": "2807dcd9b9e8e6ff425e34513fdcb17a86ca9924ba405d30d9e7fe1aec3329a5",
+      "source_bytes": 3101,
+      "source_categories": [
+        "Exact final retained attempt002 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002/baseline-expected-failure.log"
+      ],
+      "source_sha256": "d361a372f6070c3be8882f076c8a7ce2b48ec876b0d542efb250c5ed13c654f9"
+    },
+    {
+      "file": "run-002/control-intentional-live-leftover-negative.log.gz",
+      "gzip_bytes": 86,
+      "gzip_sha256": "3720e974b4382d5a8581c3c3454ef4d5a348abf12a472d1cc8fd2ce04c3a6ad2",
+      "source_bytes": 68,
+      "source_categories": [
+        "Exact final retained attempt002 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002/control-intentional-live-leftover-negative.log"
+      ],
+      "source_sha256": "c39e10c36a810b9c8086cea5973d1877e2da8fa440fbaac83bafec569c45935e"
+    },
+    {
+      "file": "run-002/control-natural.log.gz",
+      "gzip_bytes": 60,
+      "gzip_sha256": "7b67f642e8eb882c2cc526b5e0c321062aade42dc32c6a99c01fab762c026fc3",
+      "source_bytes": 41,
+      "source_categories": [
+        "Exact final retained attempt002 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002/control-natural.log"
+      ],
+      "source_sha256": "e7ca558d449931c721327697d74b1320afe6b3eabf07cd09c12882903baa8304"
+    },
+    {
+      "file": "run-002/control-zombie.log.gz",
+      "gzip_bytes": 77,
+      "gzip_sha256": "4187bf8f633caaca7b312d0226b494151ed2d304557a155f895411ff5b728d79",
+      "source_bytes": 65,
+      "source_categories": [
+        "Exact final retained attempt002 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002/control-zombie.log"
+      ],
+      "source_sha256": "53f7e6b7fde904b0d98974a15e26586716e4602a5b7a53ab05a012a0c98f4fb7"
+    },
+    {
+      "file": "run-002/controller.json.gz",
+      "gzip_bytes": 2576,
+      "gzip_sha256": "378437148d9836f2e170510723a345465b50e0273a5e4f54d466660f043db801",
+      "source_bytes": 6043,
+      "source_categories": [
+        "Exact final retained attempt002 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002/controller.json"
+      ],
+      "source_sha256": "6c0bdce934c8e18855fc92e5579c8e88d2f5222c94eb65d917420e9827a3dbda"
+    },
+    {
+      "file": "run-002/conventions.log.gz",
+      "gzip_bytes": 14184,
+      "gzip_sha256": "e801661b7d7b31dec768dd16dde90ee4359e2ecf9d59a3da421f6e46f80cf891",
+      "source_bytes": 284656,
+      "source_categories": [
+        "Exact final retained attempt002 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002/conventions.log"
+      ],
+      "source_sha256": "d4cc3c337b888974a10fb7f0ebac5b8803d9f58e4360e6154338933c22c44165"
+    },
+    {
+      "file": "run-002/conventions.xml.gz",
+      "gzip_bytes": 38949,
+      "gzip_sha256": "9abae775a53228711011a14d205f9c0f7d073a12ec0861797bd6fbd2d3bd80d1",
+      "source_bytes": 391253,
+      "source_categories": [
+        "Exact final retained attempt002 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002/conventions.xml"
+      ],
+      "source_sha256": "908e3fc4b210a6d3cdb834046889c8e56b7df3652c77176464436cfbfe11688e"
+    },
+    {
+      "file": "run-002/format.log.gz",
+      "gzip_bytes": 46,
+      "gzip_sha256": "9a1a2d79acccdb0f46930a600a1382606067033cfb52a4673dc15b0c1030d871",
+      "source_bytes": 26,
+      "source_categories": [
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002/format.log",
+        "/tmp/halo-profiler-html-guard-tests-003/format.log"
+      ],
+      "source_sha256": "3bc53bf3e981a98a34a852e175bf9b77af841edea74fca595d9aedcbaf9a4938"
+    },
+    {
+      "file": "run-002/public-tokenizer-seed.log.gz",
+      "gzip_bytes": 357,
+      "gzip_sha256": "84f10f90791342fe87d588e208e20f765d76267815cd80aaef1388fe69a31e13",
+      "source_bytes": 932,
+      "source_categories": [
+        "Exact final retained attempt002 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002/public-tokenizer-seed.log"
+      ],
+      "source_sha256": "53d7eb76013e476fc210697f46656bb3dd44d8cfe05459c3e4a3ed9d26e853aa"
+    },
+    {
+      "file": "run-002/source-control-after.json.gz",
+      "gzip_bytes": 193082,
+      "gzip_sha256": "17753834fd81067ce70f76ace7e367a2ead2352f53946429d6fa97ebe322fae2",
+      "source_bytes": 632617,
+      "source_categories": [
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt003 evidence",
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002/source-control-after.json",
+        "/tmp/halo-profiler-html-guard-tests-002/source-control-before.json",
+        "/tmp/halo-profiler-html-guard-tests-003/source-control-after.json",
+        "/tmp/halo-profiler-html-guard-tests-003/source-control-before.json"
+      ],
+      "source_sha256": "fe2d98b626ce71f805379514109abe1a5fa997a483e6f5fe2f1123b89eb397b5"
+    },
+    {
+      "file": "run-002/source-head-after.json.gz",
+      "gzip_bytes": 193083,
+      "gzip_sha256": "6a8be74f94ab1cd45400149c7ba67bd2c048337abd48c8d10ec4706020d982ec",
+      "source_bytes": 632617,
+      "source_categories": [
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt002 evidence",
+        "Exact final retained attempt003 evidence",
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002/source-head-after.json",
+        "/tmp/halo-profiler-html-guard-tests-002/source-head-before.json",
+        "/tmp/halo-profiler-html-guard-tests-003/source-head-after.json",
+        "/tmp/halo-profiler-html-guard-tests-003/source-head-before.json"
+      ],
+      "source_sha256": "dbf32f94bce19cb3251060129bcdad375b7682dd615c860f0611fe2ae64169d4"
+    },
+    {
+      "file": "run-002/touching-tests.log.gz",
+      "gzip_bytes": 905,
+      "gzip_sha256": "c82eff2936593cef4a63ddd6b1a1f547b27359e0e2afa2b33efd2dfda2314a57",
+      "source_bytes": 2817,
+      "source_categories": [
+        "Exact final retained attempt002 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002/touching-tests.log"
+      ],
+      "source_sha256": "9a2da499e16f0ac587af886e76c6263336f3208e3fdb8795a7208df2dd243a94"
+    },
+    {
+      "file": "run-002/touching.xml.gz",
+      "gzip_bytes": 753,
+      "gzip_sha256": "a7373dd63f7ecddf9c2010330b9f89411fe95fe126e7e4e5d2a298176c0e228b",
+      "source_bytes": 3566,
+      "source_categories": [
+        "Exact final retained attempt002 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-002/touching.xml"
+      ],
+      "source_sha256": "4561756cafbcc20072cbfbf23f95639310da9a9113c459d4aa6d508199ec6c44"
+    },
+    {
+      "file": "run-003/artifacts.json.gz",
+      "gzip_bytes": 2023,
+      "gzip_sha256": "126e921dea78c656bb31acf700f41a85c59c50cb44ee9b678e2a9a82ec4170cb",
+      "source_bytes": 6435,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/artifacts.json"
+      ],
+      "source_sha256": "e54b9514ba29328e6be4ad52ba98203baf271e457678aeba4bd8c18c84bf5c51"
+    },
+    {
+      "file": "run-003/baseline-control.xml.gz",
+      "gzip_bytes": 828,
+      "gzip_sha256": "54594efac44c2e14eb93643c4f0611a9931b0ab00905908a0d8d7ed720ae95ca",
+      "source_bytes": 1985,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/baseline-control.xml"
+      ],
+      "source_sha256": "43faac99b793dc373d81189b9cfb3b90272e3a168a24897103a7ecb7ffb88ef2"
+    },
+    {
+      "file": "run-003/baseline-expected-failure.log.gz",
+      "gzip_bytes": 1091,
+      "gzip_sha256": "9249c01c00e1f59ce986fe3b8728889b0ef711f157fdbcfb0c39eb8cb4282a87",
+      "source_bytes": 3101,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/baseline-expected-failure.log"
+      ],
+      "source_sha256": "9328aee9f6286f528e1e18734deae7851f01207577c7bfe6748ebe43b07065de"
+    },
+    {
+      "file": "run-003/control-intentional-live-leftover-negative.log.gz",
+      "gzip_bytes": 86,
+      "gzip_sha256": "d23870529e208f4e0df73c2ccf109e993299b4d79087ee0d6001c04c349a4126",
+      "source_bytes": 68,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/control-intentional-live-leftover-negative.log"
+      ],
+      "source_sha256": "9d9fbc12142f80a0d1c912aaece6b4ae2227ac44c589302f5ca0dd5cc20525c8"
+    },
+    {
+      "file": "run-003/control-natural.log.gz",
+      "gzip_bytes": 60,
+      "gzip_sha256": "010e7295e86b7e78700fa875f0b5abd58a0a64f9d1db8bbe459e62660316a8de",
+      "source_bytes": 41,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/control-natural.log"
+      ],
+      "source_sha256": "098aa3f7fa51cf3c4ea4265d5b634dc03ab104a263de5ec55e65734aaed5920e"
+    },
+    {
+      "file": "run-003/control-zombie.log.gz",
+      "gzip_bytes": 77,
+      "gzip_sha256": "5432e709476f95011a01808fc7a1a822cd43b8e19d9445bdd7731cab43ab45e0",
+      "source_bytes": 65,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/control-zombie.log"
+      ],
+      "source_sha256": "2dc67a40270ad7ac690780207c9b4bd248d96fbc5c66e437cb63ca50b1865ab2"
+    },
+    {
+      "file": "run-003/controller.json.gz",
+      "gzip_bytes": 3173,
+      "gzip_sha256": "e9918e6cf44c0de3a27b7a5e7ac2a87b5c4007efa13df673e6355884a1c0f4a5",
+      "source_bytes": 7310,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/controller.json"
+      ],
+      "source_sha256": "a90752646e23b8096b4e79965f21136f1a98a9cc54b5248488e667564e117735"
+    },
+    {
+      "file": "run-003/conventions.log.gz",
+      "gzip_bytes": 2154,
+      "gzip_sha256": "f34cb00a934ef8f49bbfa1630634360eb01eb7a8e443257f6bcd2397da3363f6",
+      "source_bytes": 12860,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/conventions.log"
+      ],
+      "source_sha256": "e8c64a9bda362e0ad2b3aa8c881725e6015c30b13090628dae64b09f817bfb7c"
+    },
+    {
+      "file": "run-003/conventions.xml.gz",
+      "gzip_bytes": 15731,
+      "gzip_sha256": "f1f3d4c07ea0f6d0618318c3e4303e44aac505d41b58f8f3a4c48211f3868742",
+      "source_bytes": 117715,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/conventions.xml"
+      ],
+      "source_sha256": "317850735036f744366e84cbb0bf9a34c3866634b1827fedd8c587d548f307f9"
+    },
+    {
+      "file": "run-003/corrected-base-subset.log.gz",
+      "gzip_bytes": 1225,
+      "gzip_sha256": "ce7844dc519f7b0ff8daf7927a0afd680d20b526a0dc73f65869c750e293e949",
+      "source_bytes": 4684,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/corrected-base-subset.log"
+      ],
+      "source_sha256": "c0274c494b5fdf979a6982d64f82cb27294144262f3c407ef37a2096a7414657"
+    },
+    {
+      "file": "run-003/corrected-base.xml.gz",
+      "gzip_bytes": 643,
+      "gzip_sha256": "cebbafd7e4cab6c451dfffe114a68545771f90a31403418f0be074bfacb8977a",
+      "source_bytes": 2032,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/corrected-base.xml"
+      ],
+      "source_sha256": "4319e09feaa78ddca79816108303a4c5a583f81d08f5daf4e56f64270e56e724"
+    },
+    {
+      "file": "run-003/corrected-head-subset.log.gz",
+      "gzip_bytes": 1225,
+      "gzip_sha256": "c4b1d7ff6304a5dc9a96aed83e570477f017c1749181aee3e0f938853b264f7d",
+      "source_bytes": 4684,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/corrected-head-subset.log"
+      ],
+      "source_sha256": "54f5a1da989fdbc2a9d71b354dd4cc9008d790cc3a86c7a18a99d00f1070a5c6"
+    },
+    {
+      "file": "run-003/corrected-head.xml.gz",
+      "gzip_bytes": 644,
+      "gzip_sha256": "30e3c1140c95ffe65d539a7926704eb2e65dfdd9d3c25d1346b9a294e0474907",
+      "source_bytes": 2032,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/corrected-head.xml"
+      ],
+      "source_sha256": "b5a1b31ea5da413f1107b4fce1a1f963588a95d52c4b745504dc4b52bb76520a"
+    },
+    {
+      "file": "run-003/old-prereq-negative.log.gz",
+      "gzip_bytes": 13215,
+      "gzip_sha256": "ed751ce98bdc0326de875ef4da50ca5881fde6beb845c09655e9e44504f4cf37",
+      "source_bytes": 276469,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/old-prereq-negative.log"
+      ],
+      "source_sha256": "3500e18414f411a25e5357b8c8b16565774910fed735ba39276c5b97878622b3"
+    },
+    {
+      "file": "run-003/old-prereq-negative.xml.gz",
+      "gzip_bytes": 12359,
+      "gzip_sha256": "205069d1e16e1433588243a4fad19d9838c7eec9cd3fe0b587aeefda1c890754",
+      "source_bytes": 275570,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/old-prereq-negative.xml"
+      ],
+      "source_sha256": "43130b31e1c1b4e398a0ee252f144ada027a6d8553d1a8ebfe87484008951225"
+    },
+    {
+      "file": "run-003/public-remote-config-seed.log.gz",
+      "gzip_bytes": 314,
+      "gzip_sha256": "d6ba80114837727f21da7e464c4ac5808d8f160f18eaab4be1e0725fad3defa4",
+      "source_bytes": 936,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/public-remote-config-seed.log"
+      ],
+      "source_sha256": "cfe8dc4954a2d66d78e48fad8b19bce985a7ae2eda1dce6397b22f157f5beaa8"
+    },
+    {
+      "file": "run-003/public-tokenizer-seed.log.gz",
+      "gzip_bytes": 334,
+      "gzip_sha256": "776b13540b7fd5fddef6a63155137f87e5715b48ae1008f42d62913e6b4c282e",
+      "source_bytes": 854,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/public-tokenizer-seed.log"
+      ],
+      "source_sha256": "9339cbb1535cd81744a814af44af1d03bcbc70b2273d08f892401bba8da2abab"
+    },
+    {
+      "file": "run-003/remote-config-seed.json.gz",
+      "gzip_bytes": 1242,
+      "gzip_sha256": "920613b05907e47fa924709cf13c493ef454bf29f50a5d618bd9a919587ba0d1",
+      "source_bytes": 3297,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/remote-config-seed.json"
+      ],
+      "source_sha256": "8d03f19b85b664855b46a27e8a2e54162a16a189285b300cc259775ccf58f9e8"
+    },
+    {
+      "file": "run-003/result.json.gz",
+      "gzip_bytes": 10746,
+      "gzip_sha256": "5afe61ee0744907654c8f94d4c89c55b0b85f7912d097b152ac5c5cb9885374c",
+      "source_bytes": 84464,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/result.json"
+      ],
+      "source_sha256": "29f5ec7388db755693de9c35b4e1e29ddff52ca837b753366c7bb0bd853e2a41"
+    },
+    {
+      "file": "run-003/thread-probe-mkl1.log.gz",
+      "gzip_bytes": 82,
+      "gzip_sha256": "7e9310b2df919049be7a524a0123f97d9031b8313faeb7fb6e83ab738241c353",
+      "source_bytes": 72,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/thread-probe-mkl1.log"
+      ],
+      "source_sha256": "a78eb6fe461d35c1f047977963836ad10c191fcc8759b2f2adf1b40cc95039ae"
+    },
+    {
+      "file": "run-003/thread-probe-mklunset.log.gz",
+      "gzip_bytes": 85,
+      "gzip_sha256": "d8709d2beaea2da10f67e56fc45f08a6ced59908a99478d32b7125c3ef5545d9",
+      "source_bytes": 73,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/thread-probe-mklunset.log"
+      ],
+      "source_sha256": "54932a6c3050b01a5ece0fa3bf0a5bbddaec2fdd8547a17c3e16be878922acfd"
+    },
+    {
+      "file": "run-003/tokenizer-seed.json.gz",
+      "gzip_bytes": 1114,
+      "gzip_sha256": "e6df0821b8fdc3e3265dd70aea137d0f7394208d8ada52e4cbe2aee574e4c645",
+      "source_bytes": 2731,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/tokenizer-seed.json"
+      ],
+      "source_sha256": "3c22d362680d83351a7b3a42e5c4ab96b9e6ed1aaf28a72ba007598fc879464b"
+    },
+    {
+      "file": "run-003/touching-tests.log.gz",
+      "gzip_bytes": 905,
+      "gzip_sha256": "b19cf54f19f442a8cdd44619d298f46bab6baf788e509555985c0248438c2835",
+      "source_bytes": 2817,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/touching-tests.log"
+      ],
+      "source_sha256": "64102cc020a405f560f6ac53f6906ae86c080e32cde3522b28063ead5dd54da4"
+    },
+    {
+      "file": "run-003/touching.xml.gz",
+      "gzip_bytes": 752,
+      "gzip_sha256": "b5fdb540a5dce9bab1362d8a1ee634c292df8f1752bb612e66f4de4d3c0e9cb2",
+      "source_bytes": 3566,
+      "source_categories": [
+        "Exact final retained attempt003 evidence"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-003/touching.xml"
+      ],
+      "source_sha256": "ad8ab2f6830719bdf72d3ba4ec93851456325bb326ad5d0442cc72f4e9cb9462"
+    },
+    {
+      "file": "source-001/reuse.diff.gz",
+      "gzip_bytes": 11065,
+      "gzip_sha256": "d6da4a82fb78d5be3f95c01fa8ae955c11128e37d46579764494622dc7cc4acc",
+      "source_bytes": 38788,
+      "source_categories": [
+        "Reviewed source packet001"
+      ],
+      "source_paths": [
+        "/tmp/halo-profiler-html-guard-tests-001-src/reuse.diff"
+      ],
+      "source_sha256": "e32b3d22086f97c367b4df66466a7721312e22188546b806228334ecd9fdfba6"
+    }
+  ],
+  "interpretation": [
+    "Attempt001 failed at Ruff format before pytest; no behavior/package-after success is claimed. Attempt002 passed touching23 and exact baseline guard falsifier, then failed11 conventions; package-after not reached.",
+    "Attempt003 reproduced those exact11 failures on unchanged5030 (nine offline public config misses and two thread-precedence assertions), then corrected prerequisites/MKL environment only. Same11 passed base/head; full conventions770 plus4148 subtests and touching23 passed with no skips/errors, including four fixed-date cases.",
+    "All three attempts and their unrun/blocked drafts remain distinct. Later success does not relabel prior failures or waive cases. CPU003 independent audit2a8185cd92e1f607233db536ae14f4c6514e2aee469c7db9e1041193dd7e36cc is included.",
+    "All runs are CPU-only validation, not ranked performance or GPU artifact restoration. Package-after is reached only003. Source maps can deduplicate exact bytes while their source aliases retain attempt/side/before-after provenance.",
+    "Frozen manifests retain bundle hashes/refs, but binary Git bundles are excluded. Image moving tag and Modal image IDs do not constitute an independently pinned OCI digest. Requested resource caps are distinct from independently measured cgroup limits."
+  ],
+  "prior_archives_unchanged": {
+    "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/profile002-trace-analysis-001/index.json": "ac1ea2b67bc121ad0e0d4438a207c65f754af294dad0dc51a8a928aeee511410"
+  },
+  "run_id": "profiler-html-guard-tests-001-003",
+  "schema": 1,
+  "scope": "Exact frozen allowlisted source and bounded CPU metadata only; raw-byte dedup retains every source alias.",
+  "source_plan_sha256": "945675995fa01ccd3a8efa44a8562ef5fae435eab379eeba5ef621051e646e37",
+  "status": "failed001_failed002_completed003_CPU_validation",
+  "totals": {
+    "external_reference_aliases": 0,
+    "gzip_bytes": 1370981,
+    "payloads": 131,
+    "source_bytes": 5649217,
+    "source_path_aliases": 242
+  },
+  "verification": {
+    "gzip_filename": "",
+    "gzip_mtime": 0,
+    "pattern_scope": "Correctly escaped byte regexes with fabricated positive/negative controls; no universal secret-free/privacy certificate.",
+    "source_aliases_exact": true,
+    "targeted_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    }
+  }
+}

@@ -1,0 +1,532 @@
+{
+  "excluded": [
+    "All base.bundle and other Git bundles",
+    "Raw trace.gz and memory pickle/HTML bodies",
+    "Model/data/cache/native session/finding/auth bodies",
+    "Compiled bytecode and archive-builder source"
+  ],
+  "external_source_references": [
+    {
+      "prior_file": "executed-payload/analyze.py.gz",
+      "prior_gzip_sha256": "356a3b73c04f72f6d9f49a61ec1c205b9a40b58d4ad597ced4b7c9dc02f7f7eb",
+      "prior_index_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/profile002-trace-analysis-001/index.json",
+      "prior_index_sha256": "ac1ea2b67bc121ad0e0d4438a207c65f754af294dad0dc51a8a928aeee511410",
+      "source_bytes": 16951,
+      "source_category": "Exact executed targeted payload",
+      "source_path": "/tmp/halo-profile002-trace-targets-001-prepared/payload/analyze.py",
+      "source_sha256": "f3041d07e19d11f3ff838cf8d209e38ce28aa1f19a94bc47edb8c0b4bec9e9a6"
+    },
+    {
+      "prior_file": "run/inputs.json.gz",
+      "prior_gzip_sha256": "600510463199b1d6a69a1273d5bef8215aa9c1e94c7ef93c4fd0c3369bb4b6a1",
+      "prior_index_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/profile002-trace-analysis-001/index.json",
+      "prior_index_sha256": "ac1ea2b67bc121ad0e0d4438a207c65f754af294dad0dc51a8a928aeee511410",
+      "source_bytes": 954,
+      "source_category": "Exact executed targeted payload",
+      "source_path": "/tmp/halo-profile002-trace-targets-001-prepared/payload/inputs.json",
+      "source_sha256": "846c8d8e888f6b999a466068aaf90be031d5c3631e6a4d350cfcf72cebfd0e1f"
+    },
+    {
+      "prior_file": "executed-payload/analyze.py.gz",
+      "prior_gzip_sha256": "356a3b73c04f72f6d9f49a61ec1c205b9a40b58d4ad597ced4b7c9dc02f7f7eb",
+      "prior_index_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/profile002-trace-analysis-001/index.json",
+      "prior_index_sha256": "ac1ea2b67bc121ad0e0d4438a207c65f754af294dad0dc51a8a928aeee511410",
+      "source_bytes": 16951,
+      "source_category": "Original review-limited targeted packet",
+      "source_path": "/tmp/halo-profile002-trace-targets-001-before-pid-work-fix/analyze.py",
+      "source_sha256": "f3041d07e19d11f3ff838cf8d209e38ce28aa1f19a94bc47edb8c0b4bec9e9a6"
+    },
+    {
+      "prior_file": "run/inputs.json.gz",
+      "prior_gzip_sha256": "600510463199b1d6a69a1273d5bef8215aa9c1e94c7ef93c4fd0c3369bb4b6a1",
+      "prior_index_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/profile002-trace-analysis-001/index.json",
+      "prior_index_sha256": "ac1ea2b67bc121ad0e0d4438a207c65f754af294dad0dc51a8a928aeee511410",
+      "source_bytes": 954,
+      "source_category": "Original review-limited targeted packet",
+      "source_path": "/tmp/halo-profile002-trace-targets-001-before-pid-work-fix/inputs.json",
+      "source_sha256": "846c8d8e888f6b999a466068aaf90be031d5c3631e6a4d350cfcf72cebfd0e1f"
+    },
+    {
+      "prior_file": "run/inputs.json.gz",
+      "prior_gzip_sha256": "600510463199b1d6a69a1273d5bef8215aa9c1e94c7ef93c4fd0c3369bb4b6a1",
+      "prior_index_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/profile002-trace-analysis-001/index.json",
+      "prior_index_sha256": "ac1ea2b67bc121ad0e0d4438a207c65f754af294dad0dc51a8a928aeee511410",
+      "source_bytes": 954,
+      "source_category": "Exact retained targeted CPU results",
+      "source_path": "/tmp/halo-profile002-trace-targets-001/inputs.json",
+      "source_sha256": "846c8d8e888f6b999a466068aaf90be031d5c3631e6a4d350cfcf72cebfd0e1f"
+    },
+    {
+      "prior_file": "executed-payload/analyze.py.gz",
+      "prior_gzip_sha256": "356a3b73c04f72f6d9f49a61ec1c205b9a40b58d4ad597ced4b7c9dc02f7f7eb",
+      "prior_index_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/profile002-trace-analysis-001/index.json",
+      "prior_index_sha256": "ac1ea2b67bc121ad0e0d4438a207c65f754af294dad0dc51a8a928aeee511410",
+      "source_bytes": 16951,
+      "source_category": "Final reviewed targeted source",
+      "source_path": "/tmp/halo-profile002-trace-targets-001-src/analyze.py",
+      "source_sha256": "f3041d07e19d11f3ff838cf8d209e38ce28aa1f19a94bc47edb8c0b4bec9e9a6"
+    },
+    {
+      "prior_file": "run/inputs.json.gz",
+      "prior_gzip_sha256": "600510463199b1d6a69a1273d5bef8215aa9c1e94c7ef93c4fd0c3369bb4b6a1",
+      "prior_index_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/profile002-trace-analysis-001/index.json",
+      "prior_index_sha256": "ac1ea2b67bc121ad0e0d4438a207c65f754af294dad0dc51a8a928aeee511410",
+      "source_bytes": 954,
+      "source_category": "Final reviewed targeted source",
+      "source_path": "/tmp/halo-profile002-trace-targets-001-src/inputs.json",
+      "source_sha256": "846c8d8e888f6b999a466068aaf90be031d5c3631e6a4d350cfcf72cebfd0e1f"
+    }
+  ],
+  "files": [
+    {
+      "file": "audit-and-source/halo-profile002-trace-targets-001-controls.json.gz",
+      "gzip_bytes": 1121,
+      "gzip_sha256": "c77a35b3f0735a2dc7cabb19732b49eb1b09f1a44c271fcb65b71fe0fe3b6978",
+      "source_bytes": 3039,
+      "source_categories": [
+        "Authored controls/independent source review/root run review/console"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001-controls.json"
+      ],
+      "source_sha256": "9d05cc69b537e6b70f43ce1aa7e0266358c7c817950d337c041b5e50b137ab41"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-trace-targets-001-controls.py.gz",
+      "gzip_bytes": 3974,
+      "gzip_sha256": "67fe05539340e4c3f9a6f25e95f79c79369dd96e59117e44b0de2cff60dc4541",
+      "source_bytes": 13373,
+      "source_categories": [
+        "Authored controls/independent source review/root run review/console"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001-controls.py"
+      ],
+      "source_sha256": "ca06701c4bbdbf12991ee5247988ae6456c2f3c1ee20fca2098e9ca823b95ae9"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-trace-targets-001-handoff.json.gz",
+      "gzip_bytes": 1784,
+      "gzip_sha256": "af7d078e54dd1e2a2045a3df9496ab9b462e50237c4362623770cce1cc007be2",
+      "source_bytes": 3727,
+      "source_categories": [
+        "Authored controls/independent source review/root run review/console",
+        "Original review-limited targeted packet"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001-handoff.json",
+        "/tmp/halo-profile002-trace-targets-001-before-pid-work-fix/halo-profile002-trace-targets-001-handoff.json"
+      ],
+      "source_sha256": "c5b52b219cd935e7ba10939aa1a3d4edde89f42e447a97042052b01ae119057e"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-trace-targets-001-pid-work-fix.diff.gz",
+      "gzip_bytes": 3825,
+      "gzip_sha256": "04e0b77ff2588b0d1b7acdd29bf81e2b4eda63730cf240696456137ce2f28b7d",
+      "source_bytes": 9899,
+      "source_categories": [
+        "Authored controls/independent source review/root run review/console"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001-pid-work-fix.diff"
+      ],
+      "source_sha256": "6eba8063fa6f18b7dfc1449abe062481c86f40ce4b68eebd076cbe49a7e4c050"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-trace-targets-001-successor-handoff.json.gz",
+      "gzip_bytes": 1408,
+      "gzip_sha256": "01c2f899e46ade40eecdf3c51756d2f61116f7030973866fd20d5e9b3c38d575",
+      "source_bytes": 2933,
+      "source_categories": [
+        "Authored controls/independent source review/root run review/console"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001-successor-handoff.json"
+      ],
+      "source_sha256": "3f357211eb31ca470ddc2f1d6001a2a2e9920cb1f94fb702fbd6692dc96bd198"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-trace-targets001-console.json.gz",
+      "gzip_bytes": 1569,
+      "gzip_sha256": "44a1ed8a4eb3e95ff61b57b72bd27317f1c08ea4ec337cc8e419549473bfc29d",
+      "source_bytes": 3189,
+      "source_categories": [
+        "Authored controls/independent source review/root run review/console"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets001-console.json"
+      ],
+      "source_sha256": "c8b13a73f25e614d491d776707fa5c4beb6c3116b4daef239cd397fc86d9a7f6"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-trace-targets001-independent-source-review.json.gz",
+      "gzip_bytes": 2531,
+      "gzip_sha256": "0479dfb548dc9f4d0ef3ed1fe9fe04c0f84efdb010e1430a06b75450be1dcf73",
+      "source_bytes": 5200,
+      "source_categories": [
+        "Authored controls/independent source review/root run review/console"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets001-independent-source-review.json"
+      ],
+      "source_sha256": "ec3e3da24bb77bb8bef0ee724cf0809803686d0cc736bb648a0aea85f17ebc2b"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-trace-targets001-root-final-run-review.json.gz",
+      "gzip_bytes": 857,
+      "gzip_sha256": "1f8bfe5fb219438b86a30cc0832abf036714b2b597202bfd0118234350a61870",
+      "source_bytes": 1460,
+      "source_categories": [
+        "Authored controls/independent source review/root run review/console"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets001-root-final-run-review.json"
+      ],
+      "source_sha256": "4755327d2f06822abc457fa18d0cdb8aff5c1f215dc98d981b4e19b07e1ebf29"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-trace-targets001-successor-independent-source-review.json.gz",
+      "gzip_bytes": 1607,
+      "gzip_sha256": "e51e093102d8797e4ac7c405b0cc3477d5cea86398a408ff672912ec2b4c2038",
+      "source_bytes": 3042,
+      "source_categories": [
+        "Authored controls/independent source review/root run review/console"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets001-successor-independent-source-review.json"
+      ],
+      "source_sha256": "66ea349d767e9ce61dcb05b93d88cdc1bd90318ceee683c2fdce4f028fd53634"
+    },
+    {
+      "file": "executed-payload/controller.py.gz",
+      "gzip_bytes": 5115,
+      "gzip_sha256": "a863a00d8e66de7f4c06cf14ed84adaff9ef8714aca7941c6ec6082f96be8a0b",
+      "source_bytes": 16903,
+      "source_categories": [
+        "Exact executed targeted payload",
+        "Original review-limited targeted packet",
+        "Final reviewed targeted source"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001-prepared/payload/controller.py",
+        "/tmp/halo-profile002-trace-targets-001-before-pid-work-fix/controller.py",
+        "/tmp/halo-profile002-trace-targets-001-src/controller.py"
+      ],
+      "source_sha256": "ba51cb095c8edbed8e4e30a91aee6ee65162dcef86b630174c2c8424d30d0da9"
+    },
+    {
+      "file": "executed-payload/protocol.json.gz",
+      "gzip_bytes": 4950,
+      "gzip_sha256": "4038c752ae5369683c622d406c6821f409507ce68bbcfc23872999c20c6b346e",
+      "source_bytes": 11057,
+      "source_categories": [
+        "Exact executed targeted payload",
+        "Final reviewed targeted source"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001-prepared/payload/protocol.json",
+        "/tmp/halo-profile002-trace-targets-001-src/protocol.json"
+      ],
+      "source_sha256": "dcdb89cc12bb41a449a47d6abe1885399da7fb82cf866a7adc0a6471e1439805"
+    },
+    {
+      "file": "executed-payload/source-manifest.json.gz",
+      "gzip_bytes": 982,
+      "gzip_sha256": "cb3ebb00c8a826834c208482d0e5eac18747605bcdb2e86e885f5114553049a4",
+      "source_bytes": 1680,
+      "source_categories": [
+        "Exact executed targeted payload",
+        "Exact retained targeted CPU results"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001-prepared/payload/source-manifest.json",
+        "/tmp/halo-profile002-trace-targets-001/source-manifest.json"
+      ],
+      "source_sha256": "97255cca973cbae31a2c3be3d2ed5854393197db3bbfd7aca475067eb6de80b2"
+    },
+    {
+      "file": "executed-payload/targeted.py.gz",
+      "gzip_bytes": 3857,
+      "gzip_sha256": "a53139921330537a60f8b84754ef56039751b147713731a5cbb080bec1180cb5",
+      "source_bytes": 12797,
+      "source_categories": [
+        "Exact executed targeted payload",
+        "Final reviewed targeted source"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001-prepared/payload/targeted.py",
+        "/tmp/halo-profile002-trace-targets-001-src/targeted.py"
+      ],
+      "source_sha256": "6bb3ed9a0f1eb041132b88241f8426b8a6d330897340563bde7139cddf0c142a"
+    },
+    {
+      "file": "executed-payload/targets.json.gz",
+      "gzip_bytes": 764,
+      "gzip_sha256": "0eb3630508201dc8a2f9da7a1dbee8cfb2b4274ebba3a9640e5e897664b3884b",
+      "source_bytes": 2572,
+      "source_categories": [
+        "Exact executed targeted payload",
+        "Original review-limited targeted packet",
+        "Exact retained targeted CPU results",
+        "Final reviewed targeted source"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001-prepared/payload/targets.json",
+        "/tmp/halo-profile002-trace-targets-001-before-pid-work-fix/targets.json",
+        "/tmp/halo-profile002-trace-targets-001/targets.json",
+        "/tmp/halo-profile002-trace-targets-001-src/targets.json"
+      ],
+      "source_sha256": "50ce30c3aec51289410b456f7ee21370c3c069de0cebe725fd75f1a6896781dd"
+    },
+    {
+      "file": "executed-payload/worker.py.gz",
+      "gzip_bytes": 3206,
+      "gzip_sha256": "3c3ae2883a12571b581b85f877e8733753010ad71523e544e0019d6756d18125",
+      "source_bytes": 9093,
+      "source_categories": [
+        "Exact executed targeted payload",
+        "Original review-limited targeted packet",
+        "Final reviewed targeted source"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001-prepared/payload/worker.py",
+        "/tmp/halo-profile002-trace-targets-001-before-pid-work-fix/worker.py",
+        "/tmp/halo-profile002-trace-targets-001-src/worker.py"
+      ],
+      "source_sha256": "9a324e650608179de64bfeb15a8a79afc532e1808b3a0b6b81bd6c8eadebe442"
+    },
+    {
+      "file": "preserved-before-pid-work-fix/changes.diff.gz",
+      "gzip_bytes": 14976,
+      "gzip_sha256": "bd03be3848a5fadde8ce2960fb355ceefff43c3be9b0a2b084d2435b3a9dc759",
+      "source_bytes": 44312,
+      "source_categories": [
+        "Original review-limited targeted packet"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001-before-pid-work-fix/changes.diff"
+      ],
+      "source_sha256": "d5bcc54cad83e72f6b6c7573761a7513ab4c4cbcf6bc45bc8d74a91f944c0f45"
+    },
+    {
+      "file": "preserved-before-pid-work-fix/halo-profile002-trace-targets-001-controls.json.gz",
+      "gzip_bytes": 1063,
+      "gzip_sha256": "2066b0d1f3d06dd9bb5e93e370491856bf1034e77bc3ae3c14b4da1499f66257",
+      "source_bytes": 2855,
+      "source_categories": [
+        "Original review-limited targeted packet"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001-before-pid-work-fix/halo-profile002-trace-targets-001-controls.json"
+      ],
+      "source_sha256": "59674bdd0b8f3c2d20e8e3933443e760a9b070123d2d373b67da118be9623664"
+    },
+    {
+      "file": "preserved-before-pid-work-fix/halo-profile002-trace-targets-001-controls.py.gz",
+      "gzip_bytes": 3805,
+      "gzip_sha256": "174a429e4661a0d2329426b17f15c419be265aeb53e481cc7d587b085cbd1ce5",
+      "source_bytes": 12432,
+      "source_categories": [
+        "Original review-limited targeted packet"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001-before-pid-work-fix/halo-profile002-trace-targets-001-controls.py"
+      ],
+      "source_sha256": "46eafe1f16ca102eabfe452ead8e849b0506fa68932b1655ba40632fedbfaafd"
+    },
+    {
+      "file": "preserved-before-pid-work-fix/preserved-identities.json.gz",
+      "gzip_bytes": 666,
+      "gzip_sha256": "61d363b536dbe3627f86c64e0109f6af10028c12cb6636ebb3c026a57afc2a20",
+      "source_bytes": 1480,
+      "source_categories": [
+        "Original review-limited targeted packet"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001-before-pid-work-fix/preserved-identities.json"
+      ],
+      "source_sha256": "b5089a8288d831ac0aa350f3b6e4942781b0254b53fd31c3dc98f1653a0c80a7"
+    },
+    {
+      "file": "preserved-before-pid-work-fix/protocol.json.gz",
+      "gzip_bytes": 4609,
+      "gzip_sha256": "ae9a12157355eb226a676fbceb455c91dafc5938cc0951f2ae00277975c217b9",
+      "source_bytes": 10125,
+      "source_categories": [
+        "Original review-limited targeted packet"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001-before-pid-work-fix/protocol.json"
+      ],
+      "source_sha256": "fbe4bda2d034bad04a90ee93e021f8a5b2631ce6a1511b924ea965087993d483"
+    },
+    {
+      "file": "preserved-before-pid-work-fix/targeted.py.gz",
+      "gzip_bytes": 3835,
+      "gzip_sha256": "55c4c95abfc4ffcf4ba4a11e7ca9bc169f23e8644c6d052ed6d2cd87f15373bd",
+      "source_bytes": 12652,
+      "source_categories": [
+        "Original review-limited targeted packet"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001-before-pid-work-fix/targeted.py"
+      ],
+      "source_sha256": "268aaadf13488820f89be5a4c7d29d66c417a1596139863c3501c9b8c486df6d"
+    },
+    {
+      "file": "run/artifacts.json.gz",
+      "gzip_bytes": 435,
+      "gzip_sha256": "cb938f21939a4584a8db0f6fba1c554f588533ea30f0a54736277ad63eca402d",
+      "source_bytes": 882,
+      "source_categories": [
+        "Exact retained targeted CPU results"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001/artifacts.json"
+      ],
+      "source_sha256": "6994e24f1ee65be3f510b27044d11c15a52aea960a3ab63d656435539a47f1ad"
+    },
+    {
+      "file": "run/controller.json.gz",
+      "gzip_bytes": 1510,
+      "gzip_sha256": "b07484bde2ba5daafe036baa00b9d9c59b4e8bc12da51611b0d719c678a0f543",
+      "source_bytes": 2982,
+      "source_categories": [
+        "Exact retained targeted CPU results"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001/controller.json"
+      ],
+      "source_sha256": "b878fd9af062f1b472ebecdce9170680972ee8c84b87c5c54c221146afd8af4c"
+    },
+    {
+      "file": "run/preflight.json.gz",
+      "gzip_bytes": 397,
+      "gzip_sha256": "31c366003d52a72a6f254d582b73abe16adf082b3151626ac0edd0dbcca48a89",
+      "source_bytes": 606,
+      "source_categories": [
+        "Exact retained targeted CPU results"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001/preflight.json"
+      ],
+      "source_sha256": "e44987e74b00161b21fd98ebc16cae0cf819b4d66cbca55cbf3e0d84f2f4257b"
+    },
+    {
+      "file": "run/rank0.json.gz",
+      "gzip_bytes": 2726,
+      "gzip_sha256": "475016688cf19d84529f48bcc21eae258e73e55a163917e6a0f026fd6c0181b5",
+      "source_bytes": 11719,
+      "source_categories": [
+        "Exact retained targeted CPU results"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001/rank0.json"
+      ],
+      "source_sha256": "ef5f898770beaeaff11c8ad874ccdc9a228c7bdf68aa8298f065979bc1618772"
+    },
+    {
+      "file": "run/rank1.json.gz",
+      "gzip_bytes": 2733,
+      "gzip_sha256": "4e1d1a5dd82404f2c1cf6941bf207ce9a0000abdd98384820ed0ab9d8996759d",
+      "source_bytes": 11762,
+      "source_categories": [
+        "Exact retained targeted CPU results"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001/rank1.json"
+      ],
+      "source_sha256": "2f228b40db0972204c4a1596de1e7f249581d8245d3fa6884be0c38271a946e5"
+    },
+    {
+      "file": "run/result.json.gz",
+      "gzip_bytes": 609,
+      "gzip_sha256": "fa9168404e9ed96fe4c453b2dc2e209b4a3d31ca1ea46f7c849e150da6b50163",
+      "source_bytes": 1016,
+      "source_categories": [
+        "Exact retained targeted CPU results"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001/result.json"
+      ],
+      "source_sha256": "ac047f5a945e7d7fc7bffe078d8f8620e69c70419561440bd578ba652d1e5ac8"
+    },
+    {
+      "file": "run/sandbox.stderr.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "Exact retained targeted CPU results"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001/sandbox.stderr.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "run/sandbox.stdout.log.gz",
+      "gzip_bytes": 109,
+      "gzip_sha256": "36348a31d08b8fc9a1fda48997b78944ce7c1660336701e73d9b52f24ba78db1",
+      "source_bytes": 137,
+      "source_categories": [
+        "Exact retained targeted CPU results"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001/sandbox.stdout.log"
+      ],
+      "source_sha256": "531c10b4254aa898cab6f7e344c9677a9dd48e7c474775c83309564ac82180da"
+    },
+    {
+      "file": "source/changes.diff.gz",
+      "gzip_bytes": 15315,
+      "gzip_sha256": "59388959e0b75242f5fe2a7cead35a3d2123b527e0ec90a01e0bf96eb6a2ee46",
+      "source_bytes": 45346,
+      "source_categories": [
+        "Final reviewed targeted source"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-targets-001-src/changes.diff"
+      ],
+      "source_sha256": "c556348876d3de991fc2816443d55d9acd467a2456cb3d11fc27b4f2e771c6d5"
+    }
+  ],
+  "interpretation": [
+    "Only two fixed trace bodies were read remotely under pinned hashes and bounded sequential parser. Raw trace/model/data/pickle bodies are excluded from this archive.",
+    "Target output retains each rank/device/step separately. Longest dispatch association and signed launch gaps are diagnostic; no cross-rank clock alignment or critical-path saving is inferred. Norm summed durations are work, not step-wall shares.",
+    "Initial unknown PID conflation and missing explicit uncontained-work field remain preserved alongside the reviewed successor and48 fabricated controls. The analyzer/parser dependency is exactly the prior general trace001 artifact linked by index/hash; it is not duplicated.",
+    "Original GPU profile002 outer protocol remains failed for missing optional memory HTML; original source/package-after checks were not reached. Later CPU analysis does not retroactively pass that protocol or claim production gain."
+  ],
+  "prior_archives_unchanged": {
+    "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/profile002-trace-analysis-001/index.json": "ac1ea2b67bc121ad0e0d4438a207c65f754af294dad0dc51a8a928aeee511410"
+  },
+  "run_id": "profile002-trace-targets-001",
+  "schema": 1,
+  "scope": "Exact frozen allowlisted source and bounded CPU metadata only; raw-byte dedup retains every source alias.",
+  "source_plan_sha256": "945675995fa01ccd3a8efa44a8562ef5fae435eab379eeba5ef621051e646e37",
+  "status": "completed_CPU_targeted_trace_metadata_not_SFT_gain",
+  "totals": {
+    "external_reference_aliases": 7,
+    "gzip_bytes": 90358,
+    "payloads": 30,
+    "source_bytes": 258270,
+    "source_path_aliases": 41
+  },
+  "verification": {
+    "gzip_filename": "",
+    "gzip_mtime": 0,
+    "pattern_scope": "Correctly escaped byte regexes with fabricated positive/negative controls; no universal secret-free/privacy certificate.",
+    "source_aliases_exact": true,
+    "targeted_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    }
+  }
+}
