@@ -1,0 +1,186 @@
+{
+  "base_commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+  "source_commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+  "scope": "Primitive CPU raw-ID diagnostic only, unchanged public db5 source/stockfetch, no Halo candidate or official score.",
+  "outcome": "Positive preregistered API-only signal. Native ordinary median3.0912167865s/nativefast2.499357339s, ratio1.2368046530; all4matched pairs favorfast above1%threshold. Four gates match every ID on2048documents+24probes before16timedchildren.",
+  "decision": "Positive preregistered API-only signal justifies considering a separately reviewed full-pipeline proposal. It does not authorize production integration, change the selected submission or establish a whole-Halo speed or memory gain. Existing library API reuse must be credited.",
+  "qualifications": [
+    "Four samples per arm on one small fixed corpus; positive preregistered diagnostic signal is not broad statistical generalization.",
+    "Single child CPU0 and supervisorCPU1, one-thread env; no16-worker scaling or end-to-end cost inference.",
+    "No measured child failure was discarded; exactly four gates,16 measures and one stage in26 successful commands.",
+    "Fresh application/HF scratch and warm OS/tokenizerfile pages as described; no cold provider page/network cache certification.",
+    "Seven tokenizer/metadata files include a safetensors index JSON but no model weight tensors. Package source binaries are image-resolved, OCI digestnull, not fully independently attested.",
+    "No production direct native dispatch, model-specific fallback or monkeypatch was tested.",
+    "Targeted nine-family credential scan does not replace required trajectory publication scanner/general secret certification.",
+    "Raw ID arrays and full native state bodies remain on the Volume under runs/native-offset-rawid-diagnostic-001/ids/. Their reported hashes and frozen-program comparisons are retained; this host audit did not replay those large bodies."
+  ],
+  "omitted": [
+    {
+      "path": "Volume:runs/native-offset-rawid-diagnostic-001/ids/",
+      "reason": "Large raw ID/state bodies intentionally remain on Volume; bounded metadata-only retention."
+    }
+  ],
+  "payloads": {
+    "artifacts.json.gz": {
+      "bytes": 461,
+      "sha256": "e48485b420bea189f9e678a3a7b1ffb03d647f71339a3fc0ae105c437485ac93",
+      "source": "/tmp/halo-root-native-offset-rawid-diagnostic-001/artifacts.json",
+      "source_bytes": 913,
+      "source_sha256": "b64efed0c125ce29a9bdf2cff1b9f5231ac98d9f697876ece8a77698f7467818"
+    },
+    "audit-and-source/compatibility-design.json.gz": {
+      "bytes": 7811,
+      "sha256": "0fef10c4392744f6309e9e8c0887351ae843e87aff9c46a11a160b5588d9f358",
+      "source": "/tmp/halo-native-offset-rawid-001-prepared/payload/compatibility-design.json",
+      "source_bytes": 20320,
+      "source_sha256": "e220f6b81c07374f576e70061d14ce674643376729647807aa26fb422b8e2baf"
+    },
+    "audit-and-source/controller.py.gz": {
+      "bytes": 5868,
+      "sha256": "22cd82c3d8ce362b1120c89b625a0de1812deb28123fb082c542515243c748bf",
+      "source": "/tmp/halo-native-offset-rawid-001-prepared/payload/controller.py",
+      "source_bytes": 18208,
+      "source_sha256": "99b9f672746d4f78d5cd3d358cb3dac965b09994796eccf22ebdfd970eb214d0"
+    },
+    "audit-and-source/cost-protocol.json.gz": {
+      "bytes": 7741,
+      "sha256": "c4f0dc9d95a78d3ed00e412cbba14765e7e2fd043bc3dad729379b76fc71a2c7",
+      "source": "/tmp/halo-native-offset-rawid-001-prepared/payload/cost-protocol.json",
+      "source_bytes": 20224,
+      "source_sha256": "c680c61c3ba418f16ed08665917fc10acdbb28fcfd8b12abeb8ca9d2884354b8"
+    },
+    "audit-and-source/halo-native-offset-controller-independent-review.json.gz": {
+      "bytes": 1582,
+      "sha256": "891ed9c032ba1566818917ec7737dc88879e08441db763ec6a619c9b715bd893",
+      "source": "/tmp/halo-native-offset-controller-independent-review.json",
+      "source_bytes": 3227,
+      "source_sha256": "1d777a5196d0a52a7776fd2998aec68dd5cc1e8efe66711eaa05692b1191142a"
+    },
+    "audit-and-source/halo-native-offset-final-delta-review.json.gz": {
+      "bytes": 2610,
+      "sha256": "28d2c1ef190931699cc47f9062ae37c5031b0fc8421a56a7bd0ade595dfcc058",
+      "source": "/tmp/halo-native-offset-final-delta-review.json",
+      "source_bytes": 6022,
+      "source_sha256": "1a0fedfb621342eb07cbe6869e48f0cd572818179a5b0b4dde0eafb13d10f496"
+    },
+    "audit-and-source/halo-native-offset-rawid001-independent-audit.json.gz": {
+      "bytes": 12232,
+      "sha256": "3d315e56aede38dad00498c63c95858dad86c3283c296527fca618e5a8c695bf",
+      "source": "/tmp/halo-native-offset-rawid001-independent-audit.json",
+      "source_bytes": 43135,
+      "source_sha256": "e5b69744089671dd69bc296123d37f2be1f488183421302545c77ace8ba8300b"
+    },
+    "audit-and-source/halo-native-offset-worker-probe-independent-review.json.gz": {
+      "bytes": 1988,
+      "sha256": "04a9fb166be1313515380251b52edae017d9554f12035a3369ca6b1839ebbb63",
+      "source": "/tmp/halo-native-offset-worker-probe-independent-review.json",
+      "source_bytes": 3564,
+      "source_sha256": "f7f2a4f8d9a68b358181898d6275e45ced75b64f43607014473d9a0619a78874"
+    },
+    "audit-and-source/probe.py.gz": {
+      "bytes": 4426,
+      "sha256": "10f8df636ab6477c4a4998f5e84bae5fa9bc0c8f3b517a052c01d9b17d70dcaa",
+      "source": "/tmp/halo-native-offset-rawid-001-prepared/payload/probe.py",
+      "source_bytes": 13837,
+      "source_sha256": "3470ac9ee53300fbba3f7a71f925425c4d95a74dbee0bc09b1810445a576d5ed"
+    },
+    "audit-and-source/worker.py.gz": {
+      "bytes": 6976,
+      "sha256": "8ab7e723bac6b634de739f4b5d7730eafc2d902366c33ca7bc9cf8b926b688c3",
+      "source": "/tmp/halo-native-offset-rawid-001-prepared/payload/worker.py",
+      "source_bytes": 21898,
+      "source_sha256": "545e501cdcedf43139dddd2fcfda4cc6ffaafbe62da22c7adca029053ea1646f"
+    },
+    "child-results.json.gz": {
+      "bytes": 6858,
+      "sha256": "ca9653b2f9020c85e99a7e2dd60173002eb5e01edcc46de3cec7a0e897e890fd",
+      "source": "/tmp/halo-root-native-offset-rawid-diagnostic-001/child-results.json",
+      "source_bytes": 181136,
+      "source_sha256": "c74cb893753a2dca8e7da35d55fdbe46dd1dbb18c50823ff917efd33e09f6eb3"
+    },
+    "command-logs.log.gz": {
+      "bytes": 1183,
+      "sha256": "66b0e5848d8200fb716cf13cd5a2f1e3fda36cc95627cd67122f64467567cca3",
+      "source": "/tmp/halo-root-native-offset-rawid-diagnostic-001/command-logs.log",
+      "source_bytes": 7755,
+      "source_sha256": "1482c1246fec38df6dad3ce6d1ab63fe414f55a8a79999caad1c4829b13f622c"
+    },
+    "controller.json.gz": {
+      "bytes": 1622,
+      "sha256": "a0bd73da0138e6276bc054a356207ae15058f0ab3a1c300a4d23b245668ff5b0",
+      "source": "/tmp/halo-root-native-offset-rawid-diagnostic-001/controller.json",
+      "source_bytes": 3062,
+      "source_sha256": "4481769682ba6cabcc0ec27bde89858bd9db82b2f98ecece150547ec36d93fd7"
+    },
+    "preflight.json.gz": {
+      "bytes": 1117,
+      "sha256": "015fd1444d2f7abac02d0fc0adc15e24e554cb558f84ed3662cd5b3f3755b4f9",
+      "source": "/tmp/halo-root-native-offset-rawid-diagnostic-001/preflight.json",
+      "source_bytes": 3122,
+      "source_sha256": "349322b4a816c072943368a7b8e38cfc049109b0ea779ce1ceec8f5a3d6491dc"
+    },
+    "result.json.gz": {
+      "bytes": 6135,
+      "sha256": "eea54d151977571fc4907f01da6ab0de260135123535d502cbbae145356a28e0",
+      "source": "/tmp/halo-root-native-offset-rawid-diagnostic-001/result.json",
+      "source_bytes": 25764,
+      "source_sha256": "abb07cf1904a6fd5c7e1a9b8ae867aca1ee3512e71fde2f8839421deb1cca942"
+    },
+    "sample-receipt.json.gz": {
+      "bytes": 279,
+      "sha256": "a7930e8b1a83648e38ef0f4591ad631a817218d7b786efd94fac3a45ba527d47",
+      "source": "/tmp/halo-root-native-offset-rawid-diagnostic-001/sample-receipt.json",
+      "source_bytes": 372,
+      "source_sha256": "d898ab0d001e5362ec5aac4e1e7cb3ad251c79ed16156dd8c473d0128c0328a6"
+    },
+    "sandbox.stderr.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-root-native-offset-rawid-diagnostic-001/sandbox.stderr.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sandbox.stdout.log.gz": {
+      "bytes": 87,
+      "sha256": "4024f953292830fab729dac38591a77df5467a97031334aba5bee17e4b4903cd",
+      "source": "/tmp/halo-root-native-offset-rawid-diagnostic-001/sandbox.stdout.log",
+      "source_bytes": 69,
+      "source_sha256": "ad4659d217d111301475838d93d57dd2c80b0f0f53217621c37fbeefbb27cdae"
+    },
+    "source-manifest.json.gz": {
+      "bytes": 119847,
+      "sha256": "dce0038b9b0d437a142fc8b2a57e6adebeb3e42e8face511e398c22145237a80",
+      "source": "/tmp/halo-root-native-offset-rawid-diagnostic-001/source-manifest.json",
+      "source_bytes": 425555,
+      "source_sha256": "1bc91b4393e947eccbe45ffa78e4c5fbebfd2c9a33e8284a58d9d5c323bbbe41"
+    },
+    "supervision.json.gz": {
+      "bytes": 1877,
+      "sha256": "18a1f072167f3054f3adcb327a99043ab62079dd9f4b3ecd971106c4044c077b",
+      "source": "/tmp/halo-root-native-offset-rawid-diagnostic-001/supervision.json",
+      "source_bytes": 16485,
+      "source_sha256": "a5cd34397b820f91cca03e16bbf27a4034526d02c72a23abcff5809c1d37d458"
+    }
+  },
+  "verification": {
+    "payload_count": 20,
+    "source_bytes": 814668,
+    "stored_bytes": 190720,
+    "maximum_stored_payload_bytes": 119847,
+    "deterministic_gzip_mtime": 0,
+    "all_roundtrips_byte_identical": true,
+    "credential_pattern_counts": {
+      "aws_access_key": 0,
+      "huggingface_token": 0,
+      "github_token": 0,
+      "github_fine_grained_token": 0,
+      "openai_token": 0,
+      "modal_token_value": 0,
+      "private_key": 0,
+      "bearer_value": 0,
+      "assigned_credential_value": 0
+    },
+    "credential_scan_scope": "Targeted patterns on every original payload and index; not general secret-scanner certification."
+  },
+  "repository_context_commit": "1c6745a5c80bfbb8bf2396e4656d3ba3e1370720"
+}

@@ -1,0 +1,28 @@
+{
+  "repository_context_commit": "1c6745a5c80bfbb8bf2396e4656d3ba3e1370720",
+  "scope": "Read-only assessment of retained B300 evidence and stock-versus-wrapper health policy; no code change, counter reset, fresh GPU telemetry or allocation.",
+  "decision": "Keep current training hold. A future narrowly reviewed scratch-wrapper proposal may treat corrected-only marginal FEC as advisory while preserving all stock hard/down/short/query/inventory checks and requiring fresh same-pair representative collective evidence.",
+  "qualifications": [
+    "Stock checker and custom wrapper contracts differ; no Halo core or protected edit is required for this policy assessment.",
+    "Some corrected counters increased during retained pre-CUDA observations; they are not wholly stale. No workload fault rate or corruption is established.",
+    "Pair capability and tiny copy traffic are not sustained collective performance or SFT readiness; different allocation UUIDs cannot inherit health.",
+    "Both reviews retain their source links, exact hashes, uncertainties and independent scopes.",
+    "Credential scan used nine targeted pattern families, all zero; not a general scanner certification."
+  ],
+  "payloads": {
+    "halo-b300-health-policy-code-review.json.gz": {
+      "source": "/tmp/halo-b300-health-policy-code-review.json",
+      "source_sha256": "9563c4e49969466fb25ac93a8e92cde3d38f03fa18486e7d16940ca3fcd018e4",
+      "source_bytes": 15078,
+      "sha256": "ad0d476abe62c0761d0102313b64bd81c668db8b7d47096080ed10d3ee5f39d9",
+      "bytes": 5634
+    },
+    "halo-b300-health-evidence-policy-review.json.gz": {
+      "source": "/tmp/halo-b300-health-evidence-policy-review.json",
+      "source_sha256": "444dab9d58f6a8803d5bc4e0db547938c19e0a9d9d5abc5dca658c9d1a09f943",
+      "source_bytes": 41051,
+      "sha256": "4c7448b279b9cf9ae480613d011c971236f15121790d82d5e87fbf7f0e5396b8",
+      "bytes": 11606
+    }
+  }
+}

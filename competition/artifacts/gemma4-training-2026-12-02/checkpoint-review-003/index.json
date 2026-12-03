@@ -1,0 +1,15 @@
+{
+  "base_commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+  "payloads": {
+    "halo-native-b300-checkpoint-independent-review.json.gz": {
+      "bytes": 2543,
+      "sha256": "1eb954f84415ecebf6091417d20048228a05e62206081007c122e9f82e0bcb9f",
+      "source": "/tmp/halo-native-b300-checkpoint-independent-review.json",
+      "source_bytes": 5350,
+      "source_sha256": "1d6f773f840c54f06c1485616aecdda8948e40aac5b0c4eaf0c24e9150538c44"
+    }
+  },
+  "qualification": "Review covers the recorded precommit state, not later implementation or cloud work.",
+  "repository_context_commit": "1c6745a5c80bfbb8bf2396e4656d3ba3e1370720",
+  "scope": "Independent read-only review of the native raw-ID and B300 policy evidence checkpoint; ledger later received prose-only edits without changed claims."
+}
