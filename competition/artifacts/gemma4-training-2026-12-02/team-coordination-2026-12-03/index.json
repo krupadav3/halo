@@ -1,0 +1,71 @@
+{
+  "files": [
+    {
+      "file": "FILES.sha256.gz",
+      "gzip_bytes": 159,
+      "gzip_sha256": "aa63b559eced6bdafa6f69bb00d47c3f2903c7416efb3837be91a66dfb8e2a9e",
+      "source_bytes": 205,
+      "source_path": "/tmp/halo-krupa-batchtok-provider-receipts-20261203/receipt-ap-nrG/FILES.sha256",
+      "source_sha256": "1ae0ea8f2a593e92fe7a603b1ec2f5c171d6d0d678810532f81f2ec47ebd66bb"
+    },
+    {
+      "file": "app-list-after-batchtok-2026-12-03.json.gz",
+      "gzip_bytes": 188,
+      "gzip_sha256": "1582b714a87de9ca1237b41df8dd72217dd8f47d48dde97615e5982b71a02ba9",
+      "source_bytes": 250,
+      "source_path": "/tmp/halo-krupa-batchtok-provider-receipts-20261203/receipt-ap-nrG/app-list-after-batchtok-2026-12-03.json",
+      "source_sha256": "a8b17144f37508afc5664b38f0499bb6a2635026ab61dc42a8757223598d61af"
+    },
+    {
+      "file": "app-list-2026-12-03-recheck.json.gz",
+      "gzip_bytes": 24,
+      "gzip_sha256": "7074b04ad3594021d386b623d4dbd79316853bdd8ac59c1adb348425b313ae13",
+      "source_bytes": 4,
+      "source_path": "/tmp/halo-krupa-batchtok-provider-receipts-20261203/receipt-ap-nrG/app-list-2026-12-03-recheck.json",
+      "source_sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "file": "halo-gemma-sft-profile001-staging-root-byte-audit.json.gz",
+      "gzip_bytes": 284,
+      "gzip_sha256": "10a5595e4b906349a7394091bdeaaef19c15b65b18d7a73b9de78e375e5197de",
+      "source_bytes": 386,
+      "source_path": "/tmp/halo-gemma-sft-profile001-staging-root-byte-audit.json",
+      "source_sha256": "41a9f807f747b8d90e5707f82c1d273dcd76aa8a77160bff31b7488d20db0ea4"
+    },
+    {
+      "file": "halo-gemma-sft-profile001-failure-root-byte-audit.json.gz",
+      "gzip_bytes": 283,
+      "gzip_sha256": "7f38414085318b84b4f35eb0cda7d6bc4a3999d06be04198f581076bfb766fa6",
+      "source_bytes": 387,
+      "source_path": "/tmp/halo-gemma-sft-profile001-failure-root-byte-audit.json",
+      "source_sha256": "11db7715572dcce92c980c0e67450d461a7f6551b18198c001e68438eb52f2ea"
+    },
+    {
+      "file": "halo-trufflehog-3.100.1-release-primary.json.gz",
+      "gzip_bytes": 2058,
+      "gzip_sha256": "a221ff493cb8709673b0dfaaadd2032013b5519ad546e769ccebfe584feb06a5",
+      "source_bytes": 20735,
+      "source_path": "/tmp/halo-trufflehog-3.100.1-release-primary.json",
+      "source_sha256": "8452d9e4746dc1078991ed0bfeec7548a720b1599bda21468215581745b92162"
+    },
+    {
+      "file": "halo-trufflehog-3.100.1-checksums-primary.txt.gz",
+      "gzip_bytes": 326,
+      "gzip_sha256": "5e81279dffb7ce30bf3b55c8d94974b7bf00827ca9bd6a9210feb4942fb5dbdb",
+      "source_bytes": 630,
+      "source_path": "/tmp/halo-trufflehog-3.100.1-checksums-primary.txt",
+      "source_sha256": "c277663d2164d6b954445412c1a0783435b1216fd102b48d1e4ce0a9a799e340"
+    },
+    {
+      "file": "halo-gemma-sft-profile001-checkpoint-independent-review.json.gz",
+      "gzip_bytes": 1917,
+      "gzip_sha256": "7d96013af7679e7792b7e3b476860fc502c47a686d0fe3c1be960f6b144f886b",
+      "source_bytes": 4296,
+      "source_path": "/tmp/halo-gemma-sft-profile001-checkpoint-independent-review.json",
+      "source_sha256": "61cb25d59495bd1804856021975c9e21382146c24cd467b9ea2e00e0a8b7588e"
+    }
+  ],
+  "qualification": "Fresh empty teammate provider listing does not independently establish aging cause. Scanner release HTTPS/API/checksum agreement is not signature verification or Windows execution. Byte audits establish retained-byte integrity, not successful SFT or general privacy.",
+  "review_scope": "The appended independent checkpoint review covers the preceding seven coordination payloads, both earlier archives and their working docs; this one added review payload and index delta were byte-verified by root.",
+  "scope": "Original teammate provider receipts, independent root archive-byte audits and pinned public scanner release metadata only. No native session, finding value, model/data/cache body or credential."
+}

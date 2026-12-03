@@ -330,8 +330,8 @@ feature dimension to the next multiple of 256 on the wire, from 2880 to 3072 on 
 a row-strided view before it re-enters autograd, symmetrically in forward and backward, so gradients are exact and
 the MoE layer sees the real hidden. The view keeps its padded buffer alive, so the GC
 replay cache pins received tensors at the padded width, `padded/hidden − 1` more: about 6.7% on GPT-OSS, about
-0.5 GiB more peak on gpt-oss-20b `ep8`, and more on Gemma 4, padded from 2816 to 3072. The transport carries the same
-extra bandwidth. Conforming models (Qwen3 MoE) and the legacy backend need no padding.
+0.5 GiB more peak on gpt-oss-20b `ep8`. The transport carries the same extra bandwidth. Aligned models
+(Gemma 4 at 2816 and Qwen3 MoE) and the legacy backend need no padding.
 
 ## Expert parallelism over AWS EFA
 
