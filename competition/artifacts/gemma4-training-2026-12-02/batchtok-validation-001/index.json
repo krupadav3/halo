@@ -1,0 +1,574 @@
+{
+  "base_commit": "d339163d71b4e91c00aecb07dd98f9386dc01754",
+  "source_commit": "45315880f868a1e07eed70f6111aed77f3a33eb6",
+  "scope": "Received Krupa development correctness/test evidence and frozen performance packet; not performance evidence or promotion.",
+  "outcome": "Recorded correctness and image tests pass with qualifications. Four real pinned-Gemma sample/synthetic packed/unpacked cases agree in every ordered column digest and Features repr. Data148+20subtests and conventions770+4149subtests pass.",
+  "qualifications": [
+    "No observed source/hash/output/test failure. This audit is not performance evidence or permission to promote.",
+    "Source pinned by verified bundle commit and initial rev-parse/clean status. Gemma job has no final source checks; tests record only git status stdout without returncode or full tracked-file before/after inventories. Do not claim stronger unchanged-byte provenance than retained.",
+    "No before/after pip/package hash pair; pip-freeze is captured once in test job. No install command appears in frozen jobs.",
+    "Gemma tokenizer pinned revision was requested with token=False and observed in snapshot path, but individual tokenizer-file hashes were not retained.",
+    "Real Gemma cases use append_eos=True, max_length4096, hf backend and8 workers; they do not cover every EOS override/None, typed-all-rejected error or supported backend. Fake scalar oracle and real Qwen test provide complementary coverage.",
+    "Full per-column digests preserve every output row/column order cryptographically; original Arrow payloads were not downloaded or independently reloaded by this audit.",
+    "Unconditional batching has not established custom/gigatoken/stochastic-backend compatibility. Owning data doc is unchanged in453; root resolves scope/doc requirements only if a measured gain later justifies promotion.",
+    "No RSS total across concurrent workers, GPU-memory benefit, runtime-cap proof from unreadable cgroups or exact invoice claim.",
+    "Private unsigned453 is permitted by competition AGENTS exception; keep that provenance factual and do not label the commit signed."
+  ],
+  "source_provenance": {
+    "inventories": {
+      "halo-run-evidence-batchtok-gemma-check-001": {
+        "manifest_sha256": "6713fe836fad73e69f6f048b927efcead0f3977d08a49a41d90ba7350f1e4f26",
+        "payloads": 38,
+        "bytes": 2726659,
+        "all_hashes_match": true,
+        "file_set_exact": true
+      },
+      "halo-run-evidence-batchtok-tests-001": {
+        "manifest_sha256": "fed32ba218de6545dcb45a76cb15f3beaf71fc6ba30ef55d08c89256468b25b2",
+        "payloads": 19,
+        "bytes": 59959,
+        "all_hashes_match": true,
+        "file_set_exact": true
+      },
+      "halo-batchtok-dp-gpuhost-packet": {
+        "manifest_sha256": "2e30673d5d5f358e606004deb79331330377c74ed09ca7f6f6eea55f5f974724",
+        "payloads": 3,
+        "bytes": 5842875,
+        "all_hashes_match": true,
+        "file_set_exact": true
+      }
+    },
+    "bundle_sha256": "520882c546acbce8db4af997f2d12152e3aeed0efd5a44e303536667be35a9ea",
+    "bundle_ref": "45315880f868a1e07eed70f6111aed77f3a33eb6 refs/heads/krupa-batched-tok-local",
+    "source_commit": "45315880f868a1e07eed70f6111aed77f3a33eb6",
+    "parent_commit": "d339163d71b4e91c00aecb07dd98f9386dc01754",
+    "commit_has_signature": false,
+    "signature_rule": "Current competition AGENTS.md line7 explicitly permits unsigned commits in private copies; unsigned453 is provenance only, not a competition blocker. Root signs its own integration commits.",
+    "diff_sha256": "3bee757c3850d386a813153f11bbadf60a34535a6fc42e3a0f2d23af2f28fce4",
+    "received_and_frozen_diff_exact_git_diff": true,
+    "source_hashes": {
+      "halo/data/pipeline/text_rows.py": {
+        "git_blob": "13a994524bb322995e8ea1f00f9bb5144276998e",
+        "sha256": "4ee925763eb8b1db112489cb8e1ba32ed562107377f426f4447f2ab7d6a06661"
+      },
+      "tests/cpu/data/test_rejection_sentinels.py": {
+        "git_blob": "57ceb638bba9a5c2fadf7dbeca206f911d53d017",
+        "sha256": "40ada3b172129f773a356c9174aaa38ea03e7514d20681ccda4b9d2d620a6e92"
+      },
+      "tests/cpu/data/test_text_batch_processor.py": {
+        "git_blob": "140e1109e8dfa652c1898501731c4dbbefda656e",
+        "sha256": "11328bdc936c625d8e15116cb19928a42658323281b4fbe56313286cfd0acc1f"
+      }
+    },
+    "official_kit_and_dependencies_unchanged": true,
+    "frozen_client_sha256": "3538f86cd68af019874d49c46a6433b488bb3983e0a031e88083f9cbbb7e26a6",
+    "gemma_job_sha256": "176cdd149dff8824edff0a9a602bf19558424550656f5b10335f76d44aebd282",
+    "tests_job_sha256": "ebb044f0b2f13062c1ba377150ea8318c29bda8575da7caefd0fabbb0b0131b7",
+    "packet_client_sha256": "1f06ecd6c221de6133a266a6b223db017ab77493f55ffc8d523daf3d086460f7",
+    "packet_worker_sha256": "ef73403e8c118a8f21eccac136d528cb52667fed372166da37b011efab0afc95"
+  },
+  "lifecycle": {
+    "gemma": {
+      "receipt_sha256": "65746a6d878c50ad30f66d9ebc19e3b58ff8b0c47fb47a294b055324dd446010",
+      "app_id": "ap-zG0bXHS1Q0A6Jgz84xU5ba",
+      "sandbox_id": "sb-01M8W9GSJZVXYRHHWB755VH0B7",
+      "returncode": 0,
+      "terminal_confirmed": true,
+      "cleanup_errors": [],
+      "client_seconds": 562.578,
+      "requested_timeout_seconds": 1800
+    },
+    "tests": {
+      "receipt_sha256": "32bd2392b91b98d458ae1be0d48d3992cb85bc60ef72fca4679a749ca1a27f33",
+      "app_id": "ap-strECzDn0tmj6Nkp8W9Ugs",
+      "sandbox_id": "sb-01M8WA8BCS2Y1XQZ6NHD1H4WJP",
+      "returncode": 0,
+      "terminal_confirmed": true,
+      "cleanup_errors": [],
+      "client_seconds": 458.281,
+      "requested_timeout_seconds": 900
+    },
+    "image_tag": "public.ecr.aws/whitecircle/halo:blackwell-1.3.0",
+    "builder": "2025.06",
+    "modal_image_id": "im-269NIs6ujFdprkSpJDt6uH",
+    "registry_digest": null,
+    "app_stop_confirmed": false,
+    "qualification": "Both Sandbox allocations reached terminal0. Frozen client does not explicitly App.stop; no provider read was authorized/performed for these Krupa jobs, so stopped App/zero tasks is not asserted. Historical Gemma request1800s exceeds the later900s request convention even though actual runtime562.578s is shorter."
+  },
+  "omitted": [
+    {
+      "path": "/tmp/halo-krupa-batchtok-review-001/halo-batchtok-dp-gpuhost-packet/krupa-batched-tok.bundle",
+      "reason": "Git bundle intentionally omitted; frozen source-manifest retains reference and SHA256."
+    }
+  ],
+  "payloads": {
+    "audit-and-source/halo-krupa-batchtok-correctness-independent-audit.json.gz": {
+      "bytes": 5138,
+      "sha256": "8e9784210bec0a4851330d77a902faa90679455b316009d4270678ffefba3f02",
+      "source": "/tmp/halo-krupa-batchtok-correctness-independent-audit.json",
+      "source_bytes": 13167,
+      "source_sha256": "19182f6e56c30c4b15fdbe0a8f2ae112633afea7a53688df55b90004b708f95e"
+    },
+    "batched-tokenizer-candidate.diff.gz": {
+      "bytes": 1896,
+      "sha256": "6367596b586f8940795ecd188b54b1c3de3f56bd4eb8e1d36028d615c0dd4401",
+      "source": "/tmp/halo-krupa-batchtok-review-001/batched-tokenizer-candidate.diff",
+      "source_bytes": 5527,
+      "source_sha256": "3bee757c3850d386a813153f11bbadf60a34535a6fc42e3a0f2d23af2f28fce4"
+    },
+    "halo-batchtok-dp-gpuhost-packet/cpu_dp_compare_gpuhost_job.py.gz": {
+      "bytes": 4133,
+      "sha256": "7e64a4a34f042181150ae7cefd1d5838bd6990221ffffb9ba7702e7de7d7afc7",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-batchtok-dp-gpuhost-packet/cpu_dp_compare_gpuhost_job.py",
+      "source_bytes": 11752,
+      "source_sha256": "ef73403e8c118a8f21eccac136d528cb52667fed372166da37b011efab0afc95"
+    },
+    "halo-batchtok-dp-gpuhost-packet/cpu_dp_compare_gpuhost.py.gz": {
+      "bytes": 1739,
+      "sha256": "bafbf4c61a5f14214c4461349197f18435097c69b8d81f2e93d098f100920cc8",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-batchtok-dp-gpuhost-packet/cpu_dp_compare_gpuhost.py",
+      "source_bytes": 4794,
+      "source_sha256": "1f06ecd6c221de6133a266a6b223db017ab77493f55ffc8d523daf3d086460f7"
+    },
+    "halo-batchtok-dp-gpuhost-packet/FILES.sha256.gz": {
+      "bytes": 207,
+      "sha256": "1d0cf127a356ec9c984868cae7aa50dbd2d44c2d4db9a71710e919666c6f208e",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-batchtok-dp-gpuhost-packet/FILES.sha256",
+      "source_bytes": 279,
+      "source_sha256": "2e30673d5d5f358e606004deb79331330377c74ed09ca7f6f6eea55f5f974724"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/client.log.gz": {
+      "bytes": 183,
+      "sha256": "d4ae287ab6cf1b73c46c62b6fcb321dd1ffd0cdf056ef6e2fcf3ab8546c7003b",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/client.log",
+      "source_bytes": 189,
+      "source_sha256": "3098d3e528923b7c6f81c25b28325ef92c9f3dab2f7b2a4ea513d4b002495f64"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/FILES.sha256.gz": {
+      "bytes": 1682,
+      "sha256": "7d9d2230878bd1271560d84dd449666b6402c9cf0de481428835d3392d1ae4f7",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/FILES.sha256",
+      "source_bytes": 3740,
+      "source_sha256": "6713fe836fad73e69f6f048b927efcead0f3977d08a49a41d90ba7350f1e4f26"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/frozen-sources/batched-tokenizer-candidate.diff.gz": {
+      "bytes": 1896,
+      "sha256": "6367596b586f8940795ecd188b54b1c3de3f56bd4eb8e1d36028d615c0dd4401",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/frozen-sources/batched-tokenizer-candidate.diff",
+      "source_bytes": 5527,
+      "source_sha256": "3bee757c3850d386a813153f11bbadf60a34535a6fc42e3a0f2d23af2f28fce4"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/frozen-sources/batchtok_gemma_job.py.gz": {
+      "bytes": 3623,
+      "sha256": "95547b2f99be26dfb7313d21afb86ce76c1bcf15342ce3f2d4d512f755242292",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/frozen-sources/batchtok_gemma_job.py",
+      "source_bytes": 8653,
+      "source_sha256": "176cdd149dff8824edff0a9a602bf19558424550656f5b10335f76d44aebd282"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/frozen-sources/vm_job_client.py.gz": {
+      "bytes": 1630,
+      "sha256": "e148fd9cdbacca80316d6a51caff1f3aae80eac45c4d394213abc92124467955",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/frozen-sources/vm_job_client.py",
+      "source_bytes": 4535,
+      "source_sha256": "3538f86cd68af019874d49c46a6433b488bb3983e0a031e88083f9cbbb7e26a6"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/result.json.gz": {
+      "bytes": 3587,
+      "sha256": "6313005edf73ade5f92ec8823c3fecafa73c72f9d51b798b090ddadf2e3a82da",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/result.json",
+      "source_bytes": 25938,
+      "source_sha256": "1954f8fff39c4d64b0146681d3fc60d307a8d7ffec18e634d2acfe667d7cfdb8"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/result.json.receipt.json.gz": {
+      "bytes": 605,
+      "sha256": "1750f020fb16200f7e5e119b3d4d0cf7bd742f56eb1fc19226678760b371ddb7",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/result.json.receipt.json",
+      "source_bytes": 967,
+      "source_sha256": "65746a6d878c50ad30f66d9ebc19e3b58ff8b0c47fb47a294b055324dd446010"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/checkout-db5.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/checkout-db5.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/clone.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/clone.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/data.log.gz": {
+      "bytes": 505,
+      "sha256": "5599064b8a983878e5ca31e0fad46d499dddab53585f97f6244c7bea021272dd",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/data.log",
+      "source_bytes": 874,
+      "source_sha256": "6a7a010cefd25672dfb1c415e4feebd3ca0a3c92e8461888c6d635140f890b96"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/diff-stat.log.gz": {
+      "bytes": 163,
+      "sha256": "91018b561b363dc9e864a057fd01d22b541b7bbcbe2f850a61bb4f780540519b",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/diff-stat.log",
+      "source_bytes": 247,
+      "source_sha256": "86c903ed38d36862d7d03c71bbc9d1f7e0fb8351305b7a98100fba003c32a067"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/fetch-bundle.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/fetch-bundle.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/report.json.gz": {
+      "bytes": 3175,
+      "sha256": "e7c8597cfbf4b8312930556e94823d15380b257d2972fad9e8108466369945f5",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/report.json",
+      "source_bytes": 24473,
+      "source_sha256": "c067ad561f1c374aa2f05d1eb27a1f9993aae72bc4ecba75f9cef2752e297588"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/rev-parse-base.log.gz": {
+      "bytes": 60,
+      "sha256": "be9565fdcc600f8b6febc2b1e7c75d2ddc04ed576ebba8f90f499f8e50b18d26",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/rev-parse-base.log",
+      "source_bytes": 41,
+      "source_sha256": "1075ce0d47e6ac2243cc1d714a9f45060e83b960bee5c5cd6499278cb8ca7465"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/rev-parse-candidate.log.gz": {
+      "bytes": 59,
+      "sha256": "6614ce8909b326832655caaf9bf219a04832b3c5806233c91d9cfcfea9de98f8",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/rev-parse-candidate.log",
+      "source_bytes": 41,
+      "source_sha256": "fc4b4a1c77454b6847fe50d346cea21f4e020f1db4391838b81d60ed7c1f0be9"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/sample-pack0-base.json.gz": {
+      "bytes": 288,
+      "sha256": "153a2cb528b38ac432365006d210023f9eccdbf106777898dba8980bc528b825",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/sample-pack0-base.json",
+      "source_bytes": 436,
+      "source_sha256": "d373faee7cf87a8039578880e1d36fd54f836c2134fd23d1bfd96e3ab6de9d78"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/sample-pack0-candidate.json.gz": {
+      "bytes": 288,
+      "sha256": "eecda5d78e703b6f2c498d49388227671e38a69b31f3af231327241fb70d9da8",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/sample-pack0-candidate.json",
+      "source_bytes": 436,
+      "source_sha256": "cd6a4b41c9a39ac1181dbb3e7559703f59fc3e5a9582767a082b221de72debb6"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/sample-pack1-base.json.gz": {
+      "bytes": 287,
+      "sha256": "cdc1f9f51e4e455d0867e8bd12f23d346c14e69f86a873421edf9877f0ebedff",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/sample-pack1-base.json",
+      "source_bytes": 427,
+      "source_sha256": "60ac22a1e152e5cb777edd9cfa510a2480a038f23bc11cebfb88519ce10e8f9a"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/sample-pack1-candidate.json.gz": {
+      "bytes": 287,
+      "sha256": "ea42cc653a33cf3e5218fa020805c7ca775cf992661a854a85c29faa30493fc1",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/sample-pack1-candidate.json",
+      "source_bytes": 427,
+      "source_sha256": "f13883f62ce15285efdfcca765c08ee87b87fbe5ffef1ab7e3c270c700c78010"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/status-base.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/status-base.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/status-candidate.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/status-candidate.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/synthetic-pack0-base.json.gz": {
+      "bytes": 288,
+      "sha256": "d9d2999c6b75277091a831433944d92d5eb00fb249e95628b28dcafc060663db",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/synthetic-pack0-base.json",
+      "source_bytes": 431,
+      "source_sha256": "10f3e13b6e4dee2f185403d522f15ce0c61810dd0bbbff3bf21772309bdbe8b2"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/synthetic-pack0-candidate.json.gz": {
+      "bytes": 288,
+      "sha256": "54db9cdf40194c9a1d7086dbaeb10b7c0ecbf5364b77b731c952399a50e70f49",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/synthetic-pack0-candidate.json",
+      "source_bytes": 431,
+      "source_sha256": "3392d474b2a637f4ff660cc63fe2cd2528b4759298934a6e73631428ee4a5a36"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/synthetic-pack1-base.json.gz": {
+      "bytes": 285,
+      "sha256": "2a54148d4a8e144d9a2ca9bfc3c029ac030973e5329d5902c2b45392a9586516",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/synthetic-pack1-base.json",
+      "source_bytes": 422,
+      "source_sha256": "ebe5303e5e74502b1a25dac813b2f081164b98cefebd9877ddbcce826ca3180c"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/synthetic-pack1-candidate.json.gz": {
+      "bytes": 285,
+      "sha256": "c59757e327d3a3eb76bb266125e332b4443dd9b06bc5f5249d344d1dde535ce8",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/synthetic-pack1-candidate.json",
+      "source_bytes": 422,
+      "source_sha256": "912957351f10850db6bc2344a7f90cd1592ca249b420dbe5cc46480e891d3c90"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/synthetic-real-rows.log.gz": {
+      "bytes": 485657,
+      "sha256": "c1995873a7187fd099062a703998740361225ae7b04615e3737d43a6f4073103",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/synthetic-real-rows.log",
+      "source_bytes": 1288116,
+      "source_sha256": "421c1aa793f4ce491f33703998d96a1fbc2555389d48d9d8b8bbd9b6d83a65b5"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/synthetic.json.gz": {
+      "bytes": 485784,
+      "sha256": "31b92d26d676c4b47ea3470a4f795f9c6beedb9853fad2fd5c709f5f335293ae",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/synthetic.json",
+      "source_bytes": 1297760,
+      "source_sha256": "9055af9fc6591098ec734e95f978e4929adca1592ab8d7e8703ddfe1327d2121"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/tokenize-sample-pack0-base.log.gz": {
+      "bytes": 2342,
+      "sha256": "1a05c648a7012cd80e07c79a15bdd5dd102a791cc9c858c3090a097c2df953f3",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/tokenize-sample-pack0-base.log",
+      "source_bytes": 10651,
+      "source_sha256": "ed6713d8d24c083e62e987b9a7835d74374c2abe89bf69c7b485d8142eb19b45"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/tokenize-sample-pack0-candidate.log.gz": {
+      "bytes": 2273,
+      "sha256": "48e2b802396b80205bd38057a1ab76b3acb959c5c7ca7e1a3e7137501f730418",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/tokenize-sample-pack0-candidate.log",
+      "source_bytes": 10003,
+      "source_sha256": "5f2eb8ef0829caeb85f02a07163b0afe1be30860830c1b8405be7b9fc51bd0ea"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/tokenize-sample-pack1-base.log.gz": {
+      "bytes": 2414,
+      "sha256": "082791a1b4ad0a810d1f11e5ca501224a5839a6878d465188feeccf5da167769",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/tokenize-sample-pack1-base.log",
+      "source_bytes": 11042,
+      "source_sha256": "9e7333c2fd8c45cedd6b132f97ecfb4c74f0709387e181fe9aef7388069ec1fa"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/tokenize-sample-pack1-candidate.log.gz": {
+      "bytes": 2379,
+      "sha256": "722dc8ac61dc205bc4f2d594aafb8aefb68ebce22c18931e3afcd188a84462c6",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/tokenize-sample-pack1-candidate.log",
+      "source_bytes": 10712,
+      "source_sha256": "e36fa96013f39cc3b770576574fd616bf4ac96c23f2206a18aa8dc8318b6ab65"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/tokenize-synthetic-pack0-base.log.gz": {
+      "bytes": 1686,
+      "sha256": "cecb941b1c8e9886628907ebfaeb2e52f1c3a30cfaec3fc484730d3482604ba7",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/tokenize-synthetic-pack0-base.log",
+      "source_bytes": 5479,
+      "source_sha256": "ef5f51a588c5944334e17a85aaba0164c6476803d5d104c63eee0cca10cdc2e7"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/tokenize-synthetic-pack0-candidate.log.gz": {
+      "bytes": 1697,
+      "sha256": "284d440b519ba52d532a927a7ed8b185d5adca0ffd7e008877ade4f3083bf61d",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/tokenize-synthetic-pack0-candidate.log",
+      "source_bytes": 5477,
+      "source_sha256": "3170973ef7e871e5c8f79a869d2d13e0105e2b1d67ce5784ae39c306436292b9"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/tokenize-synthetic-pack1-base.log.gz": {
+      "bytes": 1752,
+      "sha256": "c5a637c25538b120c05f60d1ce26bd1a34a56d5b3f25c4147f8bcca969461864",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/tokenize-synthetic-pack1-base.log",
+      "source_bytes": 5746,
+      "source_sha256": "a01ca5e386811a205a2f541f05084f71becea0b82da1f31016beb7068e930f44"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/tokenize-synthetic-pack1-candidate.log.gz": {
+      "bytes": 1755,
+      "sha256": "df1cf2c18e3426525768ef5a3ad73e12e186d7cd42d20f79be7ad7f7f7b59d70",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/tokenize-synthetic-pack1-candidate.log",
+      "source_bytes": 5746,
+      "source_sha256": "5cae6f9d5fb699a07e18049eb8f541cb603efa99200dff5b53cd0f0cf3118a05"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/tokenizer.log.gz": {
+      "bytes": 316,
+      "sha256": "bdd0a3bde1a86dcae285427296ec1ef55647ef28018f773885d5423472ef1255",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/tokenizer.log",
+      "source_bytes": 499,
+      "source_sha256": "9878ce4c2703de6414e0fc4f132b275da80af085ecadae2ba1230b9e0a3179c8"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/verify-bundle.log.gz": {
+      "bytes": 190,
+      "sha256": "7061720332aa49b0f0a8c4574d4a352e2e568273a7bf84abf23c108e0201cf8e",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/verify-bundle.log",
+      "source_bytes": 253,
+      "source_sha256": "c3f8ccc10d1178aca0ab8982f35432ad5ba2b4319ff5ce82ac8b87bc8240ae8f"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/worktree-base.log.gz": {
+      "bytes": 130,
+      "sha256": "f2197cb450140d245e183fbe937e31045fd4e900e0d3f0b5ed06165644686a2d",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/worktree-base.log",
+      "source_bytes": 135,
+      "source_sha256": "b565fbf49fad9e362e0eefab64a6e828845c32eedba6252a2db3a03f1c24331d"
+    },
+    "halo-run-evidence-batchtok-gemma-check-001/volume/worktree-candidate.log.gz": {
+      "bytes": 124,
+      "sha256": "487fe454ffaed1647dc4d9e4038e73e663472f209703e70bf2066253a43a10b3",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-gemma-check-001/volume/worktree-candidate.log",
+      "source_bytes": 123,
+      "source_sha256": "7ba757801903a3fa9f7e6e68039c1c4d94aad4d41e552cc9083538f033eaa1e1"
+    },
+    "halo-run-evidence-batchtok-tests-001/client.log.gz": {
+      "bytes": 182,
+      "sha256": "c9d8c510df4d7ab718eeaca0023374f36b39f6495ab3fa2376c0042c35f11430",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-tests-001/client.log",
+      "source_bytes": 189,
+      "source_sha256": "56e4f2a111be999894a9b2b59d97ec2525e592a01ae58e753e1f0c96eb532dbd"
+    },
+    "halo-run-evidence-batchtok-tests-001/FILES.sha256.gz": {
+      "bytes": 826,
+      "sha256": "2ca86f9e912b8fc8d8885162269eef71daec795e6febd6aff9bda164dece82e1",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-tests-001/FILES.sha256",
+      "source_bytes": 1735,
+      "source_sha256": "fed32ba218de6545dcb45a76cb15f3beaf71fc6ba30ef55d08c89256468b25b2"
+    },
+    "halo-run-evidence-batchtok-tests-001/frozen-sources/batchtok_tests_job.py.gz": {
+      "bytes": 1746,
+      "sha256": "c20ef38301895f64f2dc47320718b1a0a7327b962cfa51e4e17772dc03921169",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-tests-001/frozen-sources/batchtok_tests_job.py",
+      "source_bytes": 4530,
+      "source_sha256": "ebb044f0b2f13062c1ba377150ea8318c29bda8575da7caefd0fabbb0b0131b7"
+    },
+    "halo-run-evidence-batchtok-tests-001/frozen-sources/vm_job_client.py.gz": {
+      "bytes": 1630,
+      "sha256": "e148fd9cdbacca80316d6a51caff1f3aae80eac45c4d394213abc92124467955",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-tests-001/frozen-sources/vm_job_client.py",
+      "source_bytes": 4535,
+      "source_sha256": "3538f86cd68af019874d49c46a6433b488bb3983e0a031e88083f9cbbb7e26a6"
+    },
+    "halo-run-evidence-batchtok-tests-001/result.json.gz": {
+      "bytes": 1603,
+      "sha256": "bc89b74dda06a71a0c7f480b83afca7deeb0863c68cc44b34e8b85eadbccfd97",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-tests-001/result.json",
+      "source_bytes": 6576,
+      "source_sha256": "c961303f936a17075cdbfd7efa17cfb3cb8a954bb14e9b8d2b2113f85a9f37f4"
+    },
+    "halo-run-evidence-batchtok-tests-001/result.json.receipt.json.gz": {
+      "bytes": 600,
+      "sha256": "7c9254edf4b064803a75fe6058163ac5d182a85abc91cee2106cdbb5e7c9e2f3",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-tests-001/result.json.receipt.json",
+      "source_bytes": 960,
+      "source_sha256": "32bd2392b91b98d458ae1be0d48d3992cb85bc60ef72fca4679a749ca1a27f33"
+    },
+    "halo-run-evidence-batchtok-tests-001/volume/checkout-base.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-tests-001/volume/checkout-base.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "halo-run-evidence-batchtok-tests-001/volume/checkout-candidate.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-tests-001/volume/checkout-candidate.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "halo-run-evidence-batchtok-tests-001/volume/clone.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-tests-001/volume/clone.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "halo-run-evidence-batchtok-tests-001/volume/fetch-bundle.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-tests-001/volume/fetch-bundle.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "halo-run-evidence-batchtok-tests-001/volume/hub-seed.log.gz": {
+      "bytes": 852,
+      "sha256": "e0a9fc33c6149d3d8792a44761f3292e03ace25b0b727264ced07048f95eede3",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-tests-001/volume/hub-seed.log",
+      "source_bytes": 9971,
+      "source_sha256": "dc71a8bbe80720149d1aec5746d120d621e96912989c60c9a60c65a591b0e251"
+    },
+    "halo-run-evidence-batchtok-tests-001/volume/pip-freeze.log.gz": {
+      "bytes": 4283,
+      "sha256": "100183ba0ad5736ffdc1569f24a0c8ee51f477edb5b8121299049c23a5eb3cad",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-tests-001/volume/pip-freeze.log",
+      "source_bytes": 9233,
+      "source_sha256": "e29ba19e29ee0e1deb19c32824c9824041147dfe28ba201c4ad12c3842d79677"
+    },
+    "halo-run-evidence-batchtok-tests-001/volume/pytest-conventions.log.gz": {
+      "bytes": 2134,
+      "sha256": "da7a52fbec9fad49c364f61dc8509e0184ba2042d48e672aad2305d6753a37ff",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-tests-001/volume/pytest-conventions.log",
+      "source_bytes": 12752,
+      "source_sha256": "22a9a95f6821fbd00d7ef594dfc2f117ead23fcb14acdd948cef1c3b75e6a55f"
+    },
+    "halo-run-evidence-batchtok-tests-001/volume/pytest-data.log.gz": {
+      "bytes": 1260,
+      "sha256": "d4e59c43f62c2df1207c1b672f27e9a6d50e0b2713d35639b3ad03ee2fd2c873",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-tests-001/volume/pytest-data.log",
+      "source_bytes": 5541,
+      "source_sha256": "a6b26121103a4dd827f15163fbb77f19c25e628e1a993f7d69c2e7fc0e7fd290"
+    },
+    "halo-run-evidence-batchtok-tests-001/volume/report.json.gz": {
+      "bytes": 1199,
+      "sha256": "c11ec9c95fb8ece0447210d3a0e3081ef273b992f65ccab6520059fd26fe5892",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-tests-001/volume/report.json",
+      "source_bytes": 5330,
+      "source_sha256": "9c188b7b8e4a116bf7135cccd335b76440f1f11b727996e3458dc047448b2f2f"
+    },
+    "halo-run-evidence-batchtok-tests-001/volume/rev-parse.log.gz": {
+      "bytes": 59,
+      "sha256": "6614ce8909b326832655caaf9bf219a04832b3c5806233c91d9cfcfea9de98f8",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-tests-001/volume/rev-parse.log",
+      "source_bytes": 41,
+      "source_sha256": "fc4b4a1c77454b6847fe50d346cea21f4e020f1db4391838b81d60ed7c1f0be9"
+    },
+    "halo-run-evidence-batchtok-tests-001/volume/ruff-check.log.gz": {
+      "bytes": 39,
+      "sha256": "7162964741fdb747d7ab27df2d1a1b64fa0636c4b7fe50ea8493de14cb62cbd4",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-tests-001/volume/ruff-check.log",
+      "source_bytes": 19,
+      "source_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    "halo-run-evidence-batchtok-tests-001/volume/ruff-format.log.gz": {
+      "bytes": 49,
+      "sha256": "af565f00c7477cd5caa55b5f3b8ed7420b0dcc5ece4e0ce54a8db215160c2b1f",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-tests-001/volume/ruff-format.log",
+      "source_bytes": 29,
+      "source_sha256": "9bd6000384f7a00f057bd61eb9dbe150d4a1cc2a16f70a6034a5bb7e1e8dfa19"
+    },
+    "halo-run-evidence-batchtok-tests-001/volume/status-before.log.gz": {
+      "bytes": 20,
+      "sha256": "f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-tests-001/volume/status-before.log",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "halo-run-evidence-batchtok-tests-001/volume/verify-bundle.log.gz": {
+      "bytes": 190,
+      "sha256": "7061720332aa49b0f0a8c4574d4a352e2e568273a7bf84abf23c108e0201cf8e",
+      "source": "/tmp/halo-krupa-batchtok-review-001/halo-run-evidence-batchtok-tests-001/volume/verify-bundle.log",
+      "source_bytes": 253,
+      "source_sha256": "c3f8ccc10d1178aca0ab8982f35432ad5ba2b4319ff5ce82ac8b87bc8240ae8f"
+    }
+  },
+  "verification": {
+    "payload_count": 64,
+    "source_bytes": 2827612,
+    "stored_bytes": 1037928,
+    "maximum_stored_payload_bytes": 485784,
+    "deterministic_gzip_mtime": 0,
+    "all_roundtrips_byte_identical": true,
+    "credential_pattern_counts": {
+      "aws_access_key": 0,
+      "huggingface_token": 0,
+      "github_token": 0,
+      "github_fine_grained_token": 0,
+      "openai_token": 0,
+      "modal_token_value": 0,
+      "private_key": 0,
+      "bearer_value": 0,
+      "assigned_credential_value": 0
+    },
+    "credential_scan_scope": "Targeted patterns on every original payload and index; not general secret-scanner certification."
+  }
+}

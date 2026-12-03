@@ -1,0 +1,20 @@
+{
+  "scope": "Independent checkpoint reviews retained unchanged. Earlier review covers the stable cold checkpoint before f950; later review covers the agent metadata and three new archives before this checkpoint. No new Halo source or performance claim.",
+  "payloads": {
+    "halo-agent-metadata-three-archives-independent-review.json.gz": {
+      "bytes": 1700,
+      "sha256": "2b1ff13274829572b0fdba3ba9275a2beb164dbd3af5fb0ea12ae62f45c6df56",
+      "source_bytes": 3324,
+      "source_sha256": "60765d3ce55b612095de89284c64d6d4f670bb2fc337a556dab88ad981e9a384",
+      "source": "/tmp/halo-agent-metadata-three-archives-independent-review.json"
+    },
+    "halo-stable-cold-checkpoint-review.json.gz": {
+      "bytes": 3134,
+      "sha256": "385e1ea2176e78fb891378b0c240ce5d7e3edf3aa24461f17855758012e91ef1",
+      "source_bytes": 6964,
+      "source_sha256": "60094746082da294144eee2df2f02499cdb837078ab2d506d66caf980ca8f62f",
+      "source": "/tmp/halo-stable-cold-checkpoint-review.json"
+    }
+  },
+  "qualification": "Each review describes its own inspection snapshot. Subsequent ledger-only status additions do not change measured source or metadata bytes."
+}

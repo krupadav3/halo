@@ -1,0 +1,71 @@
+{
+  "base_commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+  "source_commit": "f950eacd0822cb637adfd82f1c53f3b3b3a30758",
+  "scope": "Official-image metadata-only validation of four recorded coding-agent entries; no model/data/performance execution or trajectory export.",
+  "outcome": "Schema/input/result preservation passed in official image; root verified13 input fields and unchanged result/command/duration/seed/acknowledgments/final_reviewFalse. Explicit App.stop after returned result.",
+  "qualifications": [
+    "Codex model identifiers come from local runtime metadata; Claude identifiers are teammate-reported transcript fields. Neither is attestation of an internal serving revision.",
+    "Only manifest agents/limitations and matching one-page prose changed. Original official19.60% result and1.5-minute duration unchanged.",
+    "Root receipt/byte comparison is not an independent code review. Earlier independent cold metadata validation remains separately retained.",
+    "No sanitized trajectory or general secret-scanner certification. Participant published-reuse confirmation and final public reproduction/writeup/publication remain pending.",
+    "Registry OCI digest unavailable/null."
+  ],
+  "omitted": [],
+  "payloads": {
+    "audit-and-source/halo-agent-disclosure-metadata001-audit.json.gz": {
+      "bytes": 705,
+      "sha256": "673c9b0374633466c06694322add749e4d3efbbf0bcd7d0e6452abe1900401f9",
+      "source": "/tmp/halo-agent-disclosure-metadata001-audit.json",
+      "source_bytes": 1326,
+      "source_sha256": "08a725ffe2fc36bb7c0850a358a702a7a57223497e614fdd0671a91a25159959"
+    },
+    "audit-and-source/metadata-validation.py.gz": {
+      "bytes": 7713,
+      "sha256": "3385b693cd6a0f9e6ee0f8474ce9943d740ba16d3af1e518b53225f04d9e8b81",
+      "source": "/tmp/halo-stable-cold-metadata-draft/metadata-validation.py",
+      "source_bytes": 22503,
+      "source_sha256": "753ea18e22e8dde875223b4ff9cd5caa726bdda874c8194e797eb033eddc4ca3"
+    },
+    "input.json.gz": {
+      "bytes": 39475,
+      "sha256": "5b42d69ea4a77f9eaa4fd25c2e29635fc85620793fde5a062d5af2a2e533afca",
+      "source": "/tmp/halo-agent-disclosure-metadata-validation-001/input.json",
+      "source_bytes": 135673,
+      "source_sha256": "a9a01c26bac29e89b07e224491866a5bf72bf97b00f57da40672a387ede08678"
+    },
+    "receipt.json.gz": {
+      "bytes": 1235,
+      "sha256": "1ec4c4e1d7c8234267bf4cc527d63258163a8e83eee80c612aac2d829f1518c3",
+      "source": "/tmp/halo-agent-disclosure-metadata-validation-001/receipt.json",
+      "source_bytes": 2152,
+      "source_sha256": "3a50d41d4f7551fc67b22f627499fa8bb16724ec4c3cc55a9e6a18814d5f4da0"
+    },
+    "result.json.gz": {
+      "bytes": 1267,
+      "sha256": "0006dd476e9967064af6b97f0599456144ea9075c012a81db2fc5bc79047b4f1",
+      "source": "/tmp/halo-agent-disclosure-metadata-validation-001/result.json",
+      "source_bytes": 2178,
+      "source_sha256": "e2b6e093232f249d4b503c4027ca99682d9abc84eb508c8137b4d05eb019d9d5"
+    }
+  },
+  "verification": {
+    "payload_count": 5,
+    "source_bytes": 163832,
+    "stored_bytes": 50395,
+    "maximum_stored_payload_bytes": 39475,
+    "deterministic_gzip_mtime": 0,
+    "all_roundtrips_byte_identical": true,
+    "credential_pattern_counts": {
+      "aws_access_key": 0,
+      "huggingface_token": 0,
+      "github_token": 0,
+      "github_fine_grained_token": 0,
+      "openai_token": 0,
+      "modal_token_value": 0,
+      "private_key": 0,
+      "bearer_value": 0,
+      "assigned_credential_value": 0
+    },
+    "credential_scan_scope": "Targeted patterns on every original payload and index; not general secret-scanner certification."
+  }
+}

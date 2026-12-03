@@ -29,11 +29,11 @@ The exact command completed from separate clean db5cca3f and d339163d worktrees 
 
 ## What it builds on
 
-The baseline is official Halo db5cca3f. Its reference kit, fixed FineWeb-Edu sample and pinned Gemma tokenizer are unchanged. Published reuse and exact agent-model disclosures still need final review.
+The baseline is official Halo db5cca3f. Its reference kit, fixed FineWeb-Edu sample and pinned Gemma tokenizer are unchanged. Agent-model entries record local Codex metadata and Krupa-reported transcript inspection. Participant published-reuse review remains pending.
 
 ## Limits
 
-This result concerns CPU preparation. No SFT step-time or GPU-memory gain is claimed. Cgroup CPU accounting and an OCI image digest were unavailable. The public branch, final public-fork clone, read-only rerun, agent-model disclosures, published reuse review, writeup and sanitized trajectories remain pending; final_review is false.
+This result concerns CPU preparation. No SFT step-time or GPU-memory gain is claimed. Cgroup CPU accounting and an OCI image digest were unavailable. The public branch, final public-fork clone, read-only rerun, published reuse review, writeup and sanitized trajectories remain pending; final_review is false.
 
 ## Acknowledgment
 
