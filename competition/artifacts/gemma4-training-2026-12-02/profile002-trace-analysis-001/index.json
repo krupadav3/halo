@@ -1,0 +1,654 @@
+{
+  "app_id": "ap-QNxe9eRwrKyFfruk9rX6XK",
+  "excluded": [
+    "Raw gzip trace and memory pickle bodies",
+    "Model/data/cache/auth/native-session/finding-value bodies",
+    "Compiled bytecode and archive-builder source"
+  ],
+  "files": [
+    {
+      "file": "audit-and-source/archive-independent-review.json.gz",
+      "gzip_bytes": 1927,
+      "gzip_sha256": "3a0136bc9c892f1d806337b51ec071ca3713475a3335c6df1567766ef775ff5e",
+      "source_bytes": 4318,
+      "source_categories": [
+        "Root appended preserved pre-review index or independent archive review; peer review covers original42 payloads"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis001-archive-independent-review.json"
+      ],
+      "source_sha256": "9e0dac3dfc66630c89f7db30ef140fb87d56bf25eac2ff334e352667906b03a8"
+    },
+    {
+      "file": "audit-and-source/halo-kineto-torch211-activity-type-source.cpp.gz",
+      "gzip_bytes": 1018,
+      "gzip_sha256": "354e2ca260d831c1d3996d73d6329828dcd28123d1124b1486f84a45f74d78a7",
+      "source_bytes": 2841,
+      "source_categories": [
+        "Controls, scoped review, provider receipt, advisory or pinned public source"
+      ],
+      "source_paths": [
+        "/tmp/halo-kineto-torch211-activity-type-source.cpp"
+      ],
+      "source_sha256": "8bfac6f7ac40ca3b94799bdefc00cad0901440fe031884d4035f7bb3b36f715a"
+    },
+    {
+      "file": "audit-and-source/halo-kineto-torch211-cupti-activity-source.cpp.gz",
+      "gzip_bytes": 2454,
+      "gzip_sha256": "f811ec93682bab7148143fb18811104b626bbcd1039f7907677f056fb44df042",
+      "source_bytes": 10746,
+      "source_categories": [
+        "Controls, scoped review, provider receipt, advisory or pinned public source"
+      ],
+      "source_paths": [
+        "/tmp/halo-kineto-torch211-cupti-activity-source.cpp"
+      ],
+      "source_sha256": "b9babef8a416f3f876d2b0e4d2a736e0303ec4fbd97b988627817a1b1a2c7d65"
+    },
+    {
+      "file": "audit-and-source/halo-kineto-torch211-output-json-source.cpp.gz",
+      "gzip_bytes": 6234,
+      "gzip_sha256": "00ec45c6b55d502e9c7bf2344d99730c5232b2228b5755ce00d8efdcb71f5f2e",
+      "source_bytes": 23478,
+      "source_categories": [
+        "Controls, scoped review, provider receipt, advisory or pinned public source"
+      ],
+      "source_paths": [
+        "/tmp/halo-kineto-torch211-output-json-source.cpp"
+      ],
+      "source_sha256": "fc72b9c17ef8ca4574ea61cade6fbc02ab09e3d3a52bbb8a8665650c42b07db6"
+    },
+    {
+      "file": "audit-and-source/halo-modal-apps-after-trace-analysis001.json.gz",
+      "gzip_bytes": 434,
+      "gzip_sha256": "f3b8b97998332c519e8a1b08085749df6e0621f146e9bd02f6d304b9d3ec0fe7",
+      "source_bytes": 1364,
+      "source_categories": [
+        "Controls, scoped review, provider receipt, advisory or pinned public source"
+      ],
+      "source_paths": [
+        "/tmp/halo-modal-apps-after-trace-analysis001.json"
+      ],
+      "source_sha256": "4c7955e9b92abfbd5556dc9efa47e73d01e8511f7a0395638054b6db3f8e2e6d"
+    },
+    {
+      "file": "audit-and-source/halo-modal-apps-before-trace-analysis001.json.gz",
+      "gzip_bytes": 377,
+      "gzip_sha256": "06442f401821aece7d75fca5a8dc5dcbfc7f242141620672cdfa040c44c83e55",
+      "source_bytes": 1120,
+      "source_categories": [
+        "Controls, scoped review, provider receipt, advisory or pinned public source"
+      ],
+      "source_paths": [
+        "/tmp/halo-modal-apps-before-trace-analysis001.json"
+      ],
+      "source_sha256": "58e6ac9c5171eb0f51355e4181d4a384e836b0c86b24895ed6468245baf30a70"
+    },
+    {
+      "file": "audit-and-source/halo-modal-billing-after-sft-profile002.json.gz",
+      "gzip_bytes": 255,
+      "gzip_sha256": "3bd1f562ec77e046c5a04b37a6395d166b59c9227ab102658922a475a6eb5f17",
+      "source_bytes": 459,
+      "source_categories": [
+        "Controls, scoped review, provider receipt, advisory or pinned public source"
+      ],
+      "source_paths": [
+        "/tmp/halo-modal-billing-after-sft-profile002.json"
+      ],
+      "source_sha256": "71556049355133bd603448cda3bad30489f3ac135e9187b3b3ac84436553d317"
+    },
+    {
+      "file": "audit-and-source/halo-modal-billing-trace-analysis001-live.json.gz",
+      "gzip_bytes": 307,
+      "gzip_sha256": "22d02b54ead7e0794d93766ef9968d774ac6b69f927cf2f453f55f2c2c73d36e",
+      "source_bytes": 571,
+      "source_categories": [
+        "Controls, scoped review, provider receipt, advisory or pinned public source"
+      ],
+      "source_paths": [
+        "/tmp/halo-modal-billing-trace-analysis001-live.json"
+      ],
+      "source_sha256": "40e314b843d56fe730498752a9f7f064f669f3cd446e1b2d7f74a24c4703304a"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-trace-analysis-001-controls.json.gz",
+      "gzip_bytes": 1123,
+      "gzip_sha256": "b279984193cb5666a23a7269d694a2193268bc637be626525e80eb0e78d5f1be",
+      "source_bytes": 4117,
+      "source_categories": [
+        "Controls, scoped review, provider receipt, advisory or pinned public source"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001-controls.json"
+      ],
+      "source_sha256": "88401ab9cacafb0285876d0ce181f79fdddb92fee8bc9f77709f1c40f194d0c1"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-trace-analysis-001-controls.py.gz",
+      "gzip_bytes": 3510,
+      "gzip_sha256": "01a7fb1eb9d7d13581de3a9a73e9bb3aeb2563011d305882e205542a8a995120",
+      "source_bytes": 12361,
+      "source_categories": [
+        "Controls, scoped review, provider receipt, advisory or pinned public source"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001-controls.py"
+      ],
+      "source_sha256": "3c6b140927b2534a9187ede8b69ad24a6710e7d81437babf96347529b4b693a0"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-trace-analysis-001-numeric-fix.diff.gz",
+      "gzip_bytes": 4846,
+      "gzip_sha256": "1b3c6c6f00dd3cb316d7f09a01c3f13cd7527f7d212c564f4f8c028199669f42",
+      "source_bytes": 13126,
+      "source_categories": [
+        "Controls, scoped review, provider receipt, advisory or pinned public source"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001-numeric-fix.diff"
+      ],
+      "source_sha256": "c46214347eb35a28a102f7cef16e2935fcbcbf5c8b750a2cbfd2e89ae5ff0cb0"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-trace-analysis-001-successor-handoff.json.gz",
+      "gzip_bytes": 1425,
+      "gzip_sha256": "f591ca116dd35392c8e2eaa6255e464f9e51440d6768f8df3851a180b1adb4c3",
+      "source_bytes": 2973,
+      "source_categories": [
+        "Controls, scoped review, provider receipt, advisory or pinned public source"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001-successor-handoff.json"
+      ],
+      "source_sha256": "d74d67bcb0c2d7a0297591c4a419fce924da26d146ba1d2fc7f3e26e0c2f851f"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-trace-analysis001-bottleneck-hypotheses.json.gz",
+      "gzip_bytes": 3552,
+      "gzip_sha256": "fb0a789444246eec80b1e52e0c8b14974a4ad02db1f726c77fcd4320665b476c",
+      "source_bytes": 7303,
+      "source_categories": [
+        "Controls, scoped review, provider receipt, advisory or pinned public source"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis001-bottleneck-hypotheses.json"
+      ],
+      "source_sha256": "d707583297cc27941cc43dd8e189a9744194a5ddb83695a3a97e56c6dc6afeba"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-trace-analysis001-console.json.gz",
+      "gzip_bytes": 1475,
+      "gzip_sha256": "74faf78e798983a371ded27037b713cbaa5f0d589b49eb0fa8f2aa3e04c58910",
+      "source_bytes": 2928,
+      "source_categories": [
+        "Controls, scoped review, provider receipt, advisory or pinned public source"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis001-console.json"
+      ],
+      "source_sha256": "2c2f0a56cba2980b7faf4fa0088b708001f70330df9039896680c9b9e4bd688c"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-trace-analysis001-retained-metadata-audit.json.gz",
+      "gzip_bytes": 2113,
+      "gzip_sha256": "2cf6eb33aa50a61e65a522ae56fcc20aeffd4250974e0055784246b805702b50",
+      "source_bytes": 5548,
+      "source_categories": [
+        "Controls, scoped review, provider receipt, advisory or pinned public source"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis001-retained-metadata-audit.json"
+      ],
+      "source_sha256": "8a9b382d196ed2c716209357f3b16648d3102a4beceb6d37277cbbd784394f5e"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-trace-analysis001-root-actual-review.json.gz",
+      "gzip_bytes": 884,
+      "gzip_sha256": "54aa8ec919e32eb7e40b2bacf9cc08f41ecd3b230b029004b1c4e1a023ae850d",
+      "source_bytes": 2016,
+      "source_categories": [
+        "Controls, scoped review, provider receipt, advisory or pinned public source"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis001-root-actual-review.json"
+      ],
+      "source_sha256": "2715037a6efda17debfbf6ea8f787481408f3eb6ca20dc56e4a0d214e7a9034b"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-trace-analysis001-root-final-run-review.json.gz",
+      "gzip_bytes": 715,
+      "gzip_sha256": "4ce51f49439c77e45db2945fc4a7706bec5776807942ec90348b1633cc387d77",
+      "source_bytes": 1220,
+      "source_categories": [
+        "Controls, scoped review, provider receipt, advisory or pinned public source"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis001-root-final-run-review.json"
+      ],
+      "source_sha256": "5efa106669e52206a0c971df2759099bb775f6142333150ccf89c064d3b52b98"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-trace-analysis001-root-source-review.json.gz",
+      "gzip_bytes": 1158,
+      "gzip_sha256": "0adb2f5fc7ff1ed977d07e312052f7298fcd4e044a95bfe1674634deea9bef2a",
+      "source_bytes": 2155,
+      "source_categories": [
+        "Controls, scoped review, provider receipt, advisory or pinned public source"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis001-root-source-review.json"
+      ],
+      "source_sha256": "b2bce14454996427347bf03d7ede0c3119e29d3e798427f6e793418be9a06f0b"
+    },
+    {
+      "file": "audit-and-source/halo-profile002-trace-analysis001-successor-independent-source-review.json.gz",
+      "gzip_bytes": 2181,
+      "gzip_sha256": "0e65a79ce37c93e7640a477e2754d355965890030b16fefb46ed9a6dbaed0fca",
+      "source_bytes": 4327,
+      "source_categories": [
+        "Controls, scoped review, provider receipt, advisory or pinned public source"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis001-successor-independent-source-review.json"
+      ],
+      "source_sha256": "cf598acf3cf3bc7203b7f98ac83303ce4654c3da3a88f29ca7a50a87b4929d76"
+    },
+    {
+      "file": "audit-and-source/halo-torch211-kineto-submodule.json.gz",
+      "gzip_bytes": 275,
+      "gzip_sha256": "b94d40ccc5dae26030a83d8a3c50791055917e0a646653c5b60c48f4e047c342",
+      "source_bytes": 855,
+      "source_categories": [
+        "Controls, scoped review, provider receipt, advisory or pinned public source"
+      ],
+      "source_paths": [
+        "/tmp/halo-torch211-kineto-submodule.json"
+      ],
+      "source_sha256": "9d46cd4e885ee212d0e93c4a5183199e36c7262b2138c7f8c1c3853146221604"
+    },
+    {
+      "file": "audit-and-source/pre-review-index.json.gz",
+      "gzip_bytes": 6679,
+      "gzip_sha256": "5277986a20f470d0ab116c8fe8dabcf726e41d5694c04f314c386a678514b929",
+      "source_bytes": 27488,
+      "source_categories": [
+        "Root appended preserved pre-review index or independent archive review; peer review covers original42 payloads"
+      ],
+      "source_paths": [
+        "/tmp/halo-trace-analysis001-index-before-review-append.json"
+      ],
+      "source_sha256": "1134d0afa347470e0eb6129e7eea7ca80259c83b0493de5f7b776d8a21315a75"
+    },
+    {
+      "file": "executed-payload/analyze.py.gz",
+      "gzip_bytes": 5199,
+      "gzip_sha256": "356a3b73c04f72f6d9f49a61ec1c205b9a40b58d4ad597ced4b7c9dc02f7f7eb",
+      "source_bytes": 16951,
+      "source_categories": [
+        "Exact executed prepared payload or manifest",
+        "Reviewed successor source or complete reuse diff"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001-prepared/payload/analyze.py",
+        "/tmp/halo-profile002-trace-analysis-001-src/analyze.py"
+      ],
+      "source_sha256": "f3041d07e19d11f3ff838cf8d209e38ce28aa1f19a94bc47edb8c0b4bec9e9a6"
+    },
+    {
+      "file": "executed-payload/controller.py.gz",
+      "gzip_bytes": 5103,
+      "gzip_sha256": "fbca5cf25befb3cec4740a8a869f2f2b3c592f7415222143c6cd7f540f0af602",
+      "source_bytes": 16869,
+      "source_categories": [
+        "Exact executed prepared payload or manifest",
+        "Reviewed successor source or complete reuse diff",
+        "Original blocked draft and reviews preserved before numeric correction"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001-prepared/payload/controller.py",
+        "/tmp/halo-profile002-trace-analysis-001-src/controller.py",
+        "/tmp/halo-profile002-trace-analysis-001-before-numeric-fix/controller.py"
+      ],
+      "source_sha256": "79dc1373d33f87bc08196d5d765b751316281fd19c174f22cc6dbae739f926e2"
+    },
+    {
+      "file": "executed-payload/protocol.json.gz",
+      "gzip_bytes": 5468,
+      "gzip_sha256": "87decd2d2a9fb7e48bdd747251234654c3c637d970661970e5d896b06a317ea7",
+      "source_bytes": 12497,
+      "source_categories": [
+        "Exact executed prepared payload or manifest",
+        "Reviewed successor source or complete reuse diff"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001-prepared/payload/protocol.json",
+        "/tmp/halo-profile002-trace-analysis-001-src/protocol.json"
+      ],
+      "source_sha256": "98fa9feadac5a8c01b120cc0f5e6712bed10fb657ba8621c662e0d964ef93fb7"
+    },
+    {
+      "file": "executed-payload/worker.py.gz",
+      "gzip_bytes": 2960,
+      "gzip_sha256": "a594c2e7c8479b6295c4f2ae6ba97a7a898c22460598ef6d121cd0a9336c6771",
+      "source_bytes": 8222,
+      "source_categories": [
+        "Exact executed prepared payload or manifest",
+        "Reviewed successor source or complete reuse diff",
+        "Original blocked draft and reviews preserved before numeric correction"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001-prepared/payload/worker.py",
+        "/tmp/halo-profile002-trace-analysis-001-src/worker.py",
+        "/tmp/halo-profile002-trace-analysis-001-before-numeric-fix/worker.py"
+      ],
+      "source_sha256": "49ea65b0dce4829b51667a7ef05b04ea08a5061e3c595b23b8dbd30961ff79ae"
+    },
+    {
+      "file": "preserved-original/analyze.py.gz",
+      "gzip_bytes": 5045,
+      "gzip_sha256": "fe145624f2724623f899958942418948e39bec43a4f5c16d05d90fc74a6a7ca1",
+      "source_bytes": 16373,
+      "source_categories": [
+        "Original blocked draft and reviews preserved before numeric correction"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001-before-numeric-fix/analyze.py"
+      ],
+      "source_sha256": "f32bba43ce11fbee6bac17772e6bc6f74912d4695c7be423e9289cb4c680b8e3"
+    },
+    {
+      "file": "preserved-original/changes.diff.gz",
+      "gzip_bytes": 14600,
+      "gzip_sha256": "80363a2a179d6e89fdf1e069e95e05790c2313e5d345e99039b1aba0265cbe4a",
+      "source_bytes": 45279,
+      "source_categories": [
+        "Original blocked draft and reviews preserved before numeric correction"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001-before-numeric-fix/changes.diff"
+      ],
+      "source_sha256": "959cecc9577ffef1bc4dce4813059d22180892efc2dcb495b93998e38ebc3ad0"
+    },
+    {
+      "file": "preserved-original/halo-profile002-trace-analysis-001-controls.json.gz",
+      "gzip_bytes": 852,
+      "gzip_sha256": "3fd7c93d127b56a9df438e5b02ab5544ac4bd21d216b4d00dec0c3152b4658da",
+      "source_bytes": 2263,
+      "source_categories": [
+        "Original blocked draft and reviews preserved before numeric correction"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001-before-numeric-fix/halo-profile002-trace-analysis-001-controls.json"
+      ],
+      "source_sha256": "cbfb1f4ae8c3744ae325feca0752ef01632a91e7d09d4d5b83bc433b01b97652"
+    },
+    {
+      "file": "preserved-original/halo-profile002-trace-analysis-001-controls.py.gz",
+      "gzip_bytes": 2824,
+      "gzip_sha256": "6bf5da63d71d36cf3806844dbccf242d58b859cbe70f1d0f84ae84e56f418741",
+      "source_bytes": 8923,
+      "source_categories": [
+        "Original blocked draft and reviews preserved before numeric correction"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001-before-numeric-fix/halo-profile002-trace-analysis-001-controls.py"
+      ],
+      "source_sha256": "a367ae121c306790096cf83c34402f5e92a18f15afc1dc2c5d89a895d55533d5"
+    },
+    {
+      "file": "preserved-original/halo-profile002-trace-analysis-001-handoff.json.gz",
+      "gzip_bytes": 1588,
+      "gzip_sha256": "c1e171fa4b451f639a1e7a49b013399c783198f854d5289b2d23db61745727a1",
+      "source_bytes": 3293,
+      "source_categories": [
+        "Original blocked draft and reviews preserved before numeric correction",
+        "Controls, scoped review, provider receipt, advisory or pinned public source"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001-before-numeric-fix/halo-profile002-trace-analysis-001-handoff.json",
+        "/tmp/halo-profile002-trace-analysis-001-handoff.json"
+      ],
+      "source_sha256": "d510502a76524fb17541c7b8c3ecf3c88e28c0329f949674576ae767aea56b11"
+    },
+    {
+      "file": "preserved-original/halo-profile002-trace-analysis001-independent-source-review.json.gz",
+      "gzip_bytes": 2733,
+      "gzip_sha256": "c7679b8ecc642b5f227e40f3ba165112af7e7f9522efed378d269eda2783def2",
+      "source_bytes": 5586,
+      "source_categories": [
+        "Original blocked draft and reviews preserved before numeric correction",
+        "Controls, scoped review, provider receipt, advisory or pinned public source"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001-before-numeric-fix/halo-profile002-trace-analysis001-independent-source-review.json",
+        "/tmp/halo-profile002-trace-analysis001-independent-source-review.json"
+      ],
+      "source_sha256": "8a76e980732f5407c32b10d5a60bf714b37ea723de2f4aee987158c6deb580a8"
+    },
+    {
+      "file": "preserved-original/preserved-identities.json.gz",
+      "gzip_bytes": 637,
+      "gzip_sha256": "1f64c824c67b7f6695171f9ea88f741e29f0271a90cbb57d13378dabd9de964b",
+      "source_bytes": 1409,
+      "source_categories": [
+        "Original blocked draft and reviews preserved before numeric correction"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001-before-numeric-fix/preserved-identities.json"
+      ],
+      "source_sha256": "4aea9404d6dcc4a8330efe822341fac1176d5dbb61b2919afcedb9330e2cae1b"
+    },
+    {
+      "file": "preserved-original/protocol.json.gz",
+      "gzip_bytes": 4796,
+      "gzip_sha256": "ad9451dc53f9fe9a774892868d7df023878eb55b585916493671c826e54587a2",
+      "source_bytes": 10836,
+      "source_categories": [
+        "Original blocked draft and reviews preserved before numeric correction"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001-before-numeric-fix/protocol.json"
+      ],
+      "source_sha256": "a7691936e99009ece331186401a9eea27bc3702a586ad9ce35c3502357784fa6"
+    },
+    {
+      "file": "run/artifacts.json.gz",
+      "gzip_bytes": 382,
+      "gzip_sha256": "1aba5215404119cebee78cd8075c844e7946cd7f1811401c06d66edc502193d6",
+      "source_bytes": 757,
+      "source_categories": [
+        "Exact final retained metadata or controller console"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001/artifacts.json"
+      ],
+      "source_sha256": "e592d4a340c82b85cde8f0d5cae8d336be1a37cd25d7d9bf05f81b52c9c622ec"
+    },
+    {
+      "file": "run/controller.json.gz",
+      "gzip_bytes": 1420,
+      "gzip_sha256": "ce076cff63dc966f886c1b0483d56b9343f9c32dbb29a57d8656ab9bc9aff94c",
+      "source_bytes": 2720,
+      "source_categories": [
+        "Exact final retained metadata or controller console"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001/controller.json"
+      ],
+      "source_sha256": "64266e05ca2392861084c5adb260ba138ebb6a1e14afd47bdecf7c6ca9c231ab"
+    },
+    {
+      "file": "run/inputs.json.gz",
+      "gzip_bytes": 431,
+      "gzip_sha256": "600510463199b1d6a69a1273d5bef8215aa9c1e94c7ef93c4fd0c3369bb4b6a1",
+      "source_bytes": 954,
+      "source_categories": [
+        "Exact final retained metadata or controller console",
+        "Exact executed prepared payload or manifest",
+        "Reviewed successor source or complete reuse diff",
+        "Original blocked draft and reviews preserved before numeric correction"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001/inputs.json",
+        "/tmp/halo-profile002-trace-analysis-001-prepared/payload/inputs.json",
+        "/tmp/halo-profile002-trace-analysis-001-src/inputs.json",
+        "/tmp/halo-profile002-trace-analysis-001-before-numeric-fix/inputs.json"
+      ],
+      "source_sha256": "846c8d8e888f6b999a466068aaf90be031d5c3631e6a4d350cfcf72cebfd0e1f"
+    },
+    {
+      "file": "run/preflight.json.gz",
+      "gzip_bytes": 396,
+      "gzip_sha256": "7d11b799f2877f811ea985fdba7e5d0162371c802572f6d2ed5977188159a46c",
+      "source_bytes": 606,
+      "source_categories": [
+        "Exact final retained metadata or controller console"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001/preflight.json"
+      ],
+      "source_sha256": "17e5092c4e0e07e0d8d824e8ad4f08c211b29d1d3fcc3f2ba963913f1e1b8b73"
+    },
+    {
+      "file": "run/rank0.json.gz",
+      "gzip_bytes": 3826,
+      "gzip_sha256": "57049f7829f5203851f04c7854a5deb969527390bf2311060b6129b7a605963f",
+      "source_bytes": 15999,
+      "source_categories": [
+        "Exact final retained metadata or controller console"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001/rank0.json"
+      ],
+      "source_sha256": "2d080c23616f951fa3c57d880b146c9ee77e5cb340f956a66c99233a08d77b7c"
+    },
+    {
+      "file": "run/rank1.json.gz",
+      "gzip_bytes": 3889,
+      "gzip_sha256": "7c4394d9182c575eee6e93d51feec7d23b20d84b73b640f8b66756e7393ed235",
+      "source_bytes": 15995,
+      "source_categories": [
+        "Exact final retained metadata or controller console"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001/rank1.json"
+      ],
+      "source_sha256": "d704bfff7b4c8701da918f7d7a3d775073247264dfec60b111923a5390b31ea8"
+    },
+    {
+      "file": "run/result.json.gz",
+      "gzip_bytes": 602,
+      "gzip_sha256": "932b2d484c415429d95b216f5d79f799119078ec5492bd170e7d98ab6a764a31",
+      "source_bytes": 1009,
+      "source_categories": [
+        "Exact final retained metadata or controller console"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001/result.json"
+      ],
+      "source_sha256": "63e247f9350b2fcae6ca30f482caddb3b426735f2912d837063d739a964a8dac"
+    },
+    {
+      "file": "run/sandbox.stderr.log.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "Exact final retained metadata or controller console"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001/sandbox.stderr.log"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "run/sandbox.stdout.log.gz",
+      "gzip_bytes": 107,
+      "gzip_sha256": "fca4245ca2006ac7b8422081289b2fba489a33a0077a4d3d625d74721b450c3b",
+      "source_bytes": 138,
+      "source_categories": [
+        "Exact final retained metadata or controller console"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001/sandbox.stdout.log"
+      ],
+      "source_sha256": "7de55e269d1e0a410d34ef1d716b34cafd3ced115f102ba14ef5f5acbd1b8389"
+    },
+    {
+      "file": "run/source-manifest.json.gz",
+      "gzip_bytes": 891,
+      "gzip_sha256": "f50cc00db1ca9efb70180a72a459fd1efc7b7ebfb041e8a64b9c7b2e8b7fafee",
+      "source_bytes": 1506,
+      "source_categories": [
+        "Exact final retained metadata or controller console",
+        "Exact executed prepared payload or manifest"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001/source-manifest.json",
+        "/tmp/halo-profile002-trace-analysis-001-prepared/payload/source-manifest.json"
+      ],
+      "source_sha256": "c35bf48ea4dc523a82bc27730ed0530a00e51732d7c2cd5119668f12a2c7f3ac"
+    },
+    {
+      "file": "source/changes.diff.gz",
+      "gzip_bytes": 15401,
+      "gzip_sha256": "00eec5a5469a3ccb4fa5dc7df4ff08af665ab5f875da37f3557800e1bbc7b8e7",
+      "source_bytes": 47551,
+      "source_categories": [
+        "Reviewed successor source or complete reuse diff"
+      ],
+      "source_paths": [
+        "/tmp/halo-profile002-trace-analysis-001-src/changes.diff"
+      ],
+      "source_sha256": "a29d9d492ae429911779780acf34582bb64eb8f52072d465bbc2106608826447"
+    }
+  ],
+  "interpretation": [
+    "Two SHA-bound gzip traces streamed twice;1,771,980 and1,717,785 events,495,008,674 and480,282,862 decoded bytes per pass. Worker65.360443944s; terminal0/App.stop completed and fresh target App stopped/tasks0.",
+    "Raw ProfilerStep#6/#7/#8 labels are preserved. These annotation spans are~0.937/0.722/0.709s. The121.6s separate final recorded interval is outside these annotations; no component time or saving is derived from it.",
+    "Activity fractions use per-device clipped unions. Summed kernel duration is work, not elapsed critical-path share, GPU occupancy or a production speedup. No ranks are aggregated or clocks aligned.",
+    "Source-author retained audit recomputes hashes/census/arithmetic, not independent raw-trace replay. Independent implementation source review and root retained arithmetic review are separate receipts.",
+    "Original profile002 outer protocol remains failed, with missing source/package-after and incomplete original all-rank artifact verification. This later analysis does not repair those checks.",
+    "The fresh month meter30.25922798 is lower than prior stripped receipt30.40922800. Full new period timestamps are retained; prior query period comparability and revisions remain unresolved. No negative job cost, invoice or wallet inference.",
+    "Bottleneck hypotheses are advisory. No production edit, protected-path approval, GPU run, benchmark/category promotion or measured SFT gain follows."
+  ],
+  "prepared_manifest_sha256": "c35bf48ea4dc523a82bc27730ed0530a00e51732d7c2cd5119668f12a2c7f3ac",
+  "prior_archives_unchanged": {
+    "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/gemma-sft-profile-002-evidence/index.json": "8db6bf3e44938c17b34b5bf9e4a7dd179c14dc20b5a129637edad839c23d554c",
+    "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/gemma-sft-profile-002-staging/index.json": "646447496dca588e5aad80a4358a3cea52c49d09728b8cfe3a7062a7fc6d0dc9"
+  },
+  "review_history": {
+    "independent_review_sha256": "9e0dac3dfc66630c89f7db30ef140fb87d56bf25eac2ff334e352667906b03a8",
+    "reviewed_original_index_sha256": "1134d0afa347470e0eb6129e7eea7ca80259c83b0493de5f7b776d8a21315a75",
+    "reviewed_original_payloads": 42,
+    "root_append": "Two new payloads verified by root; independent review does not cover future appended bytes."
+  },
+  "run_id": "profile002-trace-analysis-001",
+  "sandbox_id": "sb-vYRdJI4CgpmSdVMutYelnD",
+  "schema": 1,
+  "scope": "All ten final small retained files, executed payload, preserved blocked draft,70 controls, independent static and root actual reviews, source-author metadata audit/advisory and provider receipts. No raw trace bodies.",
+  "status": "completed_CPU_trace_metadata_capture_not_SFT_gain",
+  "totals": {
+    "gzip_bytes": 122112,
+    "payloads": 44,
+    "source_bytes": 367050,
+    "source_path_aliases": 56
+  },
+  "verification": {
+    "gzip_filename": "",
+    "gzip_mtime": 0,
+    "privacy_limit": "Nine targeted credential-shaped patterns only; no general secret-free or complete privacy certificate",
+    "source_aliases_exact": true,
+    "targeted_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    }
+  }
+}
