@@ -1,0 +1,148 @@
+{
+  "status": "passed_independent_current008_design002_review_for_source_authoring_only",
+  "blockers": [],
+  "design": {
+    "path": "/tmp/halo-remediation008-circle4-commit-diagnostic-design002.json",
+    "bytes": 23218,
+    "sha256": "df5b6ba0605737121b0f4326a6c725bbb448a0cd92524d4cb7c739087c190e8f"
+  },
+  "root_source_authoring_review": {
+    "path": "/tmp/halo-remediation008-circle4-design002-root-review001.json",
+    "bytes": 1852,
+    "sha256": "eba00e2d423370477632ac523bdd68dbae9c07f80287aef5e487998f2e571946"
+  },
+  "preserved_prior_design": {
+    "path": "/tmp/halo-remediation008-circle4-commit-diagnostic-design001.json",
+    "bytes": 18564,
+    "sha256": "43cfdd108ba778d72790d2e82f270cd1dc09e037466352aaa71c6712bde39132"
+  },
+  "legacy_recipe_source": {
+    "path": "/tmp/halo-trajectory-git-identity-002.py",
+    "bytes": 21043,
+    "sha256": "c391f207206205d531d350678d2e7683e00cafabaf0f29c643fb1c5fbcbd540e"
+  },
+  "public_sources_verified": [
+    {
+      "path": "/tmp/halo-trufflehog-detector-type-4ef51.pb.go",
+      "bytes": 253412,
+      "sha256": "901522a319ab24147b9cd04166e5d4db6c7d25fa542d20bd801aed47bb1d5509",
+      "url": "https://github.com/trufflesecurity/trufflehog/blob/4ef51f69ca6347aaa76a5e64a87eac9c0c909f71/pkg/pb/detector_typepb/detector_type.pb.go"
+    },
+    {
+      "path": "/tmp/halo-trufflehog-circleci-v1-4ef51.go",
+      "bytes": 3010,
+      "sha256": "91ec1aef0f92a6cec904cb1472842d1afd97e128c11f61171b0141ef0492feab",
+      "url": "https://github.com/trufflesecurity/trufflehog/blob/4ef51f69ca6347aaa76a5e64a87eac9c0c909f71/pkg/detectors/circleci/v1/circleci.go"
+    },
+    {
+      "path": "/tmp/halo-trufflehog-circleci-v2-4ef51.go",
+      "bytes": 2305,
+      "sha256": "5fc24397544e7c5f08853b9a2619d965b50afcfae5def19d2d5a16114db2af12",
+      "url": "https://github.com/trufflesecurity/trufflehog/blob/4ef51f69ca6347aaa76a5e64a87eac9c0c909f71/pkg/detectors/circleci/v2/circleci.go"
+    },
+    {
+      "path": "/tmp/halo-trufflehog-engine-defaults-4ef51.go",
+      "bytes": 91838,
+      "sha256": "5f8b6b6e4e5ee9be017d7588ef3069671bbeaad5f7fdf82cf73b9400c8563f9a",
+      "url": "https://github.com/trufflesecurity/trufflehog/blob/4ef51f69ca6347aaa76a5e64a87eac9c0c909f71/pkg/engine/defaults/defaults.go"
+    },
+    {
+      "path": "/tmp/halo-trufflehog-line-attribution-source/pkg/detectors/detectors.go",
+      "bytes": 16568,
+      "sha256": "dce3875a48e9c7c98c14cb3a5a54ed0099559cb43ca1044e391ec23a3dcbe64c",
+      "url": "https://github.com/trufflesecurity/trufflehog/blob/4ef51f69ca6347aaa76a5e64a87eac9c0c909f71/pkg/detectors/detectors.go"
+    },
+    {
+      "path": "/tmp/halo-trufflehog-line-attribution-source/pkg/output/json.go",
+      "bytes": 3102,
+      "sha256": "2f6b16fd0e984fd7e14d317fd0f5e8c837e310cc67c691865bf0022e7c07a980",
+      "url": "https://github.com/trufflesecurity/trufflehog/blob/4ef51f69ca6347aaa76a5e64a87eac9c0c909f71/pkg/output/json.go"
+    },
+    {
+      "path": "/tmp/halo-trufflehog-line-attribution-source/pkg/decoders/escaped_unicode.go",
+      "bytes": 11719,
+      "sha256": "74379b9dea866cd1b083dece079e0011d45307668e059612d0e77e142cc282a0",
+      "url": "https://github.com/trufflesecurity/trufflehog/blob/4ef51f69ca6347aaa76a5e64a87eac9c0c909f71/pkg/decoders/escaped_unicode.go"
+    }
+  ],
+  "current_metadata_bindings_verified": {
+    "census": {
+      "path": "/tmp/halo-remediation008-census-001/result.json",
+      "bytes": 12764,
+      "sha256": "45d6f8283d52ebe1cc86e1594caf899ef94ab2f4e36101901004f9a218e01093"
+    },
+    "general_scan": {
+      "path": "/tmp/halo-remediation008-scan-001/result.json",
+      "bytes": 9260,
+      "sha256": "3e6b34f3266e94b225bb9b68646f7bcd1d04998473b5215fa9edba05312a4a14"
+    },
+    "peer_actual_review": {
+      "path": "/tmp/halo-remediation008-census001-independent-actual-review.json",
+      "bytes": 8241,
+      "sha256": "e34391f0cba19f2773834fe3d9774a25cd2bbd53e11aa6a8fcd62d80ca9f994c"
+    },
+    "root_actual_review": {
+      "path": "/tmp/halo-remediation008-census001-root-actual-review.json",
+      "bytes": 3018,
+      "sha256": "497a84f1dc79803c3e4179e3519b76ad8c21a6c8f3c3c4f6c57a053d0362996c"
+    }
+  },
+  "reviewed_design_properties": {
+    "current_measured8_bound_and_all9_carriers": true,
+    "stable_buckets_compare_file_physical_line_detector_counts_only": true,
+    "emission_order_and_decoder_labels_not_identity_bindings": true,
+    "strict_Circle_v1_whole_unit_before_any_membership": true,
+    "v2_known_suffix_never_substitutes_for_whole_subject": true,
+    "all_nonempty_credential_components_restricted_to_same_exact_full_subject": true,
+    "unknown_tuples_remain_counted_false_and_unresolved": true,
+    "precompute_candidate_free_complete_commit_sets_then_RAM_equality_only": true,
+    "no_candidate_derived_subprocess_data_or_sidechannels": true,
+    "all_Git_children_OS_network_denied_minimal_env_stdin_DEVNULL_shellFalse": true,
+    "selected_worktree_HEAD_plus_shared_refs_scope_explicit": true,
+    "other_detached_worktrees_reflogs_unreachable_objects_out_of_scope": true,
+    "raw_and_logical_refs_admin_and_catalogs_bracketed_in_RAM": true,
+    "shallow_graft_replace_alternate_unknown_config_admin_refusal_required": true,
+    "Git_timeout_stream_ref_commit_RAM_metadata_and_result_caps": true,
+    "no_catalog_ref_OID_subject_hash_or_value_output": true,
+    "old128_ordinals_counts_and_old_mapper_cohorts_retired": true,
+    "no_benignness_occurrence_eligibility_redaction_or_release_inference": true
+  },
+  "implementation_review_obligations": [
+    "Use ExtraData.Version as the public string1; no integer/Boolean coercion. Public JSON printer schema determines the wire allowlist, with only the explicit paired optional DecoderType extension.",
+    "Freeze exact executable/source/proof pins, fixed argv roles and full minimal environment in source before execution. No arbitrary command or candidate-selected path may reach the Git reader.",
+    "List the finite supported config, ref backend and common/worktree administration metadata set; unknown active arrangements and external graph/config dependencies must fail closed.",
+    "Snapshot equality establishes bracketed sampled stability, not an atomic lock or continuous exclusion of every perfectly restored transient. Keep output claims at that scope.",
+    "Any incomplete Git/catalog/drift outcome must invalidate membership conclusions explicitly; source must not leave apparently usable membership verdicts after failed postchecks.",
+    "Controls must prove complete capture of unsupported tuples, catalog bounds/cleanup/drift, dataflow canaries, decoder/order variation and all metadata counts without live-repository mutation. Any real fabricated Git fixture execution remains separately gated.",
+    "Native context/occurrence and identifier-boundary attribution remains a later separately reviewed step before any policy. Membership alone never clears findings."
+  ],
+  "Git_primary_docs_reviewed": [
+    {
+      "url": "https://git-scm.com/docs/git-rev-list",
+      "supports": "Parent-reachable commits; shared refs and selected HEAD with single-worktree; object/reflog/alternate expansions are distinct."
+    },
+    {
+      "url": "https://git-scm.com/docs/git-for-each-ref",
+      "supports": "Explicit sort/format and NUL delimiters for RAM-only ref snapshots."
+    },
+    {
+      "url": "https://git-scm.com/docs/git",
+      "supports": "No lazy fetch, no replacement interpretation, no optional locks; these do not replace OS network denial or explicit metadata guards."
+    }
+  ],
+  "actions": {
+    "source_and_public_docs_only": true,
+    "implementation_imported_or_executed": false,
+    "controls_executed": false,
+    "Git_commands_run_or_catalogs_read": false,
+    "private_subject_or_native_bodies_read": false,
+    "provider_scanner_policy_copy_or_repository_write": false
+  },
+  "decision_scope": "Design can guide source and mocked-control authoring. Frozen implementation and controls require new root/peer reviews; no current runtime, catalog, finding or policy approval.",
+  "limits": [
+    "Public constructor support is a strict subset proof, not a classification of every Circle result. False means unproven, not harmless.",
+    "Current constructor/catalog outcomes and ref/catalog counts remain unmeasured. No old268/203 or current prior8 identity inference.",
+    "Approved public base is a fixed preexisting constant, not derived from findings. Root must recheck its metadata binding before any later run.",
+    "This design review performs no Git metadata enumeration and makes no live quiescence claim."
+  ]
+}

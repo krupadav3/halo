@@ -1,0 +1,37 @@
+{
+  "Halo_runtime_equals_validated21f": true,
+  "base_unchanged": true,
+  "correction": "Read the complete official template. Its five null numeric placeholders accept empty/unmeasured values or finite unquoted numbers as documented; repeats/seed remain integer-only. Prior user update incorrectly called the placeholder an integer and was corrected.",
+  "dependencies_and_image_unchanged": true,
+  "documented_nullable_numeric_fields_valid": true,
+  "duplicate_yaml_keys_absent": true,
+  "earlier_checker_failures": [
+    {
+      "cause": "Incorrectly required Python type equality for nullable run.minutes; stopped before writing a validation receipt.",
+      "stage": 1,
+      "submission_changed": false
+    },
+    {
+      "cause": "Added numeric-family handling but had not yet handled the actual null placeholder; stopped before writing receipt.",
+      "stage": 2,
+      "submission_changed": false
+    }
+  ],
+  "exact_mapping_keys_and_template_container_types": true,
+  "extra_values_explicitly_quoted_strings": true,
+  "final_review": false,
+  "image_tests_rerun": false,
+  "limits": [
+    "Host YAML/document/source checks only; list item schemas inherit prior official-report and image validation for unchanged bytes",
+    "Existing image validation applies to unchanged manifest/description and Halo source",
+    "Privacy diagnostic remains unexecuted source-only work outside repository; no new performance or release claim"
+  ],
+  "manifest_and_description_equal_validated_HEAD_bytes": true,
+  "manifest_sha256": "4204cd5581dbadcc8bb7247950cb44601991a1cedb7490a63f57ad0472262842",
+  "official_tip": "85b2d5569cf63d621ebe72243f0675e353854675",
+  "reference_kit_and_import_owners_unchanged_from_base": true,
+  "scoped_rule_changes_since_reviewed_tip": false,
+  "status": "private_checkpoint_manifest_template_and_unchanged_runtime_verified",
+  "template_sha256": "6358d576aeedb607302692115165a0fcdeb23469b1e5cb8fecfe9020dac1b05b",
+  "track": "opt-gemma"
+}

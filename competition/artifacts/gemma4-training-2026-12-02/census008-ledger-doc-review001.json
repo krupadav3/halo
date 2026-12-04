@@ -1,0 +1,22 @@
+{
+  "checks": [
+    {
+      "returncode": 1,
+      "scope": "historical_head",
+      "stderr_bytes": 0,
+      "stdout_sha256": "c8ab689b63da70da969c4a5d224f7c6eff2f85d077cdd7ab71df115583f0ad34"
+    },
+    {
+      "returncode": 0,
+      "scope": "new_entries",
+      "stderr_bytes": 0,
+      "stdout_sha256": "1a0005916afe943c7444e310b0c8e696a2bda0018746cb3f1d3d7f45e53ae0e7"
+    }
+  ],
+  "limits": [
+    "Full current ledger voice scan returned1; historical HEAD warnings are retained rather than rewritten",
+    "Links, figure references and whitespace checks returned0",
+    "No Halo runtime or benchmark change"
+  ],
+  "status": "new_ledger_prose_checked_historical_voice_warnings_preserved"
+}

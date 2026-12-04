@@ -1,0 +1,11 @@
+{
+  "additional_envelope_coverage": "Unverified and explicitly deferred; no provider migration or allocation assigned",
+  "local_source_count": 9,
+  "official_source_count": 6,
+  "receipt_sha256": "ed6c15645cb2896478cfbd472e15fd35bb774d1885711189a0b3dc80550581d7",
+  "required_remaining": "Clean final public-fork-clone base/change command rehearsal",
+  "retained_actual_cold_evidence_pins": true,
+  "runtime_actions": false,
+  "scope": "Root full receipt read, source hash verification and direct rule/guide excerpt check; not independent execution of any prior job",
+  "status": "root_source_pins_and_requirement_distinction_verified_extra_rehearsal_deferred"
+}

@@ -1,0 +1,178 @@
+{
+  "status": "passed_independent_actual_census008_archive_and_ten_adjacent_byte_review",
+  "blockers": [],
+  "root_actual_review": {
+    "path": "/tmp/halo-census008-root-actual-byte-review001.json",
+    "bytes": 3190,
+    "sha256": "790cd27a2a69d0799147d93cbc1ba28a41c8937373e497aa140e9f7fab9ccc66"
+  },
+  "authorization": {
+    "path": "/tmp/halo-census008-evidence-write001-authorization.json",
+    "bytes": 951,
+    "sha256": "71e50241af84726244b2561b4741998818f7da84fda5ea4865432767cccf42ca"
+  },
+  "source_plan": {
+    "path": "/tmp/halo-census008-evidence-plan001.json",
+    "bytes": 6092,
+    "sha256": "8f93b83a58f5ec42714c9b347db45c4328d490f679d026296054b624b8136e8b"
+  },
+  "actual_index": {
+    "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-census-and-circle-design-001/index.json",
+    "bytes": 12183,
+    "sha256": "1d9393c6d2aab78df23f012408be2638bc87649044e44535f269a253a8fc35c6"
+  },
+  "accepted_dry_index": {
+    "path": "/tmp/halo-mapper008-archive-dry-census008-001/trajectory008-census-and-circle-design-001/index.json",
+    "bytes": 12183,
+    "sha256": "1d9393c6d2aab78df23f012408be2638bc87649044e44535f269a253a8fc35c6"
+  },
+  "independent_dry_review": {
+    "path": "/tmp/halo-census008-archive-dry001-independent-review.json",
+    "bytes": 4028,
+    "sha256": "301e686490f7b49deb0cf9ae4b46532d0bcdb0e0911119600b7e06caad232431"
+  },
+  "builder": {
+    "path": "/tmp/halo-mapper008-evidence-archive001.py",
+    "bytes": 11119,
+    "sha256": "cbaf44bd4dfe94372ee33008bc1f4cedabc54034389347d31bed76ca8d8d0cb1"
+  },
+  "count_policy": {
+    "path": "/tmp/halo-archive-count-fields-policy001.py",
+    "bytes": 7063,
+    "sha256": "bd27843f8695a4f6fc57b729cca7dec46c8aadd7f98952451c4e33648b1fb5a3"
+  },
+  "console": {
+    "path": "/tmp/halo-census008-evidence-write001-console.json",
+    "bytes": 391,
+    "sha256": "75bb07b2f6d30890b44262c4f73353e3e25d0d064ca8a90469812733360a1533"
+  },
+  "stderr": {
+    "path": "/tmp/halo-census008-evidence-write001.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "exact_archive_files": 20,
+  "gzip_payloads": 19,
+  "source_aliases": 20,
+  "raw_unique_bytes": 152978,
+  "gzip_bytes": 52672,
+  "index_bytes": 12183,
+  "archive_bytes": 64855,
+  "all_payload_headers_sizes_hashes_roundtrips_and_deterministic_recompression_exact": true,
+  "all_source_alias_bytes_categories_and_pins_exact": true,
+  "all_source_pins_rechecked_after_review": true,
+  "nonempty_JSON_aliases_guarded": 16,
+  "empty_stderr_aliases": [
+    "/tmp/halo-remediation008-census001-root-controls.stderr",
+    "/tmp/halo-remediation008-census001.stderr"
+  ],
+  "all_nine_targeted_pattern_counts_zero": true,
+  "exceptions_used": 0,
+  "adjacent_files": [
+    {
+      "source": "/tmp/halo-census008-evidence-plan001.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/census008-evidence-plan001.json",
+      "bytes": 6092,
+      "sha256": "8f93b83a58f5ec42714c9b347db45c4328d490f679d026296054b624b8136e8b",
+      "JSON_and_field_guard_or_exact_empty_stderr": true,
+      "nine_targeted_patterns_zero": true
+    },
+    {
+      "source": "/tmp/halo-census008-root-dry-byte-review001.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/census008-root-dry-byte-review001.json",
+      "bytes": 792,
+      "sha256": "c61a4aae6c808ece8ed36a7a2eda5cb25cf982b7549ddcf9b9c70a093c5604d1",
+      "JSON_and_field_guard_or_exact_empty_stderr": true,
+      "nine_targeted_patterns_zero": true
+    },
+    {
+      "source": "/tmp/halo-census008-archive-dry001-independent-review.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/census008-archive-dry001-independent-review.json",
+      "bytes": 4028,
+      "sha256": "301e686490f7b49deb0cf9ae4b46532d0bcdb0e0911119600b7e06caad232431",
+      "JSON_and_field_guard_or_exact_empty_stderr": true,
+      "nine_targeted_patterns_zero": true
+    },
+    {
+      "source": "/tmp/halo-census008-evidence-write001-authorization.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/census008-evidence-write001-authorization.json",
+      "bytes": 951,
+      "sha256": "71e50241af84726244b2561b4741998818f7da84fda5ea4865432767cccf42ca",
+      "JSON_and_field_guard_or_exact_empty_stderr": true,
+      "nine_targeted_patterns_zero": true
+    },
+    {
+      "source": "/tmp/halo-census008-evidence-write001-console.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/census008-evidence-write001-console.json",
+      "bytes": 391,
+      "sha256": "75bb07b2f6d30890b44262c4f73353e3e25d0d064ca8a90469812733360a1533",
+      "JSON_and_field_guard_or_exact_empty_stderr": true,
+      "nine_targeted_patterns_zero": true
+    },
+    {
+      "source": "/tmp/halo-census008-evidence-write001.stderr",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/census008-evidence-write001.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "JSON_and_field_guard_or_exact_empty_stderr": true,
+      "nine_targeted_patterns_zero": true
+    },
+    {
+      "source": "/tmp/halo-remediation008-circle4-design002-independent-review001.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/circle4-design002-independent-review001.json",
+      "bytes": 8595,
+      "sha256": "7679581f7cb50733d1b1f3262382eee202205f569167a4252d2f6b9786023ad9",
+      "JSON_and_field_guard_or_exact_empty_stderr": true,
+      "nine_targeted_patterns_zero": true
+    },
+    {
+      "source": "/tmp/halo-stronger-reproduction-next-step001.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/stronger-reproduction-next-step001.json",
+      "bytes": 13964,
+      "sha256": "ed6c15645cb2896478cfbd472e15fd35bb774d1885711189a0b3dc80550581d7",
+      "JSON_and_field_guard_or_exact_empty_stderr": true,
+      "nine_targeted_patterns_zero": true
+    },
+    {
+      "source": "/tmp/halo-stronger-reproduction-root-source-review001.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/stronger-reproduction-root-source-review001.json",
+      "bytes": 664,
+      "sha256": "0dd30920f46311a68150e9f1136aa9e3fcc225b6d8140abb4b93b05773ba200e",
+      "JSON_and_field_guard_or_exact_empty_stderr": true,
+      "nine_targeted_patterns_zero": true
+    },
+    {
+      "source": "/tmp/halo-census008-ledger-doc-review001.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/census008-ledger-doc-review001.json",
+      "bytes": 697,
+      "sha256": "3f96d9526309f662f5b284fad8d4277f972a850620466e7a417e1c2ac9fd021d",
+      "JSON_and_field_guard_or_exact_empty_stderr": true,
+      "nine_targeted_patterns_zero": true
+    }
+  ],
+  "adjacent_count": 10,
+  "adjacent_bytes": 36174,
+  "combined_archive_and_adjacent_bytes": 101029,
+  "all_adjacent_bytes_match_exact_approved_sources": true,
+  "all_adjacent_JSON_finding_field_and_pattern_guards_pass": true,
+  "final_plan_copy_matches_index_source_plan_SHA": true,
+  "scope_preserved": {
+    "inventory_stderr_correction_is_packaging_history_not_failed_scan": true,
+    "Circle_design_and_review_authorize_source_authoring_only": true,
+    "stronger_envelope_rehearsal_deferred_no_new_runtime_authority": true,
+    "census8_unresolved_no_identity_benignness_or_release": true
+  },
+  "actions": {
+    "archived_code_builder_policy_or_controls_imported_or_executed": false,
+    "Git_catalog_config_or_private_findings_read": false,
+    "native_transcript_or_sidecar_bodies_read": false,
+    "scanner_provider_or_repository_mutation": false
+  },
+  "limits": [
+    "This is actual compressed/source/alias/adjacent byte verification, not a current-eight constructor/catalog/context observation.",
+    "All current trajectory findings remain unresolved; zero metadata patterns is not a privacy certificate or release approval.",
+    "The initial stderr-basename omission is preserved packaging history and no failed diagnostic is inferred.",
+    "This new review is outside the repository and is not included in the101029-byte current combined total.",
+    "Any later corrected diagnostic source or run requires separate frozen-source/controls/execution reviews."
+  ]
+}

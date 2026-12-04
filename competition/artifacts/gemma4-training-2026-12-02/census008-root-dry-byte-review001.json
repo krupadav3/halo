@@ -1,0 +1,20 @@
+{
+  "actual_archive_written": false,
+  "exceptions": 0,
+  "gzip_bytes": 52672,
+  "implementation_imported": false,
+  "index_bytes": 12183,
+  "index_sha256": "1d9393c6d2aab78df23f012408be2638bc87649044e44535f269a253a8fc35c6",
+  "limits": [
+    "Source/count metadata only; no native body or finding-value payload",
+    "No diagnostic implementation/execution or new copy/release authorization",
+    "Preserves draft inventory stderr-basename correction; no failed scan inferred"
+  ],
+  "payloads": 19,
+  "plan_sha256": "8f93b83a58f5ec42714c9b347db45c4328d490f679d026296054b624b8136e8b",
+  "projected_stored_bytes": 64855,
+  "source_aliases": 20,
+  "status": "root_census008_dry_index_and_deterministic_payloads_verified",
+  "unexpected_targeted_patterns": 0,
+  "unique_source_bytes": 152978
+}

@@ -1,0 +1,331 @@
+{
+  "count_policy_sha256": "bd27843f8695a4f6fc57b729cca7dec46c8aadd7f98952451c4e33648b1fb5a3",
+  "excluded": [
+    "Native transcript bodies",
+    "Finding values and private subject components",
+    "Raw scanner stdout/stderr",
+    "Git catalog values or candidate-derived identifiers",
+    "Provider credentials or new allocations"
+  ],
+  "files": [
+    {
+      "file": "000-halo-census008-evidence-inputs001.json.gz",
+      "gzip_bytes": 1146,
+      "gzip_sha256": "7fc9c9391effdca517f40ab5fc5c75305d0ae692731b902268be12b6dde2883c",
+      "source_bytes": 3956,
+      "source_categories": [
+        "census_source_and_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-census008-evidence-inputs001.json"
+      ],
+      "source_sha256": "7d0b4d17ec01768fcd2a2d1336d22bced1afa2885a3378b5aa4a23f3df61af5b"
+    },
+    {
+      "file": "001-halo-census008-evidence-inputs002.json.gz",
+      "gzip_bytes": 1455,
+      "gzip_sha256": "4c8fa9476389d16e0cb55d8fbc03cb23f49bbc30d05b3abc7afc98297b6875d2",
+      "source_bytes": 5131,
+      "source_categories": [
+        "frozen_inventory"
+      ],
+      "source_paths": [
+        "/tmp/halo-census008-evidence-inputs002.json"
+      ],
+      "source_sha256": "f125bb8475b93a46ec5db35ad353c4181b15969e1f137263d6b3d0aca347d7f6"
+    },
+    {
+      "file": "002-result.json.gz",
+      "gzip_bytes": 3127,
+      "gzip_sha256": "33e1a54f5c6d9cacf9e9f04e2a1e9e3527fafce959457c090df5b21c89e23b5e",
+      "source_bytes": 12764,
+      "source_categories": [
+        "census_source_and_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-census-001/result.json"
+      ],
+      "source_sha256": "45d6f8283d52ebe1cc86e1594caf899ef94ab2f4e36101901004f9a218e01093"
+    },
+    {
+      "file": "003-halo-remediation008-census001-console.json.gz",
+      "gzip_bytes": 3142,
+      "gzip_sha256": "c871204ee41b726b336c46a5f01abbc75e63f8ef576f7931702aaa1660a825bb",
+      "source_bytes": 13519,
+      "source_categories": [
+        "census_source_and_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-census001-console.json"
+      ],
+      "source_sha256": "ab2e2a91f84582641165870c17eddc12ae83b703091c9d8dc33364aa6ddc961a"
+    },
+    {
+      "file": "004-halo-remediation008-census001-controls.py.gz",
+      "gzip_bytes": 4319,
+      "gzip_sha256": "ae8c9023400c578dec79a6c145565162f07bcd68103551d29049d6257c062572",
+      "source_bytes": 13552,
+      "source_categories": [
+        "census_source_and_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-census001-controls.py"
+      ],
+      "source_sha256": "8a5b6581b5438c95b51fd2d00dad3b79fe2864ba183d832bd058fa8fdd3cc1a8"
+    },
+    {
+      "file": "005-halo-remediation008-census001-handoff.json.gz",
+      "gzip_bytes": 550,
+      "gzip_sha256": "d3d655c891aebd8c78482e33114549a6c285667f09f95bebd75d2d155e349c5b",
+      "source_bytes": 1036,
+      "source_categories": [
+        "census_source_and_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-census001-handoff.json"
+      ],
+      "source_sha256": "590eef208b63d58a983bb866bcc6cf249890dc985999c870e8c6569eeecbc579"
+    },
+    {
+      "file": "006-halo-remediation008-census001-independent-actual-review.json.gz",
+      "gzip_bytes": 2830,
+      "gzip_sha256": "9550e46ca139c867ce9ac861f206022fece841fa978d1ec9772f10ec77473390",
+      "source_bytes": 8241,
+      "source_categories": [
+        "census_source_and_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-census001-independent-actual-review.json"
+      ],
+      "source_sha256": "e34391f0cba19f2773834fe3d9774a25cd2bbd53e11aa6a8fcd62d80ca9f994c"
+    },
+    {
+      "file": "007-halo-remediation008-census001-independent-source-review.json.gz",
+      "gzip_bytes": 2965,
+      "gzip_sha256": "797fdf171d0023a608c0d8733a429c1368c23e5bf25252954b0de94562b97bf7",
+      "source_bytes": 7603,
+      "source_categories": [
+        "census_source_and_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-census001-independent-source-review.json"
+      ],
+      "source_sha256": "f117050535a29a98118fc028d62eab0aaa20f74440ce808eb5d4a04fef3cf5a0"
+    },
+    {
+      "file": "008-halo-remediation008-census001-protocol.json.gz",
+      "gzip_bytes": 3028,
+      "gzip_sha256": "b84acaa12e423f97eb6c7a3c9d5401d77f5684441ff4329c6a927ebd328c70ed",
+      "source_bytes": 7190,
+      "source_categories": [
+        "census_source_and_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-census001-protocol.json"
+      ],
+      "source_sha256": "6a9adf3d763b29e3fee52300c87a89925156fad6318ca86780eb4d705b69a755"
+    },
+    {
+      "file": "009-halo-remediation008-census001-root-actual-review.json.gz",
+      "gzip_bytes": 1065,
+      "gzip_sha256": "aa2feeb3a742860e9d13302da048ec739c1cf4a7eae7d023b6b9a12fc009e8fc",
+      "source_bytes": 3018,
+      "source_categories": [
+        "census_source_and_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-census001-root-actual-review.json"
+      ],
+      "source_sha256": "497a84f1dc79803c3e4179e3519b76ad8c21a6c8f3c3c4f6c57a053d0362996c"
+    },
+    {
+      "file": "010-halo-remediation008-census001-root-authorization.json.gz",
+      "gzip_bytes": 586,
+      "gzip_sha256": "b6f775c366f34e24da5e52cf0a2b8cd919ab8c435d41e6b4f8d43f172432d0da",
+      "source_bytes": 1113,
+      "source_categories": [
+        "census_source_and_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-census001-root-authorization.json"
+      ],
+      "source_sha256": "a4eb7f8cbad7a6895c6fae764730123b470251ed4b2d9a85061a109f5c6ca762"
+    },
+    {
+      "file": "011-halo-remediation008-census001-root-controls.json.gz",
+      "gzip_bytes": 625,
+      "gzip_sha256": "7763b1581c2f85ffc08ad41e46644b0eee96e5aa01fdc64d4c6fa4ef7f35eb09",
+      "source_bytes": 1166,
+      "source_categories": [
+        "census_source_and_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-census001-root-controls.json"
+      ],
+      "source_sha256": "9b68a56c326acbd5266b682c55147975916c9d52884158edd5c2d8b115a9bdbc"
+    },
+    {
+      "file": "012-halo-remediation008-census001-root-controls.stderr.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "census_source_and_count_metadata",
+        "census_source_and_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-census001-root-controls.stderr",
+        "/tmp/halo-remediation008-census001.stderr"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "013-halo-remediation008-census001-root-source-review.json.gz",
+      "gzip_bytes": 488,
+      "gzip_sha256": "e860eceb9955e15320b9c363382e78466eb60f26c68db07c202901c85a10ea93",
+      "source_bytes": 755,
+      "source_categories": [
+        "census_source_and_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-census001-root-source-review.json"
+      ],
+      "source_sha256": "7abdce1f1a2254e57c1ec35d91619ee560bf6c8fb59821146258b8875e03cdc2"
+    },
+    {
+      "file": "014-halo-remediation008-census001.py.gz",
+      "gzip_bytes": 5119,
+      "gzip_sha256": "e2ff926a4f71c41ce643ffbfd5af96ffd4c9874ca89ccceb60a070383b437f1f",
+      "source_bytes": 16299,
+      "source_categories": [
+        "census_source_and_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-census001.py"
+      ],
+      "source_sha256": "c62d227ca1bcdb5279f93df900a7177a293806ffeff57788e0ebac144137040b"
+    },
+    {
+      "file": "016-halo-remediation008-circle4-commit-diagnostic-design001.json.gz",
+      "gzip_bytes": 7096,
+      "gzip_sha256": "245e112e64b34c88108f6298633a8dd52340d4c9019011fb828d97524436efbd",
+      "source_bytes": 18564,
+      "source_categories": [
+        "census_source_and_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-commit-diagnostic-design001.json"
+      ],
+      "source_sha256": "43cfdd108ba778d72790d2e82f270cd1dc09e037466352aaa71c6712bde39132"
+    },
+    {
+      "file": "017-halo-remediation008-circle4-commit-diagnostic-design002.json.gz",
+      "gzip_bytes": 8769,
+      "gzip_sha256": "3cb892303944d6f06a9a113498a45b8e4db68ceb30a7656ec35e8d57c509fe72",
+      "source_bytes": 23218,
+      "source_categories": [
+        "census_source_and_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-commit-diagnostic-design002.json"
+      ],
+      "source_sha256": "df5b6ba0605737121b0f4326a6c725bbb448a0cd92524d4cb7c739087c190e8f"
+    },
+    {
+      "file": "018-halo-remediation008-circle4-design002-root-review001.json.gz",
+      "gzip_bytes": 976,
+      "gzip_sha256": "9b87114c34ee6d946f2016e6b667a1b9e417dd84d9fd9676fc103ed36845faca",
+      "source_bytes": 1852,
+      "source_categories": [
+        "census_source_and_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-design002-root-review001.json"
+      ],
+      "source_sha256": "eba00e2d423370477632ac523bdd68dbae9c07f80287aef5e487998f2e571946"
+    },
+    {
+      "file": "019-halo-remediation008-eight-findings-census-design001.json.gz",
+      "gzip_bytes": 5366,
+      "gzip_sha256": "173b07e71127eb01a4605546fabd1536e5956c2789a57b8ad254ff1abf29ba3e",
+      "source_bytes": 14001,
+      "source_categories": [
+        "census_source_and_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-eight-findings-census-design001.json"
+      ],
+      "source_sha256": "66f4a8763d344cdeb37dcb7b2ebdd3174aa4199d9661757d4aaa8281cc33b0b2"
+    }
+  ],
+  "limits": [
+    "Census metadata establishes carrier counts and file identities, not candidate identity, unique-secret counts, harmlessness or release safety",
+    "Current Circle diagnostic design remains source-authoring only; whole-unit and occurrence-context proof are unmeasured",
+    "Reviewed archive builder cbaf44bd and count policy bd27843f reused unchanged",
+    "Source plan is retained adjacent rather than recursively archived inside itself",
+    "No exact field or fabricated-key exception is needed by this packet"
+  ],
+  "run_id": "trajectory008-census-and-circle-design-001",
+  "schema": 1,
+  "scope": "Frozen source and count-only metadata for the audited008 coarse census and source-only current-eight whole-unit identity design. No diagnostic implementation/execution or new copy/release is represented.",
+  "source_plan_sha256": "8f93b83a58f5ec42714c9b347db45c4328d490f679d026296054b624b8136e8b",
+  "status": "reviewed_census_complete_eight_findings_unresolved_design_only",
+  "totals": {
+    "gzip_bytes": 52672,
+    "payloads": 19,
+    "source_aliases": 20,
+    "unique_source_bytes": 152978
+  },
+  "verification": {
+    "all_count_approval_inputs_consumed": true,
+    "exact_count_approval_rows": 0,
+    "exact_empty_json_paths": [],
+    "gzip_filename": "",
+    "gzip_mtime": 0,
+    "known_fabricated_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    },
+    "known_public_scope_key_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    },
+    "source_aliases_exact": true,
+    "targeted_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    },
+    "unexpected_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    }
+  }
+}

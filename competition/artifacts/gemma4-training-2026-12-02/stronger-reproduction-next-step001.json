@@ -1,0 +1,252 @@
+{
+  "status": "source_only_feasibility_review_complete_extra_envelope_remains_deferred",
+  "created_UTC": "2026-12-04T05:04:53.209178+00:00",
+  "review_scope": "Read-only source and retained metadata feasibility. No independent-author validation claimed for the reviewers own earlier VM drafts.",
+  "root_decision": "Keep optional stronger envelope rehearsal deferred. No capability allocation, provider migration, helper build, installation or new assigned experiment.",
+  "official_requirement_distinction": {
+    "base_commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+    "cached_official_tip": "85b2d5569cf63d621ebe72243f0675e353854675",
+    "rule_sources": [
+      {
+        "commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+        "path": "AGENTS.md",
+        "bytes": 28327,
+        "sha256": "282725bfad308662ac863cba7ec71dd1735dd7a7e5dd771d7972af8195cdcab9"
+      },
+      {
+        "commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+        "path": "README.md",
+        "bytes": 26789,
+        "sha256": "3a1977f1a6d259e890242ec471fd461e19905cb0ab6517e05fdf88c5251406cc"
+      },
+      {
+        "commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+        "path": "agent-docs/optimization/reference-benchmarks.md",
+        "bytes": 56470,
+        "sha256": "08801e4c86f0c113d0ad76446c15ca9f18a4d51985f38bde0bdc8ba0cb2e49d5"
+      },
+      {
+        "commit": "85b2d5569cf63d621ebe72243f0675e353854675",
+        "path": "AGENTS.md",
+        "bytes": 28644,
+        "sha256": "49206eaca228005a526c4385f44cd41f241060056d919c7e16dcf26d5efd33a2"
+      },
+      {
+        "commit": "85b2d5569cf63d621ebe72243f0675e353854675",
+        "path": "README.md",
+        "bytes": 34500,
+        "sha256": "cd1dbc572f64c6171d85f36dd7ebb782f96ff79cf4ea063eee3b0f533b97809f"
+      },
+      {
+        "commit": "85b2d5569cf63d621ebe72243f0675e353854675",
+        "path": "agent-docs/optimization/reference-benchmarks.md",
+        "bytes": 57270,
+        "sha256": "4c6f9d0279ef33a3cdfabee45bd8d8f34666727f48a6b40957edb7d7b6410916"
+      }
+    ],
+    "explicit_participant_obligation": "AGENTS at both reviewed commits requires the one command to work from a fresh clone on base and candidate, on the public Halo image, before the manifest is complete.",
+    "remaining_release_gate": "The final clean-public-fork-clone base/change rehearsal remains explicitly pending in current project scope; publication itself still follows the participants existing instruction gate.",
+    "guide_target": "The reference guide describes how a judge rerun isolates runs: fresh containers, read-only root, tmpfs temporary storage, private IPC, read-only clone/cache and exact CPU-row affinity. The kit does not set those properties itself.",
+    "optional_extra_rehearsal": "An additional participant-side rehearsal of that full envelope is useful compatibility coverage, not a newly invented submission eligibility rule or a requirement to procure another provider/account.",
+    "no_false_closure": "Retain the coverage gap honestly. No source-only review proves execution under that environment."
+  },
+  "existing_evidence": {
+    "retained_audit": {
+      "path": "/tmp/halo-stable-cold-four001-independent-audit.json",
+      "bytes": 8918,
+      "sha256": "c335f28710d18b92d8aab498b2802b2462c49e762d46a70d342d5ba53b7cd0ab"
+    },
+    "actual_four_commands_passed": true,
+    "order": [
+      "base-1",
+      "head-1",
+      "head-2",
+      "base-2"
+    ],
+    "bare_command": [
+      "python",
+      "scripts/benchmarks/reference/compare.py",
+      "measure",
+      "gemma4-26b-a4b-data-processing-cpu16"
+    ],
+    "four_distinct_worktrees_and_empty_cache_sets": true,
+    "complete_cli_sum_seconds": 283.40809559499996,
+    "maximum_complete_cli_seconds": 76.746876566,
+    "worker_seconds": 335.007183948,
+    "physical_hardware_type": "RTX PRO 6000 Blackwell Server Edition",
+    "pinned_workload_CPUs": 16,
+    "requested_RAM_MiB": 32768,
+    "GPU_hidden_from_CPU_workload": true,
+    "canonical_and87_block_digests_equal": true,
+    "scope_limits": [
+      "One writable Sandbox with shared lifetime across the four commands. Read-only root, tmpfs, fresh per-run IPC/container and final public clone were not established.",
+      "Effective cgroup CPU accounting and OCI registry digest remained unavailable. No full installed-package byte attestation.",
+      "Selected score and existing run.minutes1.5 are unchanged. These four invocations are timing/functionality evidence, not a replacement five-repeat score."
+    ],
+    "frozen_controller": {
+      "path": "/tmp/halo-stable-cold-four-001-prepared/payload/controller.py",
+      "bytes": 19901,
+      "sha256": "e0026865eea7363db2a3ee363e1a842018800d39bbc9c057620c1c702a8a46d7"
+    },
+    "frozen_worker": {
+      "path": "/tmp/halo-stable-cold-four-001-prepared/payload/worker.py",
+      "bytes": 26609,
+      "sha256": "c49bf0b88a2706da9bf49c826d6b872f6c8d8b8d8c4b2c88c09c04377439f4ba"
+    }
+  },
+  "source_feasibility": {
+    "whitehalo": {
+      "source_types_path": "/Users/suryasure/projects/halo-private/packages/whitehalo/src/whitehalo/types.py",
+      "source_types_line": 555,
+      "source_planner_path": "/Users/suryasure/projects/halo-private/packages/whitehalo/src/whitehalo/planner.py",
+      "source_planner_line": 316,
+      "findings": [
+        "ContainerOptions has typed read-only bind mounts but no root-readonly, tmpfs, explicit IPC-mode or cpuset options. Unknown fields are forbidden.",
+        "The GPU host-planning branch adds host IPC. The CPUOnly branch does not add that flag; neither branch supplies the whole stronger envelope.",
+        "Inside an identified Halo image, the launcher executes directly and does not create another container. A whitehalo call inside a Modal GPU Sandbox therefore does not by itself enforce Docker mount flags."
+      ]
+    },
+    "Modal": {
+      "installed_SDK_version": "1.6.4",
+      "source": {
+        "path": "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/modal/sandbox/_sandbox.py",
+        "bytes": 65153,
+        "sha256": "776b59a463b593639beadd4803d296a763d24ed3033fceb8a242da8c3618b76c"
+      },
+      "create_line": 181,
+      "findings": [
+        "Current official docs place nested Docker in VM Sandboxes and support GPU Sandboxes only with gVisor. The CPU VM helper cannot establish the selected RTX-host envelope.",
+        "The inspected create signature has runtime and experimental_options but no documented direct root-readonly/tmpfs/IPC-mode controls. No unsupported experimental option is assumed to work.",
+        "This is a limit of the documented/inspected route, not proof that every possible gVisor namespace arrangement is impossible."
+      ]
+    },
+    "retained_VM_review": {
+      "receipt": {
+        "path": "/tmp/halo-modal-cpu-vm-docker-probe001-self-desk-review.json",
+        "bytes": 4171,
+        "sha256": "d2e4e2d7dd85fd38829c0ad380629ae9db9f2fcf708b8b4c25dbf4d78350e6aa"
+      },
+      "original_draft_author_self_review": true,
+      "decision": "Still deferred. It is CPU-only capability work and does not close selected hardware reproduction. No new independent execution or author review asserted."
+    },
+    "bubblewrap_lead": {
+      "image_recipe_declares_existing_tools": true,
+      "Dockerfile_lines": [
+        70,
+        85
+      ],
+      "owning_doc_path": "/Users/suryasure/projects/halo-private/agent-docs/training-methods/async-grpo/environments/sandbox.md",
+      "owning_doc_lines": [
+        44,
+        68
+      ],
+      "findings": [
+        "The public image recipe already declares native bubblewrap, util-linux unshare and uidmap. Package declarations do not establish rights in an allocated RTX Sandbox.",
+        "Halo RL jail setup requires extra namespace/procfs privileges and uses cgroup unshare. The upstream gVisor compatibility table lists cgroup namespace unshare unsupported. The full existing backend is not a ready-made proof of this benchmark envelope.",
+        "If optional coverage is later reconsidered, the smallest source-grounded experiment would be one no-model essential mount/private-IPC capability preflight using only tools already in the same official image on the selected RTX host. It must first establish actual rights and fail closed without installs, altered image, repairs, retry or benchmark.",
+        "Such a namespace experiment is unmeasured and unassigned. It must not be advertised as fresh OCI-container reproduction or as a substitute for public-clone rehearsal."
+      ]
+    }
+  },
+  "smallest_meaningful_next_step": {
+    "now": "No stronger-envelope job or helper build. Preserve the actual ABBA evidence and the precise coverage limitation while release prerequisites proceed.",
+    "required_later": "Once participant publication is authorized and the selected public branch exists, freeze that exact public candidate and perform the clean-public-clone base/change bare-command rehearsal on the selected RTX-host route. Do not reuse a private bundle as proof of public provenance.",
+    "optional_only": "The existing-image namespace preflight is merely an unmeasured lead if root later elects to pursue stronger coverage. No need to create another provider/account solely to remove this optional gap.",
+    "no_new_code_or_action_assigned": true
+  },
+  "official_web_sources": [
+    {
+      "url": "https://modal.com/docs/guide/sandboxes#runtimes",
+      "supports": "VM nested Docker versus GPU gVisor constraint; docs-only access, not a provider runtime query."
+    },
+    {
+      "url": "https://modal.com/docs/guide/sandbox-resources#gpu-sandboxes",
+      "supports": "GPU runtime restriction and preemption qualification."
+    },
+    {
+      "url": "https://pypi.org/project/whitehalo/",
+      "supports": "Maintainer-published launcher role and direct dispatch in Halo containers."
+    },
+    {
+      "url": "https://docs.docker.com/reference/cli/docker/container/run/",
+      "supports": "Read-only root and explicit private IPC are separate engine options."
+    },
+    {
+      "url": "https://docs.docker.com/engine/storage/tmpfs/",
+      "supports": "Tmpfs is an explicit mount with its own write/exec/size policy."
+    },
+    {
+      "url": "https://gvisor.dev/docs/user_guide/compatibility/linux/amd64/",
+      "supports": "Upstream unshare support is partial; time/cgroup namespaces excluded. Does not attest exact deployed Modal capabilities."
+    }
+  ],
+  "reviewed_local_sources": [
+    {
+      "path": "/Users/suryasure/projects/halo-private/human-docs/whitehalo.md",
+      "bytes": 9209,
+      "sha256": "a99f4c996f7a983a49bf0e6d5a97836a122f203dfe7978f07b1d4a7064869437"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/human-docs/modal.md",
+      "bytes": 10808,
+      "sha256": "525060eeda6642e680bc870a8fb9f95fb6572f05f46fcdb709a9016bba576108"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/agent-docs/optimization/reference-benchmarks.md",
+      "bytes": 56470,
+      "sha256": "08801e4c86f0c113d0ad76446c15ca9f18a4d51985f38bde0bdc8ba0cb2e49d5"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/packages/whitehalo/src/whitehalo/types.py",
+      "bytes": 31536,
+      "sha256": "7f8a0c8491c2c6d730c8b63bda91351c28c58b3ffdc86eae8e39c1445e1040b5"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/packages/whitehalo/src/whitehalo/planner.py",
+      "bytes": 28330,
+      "sha256": "e9e1ad574c1b5235bd78474928d3ecadd1766dcbee8eb7d979ef17882b6c27bf"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/Dockerfile",
+      "bytes": 19489,
+      "sha256": "b302dcba277744f13a538c62488b92058d4d9af4f16a7cedcc476dd5bf3ace57"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/halo/environments/sandbox/bubblewrap.py",
+      "bytes": 32947,
+      "sha256": "df71cb69ee46ea42a4b99856687529172d2ca73c2680be08c7cafb0810da4318"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/agent-docs/training-methods/async-grpo/environments/sandbox.md",
+      "bytes": 34349,
+      "sha256": "53ab12f717ca3a7c9957f0efa182e75c514d9438fc5f22c68efe34024d36a3c6"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/SUBMISSION.md",
+      "bytes": 3125,
+      "sha256": "976351a1130baf49235a32cb6a900ce2d8f5339b90ac94b2f64791658b185cb4"
+    }
+  ],
+  "ledger_provenance": {
+    "working_ledger_at_final_read": {
+      "path": "/Users/suryasure/projects/halo-private/agent-docs/optimization/ledger.md",
+      "bytes": 313305,
+      "sha256": "a756cd0d14e82c4fe90e0790c2feb5d6d662d8fbbc25eb8e9255407da2436935"
+    },
+    "note": "Ledger is live and root may append during review; no immutable-working-tree claim. Scoped entries231,306,320 supplied the retained four-run and VM deferral context.",
+    "checkpoint": "c89448cf8b74650b62d24cdf4c4a3874d1c89dbc",
+    "checkpoint_ledger_sha256": "3a78ce13431b6f0d56471a8d0f7ff97136c59ed1cd584d1e3bf761eeed6f5b73"
+  },
+  "missing_evidence": [
+    "Final public-candidate clone and clean base/change command receipts.",
+    "Actual stronger selected-RTX root/tmpfs/private-IPC and fresh per-run isolation evidence.",
+    "Actual permission/tool availability for any optional nested-namespace route; no assumption from image recipe or upstream gVisor documentation.",
+    "A source-reviewed complete scratch/cache/read-only-clone layout before any future stronger benchmark; no new run.command or row change is proposed."
+  ],
+  "actions_not_taken": [
+    "No provider query, allocation, build, image publication, installation, scan, native transcript read or benchmark.",
+    "No candidate, kit, host configuration, old controller, VM helper or repository modification.",
+    "No reopened performance hypothesis, new score, procurement request or inferred need for fresh user permission."
+  ],
+  "output_exclusions": "No raw credentials, provider handles or physical GPU UUIDs are copied into this receipt."
+}

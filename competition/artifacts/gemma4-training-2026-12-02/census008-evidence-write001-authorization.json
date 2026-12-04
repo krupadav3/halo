@@ -1,0 +1,16 @@
+{
+  "builder_sha256": "cbaf44bd4dfe94372ee33008bc1f4cedabc54034389347d31bed76ca8d8d0cb1",
+  "limits": [
+    "Only exact source/count archive; no native bodies, candidate values or current-eight diagnostic execution",
+    "Source plan and new reviews may be copied separately only after exact hash/schema checks",
+    "No runtime, manifest, dependency or public publication change"
+  ],
+  "payloads": 19,
+  "peer_dry_review_sha256": "301e686490f7b49deb0cf9ae4b46532d0bcdb0e0911119600b7e06caad232431",
+  "plan_sha256": "8f93b83a58f5ec42714c9b347db45c4328d490f679d026296054b624b8136e8b",
+  "projected_bytes": 64855,
+  "root_dry_review_sha256": "c61a4aae6c808ece8ed36a7a2eda5cb25cf982b7549ddcf9b9c70a093c5604d1",
+  "source_aliases": 20,
+  "status": "authorized_exact_source_count_census_archive_write_once",
+  "target": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-census-and-circle-design-001"
+}

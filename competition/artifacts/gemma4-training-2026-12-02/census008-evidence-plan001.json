@@ -1,0 +1,144 @@
+{
+  "archive_name": "trajectory008-census-and-circle-design-001",
+  "exact_count_approvals": [],
+  "exact_empty_json_paths": [],
+  "excluded": [
+    "Native transcript bodies",
+    "Finding values and private subject components",
+    "Raw scanner stdout/stderr",
+    "Git catalog values or candidate-derived identifiers",
+    "Provider credentials or new allocations"
+  ],
+  "inputs": [
+    {
+      "bytes": 14001,
+      "category": "census_source_and_count_metadata",
+      "path": "/tmp/halo-remediation008-eight-findings-census-design001.json",
+      "sha256": "66f4a8763d344cdeb37dcb7b2ebdd3174aa4199d9661757d4aaa8281cc33b0b2"
+    },
+    {
+      "bytes": 16299,
+      "category": "census_source_and_count_metadata",
+      "path": "/tmp/halo-remediation008-census001.py",
+      "sha256": "c62d227ca1bcdb5279f93df900a7177a293806ffeff57788e0ebac144137040b"
+    },
+    {
+      "bytes": 13552,
+      "category": "census_source_and_count_metadata",
+      "path": "/tmp/halo-remediation008-census001-controls.py",
+      "sha256": "8a5b6581b5438c95b51fd2d00dad3b79fe2864ba183d832bd058fa8fdd3cc1a8"
+    },
+    {
+      "bytes": 7190,
+      "category": "census_source_and_count_metadata",
+      "path": "/tmp/halo-remediation008-census001-protocol.json",
+      "sha256": "6a9adf3d763b29e3fee52300c87a89925156fad6318ca86780eb4d705b69a755"
+    },
+    {
+      "bytes": 755,
+      "category": "census_source_and_count_metadata",
+      "path": "/tmp/halo-remediation008-census001-root-source-review.json",
+      "sha256": "7abdce1f1a2254e57c1ec35d91619ee560bf6c8fb59821146258b8875e03cdc2"
+    },
+    {
+      "bytes": 1166,
+      "category": "census_source_and_count_metadata",
+      "path": "/tmp/halo-remediation008-census001-root-controls.json",
+      "sha256": "9b68a56c326acbd5266b682c55147975916c9d52884158edd5c2d8b115a9bdbc"
+    },
+    {
+      "bytes": 7603,
+      "category": "census_source_and_count_metadata",
+      "path": "/tmp/halo-remediation008-census001-independent-source-review.json",
+      "sha256": "f117050535a29a98118fc028d62eab0aaa20f74440ce808eb5d4a04fef3cf5a0"
+    },
+    {
+      "bytes": 1113,
+      "category": "census_source_and_count_metadata",
+      "path": "/tmp/halo-remediation008-census001-root-authorization.json",
+      "sha256": "a4eb7f8cbad7a6895c6fae764730123b470251ed4b2d9a85061a109f5c6ca762"
+    },
+    {
+      "bytes": 12764,
+      "category": "census_source_and_count_metadata",
+      "path": "/tmp/halo-remediation008-census-001/result.json",
+      "sha256": "45d6f8283d52ebe1cc86e1594caf899ef94ab2f4e36101901004f9a218e01093"
+    },
+    {
+      "bytes": 13519,
+      "category": "census_source_and_count_metadata",
+      "path": "/tmp/halo-remediation008-census001-console.json",
+      "sha256": "ab2e2a91f84582641165870c17eddc12ae83b703091c9d8dc33364aa6ddc961a"
+    },
+    {
+      "bytes": 3018,
+      "category": "census_source_and_count_metadata",
+      "path": "/tmp/halo-remediation008-census001-root-actual-review.json",
+      "sha256": "497a84f1dc79803c3e4179e3519b76ad8c21a6c8f3c3c4f6c57a053d0362996c"
+    },
+    {
+      "bytes": 8241,
+      "category": "census_source_and_count_metadata",
+      "path": "/tmp/halo-remediation008-census001-independent-actual-review.json",
+      "sha256": "e34391f0cba19f2773834fe3d9774a25cd2bbd53e11aa6a8fcd62d80ca9f994c"
+    },
+    {
+      "bytes": 18564,
+      "category": "census_source_and_count_metadata",
+      "path": "/tmp/halo-remediation008-circle4-commit-diagnostic-design001.json",
+      "sha256": "43cfdd108ba778d72790d2e82f270cd1dc09e037466352aaa71c6712bde39132"
+    },
+    {
+      "bytes": 23218,
+      "category": "census_source_and_count_metadata",
+      "path": "/tmp/halo-remediation008-circle4-commit-diagnostic-design002.json",
+      "sha256": "df5b6ba0605737121b0f4326a6c725bbb448a0cd92524d4cb7c739087c190e8f"
+    },
+    {
+      "bytes": 1852,
+      "category": "census_source_and_count_metadata",
+      "path": "/tmp/halo-remediation008-circle4-design002-root-review001.json",
+      "sha256": "eba00e2d423370477632ac523bdd68dbae9c07f80287aef5e487998f2e571946"
+    },
+    {
+      "bytes": 0,
+      "category": "census_source_and_count_metadata",
+      "path": "/tmp/halo-remediation008-census001.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "category": "census_source_and_count_metadata",
+      "path": "/tmp/halo-remediation008-census001-root-controls.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1036,
+      "category": "census_source_and_count_metadata",
+      "path": "/tmp/halo-remediation008-census001-handoff.json",
+      "sha256": "590eef208b63d58a983bb866bcc6cf249890dc985999c870e8c6569eeecbc579"
+    },
+    {
+      "bytes": 3956,
+      "category": "census_source_and_count_metadata",
+      "path": "/tmp/halo-census008-evidence-inputs001.json",
+      "sha256": "7d0b4d17ec01768fcd2a2d1336d22bced1afa2885a3378b5aa4a23f3df61af5b"
+    },
+    {
+      "bytes": 5131,
+      "category": "frozen_inventory",
+      "path": "/tmp/halo-census008-evidence-inputs002.json",
+      "sha256": "f125bb8475b93a46ec5db35ad353c4181b15969e1f137263d6b3d0aca347d7f6"
+    }
+  ],
+  "known_fabricated_pem_headers": {},
+  "limits": [
+    "Census metadata establishes carrier counts and file identities, not candidate identity, unique-secret counts, harmlessness or release safety",
+    "Current Circle diagnostic design remains source-authoring only; whole-unit and occurrence-context proof are unmeasured",
+    "Reviewed archive builder cbaf44bd and count policy bd27843f reused unchanged",
+    "Source plan is retained adjacent rather than recursively archived inside itself",
+    "No exact field or fabricated-key exception is needed by this packet"
+  ],
+  "scope": "Frozen source and count-only metadata for the audited008 coarse census and source-only current-eight whole-unit identity design. No diagnostic implementation/execution or new copy/release is represented.",
+  "status": "reviewed_census_complete_eight_findings_unresolved_design_only"
+}

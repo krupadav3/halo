@@ -1,0 +1,97 @@
+{
+  "status": "passed_independent_census008_plan_and_index_only_dryrun_byte_review",
+  "blockers": [],
+  "plan": {
+    "path": "/tmp/halo-census008-evidence-plan001.json",
+    "bytes": 6092,
+    "sha256": "8f93b83a58f5ec42714c9b347db45c4328d490f679d026296054b624b8136e8b"
+  },
+  "dry_index": {
+    "path": "/tmp/halo-mapper008-archive-dry-census008-001/trajectory008-census-and-circle-design-001/index.json",
+    "bytes": 12183,
+    "sha256": "1d9393c6d2aab78df23f012408be2638bc87649044e44535f269a253a8fc35c6"
+  },
+  "builder": {
+    "path": "/tmp/halo-mapper008-evidence-archive001.py",
+    "bytes": 11119,
+    "sha256": "cbaf44bd4dfe94372ee33008bc1f4cedabc54034389347d31bed76ca8d8d0cb1"
+  },
+  "count_policy": {
+    "path": "/tmp/halo-archive-count-fields-policy001.py",
+    "bytes": 7063,
+    "sha256": "bd27843f8695a4f6fc57b729cca7dec46c8aadd7f98952451c4e33648b1fb5a3"
+  },
+  "root_dry_byte_review": {
+    "path": "/tmp/halo-census008-root-dry-byte-review001.json",
+    "bytes": 792,
+    "sha256": "c61a4aae6c808ece8ed36a7a2eda5cb25cf982b7549ddcf9b9c70a093c5604d1"
+  },
+  "source_aliases": 20,
+  "unique_payloads": 19,
+  "unique_raw_bytes": 152978,
+  "projected_gzip_bytes": 52672,
+  "index_bytes": 12183,
+  "projected_archive_folder_bytes": 64855,
+  "all20_source_pins_tmp_regular_single_link_suffix_text_and_exclusion_checks": true,
+  "all19_deterministic_gzip_payloads_reconstructed_in_RAM": true,
+  "whole_index_bytes_reconstructed_exactly": true,
+  "JSON_metadata_files_guarded": 16,
+  "finding_fields_or_values_in_JSON": false,
+  "exceptions_used": 0,
+  "all_nine_targeted_pattern_counts": {
+    "modal": 0,
+    "baseten": 0,
+    "hf": 0,
+    "openai": 0,
+    "github": 0,
+    "aws_access_id": 0,
+    "pem_private_key": 0,
+    "bearer_value": 0,
+    "swarm_or_jwt": 0
+  },
+  "empty_stderr_aliases_retained": [
+    "/tmp/halo-remediation008-census001-root-controls.stderr",
+    "/tmp/halo-remediation008-census001.stderr"
+  ],
+  "dedup_retains_both_empty_aliases": true,
+  "inventory_lineage": {
+    "initial": {
+      "path": "/tmp/halo-census008-evidence-inputs001.json",
+      "bytes": 3956,
+      "sha256": "7d0b4d17ec01768fcd2a2d1336d22bced1afa2885a3378b5aa4a23f3df61af5b"
+    },
+    "corrected": {
+      "path": "/tmp/halo-census008-evidence-inputs002.json",
+      "bytes": 5131,
+      "sha256": "f125bb8475b93a46ec5db35ad353c4181b15969e1f137263d6b3d0aca347d7f6"
+    },
+    "initial_rows": 15,
+    "corrected_rows": 19,
+    "correction": "Initial draft guessed a stderr basename and omitted that file; corrected inventory adds actual empty census stderr, control stderr, handoff and original inventory. This is packaging history, not a failed scanner run.",
+    "corrected_inventory_plus_itself_exactly_matches_final20": true
+  },
+  "source_only_design_scope": "Circle design001/002 and root authoring review are plans only; no current strict diagnostic implementation or execution is included or established.",
+  "adjacent_plan_proposal": {
+    "exact_typed_plan_bytes": 6092,
+    "pattern_matches": 0,
+    "not_recursively_in_own_inputs": true,
+    "SHA_bound_by_index": true,
+    "archive_plus_plan_bytes_if_later_authorized": 70947,
+    "destination_requires_separate_root_write_authorization": true
+  },
+  "repository_target_exists": false,
+  "only_index_written_by_root_dryrun": true,
+  "sources_rechecked_after_review": true,
+  "actions": {
+    "imports_builder_policy_or_controls_execution": false,
+    "scanner_provider_or_Git_catalog_access": false,
+    "native_bodies_or_private_findings_read": false,
+    "repository_writes": false
+  },
+  "limits": [
+    "Source/gzip/index reconstruction in RAM only; no archive payloads were written by this reviewer.",
+    "Census8 remains unresolved native metadata; no private subject identity, unique-secret or harmlessness inference.",
+    "No strict constructor, Git membership or occurrence-context outcome is measured by these designs.",
+    "Actual archive write and adjacent sidecar destinations require a later root decision and actual byte audit."
+  ]
+}

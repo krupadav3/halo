@@ -1,0 +1,146 @@
+{
+  "status": "SOURCE_BLOCKED_independent_frozen_eff356_implementation_review",
+  "source": {
+    "path": "/tmp/halo-remediation008-circle4-preserved-eff356-bootstrap-blockers/halo-remediation008-circle4-diagnostic001.py",
+    "bytes": 23721,
+    "sha256": "eff3566620f1fe141c55c565d0ac768bcf8c7b416718aa7d2b95c8d669d3c3be"
+  },
+  "mocked_driver": {
+    "path": "/tmp/halo-remediation008-circle4-preserved-eff356-bootstrap-blockers/halo-remediation008-circle4-diagnostic001-controls.py",
+    "bytes": 17244,
+    "sha256": "2555542ee83cf159c25171a765f3ba092d9e776d41a86599a0729fccd5593efb"
+  },
+  "protocol": {
+    "path": "/tmp/halo-remediation008-circle4-preserved-eff356-bootstrap-blockers/halo-remediation008-circle4-diagnostic001-protocol.json",
+    "bytes": 11760,
+    "sha256": "a53be8886fe1489fa600db70029c5bea0962c6468809c843602202946316e3fe"
+  },
+  "handoff": {
+    "path": "/tmp/halo-remediation008-circle4-preserved-eff356-bootstrap-blockers/halo-remediation008-circle4-diagnostic001-handoff.json",
+    "bytes": 1214,
+    "sha256": "4a56f3cdbe8669d489f26c7da6c679ecc00f77aacf828ea879ab50aab0611edc"
+  },
+  "preservation_index": {
+    "path": "/tmp/halo-remediation008-circle4-preserved-eff356-bootstrap-blockers/index.json",
+    "bytes": 1940,
+    "sha256": "ea71ebd160bd2bd161198d042180bb5997babf5b1530c5b4dd212cebb07177f7"
+  },
+  "all_five_preserved_packet_files_verified": [
+    {
+      "path": "/tmp/halo-remediation008-circle4-preserved-eff356-bootstrap-blockers/halo-remediation008-circle4-diagnostic001.py",
+      "bytes": 23721,
+      "sha256": "eff3566620f1fe141c55c565d0ac768bcf8c7b416718aa7d2b95c8d669d3c3be"
+    },
+    {
+      "path": "/tmp/halo-remediation008-circle4-preserved-eff356-bootstrap-blockers/halo-remediation008-circle4-diagnostic001-controls.py",
+      "bytes": 17244,
+      "sha256": "2555542ee83cf159c25171a765f3ba092d9e776d41a86599a0729fccd5593efb"
+    },
+    {
+      "path": "/tmp/halo-remediation008-circle4-preserved-eff356-bootstrap-blockers/halo-remediation008-circle4-diagnostic001-protocol.json",
+      "bytes": 11760,
+      "sha256": "a53be8886fe1489fa600db70029c5bea0962c6468809c843602202946316e3fe"
+    },
+    {
+      "path": "/tmp/halo-remediation008-circle4-preserved-eff356-bootstrap-blockers/halo-remediation008-circle4-diagnostic001-handoff.json",
+      "bytes": 1214,
+      "sha256": "4a56f3cdbe8669d489f26c7da6c679ecc00f77aacf828ea879ab50aab0611edc"
+    },
+    {
+      "path": "/tmp/halo-remediation008-circle4-preserved-eff356-bootstrap-blockers/halo-remediation008-circle4-source001-root-initial-review.json",
+      "bytes": 1830,
+      "sha256": "74cec2780c09947b2dfd556d547fa174e31f1aad771bf098f29eaf64d25681be"
+    }
+  ],
+  "full_source_driver_protocol_read": true,
+  "blockers": [
+    {
+      "code": "repository_config_guard_runs_after_initial_Git_startup",
+      "source_lines": [
+        104,
+        118,
+        132,
+        224,
+        327,
+        343
+      ],
+      "mechanism": "The first repository-aware layout commands execute before Catalog calls guarded_config_keys. Later no-includes key queries cannot constrain which repository include/config files earlier Git startup already read, and the current blacklist does not define the promised finite supported bootstrap arrangements.",
+      "scope": "Finite read/startup/config support and bound guarantee; this is not a demonstrated candidate-to-Git dataflow or credential leak.",
+      "minimal_correction": "Support fixed REPO with a normal owner-controlled .git directory only; reject file/pointer/commondir layouts and unsupported worktree config. Before any Git child, bounded raw config preflight with explicit small positive grammar/keys/values and fixed rejection of include/trace/graph/unknown arrangements. Freeze bytes/stats in RAM and compare later. No live config discovery or general Git parser.",
+      "needed_mocked_cases": [
+        "Initial bootstrap precedes every Git process",
+        "Unsupported grammar/include/keys/values reject before any child",
+        "Pointers/symlinks/indirection and config drift refuse",
+        "Ordinary supported config remains accepted without reading values into telemetry"
+      ]
+    },
+    {
+      "code": "nested_graph_lock_siblings_missing_from_admin_guard",
+      "source_lines": [
+        194,
+        200,
+        204,
+        207
+      ],
+      "mechanism": "Graph metadata files are sampled, but info/grafts.lock and objects/info/alternates.lock or http-alternates.lock are not in the root-only lock set or recursively traversed refs. An active relevant graph update can escape the declared pre-scan lock refusal.",
+      "minimal_correction": "Use one finite graph-path constant for the existing graph files and their .lock siblings. Check lock existence/symlink state in every admin snapshot; reject unknown operational arrangements while explicitly distinguishing ordinary noneligible Git metadata. Do not add broad object/worktree scans.",
+      "needed_mocked_cases": [
+        "Each nested graph lock blocks with a fixed code",
+        "New relevant lock at postcheck invalidates conclusions",
+        "Unknown operational root state refuses",
+        "Known irrelevant ordinary metadata is handled explicitly without new broad reads"
+      ]
+    }
+  ],
+  "trace_qualification": {
+    "primary_source": "https://git-scm.com/docs/git-config",
+    "documented_fact": "Trace2 configuration is read from system/global scopes; repository/worktree config and command-line-c options do not control Trace2 targets.",
+    "current_boundary": "Source constructs an empty inherited environment, disables system config and sets global config to devnull. Therefore the hypothesized repository Trace2 target is not a demonstrated leak in this packet.",
+    "optional_defense": "Explicit zero Trace/Trace2 targets can make the supported environment boundary more visible, but do not replace initial bounded local-config preflight."
+  },
+  "reviewed_nonblocked_properties": {
+    "exact_current008_evidence_and_design_pin_composition": true,
+    "same_offline_scanner_and_Git_OS_network_denial_profile": true,
+    "fixed_candidate_independent_command_labels_and_empty_inherited_environment": true,
+    "pure_pinned_constructor_with_exact_string_Version_and_full_subject_only": true,
+    "no_subject_to_subprocess_path_environment_or_telemetry": true,
+    "strict_coarse_rows_current8_stable_buckets_no_decoder_label_identity_assumption": true,
+    "catalogs_raw_metadata_and_ref_values_RAM_only": true,
+    "legacy_reader_pure_recipe_not_old_run_Counter_Catalog": true,
+    "sampled_stability_limit_explicit": true,
+    "finally_rechecks_inputs_sources_tools_and_clears_all_persisted_proof_flags_on_error": true,
+    "all_context_remains_unresolved_no_copy_or_policy": true
+  },
+  "controls_review": {
+    "groups_authored": 10,
+    "labels": [
+      "whole_v1_local_public_and_unknown_membership_remains_context_unresolved_and_invalidates_on_incomplete",
+      "strict_entire_tuple_rejects_v2_suffix_affixes_missing_extra_disagreeing_and_sensitive_shaped_fields",
+      "exact_decoder1_and4_optional_pairs_and_coarse_html5_remains_unsupported_without_label_normalization",
+      "fixed_candidate_free_command_allowlist_single_worktree_base_minimal_environment_and_reader_constructor_only",
+      "candidate_and_hostile_environment_canaries_cannot_reach_process_path_loader_metadata_or_telemetry",
+      "config_key_only_queries_reject_includes_graph_extensions_alternate_replace_and_bad_framing",
+      "mocked_full_catalog_and_public_subset_refs_head_config_layout_admin_and_catalog_drift_clear_in_ram",
+      "fully_mocked_admin_framing_detects_packed_loose_config_head_registry_locks_pseudorefs_graph_symlinks_and_bounds",
+      "current_eight_coarse_receipt_six_endpoints_and_stable_buckets_ignore_order_and_decoder_label_variation",
+      "fresh_direct_tmp_scratch_excludes_copies001_through008_and_repository"
+    ],
+    "source_inspected_inert_mocked_operations": true,
+    "execution_by_reviewer": false,
+    "execution_authorized_by_this_review": false,
+    "new_bootstrap_and_nested_lock_cases_required_in_corrected_packet": true
+  },
+  "actions": {
+    "implementation_imported_or_executed": false,
+    "controls_executed": false,
+    "Git_commands_or_catalogs_or_private_config_read": false,
+    "native_bodies_findings_or_subject_values_read": false,
+    "scanner_provider_copy_or_repository_mutation": false
+  },
+  "decision": "Hold source/control execution approval for a frozen correction delta. Preserve this exact initial packet and blocked review; later corrected source needs new source/driver/protocol pins and independent review.",
+  "limits": [
+    "This is source review, not a current catalog or constructor observation.",
+    "No Git metadata was enumerated by the reviewer and no individual candidate/ref/catalog value was read or retained.",
+    "A corrected diagnostic would still leave all findings and occurrence context unresolved. No redaction or release follows."
+  ]
+}

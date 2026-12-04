@@ -1,0 +1,37 @@
+{
+  "additional_bytes": 22864,
+  "additional_copies": [
+    {
+      "bytes": 3190,
+      "file": "census008-root-actual-byte-review001.json",
+      "sha256": "790cd27a2a69d0799147d93cbc1ba28a41c8937373e497aa140e9f7fab9ccc66"
+    },
+    {
+      "bytes": 8717,
+      "file": "census008-archive-actual001-independent-review.json",
+      "sha256": "6ec3494241058d4fa3ed2e4bb635ff7fff0dce2b72df037cd03e7f01793beeac"
+    },
+    {
+      "bytes": 8989,
+      "file": "circle4-diagnostic001-independent-source-review-eff356-blocked.json",
+      "sha256": "91565244af6b4a8a91c035cd4d814744271c21a623e55f16db8b3ad76c4c359a"
+    },
+    {
+      "bytes": 1968,
+      "file": "census008-private-checkpoint-manifest-review001.json",
+      "sha256": "dfc627d5b441a734e54428d9a0d3446fff423295bf35cdf2d8a19da7fab9774d"
+    }
+  ],
+  "archive_index_sha256": "1d9393c6d2aab78df23f012408be2638bc87649044e44535f269a253a8fc35c6",
+  "current_diagnostic_source_status": "unexecuted_revision_pending_after_source_blockers",
+  "findings_unresolved": 8,
+  "independent_actual_archive_and_ten_adjacent_review_sha256": "6ec3494241058d4fa3ed2e4bb635ff7fff0dce2b72df037cd03e7f01793beeac",
+  "limits": [
+    "New sidecar copies checked against original byte pins and strict JSON/pattern guards; their own review is root-only",
+    "Full source packets and corrected diagnostic outcomes are outside this checkpoint until separately reviewed",
+    "No native bodies, finding values or release readiness claim"
+  ],
+  "runtime_result_base_kit_dependencies_unchanged": true,
+  "source_and_count_only": true,
+  "status": "census008_checkpoint_review_sidecars_verified"
+}
