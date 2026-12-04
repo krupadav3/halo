@@ -1,0 +1,16 @@
+{
+  "JSONL_files": 8,
+  "JSONL_records": 87995,
+  "actual002_sha256": "3e628a8d5a86da0d4fe53b651f1cdd2f30f0f52dfd71214fdc4036271fc0c2e4",
+  "all_records_and_document_total": 87996,
+  "checker_failure": "Initial tally helper assumed manifest identity had newline_records and stopped before creating this receipt or editing ledger; corrected by the explicit singleton-document contract.",
+  "correction": "Earlier root ledger349 and peer design-review prose said87996 records plus manifest. Correct is87995 JSONL records plus one manifest document =87996 total. Immutable earlier reviews remain preserved; this supersedes prose count only.",
+  "implementation_requirement": "Derive JSONL framing counts from pinned table; parse the one bounded manifest document separately.",
+  "input_bytes": 151839879,
+  "manifest_count_basis": "Singleton manifest document required and parsed by the accepted nine-file proof; its physical identity table does not carry newline_records.",
+  "manifest_documents": 1,
+  "native_values_read": false,
+  "runtime_or_identity_result_changed": false,
+  "source_table_or_design_bounds_changed": false,
+  "status": "record_count_prose_correction_verified_from_pinned_table"
+}

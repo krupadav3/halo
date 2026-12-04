@@ -1,0 +1,18 @@
+{
+  "status": "official_rules_reviewed_keep_approved_base",
+  "review_time_utc": "2026-12-04T07:02:00Z",
+  "previous_tip": "85b2d5569cf63d621ebe72243f0675e353854675",
+  "reviewed_tip": "f08583f65e4bb927f0f3d61d6d16daaa01ef7824",
+  "approved_base_unchanged": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+  "scoped_changed_files": [
+    "README.md"
+  ],
+  "full_tip_readme_read": true,
+  "readme_bytes": 36064,
+  "readme_sha256": "b70417544b393105a04d5865013ed8ccb299f584991cdefc77300b752cef7b8d",
+  "new_announcement": "Dec 4 06:17 UTC: four GRPO/preference dataset-map fixes preserve heterogeneous message keys/thinking, list prompt fields, custom prompt_field and overlength thinking rows.",
+  "organizer_reference_qualification": "No reference-hashed file changed; measured results stay valid and no merge required.",
+  "decision": "Keep selected CPU data-processing runtime and approved baseline. No merge, dependency install, image rebuild or remeasurement.",
+  "private_visibility_last_verified": "PRIVATE at 2026-12-04T06:55Z",
+  "runtime_or_kit_modified": false
+}

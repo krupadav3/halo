@@ -1,0 +1,106 @@
+{
+  "status": "passed_independent_circle4_archive_index_only_dry_run_review",
+  "blockers": [],
+  "plan": {
+    "path": "/tmp/halo-circle4-identity-evidence-plan001.json",
+    "bytes": 23446,
+    "sha256": "72ff43e065047d8a178f9944f44df0bfc5ac07dedacb498c42a29acaf67ea19f"
+  },
+  "dry_index": {
+    "path": "/tmp/halo-mapper008-archive-dry-circle4-001/trajectory008-circle-identity-and-startup-001/index.json",
+    "bytes": 41582,
+    "sha256": "b4b45f9a1f18c3844047b402ea76b0e75d8abfd515f22ecd12cbeb358acb5899"
+  },
+  "builder": {
+    "path": "/tmp/halo-mapper008-evidence-archive001.py",
+    "bytes": 11119,
+    "sha256": "cbaf44bd4dfe94372ee33008bc1f4cedabc54034389347d31bed76ca8d8d0cb1"
+  },
+  "count_policy": {
+    "path": "/tmp/halo-archive-count-fields-policy001.py",
+    "bytes": 7063,
+    "sha256": "bd27843f8695a4f6fc57b729cca7dec46c8aadd7f98952451c4e33648b1fb5a3"
+  },
+  "prior_regex_owner": {
+    "path": "/tmp/halo-archive-followup003.py",
+    "bytes": 11967,
+    "sha256": "65c4687cac1e56441a87456667dd9435147190e213295eb12b0faaddab14e315"
+  },
+  "reconstruction": {
+    "whole_index_bytes_exact": true,
+    "every_deterministic_gzip_rebuilt_in_RAM": true,
+    "gzip_header_roundtrip_size_hash_exact": true,
+    "payloads": 68,
+    "source_aliases": 75,
+    "unique_raw_bytes": 623815,
+    "gzip_bytes": 213102,
+    "index_bytes": 41582,
+    "projected_stored_bytes": 254684,
+    "all_source_alias_paths_categories_and_byte_pins_exact": true,
+    "all_sources_regular_singlelink_tmp_allowed_suffix_under2MiB": true,
+    "all_source_bytes_and_stat_tokens_rechecked_stable": true,
+    "suffix_counts": {
+      ".txt": 1,
+      ".json": 54,
+      ".py": 12,
+      ".stderr": 4,
+      ".diff": 4
+    },
+    "index_only_directory_exact": true,
+    "repository_target_absent": true
+  },
+  "guards": {
+    "nine_AST_patterns_equal_unchanged_prior_owner": true,
+    "targeted_pattern_counts": {
+      "modal": 0,
+      "baseten": 0,
+      "hf": 0,
+      "openai": 0,
+      "github": 0,
+      "aws_access_id": 0,
+      "pem_private_key": 0,
+      "bearer_value": 0,
+      "swarm_or_jwt": 0
+    },
+    "numeric_count_approvals": 0,
+    "fabricated_header_exceptions": 0,
+    "public_key_exceptions_used": 0,
+    "strict_JSON_duplicate_nonfinite_and_forbidden_finding_key_checks": true,
+    "nonempty_JSON_aliases_checked": 53,
+    "exact_empty_JSON_exception": {
+      "path": "/tmp/halo-remediation008-circle4-dca5-console001.json",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "meaning": "Preserved failed startup stdout; not a malformed metadata replacement and not a failed scanner result."
+    },
+    "all_empty_alias_count": 4,
+    "empty_sources_deduplicated_with_all_aliases_retained": true,
+    "no_native_body_signatures_in_metadata": true
+  },
+  "scope": {
+    "prior_blocked_and_failed_source_versions_preserved": true,
+    "successful002_counts_are_source_bound_runtime_not_private_value_replay": true,
+    "constructor_local_public_counts": [
+      8,
+      8,
+      6
+    ],
+    "all_eight_contexts_unresolved": true,
+    "selected_memory_comparison_unmeasured": true,
+    "trajectory_omission_is_only_final_review_fallback_not_activated": true,
+    "future_context_implementation_and_outcomes_not_included": true,
+    "plan_sidecar_later_requires_exact_approved_bytes_not_self_inclusion": true
+  },
+  "actions": {
+    "source_builder_policy_controls_or_payloads_imported_or_executed": false,
+    "only_reviewer_stdlib_AST_JSON_hash_gzip_used": true,
+    "private_config_catalog_native_bodies_raw_finding_or_binary_reads": false,
+    "provider_scanner_Git_or_repository_write": false
+  },
+  "limits": [
+    "This is an index-only projected-byte/source-alias audit. No actual archive payload or repository output exists yet.",
+    "Pattern/field guards and explicit source scope are not a universal privacy certificate or release approval.",
+    "Original startup failure remains failed; successful002 context remains unresolved. No policy, further scan, redaction, copy or submission approval follows.",
+    "Source/count metadata about selected history and fallback is preserved as qualified evidence; this audit does not independently recompute Git history or decide final trajectory requirements."
+  ]
+}

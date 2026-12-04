@@ -1,0 +1,26 @@
+{
+  "design_sha256": "355b712ef1af2aba1b0460ed4d54a1d995a0538f6019ba9159e39dec2d2f17bb",
+  "imports_controls_or_actual_joint_attempt_authorized": false,
+  "limits": [
+    "Record/stream bounds fit accepted total only; node/record/time feasibility remains unmeasured",
+    "This design adds literal occurrence observations and does not independently replay original remediation matching or establish harmlessness",
+    "Exact source+fabricated driver and peer reviews remain required before execution"
+  ],
+  "policy_redaction_copy_release_authorized": false,
+  "required_implementation_details": [
+    "Same ordinary JSON callback object and exact Raw after strict constructor proof links identity and occurrence metadata; no historical ordinal/value inference",
+    "Check total input bytes/record framing gates before scan where metadata permits, preserving future caps as hard failures",
+    "On incomplete result invalidate identity and context conclusions; persisted occurrence rows cannot retain apparent eligibility/unprotected flags. Use fixed protected/unvalidated labels while partial counts remain qualified",
+    "Attribution completeness concerns all required matched-unit rows and zero-unit coverage; irrelevant zero-match unknown records must not be mistaken for missing unit traversal",
+    "Use NEW source/driver files; do not edit992, b0,477 or any previously frozen source/evidence",
+    "Keep startup failure reporting fixed-code/count-only and never include exception/source values"
+  ],
+  "reviewed": [
+    "Full joint design",
+    "Full pinned477 bounded walker/canonical/public-slot source; old run/Locator/cohort retired",
+    "Reviewed992 catalog/bootstrap/ProofCounter source and current b0 native selector",
+    "Current accepted metadata total input151839879 bytes fits256MiB cap"
+  ],
+  "source_only": true,
+  "status": "root_joint_design_approved_for_source_authoring_only"
+}

@@ -1,0 +1,150 @@
+{
+  "status": "passed_independent_joint_design_review_for_source_authoring_with_finite_implementation_obligations",
+  "blockers": [],
+  "design": {
+    "path": "/tmp/halo-remediation008-joint-occurrence-context-design001.json",
+    "bytes": 17173,
+    "sha256": "355b712ef1af2aba1b0460ed4d54a1d995a0538f6019ba9159e39dec2d2f17bb"
+  },
+  "root_authoring_review": {
+    "path": "/tmp/halo-remediation008-joint-context-design001-root-review.json",
+    "bytes": 1907,
+    "sha256": "04a7e4d6d5747eedb2975c6d763542ba5eb7abcaa721f0e2cdb4f7faf9e92337"
+  },
+  "pinned_recipes_rechecked": [
+    {
+      "path": "/tmp/halo-remediation008-circle4-diagnostic001.py",
+      "bytes": 29430,
+      "sha256": "99242323ed53514af65ccbf9b952e8c4fc7ee0ed40a7561c19d395e3068cc7b1"
+    },
+    {
+      "path": "/tmp/halo-trajectory-remediation008.py",
+      "bytes": 110108,
+      "sha256": "b0c94061fc3567119d5cda16fb9058ec8edaec234f1e3f9c65613080ae2200c0"
+    },
+    {
+      "path": "/tmp/halo-trajectory-redactor.py",
+      "bytes": 23333,
+      "sha256": "bb2d8c5ebffd6c40738c7ed594da3c0353d96068c1d3d22c8f95448e8037b5fc"
+    },
+    {
+      "path": "/tmp/halo-trajectory-protected-leaves-001.py",
+      "bytes": 28818,
+      "sha256": "4772285af94c279d312998201c17cc850939f96610ca9ffb72b1b8a2ad4bf0b4"
+    },
+    {
+      "path": "/tmp/halo-protected-matched-leaf-diagnostic-plan.json",
+      "bytes": 13751,
+      "sha256": "a6fda330eaf59e20fc9c33911a92d07097049f45455f3a9c94c10b22d53382f6"
+    }
+  ],
+  "accepted_provenance_rechecked": {
+    "actual002": {
+      "path": "/tmp/halo-remediation008-circle4-002/result.json",
+      "bytes": 17678,
+      "sha256": "3e628a8d5a86da0d4fe53b651f1cdd2f30f0f52dfd71214fdc4036271fc0c2e4"
+    },
+    "peer_audit": {
+      "path": "/tmp/halo-remediation008-circle4-002-independent-actual-review.json",
+      "bytes": 16410,
+      "sha256": "2a47fec7972e207183894f6945ad0f4437e2d4a9519b814c3f9bded284aef0f2"
+    },
+    "root_audit": {
+      "path": "/tmp/halo-remediation008-circle4-992-root-actual002-review.json",
+      "bytes": 1671,
+      "sha256": "bbe2580f351c782f8a095eaa401a3571944faa67c454e0db08aecdd57bcd5d89"
+    }
+  },
+  "reviewed_source_helpers": [
+    "992 Bootstrap/CheckedReader/Catalog/ProofCounter and fixed command/dataflow composition",
+    "b0 native_text_locations/text_locations/native_event_locations and ordinal routes",
+    "477 leaves/canonical_view/slot_labels plus structural resource constants",
+    "Decimal codec parse_record/encode_json with duplicate/nonfinite refusal"
+  ],
+  "core_assessment": {
+    "same_fresh_callback_object_unit_and_catalog_bridge": true,
+    "no_historical_flags_or_order_decoder_join": true,
+    "strict_constructor_before_retaining_exact_Raw_unit": true,
+    "unsupported_capture_or_cohort_skips_body_pass_as_incomplete": true,
+    "duplicate_units_remain_separate_emission_links": true,
+    "one_all_nine_file_occurrence_stream_not_reported_line_locator": true,
+    "no_existing992_b0_477_source_or_policy_mutation": true,
+    "all_context_unresolved_even_after_typed_match": true
+  },
+  "framing_and_view_assessment": {
+    "all_four_native_four_sidecar_and_one_manifest_included": true,
+    "strict_full_record_or_document_Decimal_JSON_and_count_byte_gates": true,
+    "all_dict_keys_and_string_values_decoded_and_one_canonical_view": true,
+    "integers_finite_Decimals_separate_canonical_view_boolean_null_excluded": true,
+    "all_overlapping_exact_case_sensitive_full_unit_matches": true,
+    "no_nested_JSON_HTML_base64_or_other_decoder_emulation": true,
+    "canonical_views_do_not_provide_original_offsets": true,
+    "ordinal_only_routes_and_fixed_file_ids": true,
+    "keys_numbers_sidecars_manifest_and_unknown_metadata_always_protected": true,
+    "477_public_labels_are_observations_not_visibility_or_harmlessness": true
+  },
+  "boundary_bins": {
+    "fixed_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "same_view_immediate_neighbors_only": true,
+    "longer_hex_identifier_nonASCII_affixes_remain_distinct": true,
+    "punctuation_edge_or_separator_does_not_establish_standalone_or_benign_unit": true,
+    "only_category_counts_persist_no_offsets_or_characters": true
+  },
+  "accepted_aggregate_feasibility": {
+    "nine_file_bytes": 151839879,
+    "stream_cap_bytes": 268435456,
+    "byte_margin": 116595577,
+    "JSONL_records": 87995,
+    "manifest_documents": 1,
+    "records_documents_total": 87996,
+    "record_document_cap": 250000,
+    "per_record_node_depth_row_view_byte_and_wall_time_feasibility": "unmeasured; hard future refusal rather than truncation"
+  },
+  "resource_and_failure_assessment": {
+    "bounded_record_parse_and_RAM_unit_metadata_storage": true,
+    "selector_preflight8192_nodes1024_container_entries_then_unavailable_protected_fallback": true,
+    "generic_traversal_retains_larger_explicit_bounds": true,
+    "canonical_helper_prebounds_string_numeric_encoding": true,
+    "deadline_checks_and_reserved_final_postcheck_budget_required": true,
+    "all_cap_parse_transport_and_postcheck_failures_incomplete": true,
+    "capture_traversal_attribution_completeness_separate": true,
+    "no_memory_peak_or_secure_RAM_erasure_claim": true
+  },
+  "mandatory_implementation_obligations": [
+    "NEW source/driver only. Pin the unchanged992,b0,477,codec,design and root/peer approvals; never edit or call the old diagnostic run, old Locator or historical cohort code.",
+    "Collect the exact same callback Raw only after the unchanged ProofCounter accepts its strict constructor. Preserve its fresh emission ordinal/booleans beside that unit; no historical transfer, equality-group output or future8/8/6 membership quota.",
+    "Freeze complete public file/node/view/slot/boundary ID tables. Generic mapper008_native_text labeling must not turn unknown parent/tag/field or unavailable-selector matches into unprotected context just because477 supplied no specific label.",
+    "A failure must invalidate every persisted identity conclusion and every occurrence row: protected=true, mapper-selected/apparent-unprotected flags false, fixed incomplete/unvalidated label and context_conclusions_valid=false. Safe partial counts remain explicitly incomplete.",
+    "Zero-match unit coverage and unknown matched-unit routes affect attribution completeness; an unrelated unknown zero-match record is not missing traversal of a required unit. Never drop unknown/protected/metadata rows or stop after the first protected match.",
+    "Check aggregate accepted byte/count bounds before scan where possible; read bounded full JSONL lines and manifest document once for occurrence analysis. Enforce all per-record/depth/node/route/view/count/row/metadata/result/deadline caps before accumulation; fail without truncation.",
+    "Bound selector/classifier preflight and distinguish deliberate unavailable/protected fallback from actual helper/resource errors, which make the run incomplete. No new mapper selector or private-schema expansion.",
+    "Drop every reference to RAM units, records/canonical views/positions and catalog/config/ref snapshots on all exits before persisting the count-only receipt. This is reference cleanup, not a claim of secure physical RAM wiping.",
+    "Keep candidates, scalar content, keys, spans, hashes/fingerprints, exception strings and raw streams out of telemetry and process/path/env channels. Inherited source/tool/004/007/008 and fresh catalog/admin postchecks must all pass.",
+    "Mocked controls must cover same-unit linkage, all nine carriers/keys/numbers/views, duplicates/zero/distant/overlapping/protected matches, every boundary category, both helper availability paths, every cap and postcheck drift plus taint and complete invalidation. Exact frozen implementation/source review remains necessary before controls or any actual run."
+  ],
+  "authorization_scope": {
+    "source_authoring_recommended_under_root_approval": true,
+    "implementation_or_controls_review_passed": false,
+    "imports_controls_Git_scanner_or_actual_joint_attempt_approved_by_this_review": false,
+    "new_policy_redaction_copy_or_release": false
+  },
+  "actions": {
+    "source_and_count_metadata_read_only": true,
+    "authored_modules_imported_or_executed": false,
+    "native_sidecar_manifest_bodies_raw_findings_live_config_or_Git_catalog_read": false,
+    "Git_scanner_provider_or_repository_mutation": false
+  },
+  "limits": [
+    "Aggregate metadata fits caps; actual record size, traversal output volume and40second occurrence-pass feasibility remain unmeasured.",
+    "The views deliberately cover decoded/canonical strings and canonical numbers, not every possible scanner transform or original numeric lexeme. Unmatched units remain explicit unresolved coverage.",
+    "Eight emission links can repeat equal values and overlapping views; counts are not unique physical occurrences or secrets.",
+    "Whole-unit/catalog membership and boundary bins do not establish credential invalidity, context benignness or eligibility for redaction.",
+    "Source-only design review is separate from exact new implementation, fabricated-result review and a later root actual-execution decision."
+  ]
+}

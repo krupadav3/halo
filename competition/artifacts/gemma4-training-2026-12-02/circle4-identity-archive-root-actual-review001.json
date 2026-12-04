@@ -1,0 +1,67 @@
+{
+  "adjacent_bytes": 57077,
+  "adjacent_copies": [
+    {
+      "bytes": 23446,
+      "file": "circle4-identity-evidence-plan001.json",
+      "sha256": "72ff43e065047d8a178f9944f44df0bfc5ac07dedacb498c42a29acaf67ea19f",
+      "source": "/tmp/halo-circle4-identity-evidence-plan001.json"
+    },
+    {
+      "bytes": 4289,
+      "file": "circle4-identity-archive-dry001-independent-review.json",
+      "sha256": "966b62bd146bdf9532d13ea227c440707f6600af93fc49d5dc426941f2ade19e",
+      "source": "/tmp/halo-circle4-identity-archive-dry001-independent-review.json"
+    },
+    {
+      "bytes": 715,
+      "file": "circle4-identity-archive-root-dry-review001.json",
+      "sha256": "3f92ef60e11b5df5e38e5973876e33fc7e3dedd758d86e0775d2f5f903c67793",
+      "source": "/tmp/halo-circle4-identity-archive-root-dry-review001.json"
+    },
+    {
+      "bytes": 396,
+      "file": "circle4-identity-archive-write001-console.json",
+      "sha256": "a3f789f46c393c0629183666fd2401e8565145dca744c1bda1d244c1f5df25b8",
+      "source": "/tmp/halo-circle4-identity-archive-write001-console.json"
+    },
+    {
+      "bytes": 0,
+      "file": "circle4-identity-archive-write001.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "/tmp/halo-circle4-identity-archive-write001.stderr"
+    },
+    {
+      "bytes": 17173,
+      "file": "joint-occurrence-context-design001.json",
+      "sha256": "355b712ef1af2aba1b0460ed4d54a1d995a0538f6019ba9159e39dec2d2f17bb",
+      "source": "/tmp/halo-remediation008-joint-occurrence-context-design001.json"
+    },
+    {
+      "bytes": 1907,
+      "file": "joint-context-design001-root-review.json",
+      "sha256": "04a7e4d6d5747eedb2975c6d763542ba5eb7abcaa721f0e2cdb4f7faf9e92337",
+      "source": "/tmp/halo-remediation008-joint-context-design001-root-review.json"
+    },
+    {
+      "bytes": 9151,
+      "file": "joint-context-design001-independent-review.json",
+      "sha256": "77212dcc14db7955baae9db5ed945d5ed18339b2d075b058283c87ffdb30497e",
+      "source": "/tmp/halo-remediation008-joint-context-design001-independent-review.json"
+    }
+  ],
+  "aliases": 75,
+  "all_metadata_JSON_and_pattern_guards_passed": true,
+  "archive_bytes": 254684,
+  "archive_files": 69,
+  "independent_actual_byte_review_pending": true,
+  "index_sha256": "b4b45f9a1f18c3844047b402ea76b0e75d8abfd515f22ecd12cbeb358acb5899",
+  "limits": [
+    "Source/count metadata only; no native bodies, candidate/config/catalog values",
+    "Identity result and contexts remain unresolved; joint design source-authoring only",
+    "Selected memory unmeasured and trajectory omission only a final-review fallback"
+  ],
+  "payloads": 68,
+  "source_alias_bytes_exact": true,
+  "status": "root_actual_identity_archive_and_adjacent_bytes_verified"
+}

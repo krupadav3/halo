@@ -1,0 +1,15 @@
+{
+  "actual_writer_authorized_once": true,
+  "index_sha256": "b4b45f9a1f18c3844047b402ea76b0e75d8abfd515f22ecd12cbeb358acb5899",
+  "limits": [
+    "Source/count metadata only; no actual candidate/config/catalog/native bodies",
+    "Current8 occurrence contexts unresolved; no new diagnostic/policy/copy/release permission"
+  ],
+  "one_exact_empty_failed_startup_console_approved": true,
+  "payloads": 68,
+  "peer_review_sha256": "966b62bd146bdf9532d13ea227c440707f6600af93fc49d5dc426941f2ade19e",
+  "plan_sha256": "72ff43e065047d8a178f9944f44df0bfc5ac07dedacb498c42a29acaf67ea19f",
+  "projected_stored_bytes": 254684,
+  "source_aliases": 75,
+  "status": "root_identity_phase_dry_index_and_payload_bytes_verified"
+}

@@ -1,0 +1,983 @@
+{
+  "count_policy_sha256": "bd27843f8695a4f6fc57b729cca7dec46c8aadd7f98952451c4e33648b1fb5a3",
+  "excluded": [
+    "Native transcript bodies and actual finding/subject values",
+    "Raw config bytes, toggle values, arbitrary ref names or Git catalogs",
+    "Scanner binary and raw scanner streams",
+    "Context diagnostic implementation or outcomes",
+    "Credentials, checkpoints, images and model/data artifacts"
+  ],
+  "files": [
+    {
+      "file": "000-halo-census008-commit-message001.txt.gz",
+      "gzip_bytes": 56,
+      "gzip_sha256": "5cef05110e77fca27bb0d217fabb6540ae39f594f11b0c67e99bddb899d787d2",
+      "source_bytes": 36,
+      "source_categories": [
+        "memory_scope_requirement_or_signed_checkpoint_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-census008-commit-message001.txt"
+      ],
+      "source_sha256": "3ef6d04519835a3dff1ea16c266c9640e292b7dc397bdcce8212ffcf187c6d24"
+    },
+    {
+      "file": "001-halo-census008-selected-history-size-postcommit001.json.gz",
+      "gzip_bytes": 583,
+      "gzip_sha256": "f5a8023f0a0d52ae0e38717c9cf5091340c9e64aed2f91c77572a45daacf12e1",
+      "source_bytes": 994,
+      "source_categories": [
+        "memory_scope_requirement_or_signed_checkpoint_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-census008-selected-history-size-postcommit001.json"
+      ],
+      "source_sha256": "e496c1d91c381b83f425756292c8217d622fb5d4a12a9a671e62ebd3ab60c22d"
+    },
+    {
+      "file": "002-halo-census008-selected-history-size-postcommit001.py.gz",
+      "gzip_bytes": 1537,
+      "gzip_sha256": "b51620559aa31e1263ac66317f05cabcd8f9d9f08ab46e17c81f3e850e698ca2",
+      "source_bytes": 3345,
+      "source_categories": [
+        "memory_scope_requirement_or_signed_checkpoint_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-census008-selected-history-size-postcommit001.py"
+      ],
+      "source_sha256": "78072dc022fdde27c0242b2583857eadb414f1c85b5526779b06f7add21312e7"
+    },
+    {
+      "file": "003-halo-census008-selected-history-size-precommit001.json.gz",
+      "gzip_bytes": 588,
+      "gzip_sha256": "e675b3d79892455a1178971a9d1f1e7a518de72444a836a1b7817ce992976a21",
+      "source_bytes": 1000,
+      "source_categories": [
+        "memory_scope_requirement_or_signed_checkpoint_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-census008-selected-history-size-precommit001.json"
+      ],
+      "source_sha256": "1393781c482021cc8a37ce8790ff0425f69d09999790e9ceecf238aad6d80440"
+    },
+    {
+      "file": "004-halo-census008-selected-history-size-precommit001.py.gz",
+      "gzip_bytes": 1537,
+      "gzip_sha256": "b80d575c656f228ae7ca16a71aa2d8e02dfa02ddf04da9962a0e46d6ae15cd0e",
+      "source_bytes": 3344,
+      "source_categories": [
+        "memory_scope_requirement_or_signed_checkpoint_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-census008-selected-history-size-precommit001.py"
+      ],
+      "source_sha256": "0bedf254f81e649b830713d8c1748c3e9ff927694ae64d95ad13383c0aea7801"
+    },
+    {
+      "file": "005-halo-census008-staged-byte-review001.json.gz",
+      "gzip_bytes": 2650,
+      "gzip_sha256": "e69752e429e6fc7157aad004cb8f62e562a2e9776bb15f5de68a3cc6d6f41ea3",
+      "source_bytes": 10002,
+      "source_categories": [
+        "memory_scope_requirement_or_signed_checkpoint_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-census008-staged-byte-review001.json"
+      ],
+      "source_sha256": "9bd2ae9ee4bdc237869a844c3280464e08944ce2f9cdd50403e0ac1cc1e1867f"
+    },
+    {
+      "file": "006-halo-circle4-identity-phase-inputs001.json.gz",
+      "gzip_bytes": 3752,
+      "gzip_sha256": "f3abe7ff90c43e9a3695a28e89d68d364d58e65b04c8af9c616ba1c3c5784001",
+      "source_bytes": 19560,
+      "source_categories": [
+        "memory_scope_requirement_or_signed_checkpoint_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-circle4-identity-phase-inputs001.json"
+      ],
+      "source_sha256": "251c4af8987c768ca4979da32a49a10104b70164706e25e3d1418857ea001307"
+    },
+    {
+      "file": "007-halo-circle4-identity-phase-inputs002.json.gz",
+      "gzip_bytes": 4251,
+      "gzip_sha256": "6dc66f657b50b7c430b6acec96b1f03bfa60bbd0fa9ecf2520d8a7e6cd92e187",
+      "source_bytes": 22030,
+      "source_categories": [
+        "frozen_input_inventory"
+      ],
+      "source_paths": [
+        "/tmp/halo-circle4-identity-phase-inputs002.json"
+      ],
+      "source_sha256": "77c63000b33fa24d738ede893f4b886eb928131197ebb0373dd160b0b6cf2a61"
+    },
+    {
+      "file": "008-halo-remediation008-circle4-002-independent-actual-review.json.gz",
+      "gzip_bytes": 5614,
+      "gzip_sha256": "25a90ab3aafef5ff8bd8a70d5b4b98edbd882f8070322c3dadaddf44fe02395a",
+      "source_bytes": 16410,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-002-independent-actual-review.json"
+      ],
+      "source_sha256": "2a47fec7972e207183894f6945ad0f4437e2d4a9519b814c3f9bded284aef0f2"
+    },
+    {
+      "file": "009-result.json.gz",
+      "gzip_bytes": 3293,
+      "gzip_sha256": "e2247751c15921d2ba8716dbcc6a7d522bc8807c7bd2b2c19ae4b774550e7576",
+      "source_bytes": 17678,
+      "source_categories": [
+        "completed_count_metadata_result"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-002/result.json"
+      ],
+      "source_sha256": "3e628a8d5a86da0d4fe53b651f1cdd2f30f0f52dfd71214fdc4036271fc0c2e4"
+    },
+    {
+      "file": "010-halo-remediation008-circle4-992-console002.json.gz",
+      "gzip_bytes": 3353,
+      "gzip_sha256": "fc4cf8b3e15f935c5a54fe674c7206d8f735105934da71b05f859fe1046862a1",
+      "source_bytes": 18893,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-992-console002.json"
+      ],
+      "source_sha256": "a8ab3b3ee339c3483bff246c354e27a6cf70b578124bf6cd898396f371ba6530"
+    },
+    {
+      "file": "011-halo-remediation008-circle4-992-console002.stderr.gz",
+      "gzip_bytes": 20,
+      "gzip_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "source_bytes": 0,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review",
+        "identity_phase_source_or_count_metadata_pending_archive_review",
+        "identity_phase_source_or_count_metadata_pending_archive_review",
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-992-console002.stderr",
+        "/tmp/halo-remediation008-circle4-992-root-controls001.stderr",
+        "/tmp/halo-remediation008-circle4-dca5-console001.json",
+        "/tmp/halo-remediation008-circle4-dca5-root-controls001.stderr"
+      ],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "012-halo-remediation008-circle4-992-independent-controls001-review.json.gz",
+      "gzip_bytes": 1442,
+      "gzip_sha256": "bbbac1dc7831b766970e87594c136214a930773f5b66dd7468babd7db774739e",
+      "source_bytes": 3369,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-992-independent-controls001-review.json"
+      ],
+      "source_sha256": "c31b2b6820ca6aa70d03ff8fa76accf3a38f10331661c1533dc35f3f5866f114"
+    },
+    {
+      "file": "013-halo-remediation008-circle4-992-root-actual002-review.json.gz",
+      "gzip_bytes": 801,
+      "gzip_sha256": "0c458fce659293b1dffd0b57207e55921debda34e5fc4d0a8984a95395959351",
+      "source_bytes": 1671,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-992-root-actual002-review.json"
+      ],
+      "source_sha256": "bbe2580f351c782f8a095eaa401a3571944faa67c454e0db08aecdd57bcd5d89"
+    },
+    {
+      "file": "014-halo-remediation008-circle4-992-root-authorization002.json.gz",
+      "gzip_bytes": 1214,
+      "gzip_sha256": "e5eadb1bc1aba2415be635fe1401673521c9d139e7313d9a6827b08acce469f8",
+      "source_bytes": 2462,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-992-root-authorization002.json"
+      ],
+      "source_sha256": "3b40a70d4db9cc885c8be96de033a68b24f1de45b3eb1bc5c77a416ac54e9aa8"
+    },
+    {
+      "file": "015-halo-remediation008-circle4-992-root-controls001.json.gz",
+      "gzip_bytes": 990,
+      "gzip_sha256": "441a6977120a19128d840d5f6e8cb985757811d0a467792e1e61431e37d58fc5",
+      "source_bytes": 1988,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-992-root-controls001.json"
+      ],
+      "source_sha256": "bc6e9a8322fa1de1aea952f69a7eda93b38178352b410260c59c8f41ebd0f66f"
+    },
+    {
+      "file": "017-halo-remediation008-circle4-992-root-source-review001.json.gz",
+      "gzip_bytes": 903,
+      "gzip_sha256": "22184e22c99b6e792cdde0df0f8b27717a7ae703895bd7df0128731fc3ae40e4",
+      "source_bytes": 1888,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-992-root-source-review001.json"
+      ],
+      "source_sha256": "84e73bd19c067a8a936ada32e4e2a79e1f92640efe528bb338dc68b48304eb5b"
+    },
+    {
+      "file": "018-halo-remediation008-circle4-bootstrap-delta001.diff.gz",
+      "gzip_bytes": 7363,
+      "gzip_sha256": "3e9ddea6b2d6ae22ffd4b6c738be1828ca42d763d9119e24b29b33902ae1e07b",
+      "source_bytes": 24875,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review",
+        "preserved_identity_phase_source_or_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-bootstrap-delta001.diff",
+        "/tmp/halo-remediation008-circle4-preserved-dca5-startup-section-stop/halo-remediation008-circle4-bootstrap-delta001.diff"
+      ],
+      "source_sha256": "0cbc55c41cb337872d0625eaef888e4580d7022d16285d59cd7f5f028bcdc824"
+    },
+    {
+      "file": "019-halo-remediation008-circle4-commit-diagnostic-design001.json.gz",
+      "gzip_bytes": 7096,
+      "gzip_sha256": "245e112e64b34c88108f6298633a8dd52340d4c9019011fb828d97524436efbd",
+      "source_bytes": 18564,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-commit-diagnostic-design001.json"
+      ],
+      "source_sha256": "43cfdd108ba778d72790d2e82f270cd1dc09e037466352aaa71c6712bde39132"
+    },
+    {
+      "file": "020-halo-remediation008-circle4-commit-diagnostic-design002.json.gz",
+      "gzip_bytes": 8769,
+      "gzip_sha256": "3cb892303944d6f06a9a113498a45b8e4db68ceb30a7656ec35e8d57c509fe72",
+      "source_bytes": 23218,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-commit-diagnostic-design002.json"
+      ],
+      "source_sha256": "df5b6ba0605737121b0f4326a6c725bbb448a0cd92524d4cb7c739087c190e8f"
+    },
+    {
+      "file": "021-halo-remediation008-circle4-config-header-categories001.json.gz",
+      "gzip_bytes": 512,
+      "gzip_sha256": "15e42ba53f5ea73fefd49c5116495ea1676c775c1c4ba4432d04676b82d4d2db",
+      "source_bytes": 872,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-config-header-categories001.json"
+      ],
+      "source_sha256": "b21770d8a298912cb96eb645047cdef617a8568b1d4d6969f7ce71642f506411"
+    },
+    {
+      "file": "022-halo-remediation008-circle4-dca5-bootstrap-diagnosis001.json.gz",
+      "gzip_bytes": 318,
+      "gzip_sha256": "bc8fd4137ba3ab4f18b9b210a15fe922096b302e377c8b0e277f70235861b319",
+      "source_bytes": 525,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review",
+        "preserved_identity_phase_source_or_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-dca5-bootstrap-diagnosis001.json",
+        "/tmp/halo-remediation008-circle4-preserved-dca5-startup-section-stop/halo-remediation008-circle4-dca5-bootstrap-diagnosis001.json"
+      ],
+      "source_sha256": "cf04f5905e0e1637114118fc201c8f4d0046d6014af09a4c7cab64ae974d0258"
+    },
+    {
+      "file": "024-halo-remediation008-circle4-dca5-console001.stderr.gz",
+      "gzip_bytes": 80,
+      "gzip_sha256": "53b6a9220f57138f9a03b1625f247b01b2422693a98851056b47070762a948ce",
+      "source_bytes": 67,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-dca5-console001.stderr"
+      ],
+      "source_sha256": "35e196c1f8672f42009485ffe2c97171290a7e59ce3bed1099f79417ecf02573"
+    },
+    {
+      "file": "025-halo-remediation008-circle4-dca5-independent-controls001-review.json.gz",
+      "gzip_bytes": 1704,
+      "gzip_sha256": "b45fe56813d0280b7af4598f42b447ccab8072e1962b216040e308161122c9a8",
+      "source_bytes": 4066,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-dca5-independent-controls001-review.json"
+      ],
+      "source_sha256": "57702397babc577a4631615be8fcfa44582dd4c904046cd169d966c0b4e2f3c4"
+    },
+    {
+      "file": "026-halo-remediation008-circle4-dca5-independent-failed-attempt001-review.json.gz",
+      "gzip_bytes": 4003,
+      "gzip_sha256": "cf28a727ae65784d86f1b0414d0b99d43ed6ac5061911b97a16eeee0cc56b7b2",
+      "source_bytes": 12001,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-dca5-independent-failed-attempt001-review.json"
+      ],
+      "source_sha256": "db9c1d407c343cb455ef2b4701d9a23630b860d6e27efa659aceb07b650c178e"
+    },
+    {
+      "file": "027-halo-remediation008-circle4-dca5-root-authorization001.json.gz",
+      "gzip_bytes": 1107,
+      "gzip_sha256": "dc1a31ea8b4649970a81344f04ce12e254c63b757632a8bf41c244b85a6d6439",
+      "source_bytes": 2277,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-dca5-root-authorization001.json"
+      ],
+      "source_sha256": "60447c5fd204457d22f045ad3e3c1d887cd28bf9af4d44b67a29ecfe77fa1aad"
+    },
+    {
+      "file": "028-halo-remediation008-circle4-dca5-root-controls001.json.gz",
+      "gzip_bytes": 894,
+      "gzip_sha256": "908ee5cca37ad6a1c10a8772475ec7e6dbc728b91de19632d5faa0998f006a4d",
+      "source_bytes": 1751,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-dca5-root-controls001.json"
+      ],
+      "source_sha256": "a59fb63aef26e099d97aeb5e6abdd2f52c23b03d316807d336c9b63a0ca2f010"
+    },
+    {
+      "file": "030-halo-remediation008-circle4-dca5-root-current27-review001.json.gz",
+      "gzip_bytes": 424,
+      "gzip_sha256": "bace323e18a99e7c401e943959514e14098cba5f12e0ae09f1cb109944d7d3a7",
+      "source_bytes": 802,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-dca5-root-current27-review001.json"
+      ],
+      "source_sha256": "5bfbb29eff462c76410e6758aa58a55ae34ad776e936b90e3d6e73afe0ef10b6"
+    },
+    {
+      "file": "031-halo-remediation008-circle4-dca5-root-source-review001.json.gz",
+      "gzip_bytes": 1077,
+      "gzip_sha256": "9a5a7fe5495c3fcb8e7be55a674b074a31fc97bada1c06f4e06763a891e836cb",
+      "source_bytes": 2407,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-dca5-root-source-review001.json"
+      ],
+      "source_sha256": "d08b9c7086a676d2a4a6d1c93f83a6bb6b843bfef378df0182577bc97031c8a6"
+    },
+    {
+      "file": "032-halo-remediation008-circle4-design002-independent-review001.json.gz",
+      "gzip_bytes": 3396,
+      "gzip_sha256": "9363fe894228df531b5ec881c0cbdd912a1b2ecc469c827d84f483f90450f02e",
+      "source_bytes": 8595,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-design002-independent-review001.json"
+      ],
+      "source_sha256": "7679581f7cb50733d1b1f3262382eee202205f569167a4252d2f6b9786023ad9"
+    },
+    {
+      "file": "033-halo-remediation008-circle4-design002-root-review001.json.gz",
+      "gzip_bytes": 976,
+      "gzip_sha256": "9b87114c34ee6d946f2016e6b667a1b9e417dd84d9fd9676fc103ed36845faca",
+      "source_bytes": 1852,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-design002-root-review001.json"
+      ],
+      "source_sha256": "eba00e2d423370477632ac523bdd68dbae9c07f80287aef5e487998f2e571946"
+    },
+    {
+      "file": "034-halo-remediation008-circle4-diagnostic001-controls.py.gz",
+      "gzip_bytes": 7613,
+      "gzip_sha256": "55076e454b5a4822884516bf332938a1f10f8e731b2c5c0adcfe69eb552f4f97",
+      "source_bytes": 25355,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-diagnostic001-controls.py"
+      ],
+      "source_sha256": "cb6c4dc798e3a080f4ef8834470771a2c76aa9a5c36df2bffeecd71be886aebd"
+    },
+    {
+      "file": "035-halo-remediation008-circle4-diagnostic001-handoff.json.gz",
+      "gzip_bytes": 1069,
+      "gzip_sha256": "db948c000732e02b7243dc3350b358e98a125493f65da96d33965c6ceef3bdf6",
+      "source_bytes": 2225,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-diagnostic001-handoff.json"
+      ],
+      "source_sha256": "90a89ceac8c7cba418a5044807871bbb0c2086da8dcf1e2ca652911220fa3127"
+    },
+    {
+      "file": "036-halo-remediation008-circle4-diagnostic001-independent-source-review-99242323.json.gz",
+      "gzip_bytes": 3435,
+      "gzip_sha256": "1f032aa27fe3af21edd883ad6485decfc3f4032665b7fc9e4c201f15d3b84eb8",
+      "source_bytes": 8867,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-diagnostic001-independent-source-review-99242323.json"
+      ],
+      "source_sha256": "94ccecc670c12919842a2d3fd0460ac28ff3592919bd243dbe821ce68b433730"
+    },
+    {
+      "file": "037-halo-remediation008-circle4-diagnostic001-independent-source-review-dca5.json.gz",
+      "gzip_bytes": 4566,
+      "gzip_sha256": "8b8b64a7c0652fa19cf0bc3c4acaee14baa465735b54a9f91332e77edeb239e0",
+      "source_bytes": 11359,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-diagnostic001-independent-source-review-dca5.json"
+      ],
+      "source_sha256": "6bb6dfc6b0d22f04e35aea37358e612faa7a2dcb1b6703fbd32b98c7267153bd"
+    },
+    {
+      "file": "038-halo-remediation008-circle4-diagnostic001-independent-source-review-eff356-blocked.json.gz",
+      "gzip_bytes": 3325,
+      "gzip_sha256": "14bd1c713f0ad3001a8eeabf5838348debb4ebc533eccec9d90866f7775934ab",
+      "source_bytes": 8989,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-diagnostic001-independent-source-review-eff356-blocked.json"
+      ],
+      "source_sha256": "91565244af6b4a8a91c035cd4d814744271c21a623e55f16db8b3ad76c4c359a"
+    },
+    {
+      "file": "039-halo-remediation008-circle4-diagnostic001-protocol.json.gz",
+      "gzip_bytes": 9125,
+      "gzip_sha256": "123c74bd3c4cb0bcdfaf72c63b540dfce314dfe2258bd412aa3e235b8403a4e8",
+      "source_bytes": 22993,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-diagnostic001-protocol.json"
+      ],
+      "source_sha256": "17b278d1b6c31264a3e3504c06ad82df929ee73e996fdb3f2a2efab7fca43054"
+    },
+    {
+      "file": "040-halo-remediation008-circle4-diagnostic001.py.gz",
+      "gzip_bytes": 9496,
+      "gzip_sha256": "42969765aff042748d0851e8d8884d0858d4c82a8acc984c1be90be0c5adf28c",
+      "source_bytes": 29430,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-diagnostic001.py"
+      ],
+      "source_sha256": "99242323ed53514af65ccbf9b952e8c4fc7ee0ed40a7561c19d395e3068cc7b1"
+    },
+    {
+      "file": "041-halo-remediation008-circle4-extension-key-categories001.json.gz",
+      "gzip_bytes": 453,
+      "gzip_sha256": "e966aa2984b92ecfd2faf7eba8b3d8430435ee3c58c797a8dd673dbbb66fbca7",
+      "source_bytes": 772,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-extension-key-categories001.json"
+      ],
+      "source_sha256": "79b10ffb6c60d019f644042b138e132aba8140484db0eb88b080247ef7f4c5d1"
+    },
+    {
+      "file": "042-halo-remediation008-circle4-diagnostic001-controls.py.gz",
+      "gzip_bytes": 5559,
+      "gzip_sha256": "894db103403db7e1904619b63a4f109854780905dccb4e98195255c2dcb305f5",
+      "source_bytes": 15939,
+      "source_categories": [
+        "preserved_identity_phase_source_or_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-preserved-9f4f-draft/halo-remediation008-circle4-diagnostic001-controls.py"
+      ],
+      "source_sha256": "8750a692c44807632939f81ac8e1bc74e35394a79bfc98d7e630fde528db86c9"
+    },
+    {
+      "file": "043-halo-remediation008-circle4-diagnostic001-handoff.json.gz",
+      "gzip_bytes": 531,
+      "gzip_sha256": "cb96bc383b3f68b6d67a9986404263152b0ee7c5318e331f61143a1f00ba424f",
+      "source_bytes": 1004,
+      "source_categories": [
+        "preserved_identity_phase_source_or_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-preserved-9f4f-draft/halo-remediation008-circle4-diagnostic001-handoff.json"
+      ],
+      "source_sha256": "b82760cf119c686c2fe73566d4ea02252b14c54b6cf00fce714e42e7c86dc8a5"
+    },
+    {
+      "file": "044-halo-remediation008-circle4-diagnostic001-protocol.json.gz",
+      "gzip_bytes": 4576,
+      "gzip_sha256": "231cb8550bee1020a2d02390150979dacd6f3f29e15e8fe9ca8ec399f798e50d",
+      "source_bytes": 10249,
+      "source_categories": [
+        "preserved_identity_phase_source_or_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-preserved-9f4f-draft/halo-remediation008-circle4-diagnostic001-protocol.json"
+      ],
+      "source_sha256": "3c3dea25a7f66528d055c5fc87b241bbf38db8b4cacb741da92ec38f41e5b090"
+    },
+    {
+      "file": "045-halo-remediation008-circle4-diagnostic001.py.gz",
+      "gzip_bytes": 7795,
+      "gzip_sha256": "d876d49607ae0873b0bb6db2e9f462c0dd504bf3245b8697fa8721109e9721ab",
+      "source_bytes": 23360,
+      "source_categories": [
+        "preserved_identity_phase_source_or_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-preserved-9f4f-draft/halo-remediation008-circle4-diagnostic001.py"
+      ],
+      "source_sha256": "9f4f146f972c7475f29c519b91490538b7d79017aa982a0b5ff4c4119af08c5e"
+    },
+    {
+      "file": "046-index.json.gz",
+      "gzip_bytes": 446,
+      "gzip_sha256": "2f5fe4e89d3589cfa410b7af3826003b0962f26d8315e4dff2e578eac92b2ff0",
+      "source_bytes": 1442,
+      "source_categories": [
+        "preserved_identity_phase_source_or_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-preserved-9f4f-draft/index.json"
+      ],
+      "source_sha256": "9ecc7f809ccfda4b7aa78cc683d5b35b4e6e0b659e84644f1d01fa50b1d4bf88"
+    },
+    {
+      "file": "047-halo-remediation008-circle4-bootstrap-delta001.diff.gz",
+      "gzip_bytes": 7297,
+      "gzip_sha256": "5e537225e529364cfb3a0200ee8628c0d0e7af12a65e8d99cd0fab8aebc90d62",
+      "source_bytes": 24679,
+      "source_categories": [
+        "preserved_identity_phase_source_or_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-preserved-dca5-driver-assertion/halo-remediation008-circle4-bootstrap-delta001.diff"
+      ],
+      "source_sha256": "8892a8a4a5d277e96c579c8cf1962bdd2bb3673b2acd41271bd99a93a5f9fa13"
+    },
+    {
+      "file": "048-halo-remediation008-circle4-diagnostic001-controls.py.gz",
+      "gzip_bytes": 6912,
+      "gzip_sha256": "ef22f00d0edf696107d5cdd3dd9a56beed0fa7019cc803b2ca4fd609c3dbc5d7",
+      "source_bytes": 21808,
+      "source_categories": [
+        "preserved_identity_phase_source_or_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-preserved-dca5-driver-assertion/halo-remediation008-circle4-diagnostic001-controls.py"
+      ],
+      "source_sha256": "d2f196d2fc2c5ba7260fd7af8eeaa6fd5e89a76f5798bdd0af45d3fbf1ab99d8"
+    },
+    {
+      "file": "049-halo-remediation008-circle4-diagnostic001-handoff.json.gz",
+      "gzip_bytes": 838,
+      "gzip_sha256": "55421f5b89c7dbe8ece1d58412a57bd2ea1b8b56ac8207b021c38ee31ba2a041",
+      "source_bytes": 1669,
+      "source_categories": [
+        "preserved_identity_phase_source_or_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-preserved-dca5-driver-assertion/halo-remediation008-circle4-diagnostic001-handoff.json"
+      ],
+      "source_sha256": "d5754de74bc90ce95827622cc70014d8e86d62c4f54131aee7e87c538ffd1c9e"
+    },
+    {
+      "file": "050-halo-remediation008-circle4-diagnostic001-protocol.json.gz",
+      "gzip_bytes": 7328,
+      "gzip_sha256": "63374ae5f23eeefe67b875323515e60630c3c3b18a632408b8c3fa2dd3c06b06",
+      "source_bytes": 17490,
+      "source_categories": [
+        "preserved_identity_phase_source_or_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-preserved-dca5-driver-assertion/halo-remediation008-circle4-diagnostic001-protocol.json"
+      ],
+      "source_sha256": "e4be73d053ca278dc8a93f5f1f402251d0c20da8fdfd26e95efa5f43938e8099"
+    },
+    {
+      "file": "051-halo-remediation008-circle4-diagnostic001.py.gz",
+      "gzip_bytes": 9260,
+      "gzip_sha256": "7ff1fda7eb0d098de26fe9c72e78350e8b61c223f232b5ac52aefa1440b8ca0d",
+      "source_bytes": 28690,
+      "source_categories": [
+        "preserved_identity_phase_source_or_count_metadata",
+        "preserved_identity_phase_source_or_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-preserved-dca5-driver-assertion/halo-remediation008-circle4-diagnostic001.py",
+        "/tmp/halo-remediation008-circle4-preserved-dca5-startup-section-stop/halo-remediation008-circle4-diagnostic001.py"
+      ],
+      "source_sha256": "dca5c85a4fe68cdf65338a5d899a19d312f5b3aac7564156436c54efee1fb00d"
+    },
+    {
+      "file": "052-index.json.gz",
+      "gzip_bytes": 564,
+      "gzip_sha256": "b82033d42a58051198a2dc4eaff6f4a0d009c0c7329616b2e86dbeff87281795",
+      "source_bytes": 1912,
+      "source_categories": [
+        "preserved_identity_phase_source_or_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-preserved-dca5-driver-assertion/index.json"
+      ],
+      "source_sha256": "a55d928bc0c030f73a851d4df39e4f09919068abe73bf2bd9f5ddaa711a3b3ee"
+    },
+    {
+      "file": "055-halo-remediation008-circle4-diagnostic001-controls.py.gz",
+      "gzip_bytes": 6915,
+      "gzip_sha256": "93d320039da4a000b89c08399943fa3d91153d88cc023feab1b024940731ed9b",
+      "source_bytes": 21807,
+      "source_categories": [
+        "preserved_identity_phase_source_or_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-preserved-dca5-startup-section-stop/halo-remediation008-circle4-diagnostic001-controls.py"
+      ],
+      "source_sha256": "194a89eaa0d7fdf17c4a6f01cd57d12bc691d59dc108721507f97ce849b223e4"
+    },
+    {
+      "file": "056-halo-remediation008-circle4-diagnostic001-handoff.json.gz",
+      "gzip_bytes": 931,
+      "gzip_sha256": "3dd6aca2c7c7f7a90d94ce28fa918a1b2987de9bc900582a0d163f2f0012718a",
+      "source_bytes": 1888,
+      "source_categories": [
+        "preserved_identity_phase_source_or_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-preserved-dca5-startup-section-stop/halo-remediation008-circle4-diagnostic001-handoff.json"
+      ],
+      "source_sha256": "de989fa3e78da9cf7d428a5bcb11c1d00d80db37d83bcb2cd0cb9e30601beb4f"
+    },
+    {
+      "file": "057-halo-remediation008-circle4-diagnostic001-protocol.json.gz",
+      "gzip_bytes": 7592,
+      "gzip_sha256": "174c8231977c3615fdaf68162af25b2d9db8df563c680ac289637a65a11c8458",
+      "source_bytes": 18244,
+      "source_categories": [
+        "preserved_identity_phase_source_or_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-preserved-dca5-startup-section-stop/halo-remediation008-circle4-diagnostic001-protocol.json"
+      ],
+      "source_sha256": "50606714715e63c5301c272e9252374b30ae484b557a31f827ade83406ef2bc9"
+    },
+    {
+      "file": "059-index.json.gz",
+      "gzip_bytes": 606,
+      "gzip_sha256": "1cfc838434a49abe15a1da0fefd9024dfe6cda2bdbfb90ad3828b6e43583bcb4",
+      "source_bytes": 2243,
+      "source_categories": [
+        "preserved_identity_phase_source_or_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-preserved-dca5-startup-section-stop/index.json"
+      ],
+      "source_sha256": "f6afe725c2ebb88df1715b75d20288c870b85ebee9ee8ed120cc32ac07ffcb88"
+    },
+    {
+      "file": "060-halo-remediation008-circle4-diagnostic001-controls.py.gz",
+      "gzip_bytes": 5916,
+      "gzip_sha256": "1abc58771f7b4dbe367f5f05c8c6976d235463e7b72a0ecb36a0f9b400709b01",
+      "source_bytes": 17244,
+      "source_categories": [
+        "preserved_identity_phase_source_or_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-preserved-eff356-bootstrap-blockers/halo-remediation008-circle4-diagnostic001-controls.py"
+      ],
+      "source_sha256": "2555542ee83cf159c25171a765f3ba092d9e776d41a86599a0729fccd5593efb"
+    },
+    {
+      "file": "061-halo-remediation008-circle4-diagnostic001-handoff.json.gz",
+      "gzip_bytes": 647,
+      "gzip_sha256": "2193d313214e94eb629a248aee50a03f3068069250103baf3444b484bcdd22b7",
+      "source_bytes": 1214,
+      "source_categories": [
+        "preserved_identity_phase_source_or_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-preserved-eff356-bootstrap-blockers/halo-remediation008-circle4-diagnostic001-handoff.json"
+      ],
+      "source_sha256": "4a56f3cdbe8669d489f26c7da6c679ecc00f77aacf828ea879ab50aab0611edc"
+    },
+    {
+      "file": "062-halo-remediation008-circle4-diagnostic001-protocol.json.gz",
+      "gzip_bytes": 5199,
+      "gzip_sha256": "619692b2f505191bd21002bb6938afc67d67389e307f243acbc2fa782f547766",
+      "source_bytes": 11760,
+      "source_categories": [
+        "preserved_identity_phase_source_or_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-preserved-eff356-bootstrap-blockers/halo-remediation008-circle4-diagnostic001-protocol.json"
+      ],
+      "source_sha256": "a53be8886fe1489fa600db70029c5bea0962c6468809c843602202946316e3fe"
+    },
+    {
+      "file": "063-halo-remediation008-circle4-diagnostic001.py.gz",
+      "gzip_bytes": 7953,
+      "gzip_sha256": "b4080c096c0a86fa5b3327f43a42d7d88af294c3e1537be66b5f82ede9c1fcc5",
+      "source_bytes": 23721,
+      "source_categories": [
+        "preserved_identity_phase_source_or_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-preserved-eff356-bootstrap-blockers/halo-remediation008-circle4-diagnostic001.py"
+      ],
+      "source_sha256": "eff3566620f1fe141c55c565d0ac768bcf8c7b416718aa7d2b95c8d669d3c3be"
+    },
+    {
+      "file": "064-halo-remediation008-circle4-source001-root-initial-review.json.gz",
+      "gzip_bytes": 930,
+      "gzip_sha256": "238860035f3f3998a985b0e629edb82806551fe265fb94341710dd605d60b513",
+      "source_bytes": 1830,
+      "source_categories": [
+        "preserved_identity_phase_source_or_count_metadata",
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-preserved-eff356-bootstrap-blockers/halo-remediation008-circle4-source001-root-initial-review.json",
+        "/tmp/halo-remediation008-circle4-source001-root-initial-review.json"
+      ],
+      "source_sha256": "74cec2780c09947b2dfd556d547fa174e31f1aad771bf098f29eaf64d25681be"
+    },
+    {
+      "file": "065-index.json.gz",
+      "gzip_bytes": 568,
+      "gzip_sha256": "337200703852d19df9f4ee1031fd7d3eca95a07ac6f4eb1e5815bfb755f52a8e",
+      "source_bytes": 1940,
+      "source_categories": [
+        "preserved_identity_phase_source_or_count_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-preserved-eff356-bootstrap-blockers/index.json"
+      ],
+      "source_sha256": "ea71ebd160bd2bd161198d042180bb5997babf5b1530c5b4dd212cebb07177f7"
+    },
+    {
+      "file": "067-halo-remediation008-circle4-worktreeconfig-absence-proposal001.json.gz",
+      "gzip_bytes": 2737,
+      "gzip_sha256": "21b31ac25c863e7793bb2da7f8e5d55a091cadf7f19cd8ce609038e38b6d98d9",
+      "source_bytes": 6057,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-worktreeconfig-absence-proposal001.json"
+      ],
+      "source_sha256": "a905f7277741d67d5fc5c3466a765a654af76917a3c1185065f18077ef1f8e51"
+    },
+    {
+      "file": "068-halo-remediation008-circle4-worktreeconfig-boundary001-independent-review.json.gz",
+      "gzip_bytes": 1865,
+      "gzip_sha256": "fdb62799a809e318e3135544dabb19ef299d65554a21b525f58219d87699cbd6",
+      "source_bytes": 4038,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-worktreeconfig-boundary001-independent-review.json"
+      ],
+      "source_sha256": "fc722100ba2c78baba9819f0997899989d8a160821b766b3652502096d69ba2d"
+    },
+    {
+      "file": "069-halo-remediation008-circle4-worktreeconfig-delta001.diff.gz",
+      "gzip_bytes": 2836,
+      "gzip_sha256": "443e635c0f40a180275bc8db5807a431516fe4af953f4dcae1c510321cc7c237",
+      "source_bytes": 8517,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-worktreeconfig-delta001.diff"
+      ],
+      "source_sha256": "7874929d807bdc4870685e102ae14c923b37166da7c9c57195ff07303a62b2d5"
+    },
+    {
+      "file": "070-halo-remediation008-circle4-worktreeconfig-proposal001-independent-review.json.gz",
+      "gzip_bytes": 1519,
+      "gzip_sha256": "dfcfe4a324cf674ba6778142700e3939e3c89b46cf7694336db2f8f013a83fad",
+      "source_bytes": 3471,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-worktreeconfig-proposal001-independent-review.json"
+      ],
+      "source_sha256": "18edbdfc92b4fada7bab2242703f15a6c35ec79f0562565e8077311364fcc2aa"
+    },
+    {
+      "file": "071-halo-remediation008-circle4-worktreeconfig-proposal001-root-review.json.gz",
+      "gzip_bytes": 818,
+      "gzip_sha256": "5a6a153beaffded6ec45c0e7e3a1cb8ac9e30b102b1360a07c6a182dab9217fc",
+      "source_bytes": 1459,
+      "source_categories": [
+        "identity_phase_source_or_count_metadata_pending_archive_review"
+      ],
+      "source_paths": [
+        "/tmp/halo-remediation008-circle4-worktreeconfig-proposal001-root-review.json"
+      ],
+      "source_sha256": "6ee4e34321deb344a9d94ca66d1b012bf80f6f4d3a44cb2d6c818feb4614b8d0"
+    },
+    {
+      "file": "072-halo-selected-memory-evidence-audit001.json.gz",
+      "gzip_bytes": 4442,
+      "gzip_sha256": "f1686907d2433152b7ed741014203207025a4437ca69336b4e1798d69285c9de",
+      "source_bytes": 11638,
+      "source_categories": [
+        "memory_scope_requirement_or_signed_checkpoint_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-selected-memory-evidence-audit001.json"
+      ],
+      "source_sha256": "4b33d2ca76c86dcfd3771c88751ba070ca899ce4c65f627f4ca357eb26beadf1"
+    },
+    {
+      "file": "073-halo-selected-memory-evidence-root-review001.json.gz",
+      "gzip_bytes": 497,
+      "gzip_sha256": "1218d54cba320d62a37a077131f57d1272ecf04ca2cd79b05b56d249386e0d03",
+      "source_bytes": 815,
+      "source_categories": [
+        "memory_scope_requirement_or_signed_checkpoint_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-selected-memory-evidence-root-review001.json"
+      ],
+      "source_sha256": "0bba994866cb475065701eaf600681e4854a7051f530f5e619d96699f5fd8ad2"
+    },
+    {
+      "file": "074-halo-trajectory-requirement-distinction001.json.gz",
+      "gzip_bytes": 640,
+      "gzip_sha256": "4ed0b030a788c502867a21ecc73990f77b455bef10e1816e1366cf01d4ca3c6f",
+      "source_bytes": 1155,
+      "source_categories": [
+        "memory_scope_requirement_or_signed_checkpoint_metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-trajectory-requirement-distinction001.json"
+      ],
+      "source_sha256": "d04152a6f802def48fed3dfb9cc55abdceea8dd6ed6edf13e3aca2b8ec26e36f"
+    }
+  ],
+  "limits": [
+    "Identity evidence reports8 local commit members and6 public-base members but all occurrence/context remains unresolved",
+    "Constructor/membership outputs are source-bound runtime results, not independent private-value replay",
+    "One actual startup failure is preserved with exact empty JSON stdout approval; no failure is reclassified as success",
+    "Memory savings remain unmeasured and optional trajectory omission remains only a final-review fallback",
+    "Existing builder cbaf44bd and count policy bd27843f are unchanged; no generic finding-field exceptions",
+    "Source plan is copied adjacent after independent review, not recursively included"
+  ],
+  "run_id": "trajectory008-circle-identity-and-startup-001",
+  "schema": 1,
+  "scope": "Frozen source/count metadata for the completed current008 Circle-v1 whole-unit/local-Git diagnostic, its source reviews, fabricated controls, preserved startup failure, narrow config correction and independent actual audits. Includes selected-memory and trajectory-requirement scope reviews.",
+  "source_plan_sha256": "72ff43e065047d8a178f9944f44df0bfc5ac07dedacb498c42a29acaf67ea19f",
+  "status": "completed_identity_findings_unresolved_failed_startup_preserved",
+  "totals": {
+    "gzip_bytes": 213102,
+    "payloads": 68,
+    "source_aliases": 75,
+    "unique_source_bytes": 623815
+  },
+  "verification": {
+    "all_count_approval_inputs_consumed": true,
+    "exact_count_approval_rows": 0,
+    "exact_empty_json_paths": [
+      "/tmp/halo-remediation008-circle4-dca5-console001.json"
+    ],
+    "gzip_filename": "",
+    "gzip_mtime": 0,
+    "known_fabricated_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    },
+    "known_public_scope_key_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    },
+    "source_aliases_exact": true,
+    "targeted_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    },
+    "unexpected_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    }
+  }
+}

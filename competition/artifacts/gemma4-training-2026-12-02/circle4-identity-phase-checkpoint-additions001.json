@@ -1,0 +1,28 @@
+{
+  "additional_bytes": 11949,
+  "additional_copies": [
+    {
+      "bytes": 2789,
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/circle4-identity-archive-root-actual-review001.json",
+      "sha256": "d2a5ba12d8e54acad67ae879b722f22cfc79ae531c29648416bc832b0ac050ad"
+    },
+    {
+      "bytes": 7960,
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/circle4-identity-archive-independent-actual-review001.json",
+      "sha256": "756490022cee5c3bb31d670ed99de16dedecb6c85d1e156a0f28db9ab3c8ebc2"
+    },
+    {
+      "bytes": 1200,
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-record-count-correction001.json",
+      "sha256": "3da4e6c09bdb23dd9de739de2c211e60b8e2e518070309a669a97329065f32c6"
+    }
+  ],
+  "limits": [
+    "Count correction changes prose only; immutable earlier reviews preserved",
+    "This sidecar copy check is root-only; archive and original8 adjacency passed independent byte audit",
+    "No native or finding payload, implementation/runtime approval or release claim"
+  ],
+  "prior_archive_and_eight_adjacent_bytes": 311761,
+  "runtime_or_source_table_changes": false,
+  "status": "root_identity_phase_review_and_count_correction_sidecars_verified"
+}

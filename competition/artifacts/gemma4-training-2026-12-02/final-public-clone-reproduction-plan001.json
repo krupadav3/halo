@@ -1,0 +1,135 @@
+{
+  "schema": "halo_final_clean_public_clone_reproduction_plan_001",
+  "status": "concrete_source_only_plan_no_implementation_or_runtime_action",
+  "objective": "Close the required final clean-public-fork-clone baseline/candidate command rehearsal using the existing audited CPU16 cold-four orchestration. This does not remeasure the five-repeat score or add a memory claim.",
+  "reviewed_reuse_sources": [
+    {
+      "path": "/tmp/halo-stable-cold-four-001-prepared/payload/controller.py",
+      "bytes": 19901,
+      "sha256": "e0026865eea7363db2a3ee363e1a842018800d39bbc9c057620c1c702a8a46d7"
+    },
+    {
+      "path": "/tmp/halo-stable-cold-four-001-prepared/payload/worker.py",
+      "bytes": 26609,
+      "sha256": "c49bf0b88a2706da9bf49c826d6b872f6c8d8b8d8c4b2c88c09c04377439f4ba"
+    },
+    {
+      "path": "/tmp/halo-stronger-reproduction-next-step001.json",
+      "bytes": 13964,
+      "sha256": "ed6c15645cb2896478cfbd472e15fd35bb774d1885711189a0b3dc80550581d7"
+    },
+    {
+      "path": "/tmp/halo-stable-cold-four001-independent-audit.json",
+      "bytes": 8918,
+      "sha256": "c335f28710d18b92d8aab498b2802b2462c49e762d46a70d342d5ba53b7cd0ab"
+    },
+    {
+      "path": "/tmp/halo-selected-memory-evidence-audit001.json",
+      "bytes": 11638,
+      "sha256": "4b33d2ca76c86dcfd3771c88751ba070ca899ce4c65f627f4ca357eb26beadf1"
+    }
+  ],
+  "owning_rule_and_reference_doc_read_snapshot_pins": [
+    {
+      "path": "/Users/suryasure/projects/halo-private/AGENTS.md",
+      "bytes": 28327,
+      "sha256": "282725bfad308662ac863cba7ec71dd1735dd7a7e5dd771d7972af8195cdcab9"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/agent-docs/optimization/reference-benchmarks.md",
+      "bytes": 56470,
+      "sha256": "08801e4c86f0c113d0ad76446c15ca9f18a4d51985f38bde0bdc8ba0cb2e49d5"
+    }
+  ],
+  "frozen_inputs_to_resolve_later": {
+    "assumed_public_url": "https://github.com/krupadav3/halo.git",
+    "public_url_state": "Expected lead-owned name only; existence, visibility, direct official parent and App state are UNVERIFIED assumptions, not observations.",
+    "official_parent": "whitecircle/halo",
+    "public_branch": null,
+    "public_candidate_commit": null,
+    "baseline_commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+    "selected_runtime_reference_commit": "21f486dd96fb5ccf833d2f3d27476765192aebb6",
+    "command": "python scripts/benchmarks/reference/compare.py measure gemma4-26b-a4b-data-processing-cpu16",
+    "image": "public.ecr.aws/whitecircle/halo:blackwell-1.3.0",
+    "requested_host": "RTX-PRO-6000, CPU16, RAM32GiB; accelerator hidden from the CPU benchmark",
+    "candidate_rule": "Pin the participant-approved final public branch commit C, never rolling HEAD. Require C runtime/import/dependency/config files to match the measured selected reference; if they differ, this plan is not evidence for the old score."
+  },
+  "preallocation_gates_after_release_decision": [
+    "Participant decides final publication in the release conversation. This plan does not create a fork, push, set final_review, publish a writeup or substitute for the participant reuse/privacy review.",
+    "Read-only verify the actual URL is public and a direct fork whose parent is whitecircle/halo; confirm lead ownership and participant-recorded halo-competition App installation on that public fork. Stop on missing/ambiguous state; do not create or repair it automatically.",
+    "Freeze exact public branch and40-lowercase-hex commit C. Verify anonymous remote advertisement and independently match the intended final private checkpoint/tree and official base ancestry. No private credentials or object bundle may be needed by the worker.",
+    "Produce expected complete base/C tracked Git blob+mode tables and official kit/import-owner hashes locally, plus proof C runtime equals21f486dd across halo/tests/scripts/dependencies/Dockerfiles/Makefile. Freeze only metadata and new controller/worker sources; do not ship candidate code or Git objects as an alternative provenance channel.",
+    "Review the finite NEW controller/worker delta, inert default help, fixed manifest/argv/paths, mocked source-drift/anonymity/partial-run/cleanup negatives and byte transport before root decides the one bounded actual job.",
+    "Refresh current public image/SDK/control-plane compatibility, resource prices, declared remaining authorized compute allocation and non-runtime cost qualifications before launch. Do not allocate a capability probe or mandate another provider."
+  ],
+  "minimal_controller_delta_from_e0026865": [
+    "Copy to a new public-clone controller filename/run_id; preserve e002 and its receipts unchanged. Replace fixed historical HEAD/VALIDATED inputs with frozen C and measured-reference21f486dd metadata.",
+    "Remove --bundle/--bundle-sha256, bundle list-heads/verify, bundle_ref and candidate.bundle copying/mounting. Prepared payload becomes exactly controller.py,worker.py,source-manifest.json; payload hashes cover the two sources and the manifest has a separate external whole-byte pin.",
+    "Add fixed anonymous public URL, branch, candidate commit, official-parent/App verification-receipt pins, source-tree inventories and kit hashes to the manifest. Refuse unresolved placeholders or a changed public commit; no implicit fetch of whatever is newest.",
+    "Keep the known one-Sandbox RTX/CPU16/RAM32GiB route, public image, explicit no secrets/OIDC,600s provider timeout,90s creation bound, bounded stdout/stderr capture, poll/terminate/poll cleanup, terminal-state retention and explicit App.stop. Recheck current SDK compatibility before reuse; do not silently substitute runtime/backend.",
+    "Replace private-bundle provenance/result wording with actual anonymous-public-clone provenance. Keep unresolved OCI digest/effective-cgroup/strict-envelope qualifications where still unavailable. Use fixed stage/error labels and bounded logs, never environment/credential dumps.",
+    "Keep persistence under a fresh dedicated run path on mounted scratch/Volume, source/payload/hash receipts before and after allocation, retained artifact verification and host copy-out. Root alone decides any later manifest/document update after actual audit."
+  ],
+  "minimal_worker_delta_from_c49bf0": [
+    "Retain the subreaper, supervisor/process-identity cleanup, GPU idle/ECC/driver admission, exact CPU affinity and RAM/disk admission, tracked-file verifier, measurement/digest checks, final reserve and count-only result lifecycle.",
+    "Replace official clone plus private bundle verify/fetch with one bounded anonymous HTTPS clone of the verified public branch, with no checkout, shallow/filter/sparse mode or alternate object source. Use a fresh Git HOME and empty credentials, disable system/global config, prompts, askpass and credential helpers, and discard inherited Git/auth/SSH overrides. No credential helper, token, netrc or private bundle reaches this worker.",
+    "After clone, verify exact origin URL, advertised branch==C, C and B objects, B ancestor of C, expected complete blob/mode inventories, unchanged official kit/import owners and C runtime identity against21f486dd. No source mutation, dependency installation or kit edits to make the command pass.",
+    "Create four detached worktrees from this same fresh public clone in frozen base-1/head-1/head-2/base-2 order. Each invocation gets its own initially empty HOME/XDG/HF/cache/REF_ROOT/HALO_DATA_ROOT/TMPDIR and nonexistent token file. Hide CUDA, disable implicit Hub token use and run the unchanged bare command through python.",
+    "All data/tokenizer fetches remain public with the stock pinned row/revisions. Refuse authentication/gating or unreviewed input changes instead of inserting tokens or substituting data. Outputs stay outside repository trees.",
+    "Verify every tree before/after each invocation and at finalization. Keep source/config/kit/version/affinity/workload/input/tokenizer/canonical output identity checks, all87 block digests and exact REFERENCE_RESULT/measure/recording/launch agreement. Keep all four invocations, including slower ones and failures.",
+    "Persist both source provenance and ordinary five retained files per invocation:measure.json,recording.json,launch.json,config.yaml,launch.log, plus supervision/stdout/stderr/health/source manifests and artifact hashes. No dataset/model/cache bodies in the host evidence packet.",
+    "Require all four actual commands and complete final source/lifecycle checks. Keep writable root/interpreter/shared IPC as explicit coverage limits; only public-clone provenance changes in this rehearsal."
+  ],
+  "bounded_job_and_cost_plan": {
+    "actual_allocations_planned": 1,
+    "automatic_retries": 0,
+    "sandbox_seconds": 600,
+    "worker_seconds": 550,
+    "per_bare_command_seconds": 120,
+    "finalization_reserve_seconds": 60,
+    "create_seconds": 90,
+    "prior_observations_only": {
+      "four_command_seconds": 283.408095595,
+      "slowest_command_seconds": 76.746876566,
+      "worker_seconds": 335.007183948,
+      "earlier_cold002_slowest_seconds": 87.832691974
+    },
+    "budget_meaning": "The observed margin motivates a single600s rehearsal; public clone/download/setup duration is unmeasured. Budget guards may yield an honest incomplete run. No extrapolated completion is reported as a measurement.",
+    "planning_runtime_ceiling_usd": 1.5,
+    "historic_rate_estimate_usd": 1.071696,
+    "historic_rate_basis_date": "2026-12-03",
+    "historic_rates_per_second": {
+      "gpu": 0.000942,
+      "cpu_core": 3.942e-05,
+      "ram_gib": 6.67e-06
+    },
+    "rate_source": "https://modal.com/pricing",
+    "cost_qualification": "Historical arithmetic only, not a current quote or enforced account billing cap. Refresh rates and600s full-resource estimate before launch; require it within the declared planning ceiling and available authorized allocation.",
+    "extras": "Image import/provisioning, retained storage and metadata egress are outside that runtime estimate and require a separate explicit bounded estimate before launch. No apt/pip install, named image publication or new helper build is planned. Stop if extras or creation state cannot be bounded; do not call the runtime ceiling an all-in invoice.",
+    "official_time_budget": "Retain observed whole job/worker/each CLI clocks and require the actual required command executions within the30-minute rule. A600s timeout is a limit, not proof of success."
+  },
+  "meaningful_stop_conditions": [
+    "Public release decision absent; URL/private/direct-parent/App/branch/C verification fails; anonymous clone needs credentials or advertised C changes.",
+    "Candidate runtime differs from selected21f, base/kit/import owners/config/data/digests differ, tree dirty or any expected tracked/untracked file identity changes.",
+    "Wrong host/CPU affinity/image packages; GPU active/error gate fails; insufficient disk/RAM or current budget/extras cannot be justified.",
+    "Any clone/stage/command/deadline/transport cap fails, fewer than four actual commands finish, remaining full-command+finalization reserve is insufficient, or any process/sandbox terminal state is unknown.",
+    "Canonical outputs or all87 digests disagree; artifacts are absent/corrupt, final source verification fails, retention fails or cleanup leaves a tracked descendant. Preserve failure metadata and stop; no automatic repeat or score/manifest rewriting."
+  ],
+  "result_scope": {
+    "would_establish": "A token-free unchanged command actually works from the final public code on base and candidate, with cold per-invocation roots, expected outputs and bounded lifecycle on the selected eligible host.",
+    "would_not_establish": [
+      "A new five-repeat throughput result",
+      "A baseline/candidate RAM or GPU-memory improvement",
+      "Read-only-root/tmpfs/private-IPC or complete cgroup isolation",
+      "A privacy/reuse/publication/final_review approval"
+    ],
+    "optional_strict_envelope": "Unverified and deferred by root decision. No VM Docker/bubblewrap experiment, provider migration or invented submission blocker is added."
+  },
+  "actions_taken": {
+    "source_and_existing_receipt_review_only": true,
+    "implementation_source_edits_or_imports": false,
+    "provider_queries_allocations_builds_installs_or_benchmarks": false,
+    "Git_mutations_public_fork_creation_push_or_publication": false
+  },
+  "priority": "Pause this planning stream for the frozen joint context executable review when root forwards it."
+}

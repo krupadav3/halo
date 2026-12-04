@@ -1,0 +1,209 @@
+{
+  "allowed_metadata": {
+    "aggregate": "All9 file/all3 carrier count rows including zeros, all8 unit coverage entries, record/doc counts, selector availability/protected/unknown counts, approved scan/process counts, current catalog-count/stability booleans and existing input/source/proof pins.",
+    "not_unique": "Equal unit values remain separate emission links. Decoded/canonical counts and repeated-unit counts are not unique physical occurrences, identifiers or secrets. No unit equality groups, subject fingerprints or catalog/OID/ref listing.",
+    "occurrence_rows": [
+      "new_unit_emission_ordinal",
+      "fixed_file_id",
+      "record_or_document_ordinal_route",
+      "node_kind_id",
+      "view_id",
+      "fixed_public_slot_id",
+      "mapper008_selected_boolean",
+      "protected_boolean",
+      "left_boundary_id",
+      "right_boundary_id",
+      "count"
+    ],
+    "unit_summaries": [
+      "current strict constructor/evaluated/local/public booleans from SAME callback",
+      "current reported file/line/detector/validated decoder metadata",
+      "matched rows and decoded/canonical/numeric counts",
+      "zero_match flag",
+      "context_unresolved always true"
+    ]
+  },
+  "ascii_boundary_bins": {
+    "categories": {
+      "0": "view edge",
+      "1": "ASCII hexadecimal digit0-9/a-f/A-F",
+      "2": "other ASCII identifier letterG-Z/g-z or underscore",
+      "3": "other ASCII character, including punctuation/whitespace",
+      "4": "non-ASCII character"
+    },
+    "limits": "Affixed hex/identifier and non-ASCII neighbors stay explicit. Edge/separator bins do not prove a standalone Git identifier or benign credential context; punctuation can belong to a larger credential. Canonical-view bins describe its encoded representation, not repaired decoded/source coordinates.",
+    "rule": "For each exact full40character occurrence, examine only immediately adjacent characters in that SAME searched view in RAM. Persist only left/right fixed IDs and an aggregate count per leaf/unit/view/bin. Match offsets and character values never persist."
+  },
+  "author_actions": {
+    "implemented_or_imported": false,
+    "ran_controls_Git_scanner_or_copy": false,
+    "read_actual_candidate_or_native_sidecar_manifest_bodies": false,
+    "read_approved_source_and_count_metadata_only": true
+  },
+  "authorization": "Design only. Root reviews scope before authoring; root and peer review frozen executable/controls and fabricated results before any single actual joint attempt. No implementation, imports, actual findings/native bodies/Git reads, scanner, copy, policy or release is authorized now.",
+  "bounds": {
+    "canonical_view_bytes_per_record_max": 33554432,
+    "deadline_checks": "Every record/major helper and at most4096nodes or occurrences between checks. All bounds checked before increment/append; no truncation or skipped component is called complete.",
+    "depth_max": 128,
+    "final_receipt_bytes_max": 8388608,
+    "git_command_max_seconds": 10,
+    "leaves_per_record_max": 200000,
+    "memory_qualification": "One bounded JSON parse plus canonical work and fixed RAM units/metadata; Python object/encoder overhead is not a measured peak-memory claim.",
+    "occurrence_increments_global_max": 100000,
+    "occurrence_pass_deadline": "No later than total deadline minus20seconds; reserve remaining time for catalog and input/source postchecks. Insufficient budget fails before the next phase.",
+    "occurrence_pass_max_seconds": 40,
+    "occurrence_rows_per_unit_max": 4096,
+    "occurrence_rows_total_max": 32768,
+    "record_or_manifest_bytes_max": 33554432,
+    "records_documents_total_max": 250000,
+    "retained_occurrence_metadata_bytes_max": 4194304,
+    "retained_units_max": 8,
+    "route_tokens_max": 512,
+    "scanner_deadline": "No later than total deadline minus60seconds; retain supervisor internal120second cap.",
+    "scanner_max_seconds": 120,
+    "scratch": "Fresh absolute direct resolved /tmp, dedicated halo-remediation008-circle4-context- prefix compatible with the existing guard, private0700/0600. Exclude all preserved copies001..008, source/evidence and repository/admin paths. No existing stage path reused.",
+    "streamed_input_total_bytes_max": 268435456,
+    "total_seconds": 180,
+    "walker_nodes_per_record_max": 1000000
+  },
+  "completion_and_failure": [
+    "Joint completion requires full8 capture/cohort validation, all9 record/document streams and all required literal views completed under bounds, exact fresh catalog/ref/admin/config postchecks, unchanged source/tools/004/007/008 identities and all arithmetic. Capture and traversal completeness are distinct from whether every unit was found or typed.",
+    "Zero matches, unknown/protected/metadata matches and identifier-affixed boundaries remain explicit unresolved outcomes. Attribution completeness is false if any required unit is unmatched or schema/path remains unknown. Even complete/typed/delimited occurrences remain context-unresolved and do not authorize a policy.",
+    "Any operational, cap, parse, callback, postcheck, source, catalog or input failure makes the result incomplete. Use existing ProofCounter.summary(false) to invalidate every persisted constructor/evaluated/local/public flag, plus context_conclusions_valid=false and incomplete/protected context labels. Preserve safe partial counts only; never retain accepted true proof flags under incomplete status.",
+    "Raw-unit collection, record/canonical data, offsets, metadata snapshots, refs and catalogs are cleared on every exit. Raw exception/stderr text never enters telemetry. No automatic rerun; old002 actual and failed001 evidence stay unchanged."
+  ],
+  "composition": [
+    "Compose exact reviewed992 normal-layout/raw-config Bootstrap, CheckedReader, fixed candidate-independent Git commands/environment, Catalog and ProofCounter. Do not call or edit old run, old128 cohort, mapper matching engine or any writer. A new adapter uses exposed helpers and preserves all current4/7/8 endpoint/proof gates; it adds only collection and bounded occurrence traversal.",
+    "Reuse exact offline supervisor200291 and binarycedff/no-verification/no-update/all-results flags, OS network denial, bounded streams/process cleanup. Git retains its exact fixed commands, no lazy fetch/replacements and public-base constantdb5. No finding-derived value reaches Git/process args, stdin, environment, path or telemetry.",
+    "Reuse b0 native_text_locations as the existing selection observation; reuse477 leaves/canonical_view and slot_labels as bounded pure recipes only. Never call old Locator/run/comparator or inherit their cohort constants. Exact Decimal codec remains authoritative; no broad schema fallback, selector extension or replacement plan.",
+    "Existing constructor proof collapses all nonempty subject material to one full lowercase40hex Raw (RawV2 empty, exact one SecretParts key equal to Raw, exact Version string1 and other reviewed defaults). There is one RAM unit per emission, even when values repeat. No arbitrary component names, new multipart policy or secret deduplication."
+  ],
+  "current_provenance": {
+    "actual002": {
+      "path": "/tmp/halo-remediation008-circle4-002/result.json",
+      "sha256": "3e628a8d5a86da0d4fe53b651f1cdd2f30f0f52dfd71214fdc4036271fc0c2e4"
+    },
+    "comparison": "Require a fresh complete8-emission metadata multiset at these file/line/detector buckets. Ignore stream order and validated decoder-label differences. This gate alone does not prove subject equality; same-current-callback linkage below provides the joint observation.",
+    "current_metadata_cohort": [
+      {
+        "count": 1,
+        "detector_type_id": 4,
+        "file_id": 0,
+        "reported_physical_line": 3734
+      },
+      {
+        "count": 1,
+        "detector_type_id": 4,
+        "file_id": 0,
+        "reported_physical_line": 3736
+      },
+      {
+        "count": 1,
+        "detector_type_id": 4,
+        "file_id": 0,
+        "reported_physical_line": 5047
+      },
+      {
+        "count": 1,
+        "detector_type_id": 4,
+        "file_id": 3,
+        "reported_physical_line": 15757
+      },
+      {
+        "count": 1,
+        "detector_type_id": 4,
+        "file_id": 3,
+        "reported_physical_line": 16400
+      },
+      {
+        "count": 1,
+        "detector_type_id": 4,
+        "file_id": 3,
+        "reported_physical_line": 21010
+      },
+      {
+        "count": 1,
+        "detector_type_id": 4,
+        "file_id": 3,
+        "reported_physical_line": 21159
+      },
+      {
+        "count": 1,
+        "detector_type_id": 4,
+        "file_id": 5,
+        "reported_physical_line": 4968
+      }
+    ],
+    "historical_observation": "Actual002 completed with8 strict-v1/local-commit units,6 approved-public-base members and all context unresolved. These are measured002 metadata only; no future membership quota or credential uniqueness claim.",
+    "manifest008_sha256": "bafb0e9ccdb2ba9bed7eb817c2baaeefc7b7819c1323dac89bdfe3a02ce08767",
+    "peer_audit": {
+      "path": "/tmp/halo-remediation008-circle4-002-independent-actual-review.json",
+      "sha256": "2a47fec7972e207183894f6945ad0f4437e2d4a9519b814c3f9bded284aef0f2"
+    },
+    "root_audit": {
+      "path": "/tmp/halo-remediation008-circle4-992-root-actual002-review.json",
+      "sha256": "bbe2580f351c782f8a095eaa401a3571944faa67c454e0db08aecdd57bcd5d89"
+    }
+  },
+  "fabricated_controls_required": [
+    "Current8 joint callback fixture links constructor/local/public proof and occurrences to the SAME RAM units; reordering/decoder-only variation cannot transfer historical flags. Unsupported tuple/callback/cohort refuses.",
+    "All9 files including zero-count files, native/sidecar/manifest classes, every key/string/numeric view, duplicate units and many/distant cross-record matches, zero-match unit, overlapping occurrences and allowed+protected duplicates.",
+    "Every boundary category on left/right, exact40match versus longer hex/identifier and punctuation/non-ASCII affixes; canonical escaped views remain separate and never become source offsets.",
+    "Exact current ParsedCommand/type and completion slots, generic selected text, private compaction, metadata/key/number and arbitrary lookalike/unknown schema protection; selector preflight limits and no decoder/nestedJSON emulation.",
+    "Each byte/node/depth/route/row/count/deadline cap fails without truncation; malformed/duplicate JSON, finite numeric encoder and canonical-view budgets use exact helpers.",
+    "Post-pass catalog/config/input/source drift clears all identity/context conclusions; proof metadata cannot survive incomplete status as true.",
+    "Candidate/canonical/source/exception canaries never reach Git/process args/environment/paths, stdout/stderr or receipt. Mocked-only first; no real data or Git fixture until separately approved."
+  ],
+  "joint_capture_and_value_lifecycle": [
+    "Before scanner callbacks, build the fresh current local reachable-COMMIT/public-base catalogs with unchanged992 bootstrap/ref/admin/config checks and caps. Catalog contents, refs and private metadata remain RAM-only; counts are observations, never future quotas.",
+    "For each current finding, first invoke unchanged ProofCounter on that exact finding/current Catalog. Only after complete strict-v1 constructor proof retain its Raw in a bounded8-entry RAM collection beside the SAME newly committed emission ordinal. The constructor/member/public booleans and later occurrence rows refer to that exact captured unit, not any prior receipt row.",
+    "If any constructor/unit schema cannot be captured, more than8 callbacks arrive, or capture/cohort/supervisor arithmetic fails, preserve fixed incomplete count metadata and skip the body traversal. Do not run a partial eight-unit attribution or retry.",
+    "No historical per-unit membership flags are copied. Fresh catalog misses are observed false membership and remain unresolved; they do not become acceptance or alter mapping policy. Matching-unit values, positions and all source scalars remain transient and are cleared in finally."
+  ],
+  "objective": "One later joint observation: evaluate strict whole-unit and current catalog membership, retain the SAME8 callback units in RAM, then count every literal occurrence across all9 frozen008 files before final catalog/input/source checks. All contexts remain unresolved.",
+  "one_occurrence_stream": {
+    "all_locations": "The scanner file/line is provenance, not a location constraint. Count cross-file and distant-record matches, allowed/protected duplicates, keys/numbers and sidecar/manifest hits. Never stop at the first match or first protected occurrence. A zero-match unit remains explicit unresolved coverage, not a clean result.",
+    "framing": "Use current accepted nine-file identity table. Parse every complete record in the four native and four sidecar JSONL files with the exact codec and duplicate-key rejection. Verify counts/framing/bytes against accepted identities. Parse manifest once as bounded document0. No source byte offsets/indexes or full-role cache.",
+    "literal_views": "For every unit search every dictionary key and string value in its decoded JSON string and the ONE exact canonical JSON string view encode_json(value)[1:-1]. Search integer/finite-Decimal canonical representations separately. Booleans/null are not numbers. Count all overlapping exact case-sensitive full-unit occurrences. No normalization, prefix/suffix extraction, embedded-JSON decoding, HTML/Unicode/base64 emulation or adjacent-line repair.",
+    "record_memory": "One bounded parsed record/document at a time, plus8 RAM unit strings and bounded metadata. A record may be walked more than once internally for structural preflight/selection; source files are not reread per unit.",
+    "routes": "Fixed file IDs0..8 from current census. JSONL route begins [record,zero_based_record_ordinal]; manifest begins [document,0]. Descendants use only dict/list ordinals and key/value tokens. Never emit private dictionary keys, tags or values. No character/byte spans, subject lengths, snippets or value hashes.",
+    "scope": "Read each fixed008 file sequentially once for occurrence analysis, independent of scanner-reported location. Inherited input-hash and scanner passes are separate; this is not a claim of one total filesystem read."
+  },
+  "pinned_source_recipes": [
+    {
+      "path": "/tmp/halo-remediation008-circle4-diagnostic001.py",
+      "sha256": "99242323ed53514af65ccbf9b952e8c4fc7ee0ed40a7561c19d395e3068cc7b1"
+    },
+    {
+      "path": "/tmp/halo-trajectory-remediation008.py",
+      "sha256": "b0c94061fc3567119d5cda16fb9058ec8edaec234f1e3f9c65613080ae2200c0"
+    },
+    {
+      "path": "/tmp/halo-trajectory-redactor.py",
+      "sha256": "bb2d8c5ebffd6c40738c7ed594da3c0353d96068c1d3d22c8f95448e8037b5fc"
+    },
+    {
+      "path": "/tmp/halo-trajectory-protected-leaves-001.py",
+      "sha256": "4772285af94c279d312998201c17cc850939f96610ca9ffb72b1b8a2ad4bf0b4"
+    },
+    {
+      "path": "/tmp/halo-protected-matched-leaf-diagnostic-plan.json",
+      "sha256": "a6fda330eaf59e20fc9c33911a92d07097049f45455f3a9c94c10b22d53382f6"
+    }
+  ],
+  "retired_scope": [
+    "Old128/118/10 and old matched-leaf ordinals/outcomes",
+    "Reported-record-only locator and indexed per-finding rereads",
+    "No-Git alternative posted in Swarm1245: unexecuted, not selected",
+    "Historical catalog320/203 or constructor/local/public8/8/6 as future quotas",
+    "Any old/new per-unit flag join based only on metadata, stream order or decoder labels"
+  ],
+  "schema": "halo_current008_joint_occurrence_context_design_001",
+  "status": "source_only_design_no_implementation_import_or_execution_authorized",
+  "typed_classification": {
+    "bounded_helpers": "Before selector/classifier invocation, bound structural preflight to8192nodes and1024entries in any container. If unavailable under this precondition, keep generic occurrence traversal and mark selector unavailable/protected. Actual helper/resource errors do not silently drop rows; fixed incomplete result. Generic leaf traversal retains its larger explicit bounds.",
+    "conservative": "All keys, numeric leaves and all sidecar/manifest occurrences remain protected regardless of any other label. Unknown tags/parents/fields or unavailable selectors remain protected. Native compaction.message/internal context stays protected. Same-named fields inside arbitrary nested dictionaries are not promoted.",
+    "native": "For native files only, observe exact b0 selector membership and use fixed public slot labels from477 where applicable. A successfully selected route without a more specific label may use fixed mapper008_native_text; selector/schema uncertainty yields unknown_protected. Labels describe reviewed structural positions, not UI visibility or harmlessness.",
+    "unchanged_policy": "No new selector, mapper acceptance/refusal outcome, JSON argument interpretation, redaction rule, special Git-ID exception or context component exemption. Existing producer visibility qualifications remain; selected text can still contain credentials."
+  }
+}
