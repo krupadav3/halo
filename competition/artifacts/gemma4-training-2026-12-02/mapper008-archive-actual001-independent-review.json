@@ -1,0 +1,169 @@
+{
+  "status": "passed_independent_actual_archive_bytes_aliases_and_four_sidecar_review",
+  "blockers": [],
+  "write_authorization": {
+    "path": "/tmp/halo-mapper008-evidence-write001-root-authorization.json",
+    "bytes": 2369,
+    "sha256": "8805a60dcd5836cb017ac5a2fe5aeb6ee30a912c29030d3edbd0e7f3efa50503"
+  },
+  "builder": {
+    "path": "/tmp/halo-mapper008-evidence-archive001.py",
+    "bytes": 11119,
+    "sha256": "cbaf44bd4dfe94372ee33008bc1f4cedabc54034389347d31bed76ca8d8d0cb1"
+  },
+  "plan": {
+    "path": "/tmp/halo-mapper008-evidence-plan002.json",
+    "bytes": 34132,
+    "sha256": "0001461a6c717c9a47c5d117a52a71db91645b28e3dcde85093965f81d07bdf5"
+  },
+  "index": {
+    "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory-mapper008-and-team-evidence-001/index.json",
+    "bytes": 57318,
+    "sha256": "7d09d6c55ebd5346859fa762ccec82c4e5484b6c9cf3668ac4032e96864523cb"
+  },
+  "accepted_dry_index": {
+    "path": "/tmp/halo-mapper008-archive-dry-001/trajectory-mapper008-and-team-evidence-001/index.json",
+    "bytes": 57318,
+    "sha256": "7d09d6c55ebd5346859fa762ccec82c4e5484b6c9cf3668ac4032e96864523cb"
+  },
+  "accepted_independent_dryrun_review": {
+    "path": "/tmp/halo-mapper008-archive-dry001-independent-review.json",
+    "bytes": 7163,
+    "sha256": "afa7140da49170eda634d69c179d81bd7215cc43a3d9501283fa1a64b92e8c8d"
+  },
+  "writer_console": {
+    "path": "/tmp/halo-mapper008-evidence-write001-console.json",
+    "bytes": 395,
+    "sha256": "f615eea0f94e19ed0b33d667614b5b7fbfce9ccf52057d1d6e2b335f2ca757ac"
+  },
+  "writer_stderr": {
+    "path": "/tmp/halo-mapper008-evidence-write001.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "exact_archive_file_count": 107,
+  "gzip_payload_count": 106,
+  "source_alias_count": 126,
+  "unique_raw_bytes": 931649,
+  "gzip_bytes": 255119,
+  "index_bytes": 57318,
+  "archive_folder_bytes": 312437,
+  "all_gzip_headers_hashes_sizes_decompressions_deterministic_recompressions_exact": true,
+  "all126_source_alias_bytes_categories_pins_exact": true,
+  "all_source_pins_rechecked_after_audit": true,
+  "private_archive_modes_owner_regular_single_links_exact": true,
+  "JSON_aliases_guarded": 84,
+  "exact_numeric_approval_rows": 7,
+  "approved_integer_label_fields": 14,
+  "all_numeric_approval_targets_used": true,
+  "exact_empty_JSON_paths": [
+    "/tmp/halo-mapper008-initial-controls001.json",
+    "/tmp/halo-mapper008-preserved-1dbd4a48-stability-blocker/halo-mapper008-initial-controls001.json"
+  ],
+  "literal_header_exception_source_SHA_counts": {
+    "2aafdcb7bc976afeb411db559875bdec3956e97122ea620161c26d6b0c9a3599": 1,
+    "a7a0c9e2881716483c9f88e3819e00ab6e2f603d5d71d46a662099ca37fd47fa": 1,
+    "cbaf44bd4dfe94372ee33008bc1f4cedabc54034389347d31bed76ca8d8d0cb1": 1
+  },
+  "one_immutable_Boolean_provenance_key_match_verified": true,
+  "targeted_pattern_counts": {
+    "modal": 0,
+    "baseten": 0,
+    "hf": 0,
+    "openai": 0,
+    "github": 0,
+    "aws_access_id": 0,
+    "pem_private_key": 3,
+    "bearer_value": 0,
+    "swarm_or_jwt": 1
+  },
+  "known_fabricated_pattern_counts": {
+    "modal": 0,
+    "baseten": 0,
+    "hf": 0,
+    "openai": 0,
+    "github": 0,
+    "aws_access_id": 0,
+    "pem_private_key": 3,
+    "bearer_value": 0,
+    "swarm_or_jwt": 0
+  },
+  "known_public_key_pattern_counts": {
+    "modal": 0,
+    "baseten": 0,
+    "hf": 0,
+    "openai": 0,
+    "github": 0,
+    "aws_access_id": 0,
+    "pem_private_key": 0,
+    "bearer_value": 0,
+    "swarm_or_jwt": 1
+  },
+  "unexpected_pattern_counts": {
+    "modal": 0,
+    "baseten": 0,
+    "hf": 0,
+    "openai": 0,
+    "github": 0,
+    "aws_access_id": 0,
+    "pem_private_key": 0,
+    "bearer_value": 0,
+    "swarm_or_jwt": 0
+  },
+  "adjacent_sidecars": [
+    {
+      "source": "/tmp/halo-mapper008-evidence-plan002.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/mapper008-evidence-plan002.json",
+      "bytes": 34132,
+      "sha256": "0001461a6c717c9a47c5d117a52a71db91645b28e3dcde85093965f81d07bdf5",
+      "strict_schema_and_finding_key_scope": true,
+      "all_nine_targeted_pattern_counts_zero": true,
+      "historical_unexecuted": false
+    },
+    {
+      "source": "/tmp/halo-mapper008-evidence-plan001.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/mapper008-evidence-plan001-unexecuted.json",
+      "bytes": 33829,
+      "sha256": "ab2dcef017a08ff8cdd5c9e8acf12780f08695333ee7a334d0fbdeb7c8fd7270",
+      "strict_schema_and_finding_key_scope": true,
+      "all_nine_targeted_pattern_counts_zero": true,
+      "historical_unexecuted": true
+    },
+    {
+      "source": "/tmp/halo-mapper008-evidence-inputs001.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/mapper008-evidence-inputs001.json",
+      "bytes": 28324,
+      "sha256": "29d13ef98052246e6f444a3f4f9cf302f7abfd820b27bb3c00f81ce0c34652a2",
+      "strict_schema_and_finding_key_scope": true,
+      "all_nine_targeted_pattern_counts_zero": true,
+      "historical_unexecuted": false
+    },
+    {
+      "source": "/tmp/halo-mapper008-archive-dry001-independent-review.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/mapper008-archive-dry001-independent-review.json",
+      "bytes": 7163,
+      "sha256": "afa7140da49170eda634d69c179d81bd7215cc43a3d9501283fa1a64b92e8c8d",
+      "strict_schema_and_finding_key_scope": true,
+      "all_nine_targeted_pattern_counts_zero": true,
+      "historical_unexecuted": false
+    }
+  ],
+  "adjacent_sidecars_bytes": 103448,
+  "combined_archive_and_four_sidecars_bytes": 415885,
+  "final_plan_sidecar_hash_matches_index_source_plan": true,
+  "historical_plan001_remains_distinct_and_not_executable_authorization": true,
+  "only_export_metadata_read": "Bounded audited008 manifest JSON; no native or sidecar JSONL bodies.",
+  "reviewer_actions": {
+    "archived_code_policy_builder_or_controls_imported_or_executed": false,
+    "scanner_or_provider_called": false,
+    "native_or_sidecar_bodies_read_or_hashed": false,
+    "repository_mutated": false
+  },
+  "limits": [
+    "Actual compressed/source/alias bytes and finite metadata exceptions checked; no independent native per-string matching replay.",
+    "Eight root scan emissions and three teammate Circle emissions remain unresolved. Counts are emissions, not unique secrets; no old-to-new attribution or benignness claim.",
+    "Historical Windows execution and original billing redaction retain teammate-attested limits.",
+    "No secret-free, complete privacy, release readiness or public-release claim.",
+    "This receipt is outside the repository; any later copy of it has a separate byte count and is not included in the415885-byte combined total."
+  ]
+}

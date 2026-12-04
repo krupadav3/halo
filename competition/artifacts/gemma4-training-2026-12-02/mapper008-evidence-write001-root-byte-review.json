@@ -1,0 +1,26 @@
+{
+  "status": "root_actual_archive_and_adjacent_byte_audit_passed",
+  "index_sha256": "7d09d6c55ebd5346859fa762ccec82c4e5484b6c9cf3668ac4032e96864523cb",
+  "payloads": 106,
+  "source_aliases": 126,
+  "all_decompressed_source_bytes_and_aliases_exact": true,
+  "archive_files": 107,
+  "archive_bytes": 312437,
+  "sidecar_files": 4,
+  "sidecar_bytes": 103448,
+  "combined_bytes": 415885,
+  "known_literal_source_header_matches": 3,
+  "known_boolean_provenance_key_matches": 1,
+  "unexpected_targeted_pattern_matches": {
+    "aws_access_id": 0,
+    "baseten": 0,
+    "bearer_value": 0,
+    "github": 0,
+    "hf": 0,
+    "modal": 0,
+    "openai": 0,
+    "pem_private_key": 0,
+    "swarm_or_jwt": 0
+  },
+  "limit": "Finite frozen metadata/source archive only. No complete privacy, release or all-Git-ref size claim."
+}

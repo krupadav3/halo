@@ -1,0 +1,45 @@
+{
+  "status": "yaml_parses_template_keys_and_scalar_types_pass",
+  "template_official_tip": "85b2d5569cf63d621ebe72243f0675e353854675",
+  "manifest_sha256": "4204cd5581dbadcc8bb7247950cb44601991a1cedb7490a63f57ad0472262842",
+  "manifest_and_description_unchanged_from_validated_private_HEAD": true,
+  "errors": [],
+  "nullable_template_fields_actual_types": [
+    {
+      "path": [
+        "run",
+        "minutes"
+      ],
+      "actual_type": "float"
+    },
+    {
+      "path": [
+        "result",
+        "baseline"
+      ],
+      "actual_type": "float"
+    },
+    {
+      "path": [
+        "result",
+        "value"
+      ],
+      "actual_type": "float"
+    },
+    {
+      "path": [
+        "result",
+        "repeats"
+      ],
+      "actual_type": "int"
+    },
+    {
+      "path": [
+        "result",
+        "seed"
+      ],
+      "actual_type": "NoneType"
+    }
+  ],
+  "limits": "No new official-image validation run because manifest and description bytes are unchanged; previous image validation remains the semantic evidence."
+}

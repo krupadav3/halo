@@ -1,0 +1,177 @@
+{
+  "status": "passed_independent_frozen126_source_plan_and_index_only_dryrun_review",
+  "blockers": [],
+  "plan": {
+    "path": "/tmp/halo-mapper008-evidence-plan002.json",
+    "bytes": 34132,
+    "sha256": "0001461a6c717c9a47c5d117a52a71db91645b28e3dcde85093965f81d07bdf5"
+  },
+  "dry_index": {
+    "path": "/tmp/halo-mapper008-archive-dry-001/trajectory-mapper008-and-team-evidence-001/index.json",
+    "bytes": 57318,
+    "sha256": "7d09d6c55ebd5346859fa762ccec82c4e5484b6c9cf3668ac4032e96864523cb"
+  },
+  "builder": {
+    "path": "/tmp/halo-mapper008-evidence-archive001.py",
+    "bytes": 11119,
+    "sha256": "cbaf44bd4dfe94372ee33008bc1f4cedabc54034389347d31bed76ca8d8d0cb1"
+  },
+  "count_policy": {
+    "path": "/tmp/halo-archive-count-fields-policy001.py",
+    "bytes": 7063,
+    "sha256": "bd27843f8695a4f6fc57b729cca7dec46c8aadd7f98952451c4e33648b1fb5a3"
+  },
+  "root_source_control_review": {
+    "path": "/tmp/halo-mapper008-evidence-archive001-root-source-controls-review.json",
+    "bytes": 1316,
+    "sha256": "db608fa70396c280ccc6b4689c88b68368962b36932d3c262fed21271cb19f83"
+  },
+  "root_control_receipt": {
+    "path": "/tmp/halo-mapper008-evidence-archive001-root-controls.json",
+    "bytes": 1673,
+    "sha256": "448beec71d79505e56a80388b57f77c3a8b59a48633e74b6b7ed4b3c3739da66"
+  },
+  "root_fabricated_groups_passed": 16,
+  "dryrun_authorization": {
+    "path": "/tmp/halo-mapper008-evidence-dryrun001-root-authorization.json",
+    "bytes": 882,
+    "sha256": "f3143200209e1f356d24ef7eb786a78fdfee1235d36d9614fa9d675d2f06f497"
+  },
+  "console": {
+    "path": "/tmp/halo-mapper008-evidence-dryrun001-console.json",
+    "bytes": 348,
+    "sha256": "315c86260e4f4088729e2b1e2b9c3b91404bd17da643456772b754814c089bb7"
+  },
+  "stderr": {
+    "path": "/tmp/halo-mapper008-evidence-dryrun001.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "source_aliases": 126,
+  "unique_payloads": 106,
+  "nonempty_JSON_documents_checked": 84,
+  "all_source_exact_pins_regular_single_links_tmp_suffix_text_checks": true,
+  "all_source_pins_rechecked_after_review": true,
+  "deterministic_gzip_payloads_reconstructed_in_RAM": 106,
+  "full_index_bytes_independently_reconstructed_exact": true,
+  "index_bytes": 57318,
+  "planned_gzip_bytes": 255119,
+  "planned_stored_bytes": 312437,
+  "unique_source_bytes": 931649,
+  "count_approval_rows": 7,
+  "exact_positive_integer_finding_label_fields_verified": 14,
+  "all_approval_SHA_path_key_value_targets_consumed": true,
+  "exact_empty_JSON_paths": [
+    "/tmp/halo-mapper008-initial-controls001.json",
+    "/tmp/halo-mapper008-preserved-1dbd4a48-stability-blocker/halo-mapper008-initial-controls001.json"
+  ],
+  "known_fabricated_source_header_SHA_counts": {
+    "2aafdcb7bc976afeb411db559875bdec3956e97122ea620161c26d6b0c9a3599": 1,
+    "a7a0c9e2881716483c9f88e3819e00ab6e2f603d5d71d46a662099ca37fd47fa": 1,
+    "cbaf44bd4dfe94372ee33008bc1f4cedabc54034389347d31bed76ca8d8d0cb1": 1
+  },
+  "public_provenance_key_proof": {
+    "source_sha256": "889b18efd841e14d79a52f5c0a728e7a460e2277b73cde21c66dc724a380c31e",
+    "decoded_parent": "recorded_correction_lineage",
+    "field_is_strict_boolean_false": true,
+    "one_full_literal_key_match_not_value": true
+  },
+  "targeted_pattern_counts": {
+    "modal": 0,
+    "baseten": 0,
+    "hf": 0,
+    "openai": 0,
+    "github": 0,
+    "aws_access_id": 0,
+    "pem_private_key": 3,
+    "bearer_value": 0,
+    "swarm_or_jwt": 1
+  },
+  "known_fabricated_pattern_counts": {
+    "modal": 0,
+    "baseten": 0,
+    "hf": 0,
+    "openai": 0,
+    "github": 0,
+    "aws_access_id": 0,
+    "pem_private_key": 3,
+    "bearer_value": 0,
+    "swarm_or_jwt": 0
+  },
+  "known_public_key_pattern_counts": {
+    "modal": 0,
+    "baseten": 0,
+    "hf": 0,
+    "openai": 0,
+    "github": 0,
+    "aws_access_id": 0,
+    "pem_private_key": 0,
+    "bearer_value": 0,
+    "swarm_or_jwt": 1
+  },
+  "unexpected_pattern_counts": {
+    "modal": 0,
+    "baseten": 0,
+    "hf": 0,
+    "openai": 0,
+    "github": 0,
+    "aws_access_id": 0,
+    "pem_private_key": 0,
+    "bearer_value": 0,
+    "swarm_or_jwt": 0
+  },
+  "only_export_body_read": "Bounded audited008 manifest JSON metadata, SHA bafb0e9ccdb2ba9bed7eb817c2baaeefc7b7819c1323dac89bdfe3a02ce08767. No native or sidecar JSONL body read.",
+  "sidecar_proposal": {
+    "status": "schema_and_bytes_reviewed_no_write_approval",
+    "files": [
+      {
+        "path": "/tmp/halo-mapper008-evidence-plan002.json",
+        "bytes": 34132,
+        "sha256": "0001461a6c717c9a47c5d117a52a71db91645b28e3dcde85093965f81d07bdf5",
+        "schema": "exact_builder_plan_plus_strict_SHA_integer_fixture_map",
+        "nine_pattern_matches": 0,
+        "historical_superseded_unexecuted": false
+      },
+      {
+        "path": "/tmp/halo-mapper008-evidence-plan001.json",
+        "bytes": 33829,
+        "sha256": "ab2dcef017a08ff8cdd5c9e8acf12780f08695333ee7a334d0fbdeb7c8fd7270",
+        "schema": "exact_builder_plan_plus_strict_SHA_integer_fixture_map",
+        "nine_pattern_matches": 0,
+        "historical_superseded_unexecuted": true
+      },
+      {
+        "path": "/tmp/halo-mapper008-evidence-inputs001.json",
+        "bytes": 28324,
+        "sha256": "29d13ef98052246e6f444a3f4f9cf302f7abfd820b27bb3c00f81ce0c34652a2",
+        "schema": "exact_102_input_inventory_and7_typed_numeric_alias_rows",
+        "nine_pattern_matches": 0,
+        "historical_initial_proposal": true
+      }
+    ],
+    "total_sidecar_bytes": 96285,
+    "planned_archive_plus_three_sidecar_bytes": 408722,
+    "plan_not_in_own_inputs": true,
+    "final_plan_SHA_matches_index": true,
+    "strict_fixture_SHA_keys_positive_int_values_verified": true,
+    "numeric_labels_only_in_exact_typed_approval_registry_or_alias_rows": true,
+    "initial_inventory102_is_exact_subset_of_final126": true,
+    "sidecar_destination_fresh_names_require_later_exact_root_authorization": true
+  },
+  "repository_target_exists": false,
+  "only_index_written_by_root_dryrun": true,
+  "execution_by_this_reviewer": {
+    "builder_or_policy_imported_or_executed": false,
+    "controls_executed": false,
+    "scanner_or_provider_called": false,
+    "native_or_sidecar_bodies_read_or_hashed": false,
+    "repository_written": false
+  },
+  "limits": [
+    "Source-byte reconstruction and finite metadata checks only; no archive payload files were written by this reviewer.",
+    "Eight root emissions and three teammate Circle emissions remain unresolved. Pattern exceptions are reviewed literal source checks and one immutable provenance key, not a finding-benignness or privacy certificate.",
+    "Historical Windows runtime and original billing redaction remain teammate-attested within recorded limits.",
+    "The initial inventory and plan001 sidecars are historical proposals, not executable approvals. Plan001 lacks the final literal-source-header table and must not be used for an archive write.",
+    "Root must separately authorize one fresh actual write, exact adjacent sidecar destinations and subsequent actual byte audit. This review does not authorize release or claim all Git refs meet the repository size limit."
+  ]
+}

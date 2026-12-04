@@ -1,0 +1,46 @@
+{
+  "action": "one_fresh_private_archive_and_four_exact_adjacent_metadata_sidecars",
+  "builder_sha256": "cbaf44bd4dfe94372ee33008bc1f4cedabc54034389347d31bed76ca8d8d0cb1",
+  "plan_sha256": "0001461a6c717c9a47c5d117a52a71db91645b28e3dcde85093965f81d07bdf5",
+  "accepted_index_sha256": "7d09d6c55ebd5346859fa762ccec82c4e5484b6c9cf3668ac4032e96864523cb",
+  "independent_dryrun_review_sha256": "afa7140da49170eda634d69c179d81bd7215cc43a3d9501283fa1a64b92e8c8d",
+  "argv": [
+    "python3",
+    "-B",
+    "/tmp/halo-mapper008-evidence-archive001.py",
+    "--plan",
+    "/tmp/halo-mapper008-evidence-plan002.json",
+    "--plan-sha256",
+    "0001461a6c717c9a47c5d117a52a71db91645b28e3dcde85093965f81d07bdf5",
+    "--write-root",
+    "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02"
+  ],
+  "sidecars": [
+    {
+      "source": "/tmp/halo-mapper008-evidence-plan002.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/mapper008-evidence-plan002.json",
+      "bytes": 34132,
+      "sha256": "0001461a6c717c9a47c5d117a52a71db91645b28e3dcde85093965f81d07bdf5"
+    },
+    {
+      "source": "/tmp/halo-mapper008-evidence-plan001.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/mapper008-evidence-plan001-unexecuted.json",
+      "bytes": 33829,
+      "sha256": "ab2dcef017a08ff8cdd5c9e8acf12780f08695333ee7a334d0fbdeb7c8fd7270"
+    },
+    {
+      "source": "/tmp/halo-mapper008-evidence-inputs001.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/mapper008-evidence-inputs001.json",
+      "bytes": 28324,
+      "sha256": "29d13ef98052246e6f444a3f4f9cf302f7abfd820b27bb3c00f81ce0c34652a2"
+    },
+    {
+      "source": "/tmp/halo-mapper008-archive-dry001-independent-review.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/mapper008-archive-dry001-independent-review.json",
+      "bytes": 7163,
+      "sha256": "afa7140da49170eda634d69c179d81bd7215cc43a3d9501283fa1a64b92e8c8d"
+    }
+  ],
+  "sidecar_scope": "Full finite schema and byte review passed; numeric labels are typed registry entries, not generic finding-document exceptions.",
+  "public_release_authorized": false
+}

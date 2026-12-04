@@ -1,0 +1,62 @@
+{
+  "status": "private_evidence_checkpoint_reviewed_unresolved_privacy_work_remains",
+  "integration_parent": "16bbe29121582206b4ba4737b509a727555e31fc",
+  "archive_index_sha256": "7d09d6c55ebd5346859fa762ccec82c4e5484b6c9cf3668ac4032e96864523cb",
+  "archive_source_aliases": 126,
+  "archive_payloads": 106,
+  "archive_bytes": 312437,
+  "first_four_adjacent_metadata_bytes": 103448,
+  "new_review_sidecars": [
+    {
+      "source": "/tmp/halo-mapper008-evidence-write001-root-byte-review.json",
+      "file": "mapper008-evidence-write001-root-byte-review.json",
+      "bytes": 813,
+      "sha256": "eaf04e4dcbc94ab133ed74b3bbc8b84de0b090e08d34b27ddee459c0a5e58cad"
+    },
+    {
+      "source": "/tmp/halo-mapper008-archive-actual001-independent-review.json",
+      "file": "mapper008-archive-actual001-independent-review.json",
+      "bytes": 6962,
+      "sha256": "dafc2b40cae089446cf2f9143f68f65947fe9b210f510ab313244df1bb2bc321"
+    },
+    {
+      "source": "/tmp/halo-mapper008-evidence-write001-root-authorization.json",
+      "file": "mapper008-evidence-write001-root-authorization.json",
+      "bytes": 2369,
+      "sha256": "8805a60dcd5836cb017ac5a2fe5aeb6ee30a912c29030d3edbd0e7f3efa50503"
+    },
+    {
+      "source": "/tmp/halo-mapper008-evidence-write001-console.json",
+      "file": "mapper008-evidence-write001-console.json",
+      "bytes": 395,
+      "sha256": "f615eea0f94e19ed0b33d667614b5b7fbfce9ccf52057d1d6e2b335f2ca757ac"
+    },
+    {
+      "source": "/tmp/halo-mapper008-evidence-write001.stderr",
+      "file": "mapper008-evidence-write001.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/tmp/halo-mapper008-checkpoint-manifest-validation.json",
+      "file": "mapper008-checkpoint-manifest-validation.json",
+      "bytes": 1037,
+      "sha256": "ec47ce4824089209c14dcf0ca25e797b7b086235915b9cbba9f445030cdd19f6"
+    }
+  ],
+  "root_and_independent_actual_byte_reviews_passed": true,
+  "runtime_and_reference_import_owners_unchanged": true,
+  "official_tip_reviewed": "85b2d5569cf63d621ebe72243f0675e353854675",
+  "baseline_not_merged": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+  "preliminary_selected_history_bytes": 96885997,
+  "preliminary_size_scope": "Before these final review sidecars and final ledger changes; final staged count is a separate check. Unmerged branches excluded; all-ref total is not claimed under100MB.",
+  "source_and_controls_reviewed": "Mapper008, scan adapter and evidence archiver passed their exact declared fabricated controls and peer reviews.",
+  "open_items": [
+    "Eight root and three teammate Circle emissions remain unresolved.",
+    "Current copies cover original four roles; final coverage requires new sessions and later root work.",
+    "Fresh clean public-fork/read-only-root reproduction, broader privacy/relevance and participant reuse/publication decisions remain open.",
+    "Coarse census source c62d227c is frozen and root-read, but its controls and actual diagnostic remain unexecuted and outside this archive."
+  ],
+  "publication_authorized": false,
+  "final_review": false
+}
