@@ -1,0 +1,18 @@
+{
+  "status": "fresh_primary_terms_identical_to_previously_read_Dec2_snapshots",
+  "source": "https://whitecircle.com/halo/competition/terms.md",
+  "local_path": "/tmp/halo-competition-terms-current-20261204.md",
+  "retrieval_date": "2026-12-04",
+  "last_updated_as_published": "2026-11-26",
+  "bytes": 16814,
+  "sha256": "09e37c89362a03c1f3d6d1ea4b4c1a3e6cfb314f527ba16799ade3792f56f50e",
+  "full171_lines_read_to_end": true,
+  "retrieval": "Web tool returned inaccessible; ordinary TLS curl fetched exact primary document with no bypass.",
+  "terms_changed": false,
+  "existing_acknowledgment_reasked": false,
+  "limits": [
+    "No change to existing track/baseline/publication decisions.",
+    "Organizer announcements remain a separate source; official tip f085 was independently refreshed unchanged.",
+    "Snapshot equality does not assert no future changes or legal eligibility verification."
+  ]
+}

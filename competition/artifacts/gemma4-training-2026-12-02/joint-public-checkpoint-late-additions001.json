@@ -1,0 +1,60 @@
+{
+  "status": "root_late_eight_metadata_copies_exact_bytes_and_guards_verified",
+  "copies": [
+    {
+      "source": "/tmp/halo-joint-public-checkpoint-setup-review001.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-public-checkpoint-setup-review001.json",
+      "bytes": 630,
+      "sha256": "a3b573196bf709407df1fe7b539f76d411acf422b7b701498423dc5f4cd7016f"
+    },
+    {
+      "source": "/tmp/halo-terms-fresh-20261204-review001.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/terms-fresh-20261204-review001.json",
+      "bytes": 906,
+      "sha256": "c4d109bc0cc0636e85da476ecd4563312675a9facaa967e4f286c462135d27ff"
+    },
+    {
+      "source": "/tmp/halo-joint-public-checkpoint-manifest-review001.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-public-checkpoint-manifest-review001.json",
+      "bytes": 1382,
+      "sha256": "5cdba02ad11cbed3dcfe38599f3ebdc9efc2ec7d878f38cc8bf3fc0f511e18a3"
+    },
+    {
+      "source": "/tmp/halo-release-readiness-audit001.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/release-readiness-audit001.json",
+      "bytes": 11426,
+      "sha256": "e17e62a79a1146ee57cb37c82d15db2f7d7136a03f92e928efa81e70ae5b4645"
+    },
+    {
+      "source": "/tmp/halo-joint-public-checkpoint-limits-independent-review001.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-public-checkpoint-limits-independent-review001.json",
+      "bytes": 4666,
+      "sha256": "20fb834a1bdac1eefbc5f3d324648efab119cdd7ed6f72a034c5a333fb5f08fc"
+    },
+    {
+      "source": "/tmp/halo-joint-context-phase-archive-write001-copy-receipt.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-archive-write001-copy-receipt.json",
+      "bytes": 5386,
+      "sha256": "c5454bba01ac64d20165d54e5835233d50b3568165d14c0a2af62bfa91ab06b2"
+    },
+    {
+      "source": "/tmp/halo-joint-context-phase-archive-root-actual-review001.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-archive-root-actual-review001.json",
+      "bytes": 38956,
+      "sha256": "690dbee0ef571e81b15ba6ec8fa9b630cf3b5b4c97641a0a4d6c19cd2267a7f7"
+    },
+    {
+      "source": "/tmp/halo-joint-context-phase-archive-independent-actual-review001.json",
+      "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-archive-independent-actual-review001.json",
+      "bytes": 11794,
+      "sha256": "7c297b7adbdfc2d9ecacf7c4019df26a909f1641cd370be3564e496d917dfd3a"
+    }
+  ],
+  "bytes": 75146,
+  "fixed118_file_scope_and_bytes_unchanged": true,
+  "count_policy_exceptions": 0,
+  "all9_targeted_patterns_zero": true,
+  "qualification": "These are root byte checks outside the independent fixed118-file audit. Frozen setup/release snapshots predate wording correction; newer manifest/limits and Terms receipts resolve those open qualifications without rewriting originals.",
+  "native_body_or_runtime_source_changes": false,
+  "stage_commit_push_publication": false
+}

@@ -1,0 +1,23 @@
+{
+  "status": "current_manifest_and_description_limit_wording_validated",
+  "manifest_sha256": "3e43a278d5dcb8cebedc6cae75c7df1f7f20c5f7d9854f19889ba0bda71541b8",
+  "description_sha256": "6fb5efadc4bc221469e0c0ec03a2012d1e196e65a75409bd32061be488ea966d",
+  "description_whitespace_word_count": 466,
+  "changed_manifest_fields": [
+    "limitations"
+  ],
+  "result_block_byte_exact_and_all_other_parsed_values_unchanged": true,
+  "current_manifest_parses_without_duplicate_keys": true,
+  "official_current_template_top_keys_exact": true,
+  "full_prior_template_container_numeric_type_validation_reused_for_unchanged_values": "dfc627d5b441a734e54428d9a0d3446fff423295bf35cdf2d8a19da7fab9774d",
+  "extra_strings_explicitly_quoted": true,
+  "final_review": false,
+  "runtime_scripts_dependencies_image_unchanged_from_validated21f": true,
+  "fresh_image_test_or_gpu_job": false,
+  "scope": "Documentation and limitations field only. Required final public-clone run separated from optional deferred stronger envelope; unsafe trajectories conditional; selected peak-memory improvement unmeasured.",
+  "limits": [
+    "Host YAML/byte/source checks; no new image-validation claim for wording.",
+    "Prior image correctness/convention checks apply to unchanged Halo runtime and unchanged result block.",
+    "Public release, reuse and final_review remain unresolved participant steps."
+  ]
+}

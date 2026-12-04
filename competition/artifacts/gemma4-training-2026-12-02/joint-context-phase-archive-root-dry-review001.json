@@ -1,0 +1,33 @@
+{
+  "status": "root_archive_plan_small_previews_and_large_adjuncts_byte_review_pass",
+  "small_plan_sha256": "09d03b46d9ed450d6113e95c200799efe60d824f537605a8b1f056a8b5ca9fcd",
+  "small_index_sha256": "dafcb98b64a9b43fe8511bea72448580b4e2e876bde4586bb712c622e4be7d21",
+  "small_payloads": 106,
+  "small_source_aliases": 112,
+  "small_stored_bytes": 408759,
+  "large_adjuncts": [
+    {
+      "attempt": "004",
+      "raw_bytes": 4237239,
+      "gzip_bytes": 51198,
+      "gzip_sha256": "2548cb8ec8f6148882711fb87203e9d437e21a826f7c4e1d85ce72ad69055805",
+      "exact_alias_roundtrip_policy_patterns": true
+    },
+    {
+      "attempt": "005",
+      "raw_bytes": 5082431,
+      "gzip_bytes": 63789,
+      "gzip_sha256": "2159931153fbc424687c0c9f0de9dccf75b0ce95ff1083c791a0df0dc3616245",
+      "exact_alias_roundtrip_policy_patterns": true
+    }
+  ],
+  "total_small_and_large_bytes": 523746,
+  "exceptions": 0,
+  "independent_archive_byte_review_pending": true,
+  "actual_write_authorized": false,
+  "limits": [
+    "Re-executed only previously reviewed archive/count-policy helpers on approved source and metadata inputs.",
+    "No native session body, private finding/config/catalog, scanner/provider/Git work or repository write.",
+    "Byte/count/pattern scope only; no complete privacy or release certificate."
+  ]
+}

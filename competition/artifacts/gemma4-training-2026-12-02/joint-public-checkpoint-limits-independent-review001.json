@@ -1,0 +1,92 @@
+{
+  "blockers": [],
+  "checks": {
+    "SFT_step_time_and_peak_memory_improvements_explicitly_unmeasured": true,
+    "agent_use_track_safe_session_requirement_preserved": true,
+    "core_judging_trajectory_omission_matches_manifest_template_comments": true,
+    "extra_read_only_root_tmpfs_private_IPC_coverage_disclosed_unverified_and_deferred": true,
+    "file_pins_rechecked_at_write": true,
+    "final_review_false_and_public_branch_reuse_writeup_pending_preserved": true,
+    "manifest_also_explicitly_disclaims_unmeasured_GPU_compute": true,
+    "no_new_measured_result_or_strict_isolation_or_release_claim": true,
+    "only_limitations_field_and_description_Limits_paragraph_changed_in_read_only_diff": true,
+    "required_final_public_fork_clean_clone_rehearsal_explicit_and_pending": true,
+    "unsafe_trajectories_remain_private_no_export_claim": true,
+    "voice_plain_factual_prose_no_blocking_wording_issue": true
+  },
+  "description": {
+    "bytes": 3325,
+    "path": "/Users/suryasure/projects/halo-private/competition/SUBMISSION.md",
+    "sha256": "6fb5efadc4bc221469e0c0ec03a2012d1e196e65a75409bd32061be488ea966d"
+  },
+  "description_whitespace_word_count": 466,
+  "limits": [
+    "Fresh online Competition Terms fetch was inaccessible through the web tool; a constrained official-domain search did not recover that page. This bounded review relies on the supplied current checkout rules, README, exact manifest template comments and root current-template validation, not a claim of a new live Terms audit.",
+    "Manual factual/voice review only; no voice scanner, tests, YAML module imports, image job, source execution, repository edit or Git mutation. One read-only two-file git diff was inspected.",
+    "Current result-block equality, every other parsed manifest value and unchanged21f runtime are supported by the pinned root receipt; those checks were not rerun.",
+    "This review authorizes no publication, unsafe trajectory attachment, final_review change or real provider/reproduction job."
+  ],
+  "manifest": {
+    "bytes": 15199,
+    "path": "/Users/suryasure/projects/halo-private/competition/submission.yaml",
+    "sha256": "3e43a278d5dcb8cebedc6cae75c7df1f7f20c5f7d9854f19889ba0bda71541b8"
+  },
+  "nonblocking_scope_qualification": "The accepted phrase Extra ... coverage describes deferred additional participant-side verification. This review does not declare the documented judges rerun isolation optional or certified. No stronger-envelope experiment, wording expansion or new submission blocker is requested.",
+  "requested_changes": [],
+  "review_scope": "Current limitations value and SUBMISSION Limits paragraph; read-only two-file diff and owning rules/voice guidance. Full YAML schema/type validation and prior source/runtime reviews were not repeated.",
+  "reviewed_at_utc": "2026-12-04T08:11:29.741940+00:00",
+  "root_YAML_byte_validation_receipt": {
+    "bytes": 1382,
+    "path": "/tmp/halo-joint-public-checkpoint-manifest-review001.json",
+    "sha256": "5cdba02ad11cbed3dcfe38599f3ebdc9efc2ec7d878f38cc8bf3fc0f511e18a3"
+  },
+  "rule_basis": [
+    {
+      "relevant": "The reproduce command must run from a fresh clone on base and change before manifest completion; final public code and branch are required. Trajectories are attached with secrets removed when a track judges them.",
+      "source": "/Users/suryasure/projects/halo-private/AGENTS.md"
+    },
+    {
+      "relevant": "Official template comments say a submission without trajectories is still judged but cannot enter tracks judging agent work; attached sessions require secret removal.",
+      "relevant_lines": [
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157
+      ],
+      "source": "/Users/suryasure/projects/halo-private/competition/submission.yaml"
+    },
+    {
+      "relevant": "Reference rerun isolation specifies separate container/no shared host IPC, read-only root/tmpfs and fresh clone. The reviewed text discloses missing participant coverage; it must not be read as waiving the judges rerun isolation or as verified compliance.",
+      "relevant_lines": [
+        635,
+        636,
+        637,
+        638,
+        639,
+        640,
+        641,
+        642,
+        643,
+        644,
+        645,
+        646,
+        647,
+        648,
+        649,
+        650,
+        651,
+        652,
+        653
+      ],
+      "source": "/Users/suryasure/projects/halo-private/agent-docs/optimization/reference-benchmarks.md"
+    }
+  ],
+  "schema": "halo_joint_public_checkpoint_limits_independent_review_001",
+  "status": "bounded_factual_and_wording_review_pass"
+}

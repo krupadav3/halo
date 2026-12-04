@@ -1,0 +1,200 @@
+{
+  "blockers": [],
+  "builder": {
+    "bytes": 11119,
+    "path": "/tmp/halo-mapper008-evidence-archive001.py",
+    "sha256": "cbaf44bd4dfe94372ee33008bc1f4cedabc54034389347d31bed76ca8d8d0cb1"
+  },
+  "combined_bytes_scope": "Small index+106 payloads plus two complete large gzip adjuncts only; future copied plans/reviews/ledger not included. Not a selected-history or all-ref size claim.",
+  "combined_preview_bytes": 523746,
+  "coordinator_plan": {
+    "bytes": 13226,
+    "path": "/tmp/halo-joint-context-phase-evidence-plan001.json",
+    "sha256": "0b99fc754959871ac72643623103f2b1c7e7a20d0e36560434a421b734a6c619"
+  },
+  "count_policy": {
+    "bytes": 7063,
+    "path": "/tmp/halo-archive-count-fields-policy001.py",
+    "sha256": "bd27843f8695a4f6fc57b729cca7dec46c8aadd7f98952451c4e33648b1fb5a3"
+  },
+  "handoff": {
+    "bytes": 2647,
+    "path": "/tmp/halo-joint-context-phase-archive-dry-handoff001.json",
+    "sha256": "cb4f1db053cc9ae70fd53437a414d6d62437be1f0a33fc79ccdf8f04c721182c"
+  },
+  "large_adjunct_review": {
+    "all_four_large_raw_console_aliases_excluded_from_small_builder": true,
+    "files": [
+      {
+        "all9_pattern_counts": {
+          "aws_access_id": 0,
+          "baseten": 0,
+          "bearer_value": 0,
+          "github": 0,
+          "hf": 0,
+          "modal": 0,
+          "openai": 0,
+          "pem_private_key": 0,
+          "swarm_or_jwt": 0
+        },
+        "attempt": "004",
+        "attribution_complete": false,
+        "canonical_raw_source_path": "/tmp/halo-remediation008-circle4-context-004/result.json",
+        "full_raw_alias_gzip_and_deterministic_second_pack_exact": true,
+        "gzip_header_filename_empty_mtime_zero_level9": true,
+        "gzip_preview": {
+          "bytes": 51198,
+          "path": "/tmp/halo-joint-context-phase-gzip-preview001/joint-context004-result.json.gz",
+          "sha256": "2548cb8ec8f6148882711fb87203e9d437e21a826f7c4e1d85ce72ad69055805"
+        },
+        "identical_console_alias_path": "/tmp/halo-remediation008-joint-context004-console001.json",
+        "no_fragmentation_or_reserialization": true,
+        "occurrence_increments": 17957,
+        "positive_fixed_row_schema_ordinal_routes_and_protection_flags": true,
+        "raw_bytes": 4237239,
+        "raw_sha256": "c0816e91a2e05b01d49db47677122925108050e63504acd7834ebc84c383c7d5",
+        "rows": 12971,
+        "status": "incomplete",
+        "whole_metadata_count_policy_no_exceptions": true
+      },
+      {
+        "all9_pattern_counts": {
+          "aws_access_id": 0,
+          "baseten": 0,
+          "bearer_value": 0,
+          "github": 0,
+          "hf": 0,
+          "modal": 0,
+          "openai": 0,
+          "pem_private_key": 0,
+          "swarm_or_jwt": 0
+        },
+        "attempt": "005",
+        "attribution_complete": false,
+        "canonical_raw_source_path": "/tmp/halo-remediation008-circle4-context-005/result.json",
+        "full_raw_alias_gzip_and_deterministic_second_pack_exact": true,
+        "gzip_header_filename_empty_mtime_zero_level9": true,
+        "gzip_preview": {
+          "bytes": 63789,
+          "path": "/tmp/halo-joint-context-phase-gzip-preview001/joint-context005-result.json.gz",
+          "sha256": "2159931153fbc424687c0c9f0de9dccf75b0ce95ff1083c791a0df0dc3616245"
+        },
+        "identical_console_alias_path": "/tmp/halo-remediation008-joint-context005-console001.json",
+        "no_fragmentation_or_reserialization": true,
+        "occurrence_increments": 21192,
+        "positive_fixed_row_schema_ordinal_routes_and_protection_flags": true,
+        "raw_bytes": 5082431,
+        "raw_sha256": "033460680df7e5eb31036ed4dbfc2ad92e2dc83b742c1dca7e8e3d371d078ad0",
+        "rows": 15660,
+        "status": "joint_diagnostic_complete_findings_unresolved",
+        "whole_metadata_count_policy_no_exceptions": true
+      }
+    ],
+    "gzip_files": 2,
+    "plan": {
+      "bytes": 4957,
+      "path": "/tmp/halo-joint-context-phase-gzip-adjuncts-plan001.json",
+      "sha256": "82cc0f93eba3605523e2b1b027dab844c2926ce97409c027b2b510f2a6ad10e8"
+    },
+    "proposed_adjacencies_currently_absent": true,
+    "qualification": "Whole approved diagnostic metadata only.004 stays incomplete and invalidated;005 stays attribution-incomplete with every context unresolved. No raw native session or finding value was read.",
+    "total_gzip_bytes": 114987
+  },
+  "limits": [
+    "This review verifies finite source/JSON metadata and planned bytes, not candidate harmlessness, secret-free history, text visibility, redaction policy or release.",
+    "Successful complete005 traversal still has6432 protected unclassified/selector-missing rows and attribution false. Fresh constructor/member/catalog counts are source-bound observations, not unique-secret or old-to-new unit identity claims.",
+    "Public-clone002 remains source/mock evidence only; final public URL/branch/C/App/release/current SDK/cost gates and real final public-clone rehearsal remain unresolved.",
+    "Failed004 postinvalidation row cap deviation remains preserved; no positive conclusion is rescued from its invalidated flags.",
+    "The first dry failure and empty stdout are retained as history; no broad exemption or silent rewrite was used.",
+    "No actual archive write is authorized by this review. Root must separately authorize one exact fresh write, then actual destination bytes and any adjacent metadata require review before staging."
+  ],
+  "preserved_failed_dry1": {
+    "builder_body_one_literal_fixture_match_independently_confirmed": true,
+    "no_failed_dry_target_created": true,
+    "no_pattern_or_JSON_exception_added": true,
+    "only_removed_source_alias_is_redundant_unchanged_builder_body": true,
+    "original_plan_and_inventory_preserved": true,
+    "returncode": 1,
+    "review": {
+      "bytes": 2194,
+      "path": "/tmp/halo-joint-context-phase-small-archive-dry001-failure-review.json",
+      "sha256": "073b313e9e879639e0f7d539cc673a3fb709277d543e0ea7edfb121aa396146a"
+    },
+    "stderr_bytes": 659,
+    "stdout_bytes": 0,
+    "stdout_exact_empty_JSON_preserved_outside_builder_inputs": true
+  },
+  "reviewed_at_utc": "2026-12-04T08:07:24.419847+00:00",
+  "schema": "halo_joint_context_phase_independent_dry_byte_review_001",
+  "small_archive_review": {
+    "JSON_input_aliases": 77,
+    "all_JSON_duplicate_nonfinite_and_six_finding_field_guards_pass": true,
+    "all_gzips_repacked_in_RAM_equal_previews_header_zero_mtime_empty_filename": true,
+    "all_planned_raw_gzip_hashes_sizes_aliases_and_crc_roundtrips_pass": true,
+    "all_source_size_hash_regular_singlelink_tmp_suffix_and_native_signature_guards_pass": true,
+    "count_emptyJSON_fabricated_header_public_key_exceptions": {
+      "count": 0,
+      "emptyJSON": 0,
+      "fabricated_header": 0,
+      "public_key": 0
+    },
+    "dedup_retains_all_alias_paths_and_categories": true,
+    "dry_index": {
+      "bytes": 60159,
+      "path": "/tmp/halo-mapper008-archive-dry-joint-phase002/trajectory008-joint-context-and-public-clone-001/index.json",
+      "sha256": "dafcb98b64a9b43fe8511bea72448580b4e2e876bde4586bb712c622e4be7d21"
+    },
+    "dry_target_contains_index_only": true,
+    "empty_nonJSON_aliases": 6,
+    "gzip_bytes": 348600,
+    "index_bytes": 60159,
+    "index_reconstructed_in_RAM_byte_exact": true,
+    "inventory": {
+      "bytes": 32199,
+      "path": "/tmp/halo-joint-context-phase-inputs003.json",
+      "sha256": "dd17db53d427ded4981cce622502e2739c6daeb9781407108271f3a27e75e3a6"
+    },
+    "inventory111_plus_its_own_metadata_alias_explains112": true,
+    "nine_targeted_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    },
+    "patterns_AST_literal_equal_frozen_c7a8_writer": true,
+    "payloads": 106,
+    "plan": {
+      "bytes": 32294,
+      "path": "/tmp/halo-joint-context-phase-small-archive-plan002.json",
+      "sha256": "09d03b46d9ed450d6113e95c200799efe60d824f537605a8b1f056a8b5ca9fcd"
+    },
+    "preview_exact_file_count": 107,
+    "preview_root": "/tmp/halo-joint-context-phase-small-gzip-preview001",
+    "repository_target_currently_absent": true,
+    "source_aliases": 112,
+    "stored_bytes": 408759,
+    "successful_dry2_returncode": 0,
+    "successful_dry2_stdout_stderr_and_wrapper_pins_match": true,
+    "unique_source_bytes": 1042984
+  },
+  "source_and_scope_checks": {
+    "all_declared_coordinator_handoff_reference_pins_verified": 29,
+    "all_source_and_preview_stat_tokens_stable_during_review": true,
+    "archive_writer_or_controls_or_scanner_executed": false,
+    "historical_failures_blocked_drafts_authorship_correction_and_later_reviews_preserved_by_plan": true,
+    "private_native_bodies_units_config_catalogs_or_binary_inputs_read": false,
+    "public_primary_source_alias_receipt_bound": {
+      "bytes": 1290,
+      "path": "/tmp/halo-joint-context-public-source-aliases001.json",
+      "sha256": "83a0a4984edc13de43cecf13267bce186616a11ef60e09aca1b77dba2dd423b4"
+    },
+    "repository_Git_provider_or_publication_actions": false,
+    "unchanged_builder_or_policy_imported_or_executed": false
+  },
+  "status": "small_and_large_preview_byte_review_pass_no_actual_write"
+}

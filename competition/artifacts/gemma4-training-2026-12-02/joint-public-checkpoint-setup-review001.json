@@ -1,0 +1,15 @@
+{
+  "status": "private_setup_and_unchanged_submission_runtime_rechecked",
+  "official_tip": "f08583f65e4bb927f0f3d61d6d16daaa01ef7824",
+  "new_scoped_rule_changes": false,
+  "approved_base": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+  "current_private_head": "3aceb2782ae5a0dda4faa140d7f8b0f5dfbedaf3",
+  "private_visibility_fresh_gh_check": "PRIVATE",
+  "private_branch_count": 15,
+  "origin_and_halo_exact": true,
+  "base_ancestor_of_head_and_official": true,
+  "kit_exists_at_base": true,
+  "manifest_description_and_runtime_unchanged": true,
+  "final_review_changed": false,
+  "public_fork_optional_and_not_created": true
+}

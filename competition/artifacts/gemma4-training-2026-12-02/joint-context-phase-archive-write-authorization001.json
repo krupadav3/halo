@@ -1,0 +1,18 @@
+{
+  "status": "root_authorizes_exact_small_archive_and_two_whole_gzip_adjunct_copies",
+  "pins": {
+    "/tmp/halo-mapper008-evidence-archive001.py": "cbaf44bd4dfe94372ee33008bc1f4cedabc54034389347d31bed76ca8d8d0cb1",
+    "/tmp/halo-joint-context-phase-small-archive-plan002.json": "09d03b46d9ed450d6113e95c200799efe60d824f537605a8b1f056a8b5ca9fcd",
+    "/tmp/halo-joint-context-phase-evidence-plan001.json": "0b99fc754959871ac72643623103f2b1c7e7a20d0e36560434a421b734a6c619",
+    "/tmp/halo-joint-context-phase-archive-root-dry-review001.json": "b04b7fd54a56572b8646b4a84b33b2d6ddb4330f9037644895cb4b176a318f63",
+    "/tmp/halo-joint-context-phase-archive-independent-dry-review001.json": "f0cfc1dd34926ef2fb95a1e9b8295e30182f92d9a2617cf626155a84e31efca6",
+    "/tmp/halo-joint-context-phase-gzip-adjuncts-plan001.json": "82cc0f93eba3605523e2b1b027dab844c2926ce97409c027b2b510f2a6ad10e8"
+  },
+  "destination": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001",
+  "expected_index_sha256": "dafcb98b64a9b43fe8511bea72448580b4e2e876bde4586bb712c622e4be7d21",
+  "expected_small_bytes": 408759,
+  "expected_large_bytes": 114987,
+  "sidecars": "Copy only frozen coordinator, builder/large plans, handoff, dry reviews, this authorization and writer stdout/stderr; exact source bytes. Late setup/terms/manifest/release receipts require separate current byte checks.",
+  "stage_commit_push_authorized_by_this_receipt": false,
+  "native_policy_scanner_provider_or_publication_authorized": false
+}

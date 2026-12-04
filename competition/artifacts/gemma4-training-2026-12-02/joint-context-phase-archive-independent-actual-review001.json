@@ -1,0 +1,259 @@
+{
+  "actual_large_adjuncts": {
+    "count": 2,
+    "files": [
+      {
+        "actual": {
+          "bytes": 51198,
+          "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context004-count-metadata.json.gz",
+          "sha256": "2548cb8ec8f6148882711fb87203e9d437e21a826f7c4e1d85ce72ad69055805"
+        },
+        "all_occurrence_rows_fixed_schema_ordinal_routes_conservative_flags": true,
+        "attempt": "004",
+        "attribution_complete": false,
+        "canonical_and_console_aliases_exact": true,
+        "complete_metadata_JSON_count_policy_zero_exceptions": true,
+        "increments": 17957,
+        "nine_raw_and_compressed_pattern_counts": {
+          "aws_access_id": 0,
+          "baseten": 0,
+          "bearer_value": 0,
+          "github": 0,
+          "hf": 0,
+          "modal": 0,
+          "openai": 0,
+          "pem_private_key": 0,
+          "swarm_or_jwt": 0
+        },
+        "preview_and_deterministic_repack_exact": true,
+        "raw_bytes": 4237239,
+        "raw_sha256": "c0816e91a2e05b01d49db47677122925108050e63504acd7834ebc84c383c7d5",
+        "rows": 12971,
+        "status": "incomplete"
+      },
+      {
+        "actual": {
+          "bytes": 63789,
+          "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context005-count-metadata.json.gz",
+          "sha256": "2159931153fbc424687c0c9f0de9dccf75b0ce95ff1083c791a0df0dc3616245"
+        },
+        "all_occurrence_rows_fixed_schema_ordinal_routes_conservative_flags": true,
+        "attempt": "005",
+        "attribution_complete": false,
+        "canonical_and_console_aliases_exact": true,
+        "complete_metadata_JSON_count_policy_zero_exceptions": true,
+        "increments": 21192,
+        "nine_raw_and_compressed_pattern_counts": {
+          "aws_access_id": 0,
+          "baseten": 0,
+          "bearer_value": 0,
+          "github": 0,
+          "hf": 0,
+          "modal": 0,
+          "openai": 0,
+          "pem_private_key": 0,
+          "swarm_or_jwt": 0
+        },
+        "preview_and_deterministic_repack_exact": true,
+        "raw_bytes": 5082431,
+        "raw_sha256": "033460680df7e5eb31036ed4dbfc2ad92e2dc83b742c1dca7e8e3d371d078ad0",
+        "rows": 15660,
+        "status": "joint_diagnostic_complete_findings_unresolved"
+      }
+    ],
+    "outside_small_archive_inputs_and_directory": true,
+    "total_stored_bytes": 114987,
+    "whole_raw_documents_preserved_without_split_or_reserialization": true
+  },
+  "actual_small_archive": {
+    "JSON_source_aliases_checked": 77,
+    "all_JSON_duplicate_nonfinite_and_six_finding_field_guards_pass": true,
+    "all_actual_payloads_equal_frozen_previews_and_RAM_reconstruction": true,
+    "all_alias_paths_and_categories_retained_after_byte_dedup": true,
+    "all_raw_sizes_hashes_and_current_source_alias_bytes_exact": true,
+    "count_emptyJSON_fixture_public_key_exceptions": {
+      "count": 0,
+      "emptyJSON": 0,
+      "fabricated_header": 0,
+      "public_key": 0
+    },
+    "directory_mode": "0o700",
+    "exact_directory_file_set": true,
+    "gzip_bytes": 348600,
+    "gzip_zero_mtime_empty_filename_level9_and_CRC_roundtrip_exact": true,
+    "index_bytes": 60159,
+    "index_reconstructed_exact_from_current_plan_and_aliases": true,
+    "index_sha256": "dafcb98b64a9b43fe8511bea72448580b4e2e876bde4586bb712c622e4be7d21",
+    "nine_source_raw_stored_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    },
+    "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001",
+    "patterns_AST_equal_frozen_c7a8_source": true,
+    "payload_and_index_modes": "0o600",
+    "payloads": 106,
+    "regular_files": 107,
+    "source_aliases": 112,
+    "source_plan_sha256": "09d03b46d9ed450d6113e95c200799efe60d824f537605a8b1f056a8b5ca9fcd",
+    "total_stored_bytes": 408759,
+    "unique_source_bytes": 1042984
+  },
+  "blockers": [],
+  "copy_receipt": {
+    "bytes": 5386,
+    "path": "/tmp/halo-joint-context-phase-archive-write001-copy-receipt.json",
+    "sha256": "c5454bba01ac64d20165d54e5835233d50b3568165d14c0a2af62bfa91ab06b2"
+  },
+  "fixed_scope_totals": {
+    "all_files_owner_regular_singlelink_and_stat_tokens_stable": true,
+    "bytes": 589447,
+    "file_modes": {
+      "0o600": 118
+    },
+    "files": 118,
+    "late_setup_Terms_manifest_release_and_future_review_copies_excluded": true,
+    "small_directory_stat_token_stable": true
+  },
+  "nine_frozen_adjacent_copies": {
+    "all_JSON_guards_and_nine_patterns_pass_without_exception": true,
+    "all_actual_source_hashes_sizes_and_bytes_equal_approved": true,
+    "count": 9,
+    "files": [
+      {
+        "actual": {
+          "bytes": 13226,
+          "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-evidence-plan001.json",
+          "sha256": "0b99fc754959871ac72643623103f2b1c7e7a20d0e36560434a421b734a6c619"
+        },
+        "approved_bytes_equal": true,
+        "private_mode_owner_regular_singlelink": true,
+        "source_path": "/tmp/halo-joint-context-phase-evidence-plan001.json"
+      },
+      {
+        "actual": {
+          "bytes": 32294,
+          "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-small-archive-plan002.json",
+          "sha256": "09d03b46d9ed450d6113e95c200799efe60d824f537605a8b1f056a8b5ca9fcd"
+        },
+        "approved_bytes_equal": true,
+        "private_mode_owner_regular_singlelink": true,
+        "source_path": "/tmp/halo-joint-context-phase-small-archive-plan002.json"
+      },
+      {
+        "actual": {
+          "bytes": 4957,
+          "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-gzip-adjuncts-plan001.json",
+          "sha256": "82cc0f93eba3605523e2b1b027dab844c2926ce97409c027b2b510f2a6ad10e8"
+        },
+        "approved_bytes_equal": true,
+        "private_mode_owner_regular_singlelink": true,
+        "source_path": "/tmp/halo-joint-context-phase-gzip-adjuncts-plan001.json"
+      },
+      {
+        "actual": {
+          "bytes": 2647,
+          "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-archive-dry-handoff001.json",
+          "sha256": "cb4f1db053cc9ae70fd53437a414d6d62437be1f0a33fc79ccdf8f04c721182c"
+        },
+        "approved_bytes_equal": true,
+        "private_mode_owner_regular_singlelink": true,
+        "source_path": "/tmp/halo-joint-context-phase-archive-dry-handoff001.json"
+      },
+      {
+        "actual": {
+          "bytes": 1320,
+          "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-archive-root-dry-review001.json",
+          "sha256": "b04b7fd54a56572b8646b4a84b33b2d6ddb4330f9037644895cb4b176a318f63"
+        },
+        "approved_bytes_equal": true,
+        "private_mode_owner_regular_singlelink": true,
+        "source_path": "/tmp/halo-joint-context-phase-archive-root-dry-review001.json"
+      },
+      {
+        "actual": {
+          "bytes": 9279,
+          "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-archive-independent-dry-review001.json",
+          "sha256": "f0cfc1dd34926ef2fb95a1e9b8295e30182f92d9a2617cf626155a84e31efca6"
+        },
+        "approved_bytes_equal": true,
+        "private_mode_owner_regular_singlelink": true,
+        "source_path": "/tmp/halo-joint-context-phase-archive-independent-dry-review001.json"
+      },
+      {
+        "actual": {
+          "bytes": 1576,
+          "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-archive-write-authorization001.json",
+          "sha256": "1142be6a4546688c23f4c2620b5bc34a6e611276ec4fc5aefeec4dec43503b03"
+        },
+        "approved_bytes_equal": true,
+        "private_mode_owner_regular_singlelink": true,
+        "source_path": "/tmp/halo-joint-context-phase-archive-write-authorization001.json"
+      },
+      {
+        "actual": {
+          "bytes": 402,
+          "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-archive-write001-console.json",
+          "sha256": "6010d2c6cf224695e96288e078735b13e17edc4e80a03626bfeb1087db70276c"
+        },
+        "approved_bytes_equal": true,
+        "private_mode_owner_regular_singlelink": true,
+        "source_path": "/tmp/halo-joint-context-phase-archive-write001-console.json"
+      },
+      {
+        "actual": {
+          "bytes": 0,
+          "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-archive-write001.stderr",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "approved_bytes_equal": true,
+        "private_mode_owner_regular_singlelink": true,
+        "source_path": "/tmp/halo-joint-context-phase-archive-write001.stderr"
+      }
+    ],
+    "source_plan_and_coordinator_bindings_preserved": true,
+    "total_stored_bytes": 65701
+  },
+  "prior_independent_dry_review": {
+    "bytes": 9279,
+    "path": "/tmp/halo-joint-context-phase-archive-independent-dry-review001.json",
+    "sha256": "f0cfc1dd34926ef2fb95a1e9b8295e30182f92d9a2617cf626155a84e31efca6"
+  },
+  "reviewed_at_utc": "2026-12-04T08:13:43.552634+00:00",
+  "reviewer_actions": {
+    "Git_provider_scan_or_publication": false,
+    "authored_code_import_or_execution": false,
+    "native_data_private_findings_or_catalog_reads": false,
+    "only_stdlib_bytes_JSON_AST_gzip_checks": true,
+    "repository_writes": false
+  },
+  "schema": "halo_joint_context_phase_independent_actual_byte_review_001",
+  "scope_limits": [
+    "Only the exact107-file payload directory, two whole gzip adjuncts and nine named adjacent copies are certified by this receipt. Later copied receipts require their own byte checks.",
+    "004 remains an incomplete failed diagnostic with invalidated protected rows and its cap deviation retained.005 remains attribution-incomplete with6432 unresolved protected/unclassified rows; no private-value replay or harmlessness/release conclusion.",
+    "Current source/preview equality and targeted pattern/JSON guards do not certify secret-free history, complete privacy, model/runtime correctness, final public-clone reproduction or a new selected-history size bound.",
+    "No builder/policy module was imported or executed; no scanner, native body/unit/config/catalog, provider or Git action was performed. No staging, push, publication, further policy or copy was authorized by this review."
+  ],
+  "status": "actual_fixed118_file_byte_review_pass_findings_unresolved",
+  "write_authorization": {
+    "bytes": 1576,
+    "path": "/tmp/halo-joint-context-phase-archive-write-authorization001.json",
+    "sha256": "1142be6a4546688c23f4c2620b5bc34a6e611276ec4fc5aefeec4dec43503b03"
+  },
+  "writer_observation": {
+    "console": {
+      "bytes": 402,
+      "path": "/tmp/halo-joint-context-phase-archive-write001-console.json",
+      "sha256": "6010d2c6cf224695e96288e078735b13e17edc4e80a03626bfeb1087db70276c"
+    },
+    "empty_stderr_verified": true,
+    "returncode_qualification": "Root reports outer return0. The fixed console contains status/counts/hashes but no embedded process returncode; this byte review does not invent an additional wrapper observation.",
+    "status": "archive_written"
+  }
+}

@@ -33,7 +33,7 @@ The baseline is official Halo db5cca3f. Its reference kit, fixed FineWeb-Edu sam
 
 ## Limits
 
-This result concerns CPU preparation. No SFT step-time or GPU-memory gain is claimed. The archived native implementation passed correctness checks but established no additional gain and remains on its separate branch. Cgroup CPU accounting and an OCI image digest were unavailable. The public branch, final public-fork clone, read-only rerun, published reuse review, writeup and sanitized trajectories remain pending; final_review is false.
+This result measures CPU preparation. SFT step time and peak memory improvements are unmeasured. The archived native implementation passed correctness checks without establishing an additional gain and remains on its separate branch. Cgroup CPU accounting and an OCI image digest were unavailable. The public branch, required final public-fork clean-clone rehearsal, published reuse review and public writeup remain pending. Extra read-only root, tmpfs and private IPC coverage is unverified and deferred. Unsafe trajectories stay private; core judging allows omission, while agent-use tracks need safe sessions. final_review remains false.
 
 ## Acknowledgment
 

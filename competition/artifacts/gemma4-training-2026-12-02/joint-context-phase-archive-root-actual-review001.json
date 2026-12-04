@@ -1,0 +1,616 @@
+{
+  "status": "root_actual_small_archive_large_adjuncts_nine_sidecars_byte_review_pass",
+  "files": [
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/000-halo-archive-count-fields-policy001.py.gz",
+      "bytes": 2195,
+      "sha256": "743cc985e9dc35941fd8535f48445236350701c11025ff1595e2d972a10fae94"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/001-halo-final-public-clone-controller001.py.gz",
+      "bytes": 6433,
+      "sha256": "823333e35ff5486fa34c029f824c59899d0a27223b83e1312eb08fc15505fba6"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/002-halo-final-public-clone-controller002.py.gz",
+      "bytes": 6579,
+      "sha256": "825799263ca6ac25c8ad28c3608ca37ccd5907694098d65abad2a825366f1711"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/003-halo-final-public-clone-controls001.py.gz",
+      "bytes": 5243,
+      "sha256": "6afe68a05b71c4ac0f9089cd89aa2ada4bc1b12750183e61726b6cebe8a82e2d"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/004-halo-final-public-clone-controls002.py.gz",
+      "bytes": 6246,
+      "sha256": "00fc1f4442b548e12437cc598fb3f53110945fbdf58db2a6184a463f963ce197"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/005-halo-final-public-clone-handoff001.json.gz",
+      "bytes": 838,
+      "sha256": "e9b8244967218c590e0f1a08d57f23121b90d607f5e0052054f9d511a0af61da"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/006-halo-final-public-clone-handoff002.json.gz",
+      "bytes": 1540,
+      "sha256": "a56f4871c61e9aeb94442dc4fc5b0e98837d108676f8263f1cc68ba93c73b3d9"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/007-halo-final-public-clone-independent-source-review001.json.gz",
+      "bytes": 4525,
+      "sha256": "40de8e1f8b14d6591211de3285619955583cd441228cfe548e2033f221d50599"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/008-index.json.gz",
+      "bytes": 1004,
+      "sha256": "01bcb6955049640605fec3b312edcfd36facb1867378b0069e9bac59ea24cdd8"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/009-halo-final-public-clone-protocol001.json.gz",
+      "bytes": 4968,
+      "sha256": "2b10cce37af9252cbe58a6a93c4d7c8c71648b4879ef72222d1432fcd883fd4a"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/010-halo-final-public-clone-protocol002.json.gz",
+      "bytes": 6854,
+      "sha256": "cd2f5dc405648f46d1e0aa70cb797cdb91fb29e2777f77d19dcdc7579e69d45f"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/011-halo-final-public-clone-reproduction-plan001.json.gz",
+      "bytes": 5519,
+      "sha256": "fe9bbf3c5571f4058b305b3e4f5ce3662a7463f9cb236348d8e45e324de05c5e"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/012-halo-final-public-clone-root-source-review001.json.gz",
+      "bytes": 921,
+      "sha256": "68d8f6e5c0879b0d294d91a3e529d47dfb2f9e9b9969c0ce6280b801bcc20a13"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/013-halo-final-public-clone-source-delta001.diff.gz",
+      "bytes": 13352,
+      "sha256": "0b12fae3fc805645584a12df5ee4e5c4349e46e893879fd4b9a086daf4bac44b"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/014-halo-final-public-clone-source-delta002.diff.gz",
+      "bytes": 2783,
+      "sha256": "932180365ca958b301b9b1cd10629fc182a597328b2f3e94ef5e52b1653648cb"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/015-halo-final-public-clone-worker001.py.gz",
+      "bytes": 10605,
+      "sha256": "106ecb48f0762c0de13c0f6851025b51c7b8609aba6b45f51e0d77b4c7c9b30b"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/016-halo-final-public-clone-worker002.py.gz",
+      "bytes": 10760,
+      "sha256": "d688dec59b3415ab82a062623aa0b8eed803e6f0417a4e0eea7e0c9f74edafcd"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/017-halo-final-public-clone002-independent-controls-review.json.gz",
+      "bytes": 2459,
+      "sha256": "e51ec431bcc30ce2538564ecc53447c483f6128ec05cdf1a258787b3fbbc1bc9"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/018-halo-final-public-clone002-independent-source-review.json.gz",
+      "bytes": 4210,
+      "sha256": "a6fd95f82a55ac9e3c2b44912fd957ebd01af896ce228c17bd1da9bbf4153e32"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/019-halo-final-public-clone002-review-authorship-correction.json.gz",
+      "bytes": 663,
+      "sha256": "a6eb9bf97851115f43b00e45fa94033498bf6f12004f431b3530b4c160d791be"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/020-halo-final-public-clone002-root-controls001-metadata.json.gz",
+      "bytes": 338,
+      "sha256": "fc8936637bb669e4b85fa731d0b4dc7127a5379baa27d169f9795c90694e926d"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/021-halo-final-public-clone002-root-controls001.json.gz",
+      "bytes": 608,
+      "sha256": "669a8c8ae35fb6aff58661e9566a3d592395c3bc17985589291195a6fd70bf89"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/022-halo-final-public-clone002-root-source-review.json.gz",
+      "bytes": 1075,
+      "sha256": "9001f7b376d07e181b3ddcaf480e4ce011444003f94489be2b450fee13b403e6"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/023-halo-identity-phase-selected-history-size-postcommit001.json.gz",
+      "bytes": 584,
+      "sha256": "79b0cbf66bc4b935bc8b74dbfab21730ebba23520256aef6713c3c53a06cd0d9"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/024-halo-identity-phase-staged-byte-review001.json.gz",
+      "bytes": 5546,
+      "sha256": "f4db4392c2001bfcbf82f59805d5ba0f6062b88d8589c9ac9d89505fd9e5fb38"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/025-halo-joint-circle-v1-constructor002.py.gz",
+      "bytes": 843,
+      "sha256": "558ea52d485f1fdb0260533fd49b7252a18f97dd3d7ec7045dd31d08b1f52e25"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/026-halo-joint-circle-v1-constructor003.py.gz",
+      "bytes": 823,
+      "sha256": "a1b34e3b3d599fee129fe976a48c8d548c6149fae81cc286bc307289373877a8"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/027-halo-joint-context-phase-gzip-adjuncts-plan001.json.gz",
+      "bytes": 2038,
+      "sha256": "dbeca362417849e4b09b370bbbe77647f463b45d14cefface2d8c4739109269c"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/028-halo-joint-context-phase-inputs-draft001.json.gz",
+      "bytes": 2463,
+      "sha256": "e7f210cbd6510da41277b4bb52a06ce97164ef128807cf02c32fdf3f125f6aa7"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/029-halo-joint-context-phase-inputs002.json.gz",
+      "bytes": 6634,
+      "sha256": "85e82435d112adf0a650e361e5d3ca31d1bb7701f602063214944109899d99b1"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/030-halo-joint-context-phase-inputs003.json.gz",
+      "bytes": 7252,
+      "sha256": "0426439c9fc8a3bf66a0e65e46386dbe87b0181df6ee63d62c69a4f493ac7993"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/031-halo-joint-context-phase-large-metadata-checks001.json.gz",
+      "bytes": 1168,
+      "sha256": "74052d308c989f10086d62afba85945812ba64ee6cfa606107531ad7a537afc8"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/032-halo-joint-context-phase-small-archive-dry001-failure-review.json.gz",
+      "bytes": 1051,
+      "sha256": "e7ff1333883fb709b52549df9d0c3330743c40263855be2aefe912f055401ca3"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/033-halo-joint-context-phase-small-archive-dry001-metadata.json.gz",
+      "bytes": 513,
+      "sha256": "ba6c463d0aba0d7f09627c055ae6c2d9f557cc06883c8e00acc479805f877fb0"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/034-halo-joint-context-phase-small-archive-dry001.stderr.gz",
+      "bytes": 286,
+      "sha256": "ccf1573655dcfe95d79ae0d1062415e490c00a9c7db5effa779e072566323e45"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/035-halo-joint-context-phase-small-archive-plan001.json.gz",
+      "bytes": 7338,
+      "sha256": "57f898907dba676eb400c3813b397568f0bd1f156dbd085c89ccb9462714116c"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/036-halo-joint-context-public-source-aliases001.json.gz",
+      "bytes": 585,
+      "sha256": "f003a84eb5bd492cac2aaef63f049169d0deac8fb6c06a8e4cc2843754bc9f8d"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/037-halo-joint-context-record-count-correction001.json.gz",
+      "bytes": 636,
+      "sha256": "883fae9b3f5da7cd196f5bb8b53e57ba4c1ddec26f7e14b10ecf656e08d18b0c"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/038-result.json.gz",
+      "bytes": 3701,
+      "sha256": "8b3b201115963a7e6413eaa17893f0ba42d2e2f8466613de9974b2971e9efe86"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/039-halo-remediation008-joint-context-design001-independent-review.json.gz",
+      "bytes": 3925,
+      "sha256": "8999e1a7502d8499a576a5beaea42ebfd276553ef2e25cb3bf8b4ebf95c6237e"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/040-halo-remediation008-joint-context-design001-root-review.json.gz",
+      "bytes": 1057,
+      "sha256": "0543e7c975b181db8d7722f31b6acbc33bd74b1c7a11d59aada3aec39676f84a"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/042-halo-remediation008-joint-context001-console001.stderr.gz",
+      "bytes": 20,
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/043-halo-remediation008-joint-context001-controls.py.gz",
+      "bytes": 5789,
+      "sha256": "94f8a04c6e8920af99e50aaab8dcb2fe411f14161776522bc7b6a7eef15eb127"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/044-halo-remediation008-joint-context001-handoff.json.gz",
+      "bytes": 552,
+      "sha256": "a6c90c5e91c3d6e0f927f8b2200277bd1cfd950584967252782faff3786414bb"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/045-halo-remediation008-joint-context001-independent-actual-review.json.gz",
+      "bytes": 3104,
+      "sha256": "c4c21e68cdbf500133a5f5da4d37e64da3d632c3de1b2c4be03a41ec14f681f0"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/046-halo-remediation008-joint-context001-independent-controls-review.json.gz",
+      "bytes": 1409,
+      "sha256": "6b305632dc7b001b785373960b3b8f4ae012c3226a01680319665f0f6ab5b1b4"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/047-halo-remediation008-joint-context001-independent-source-review.json.gz",
+      "bytes": 3763,
+      "sha256": "9a7134e16ba5e75ef519c043dfae235d5e758ad1b9af179c88803f87b3b63580"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/048-halo-remediation008-joint-context001-protocol.json.gz",
+      "bytes": 5229,
+      "sha256": "5b615e174432111150c0ca5577d75408fb02722acbb71adca7cd395e9e47f66b"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/049-halo-remediation008-joint-context001-root-actual-review.json.gz",
+      "bytes": 584,
+      "sha256": "93a6c6bed02055f1289ab986b8a72302773d8a50285beb27658325ff36b4e0c0"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/050-halo-remediation008-joint-context001-root-authorization001.json.gz",
+      "bytes": 864,
+      "sha256": "3e75bb895671579ccee20ff5d248bd9201c8700dc7aceb13ce3780a139dc2e8f"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/051-halo-remediation008-joint-context001-root-controls001-metadata.json.gz",
+      "bytes": 348,
+      "sha256": "194eed7e6eab86b69e6fd62a833817e1108bc208cebca03d00d33cc98b5c122c"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/052-halo-remediation008-joint-context001-root-controls001.json.gz",
+      "bytes": 876,
+      "sha256": "16279e472feb94b996c080a865f3780555ef5468e352639b4e942bd0c3b3629e"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/054-halo-remediation008-joint-context001-root-source-review.json.gz",
+      "bytes": 1572,
+      "sha256": "6ec468a4c4356d0ee7b0e03b78c6f7d4c17759b9b39f9fceb31b4b33d6bcb470"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/055-halo-remediation008-joint-context001-wrapper001.json.gz",
+      "bytes": 289,
+      "sha256": "a00af4180f6cdc2a73465d2c2fafe944912d6ed9b82782dfca0430b402caff8a"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/056-halo-remediation008-joint-context001.py.gz",
+      "bytes": 7697,
+      "sha256": "d18d509d3f0de4c3bf9212f8a6b73f2004781daa0843343a97ebc07c31f11f27"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/057-halo-remediation008-joint-context002-controls-b.py.gz",
+      "bytes": 6039,
+      "sha256": "19f85c22943a2356fbe9d1b8a5c79fb2fb2d59eacdf5e588840c4222746e23f5"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/058-halo-remediation008-joint-context002-controls.py.gz",
+      "bytes": 6042,
+      "sha256": "f8e9ff79adcac65b12e0a4253f60623c233dfd56b0f1adbce099e626330ff102"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/059-halo-remediation008-joint-context002-handoff-b.json.gz",
+      "bytes": 825,
+      "sha256": "284b3cfb04fb6dfbf2ec47d3b6f9ee3ced9624e96a0bbe26fb8b3f0b1963e996"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/060-halo-remediation008-joint-context002-handoff.json.gz",
+      "bytes": 608,
+      "sha256": "f065a6186b61b3409bb667c83753251ca1f77584fef8bed4596461fcb234162c"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/061-halo-remediation008-joint-context002-protocol-b.json.gz",
+      "bytes": 5716,
+      "sha256": "348078a12f8f967d6824cb9df614a4bbbcecfcdf95b656aa49a4df29602518a3"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/062-halo-remediation008-joint-context002-protocol.json.gz",
+      "bytes": 5543,
+      "sha256": "6e829bbb5df883467bafcc9d7d51dd55892b9eb0830e31c10a21b806c0c876b8"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/063-halo-remediation008-joint-context002.py.gz",
+      "bytes": 8040,
+      "sha256": "fdeba6c805c85cd4090eb615403eefaf03936a1d729ab503a31f31484b97a584"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/064-halo-remediation008-joint-context003-controls.py.gz",
+      "bytes": 6039,
+      "sha256": "071085ac93ef8247e64ddd0a609d76645d5896271b7e3cf161c09a3e14f3e63c"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/065-halo-remediation008-joint-context003-handoff.json.gz",
+      "bytes": 937,
+      "sha256": "7d183ed5f41a17240bdf470bdcf6e1a4ff33a9558273e2cdaa96c43a81be5669"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/066-halo-remediation008-joint-context003-independent-source-review.json.gz",
+      "bytes": 2255,
+      "sha256": "6a634fa9ebd927f68ee8a40ae999f3509e2eb602e5cf16c955106d694ef6539f"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/067-halo-remediation008-joint-context003-protocol.json.gz",
+      "bytes": 5834,
+      "sha256": "da55606637b8ab388a8b796446f1197ae7c0e0c85a985bad1772a98244377f84"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/068-halo-remediation008-joint-context003-root-source-review.json.gz",
+      "bytes": 1346,
+      "sha256": "1de908f5b16586dd192c419d677e175ac5d59a1a60a923f3223be7fb6d89c29a"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/069-halo-remediation008-joint-context003.py.gz",
+      "bytes": 8048,
+      "sha256": "39f61b7cddf2e46cf4f9aa843544ba8e3fbcfb9db230baefb469ce0a52f57055"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/071-halo-remediation008-joint-context004-controls.py.gz",
+      "bytes": 6080,
+      "sha256": "73d0bd9521bc73b75c48f289da0d4d877622ede1f510026aabc8272c9178f3de"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/072-halo-remediation008-joint-context004-handoff.json.gz",
+      "bytes": 1175,
+      "sha256": "da7c61e5372b6309eca59fe2cd310be0ccdeaf258efc46fa2caf95363c93df9a"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/073-halo-remediation008-joint-context004-independent-actual-review.json.gz",
+      "bytes": 4503,
+      "sha256": "ae70498edada63ca80c7dae3f0ae8a9038eb2c2c8de0153a3412b08872ff837e"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/074-halo-remediation008-joint-context004-independent-controls-review.json.gz",
+      "bytes": 1686,
+      "sha256": "cc72a10a0bb4949198d287e759de4397e589a74167e1b98b30a2a2f4dcae4f47"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/075-halo-remediation008-joint-context004-independent-source-review.json.gz",
+      "bytes": 4414,
+      "sha256": "767629f803339e1715f7f16997e718eb562f34ba532323cecaac8e239af590e7"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/076-halo-remediation008-joint-context004-protocol.json.gz",
+      "bytes": 6031,
+      "sha256": "d4eea1abd4553c36323e86c50fe1740423dee54b37f862c541d85ee72af63025"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/077-halo-remediation008-joint-context004-root-actual-review.json.gz",
+      "bytes": 619,
+      "sha256": "344cda9d79fb333e71bb4d32d4ecd9332360c0eff5d31747f8435545b592ef21"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/078-halo-remediation008-joint-context004-root-authorization001.json.gz",
+      "bytes": 1013,
+      "sha256": "f4ad20f846d373324583dad0fd37f452af69b91c0006735c220fb200b21e39be"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/079-halo-remediation008-joint-context004-root-controls001-metadata.json.gz",
+      "bytes": 344,
+      "sha256": "9942e49d3744efdc4878d6f62cdf2cb4c62fb24c6437d7ecd10ee38022259a43"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/080-halo-remediation008-joint-context004-root-controls001.json.gz",
+      "bytes": 924,
+      "sha256": "9669113d5ca4460ab2d6e7d83aa5ff7ebd855f03898642a3e7ef220a7e489813"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/082-halo-remediation008-joint-context004-root-source-review.json.gz",
+      "bytes": 1142,
+      "sha256": "6822064f0532fbb7db788ba99af0cf4da90baed138c2ab2c723b89a72459937c"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/083-halo-remediation008-joint-context004-wrapper001.json.gz",
+      "bytes": 287,
+      "sha256": "d8ef42831051f95a04791f7b58cb8a31fb69ce0f479f37cb4fbb78df3adc1579"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/084-halo-remediation008-joint-context004.py.gz",
+      "bytes": 8044,
+      "sha256": "1fb9db361ef9fc21f1fe953a6654ba3f78bd8652ab83914edf4ac68a1320d064"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/086-halo-remediation008-joint-context005-controls.py.gz",
+      "bytes": 6685,
+      "sha256": "5f8c42df6045e27142aca102dda8955b5fc8a13f849a97a38e50a84f96d421a8"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/087-halo-remediation008-joint-context005-delta.diff.gz",
+      "bytes": 2055,
+      "sha256": "f158b9a1fe79fbeda3ef2e45b447dba2e35517438174074bd3ba1d33354cdd41"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/088-halo-remediation008-joint-context005-design.json.gz",
+      "bytes": 1956,
+      "sha256": "6f35ce1925a0229e46cc0316f3391f952c457a01a8f819c3da47f167e71fc8ab"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/089-halo-remediation008-joint-context005-handoff.json.gz",
+      "bytes": 1175,
+      "sha256": "b520c213152a1f003151a369fc50d206fa980aaa1f1a8a6f0bb08b6a676bb6d0"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/090-halo-remediation008-joint-context005-independent-actual-review.json.gz",
+      "bytes": 7255,
+      "sha256": "54d0676cb34a8b6a7eba2c968194896c4f06a9fabf581b08f10ae9a1dd598ea4"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/091-halo-remediation008-joint-context005-independent-controls-review.json.gz",
+      "bytes": 1909,
+      "sha256": "3845336c83909d25075c606bf2d6083e37f05720f8907211dc9329707f8ba515"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/092-halo-remediation008-joint-context005-independent-source-review.json.gz",
+      "bytes": 3290,
+      "sha256": "fb08ec8b30d20199fcd320e29adf69c203f5573d548420ec91ae7f9ae285a84f"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/093-halo-remediation008-joint-context005-protocol.json.gz",
+      "bytes": 7281,
+      "sha256": "6a6fea2200fb686cb565d90252238f3d033b8b864e142da6f633f7a0506c6b99"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/094-halo-remediation008-joint-context005-root-actual-review.json.gz",
+      "bytes": 883,
+      "sha256": "2e2f98daa736545acc67bc728ae6524c1bbd273c762165673fdf4014c66cddd4"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/095-halo-remediation008-joint-context005-root-authorization001.json.gz",
+      "bytes": 1180,
+      "sha256": "fafdb83cd7a8becc125df908f8f35564df9bc42a51876ddefb000b870ba2da56"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/096-halo-remediation008-joint-context005-root-controls001-metadata.json.gz",
+      "bytes": 350,
+      "sha256": "4ad2b712db8efc5152da6b7a9e90d86a8256edf1b12c25a3664fe233db51a014"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/097-halo-remediation008-joint-context005-root-controls001.json.gz",
+      "bytes": 978,
+      "sha256": "d66e80bbbf421b21d001ddda9addfbf209042fc9be7424aba69e02bd263552cc"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/099-halo-remediation008-joint-context005-root-source-review.json.gz",
+      "bytes": 1275,
+      "sha256": "606e0a6f34fda457ebe81a557edef143a36b065463e4ad1b1277b48081b1e0e3"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/100-halo-remediation008-joint-context005-wrapper001.json.gz",
+      "bytes": 289,
+      "sha256": "94b9072100b4d0a7789fa835a4fa25f571912fe8ecb85fca1bf07f483d555637"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/101-halo-remediation008-joint-context005.py.gz",
+      "bytes": 8085,
+      "sha256": "d501a7c5864acd6109f533d7798e13f341aa37b5bd2488362c67cfa4ad9cda60"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/102-halo-remediation008-joint-occurrence-context-design001.json.gz",
+      "bytes": 6849,
+      "sha256": "13dd8a8a0ef3db81cba964fc8366413f2873f87484889b8648e568592b9abc15"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/103-index.json.gz",
+      "bytes": 1097,
+      "sha256": "9ab56b217e4b22e71a0896c082c376b93d4326cdbbc53d9dd8e80ce604428f06"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/104-halo-remediation008-known-decoder-successor-design001.json.gz",
+      "bytes": 1619,
+      "sha256": "b4a8ebc2532ac7a23bbe4bf763886b9aed362edfde13d9d7acbe82fb119f2ec4"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/105-halo-remediation008-known-decoder-successor-design002.json.gz",
+      "bytes": 1948,
+      "sha256": "df3085e41fa252478c40d5b023b85b7c8ede8332abbf2f0c303c3b810b02741e"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/106-halo-remediation008-known-decoder-successor-design003.json.gz",
+      "bytes": 2221,
+      "sha256": "bd6659e64cd6b9728a90a6e5be2efabe5024d3b183359ffae4820907176b4364"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/107-controller.py.gz",
+      "bytes": 6002,
+      "sha256": "3398636a0a752dfe32b925fbdbe34b6127b44acf81831a131b48a3ef3aaea6ec"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/108-worker.py.gz",
+      "bytes": 8097,
+      "sha256": "9f48b939502d212898e040d2570f1616329cbb4d3e7f59f464754788164dbc2c"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/109-halo-trufflehog-default-decoders-4ef51-public.go.txt.gz",
+      "bytes": 634,
+      "sha256": "f2b823dcae154cb139e66dfeff3b07713176b485e414138476fc545d3225f519"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/110-halo-trufflehog-detectors-4ef51-public.proto.txt.gz",
+      "bytes": 612,
+      "sha256": "a29c5efe0b475407a64b676fb210d38573f77925093402c7e2a29b2e18c5f779"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/111-halo-trufflehog-html-4ef51-public.go.txt.gz",
+      "bytes": 3084,
+      "sha256": "aa22d2d3600ffdcde4aaca1802bc9d1308b93117e432d197ab795380655b4853"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory008-joint-context-and-public-clone-001/index.json",
+      "bytes": 60159,
+      "sha256": "dafcb98b64a9b43fe8511bea72448580b4e2e876bde4586bb712c622e4be7d21"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context004-count-metadata.json.gz",
+      "bytes": 51198,
+      "sha256": "2548cb8ec8f6148882711fb87203e9d437e21a826f7c4e1d85ce72ad69055805"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context005-count-metadata.json.gz",
+      "bytes": 63789,
+      "sha256": "2159931153fbc424687c0c9f0de9dccf75b0ce95ff1083c791a0df0dc3616245"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-evidence-plan001.json",
+      "bytes": 13226,
+      "sha256": "0b99fc754959871ac72643623103f2b1c7e7a20d0e36560434a421b734a6c619"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-small-archive-plan002.json",
+      "bytes": 32294,
+      "sha256": "09d03b46d9ed450d6113e95c200799efe60d824f537605a8b1f056a8b5ca9fcd"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-gzip-adjuncts-plan001.json",
+      "bytes": 4957,
+      "sha256": "82cc0f93eba3605523e2b1b027dab844c2926ce97409c027b2b510f2a6ad10e8"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-archive-dry-handoff001.json",
+      "bytes": 2647,
+      "sha256": "cb4f1db053cc9ae70fd53437a414d6d62437be1f0a33fc79ccdf8f04c721182c"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-archive-root-dry-review001.json",
+      "bytes": 1320,
+      "sha256": "b04b7fd54a56572b8646b4a84b33b2d6ddb4330f9037644895cb4b176a318f63"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-archive-independent-dry-review001.json",
+      "bytes": 9279,
+      "sha256": "f0cfc1dd34926ef2fb95a1e9b8295e30182f92d9a2617cf626155a84e31efca6"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-archive-write-authorization001.json",
+      "bytes": 1576,
+      "sha256": "1142be6a4546688c23f4c2620b5bc34a6e611276ec4fc5aefeec4dec43503b03"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-archive-write001-console.json",
+      "bytes": 402,
+      "sha256": "6010d2c6cf224695e96288e078735b13e17edc4e80a03626bfeb1087db70276c"
+    },
+    {
+      "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-archive-write001.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "file_count": 118,
+  "actual_bytes": 589447,
+  "index_sha256": "dafcb98b64a9b43fe8511bea72448580b4e2e876bde4586bb712c622e4be7d21",
+  "all_source_preview_actual_bytes_exact": true,
+  "all9_stored_and_decompressed_pattern_counts": {
+    "modal": 0,
+    "baseten": 0,
+    "hf": 0,
+    "openai": 0,
+    "github": 0,
+    "aws_access_id": 0,
+    "pem_private_key": 0,
+    "bearer_value": 0,
+    "swarm_or_jwt": 0
+  },
+  "independent_actual_review_pending": true,
+  "limits": [
+    "Exactly118-file actual scope; later root setup/terms/manifest/review copies excluded.",
+    "No new native source read or privacy/release approval.",
+    "004 remains invalidated and005 attribution incomplete; no new performance claim."
+  ]
+}

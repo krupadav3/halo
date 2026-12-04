@@ -1,0 +1,103 @@
+{
+  "status": "exact_archive_and_adjuncts_written_root_postwrite_and_independent_audit_pending",
+  "small_index_sha256": "dafcb98b64a9b43fe8511bea72448580b4e2e876bde4586bb712c622e4be7d21",
+  "large_adjuncts": [
+    {
+      "attempt": "004",
+      "canonical_raw_source_path": "/tmp/halo-remediation008-circle4-context-004/result.json",
+      "gzip": {
+        "compresslevel": 9,
+        "filename": "",
+        "mtime": 0
+      },
+      "gzip_preview": {
+        "bytes": 51198,
+        "path": "/tmp/halo-joint-context-phase-gzip-preview001/joint-context004-result.json.gz",
+        "sha256": "2548cb8ec8f6148882711fb87203e9d437e21a826f7c4e1d85ce72ad69055805"
+      },
+      "identical_console_alias_path": "/tmp/halo-remediation008-joint-context004-console001.json",
+      "independent_byte_audit_required": true,
+      "proposed_repository_adjacency": "competition/artifacts/gemma4-training-2026-12-02/joint-context004-count-metadata.json.gz",
+      "raw_bytes": 4237239,
+      "raw_sha256": "c0816e91a2e05b01d49db47677122925108050e63504acd7834ebc84c383c7d5",
+      "whole_raw_and_gzip_pins_required": true
+    },
+    {
+      "attempt": "005",
+      "canonical_raw_source_path": "/tmp/halo-remediation008-circle4-context-005/result.json",
+      "gzip": {
+        "compresslevel": 9,
+        "filename": "",
+        "mtime": 0
+      },
+      "gzip_preview": {
+        "bytes": 63789,
+        "path": "/tmp/halo-joint-context-phase-gzip-preview001/joint-context005-result.json.gz",
+        "sha256": "2159931153fbc424687c0c9f0de9dccf75b0ce95ff1083c791a0df0dc3616245"
+      },
+      "identical_console_alias_path": "/tmp/halo-remediation008-joint-context005-console001.json",
+      "independent_byte_audit_required": true,
+      "proposed_repository_adjacency": "competition/artifacts/gemma4-training-2026-12-02/joint-context005-count-metadata.json.gz",
+      "raw_bytes": 5082431,
+      "raw_sha256": "033460680df7e5eb31036ed4dbfc2ad92e2dc83b742c1dca7e8e3d371d078ad0",
+      "whole_raw_and_gzip_pins_required": true
+    }
+  ],
+  "sidecar_copies": [
+    {
+      "source_path": "/tmp/halo-joint-context-phase-evidence-plan001.json",
+      "repository_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-evidence-plan001.json",
+      "bytes": 13226,
+      "sha256": "0b99fc754959871ac72643623103f2b1c7e7a20d0e36560434a421b734a6c619"
+    },
+    {
+      "source_path": "/tmp/halo-joint-context-phase-small-archive-plan002.json",
+      "repository_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-small-archive-plan002.json",
+      "bytes": 32294,
+      "sha256": "09d03b46d9ed450d6113e95c200799efe60d824f537605a8b1f056a8b5ca9fcd"
+    },
+    {
+      "source_path": "/tmp/halo-joint-context-phase-gzip-adjuncts-plan001.json",
+      "repository_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-gzip-adjuncts-plan001.json",
+      "bytes": 4957,
+      "sha256": "82cc0f93eba3605523e2b1b027dab844c2926ce97409c027b2b510f2a6ad10e8"
+    },
+    {
+      "source_path": "/tmp/halo-joint-context-phase-archive-dry-handoff001.json",
+      "repository_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-archive-dry-handoff001.json",
+      "bytes": 2647,
+      "sha256": "cb4f1db053cc9ae70fd53437a414d6d62437be1f0a33fc79ccdf8f04c721182c"
+    },
+    {
+      "source_path": "/tmp/halo-joint-context-phase-archive-root-dry-review001.json",
+      "repository_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-archive-root-dry-review001.json",
+      "bytes": 1320,
+      "sha256": "b04b7fd54a56572b8646b4a84b33b2d6ddb4330f9037644895cb4b176a318f63"
+    },
+    {
+      "source_path": "/tmp/halo-joint-context-phase-archive-independent-dry-review001.json",
+      "repository_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-archive-independent-dry-review001.json",
+      "bytes": 9279,
+      "sha256": "f0cfc1dd34926ef2fb95a1e9b8295e30182f92d9a2617cf626155a84e31efca6"
+    },
+    {
+      "source_path": "/tmp/halo-joint-context-phase-archive-write-authorization001.json",
+      "repository_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-archive-write-authorization001.json",
+      "bytes": 1576,
+      "sha256": "1142be6a4546688c23f4c2620b5bc34a6e611276ec4fc5aefeec4dec43503b03"
+    },
+    {
+      "source_path": "/tmp/halo-joint-context-phase-archive-write001-console.json",
+      "repository_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-archive-write001-console.json",
+      "bytes": 402,
+      "sha256": "6010d2c6cf224695e96288e078735b13e17edc4e80a03626bfeb1087db70276c"
+    },
+    {
+      "source_path": "/tmp/halo-joint-context-phase-archive-write001.stderr",
+      "repository_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/joint-context-phase-archive-write001.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "staging_Git_or_publication": false
+}

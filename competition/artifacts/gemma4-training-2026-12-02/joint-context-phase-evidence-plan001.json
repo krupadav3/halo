@@ -1,0 +1,250 @@
+{
+  "byte_audit_required_before_any_actual_write": {
+    "actual_write": "Only root may authorize an actual fresh write after both audits. No repository path is written, staged or Git-queried here. Exact actual destination bytes require postwrite review before staging.",
+    "large": "Independently byte-audit both whole preview gzips against canonical raw result and identical console alias, complete raw/gzip hashes/sizes/header/roundtrip, full count policy/nine patterns and positive metadata-only row schema. No thousands of rows in channels.",
+    "small": "Independent auditor must verify frozen plan/inventory/index/current aliases, exact materialized file set/sizes/raw+gzip SHA/roundtrip/header, full JSON policy with zero exceptions and all9 targeted patterns. Check inclusion of failed/blocked history and later qualified outcomes."
+  },
+  "large_gzip_adjacencies": {
+    "author_checks": {
+      "bytes": 3557,
+      "path": "/tmp/halo-joint-context-phase-large-metadata-checks001.json",
+      "sha256": "f332940436d01e2ab13c87ad7c920b663b17a6c3c5d6a38573b869d526d88ac7"
+    },
+    "plan": {
+      "bytes": 4957,
+      "path": "/tmp/halo-joint-context-phase-gzip-adjuncts-plan001.json",
+      "sha256": "82cc0f93eba3605523e2b1b027dab844c2926ce97409c027b2b510f2a6ad10e8"
+    },
+    "previews": [
+      {
+        "all_occurrence_rows_positive_metadata_schema_and_conservative_flags_pass": true,
+        "attempt": "004",
+        "attribution_complete": false,
+        "canonical_raw_path": "/tmp/halo-remediation008-circle4-context-004/result.json",
+        "context_conclusions_valid": false,
+        "deterministic_second_pack_and_roundtrip_exact": true,
+        "full_count_policy_no_exceptions_pass": true,
+        "gzip_bytes": 51198,
+        "gzip_compresslevel": 9,
+        "gzip_filename": "",
+        "gzip_mtime": 0,
+        "gzip_preview_path": "/tmp/halo-joint-context-phase-gzip-preview001/joint-context004-result.json.gz",
+        "gzip_sha256": "2548cb8ec8f6148882711fb87203e9d437e21a826f7c4e1d85ce72ad69055805",
+        "identical_console_alias": "/tmp/halo-remediation008-joint-context004-console001.json",
+        "nine_targeted_pattern_counts": {
+          "aws_access_id": 0,
+          "baseten": 0,
+          "bearer_value": 0,
+          "github": 0,
+          "hf": 0,
+          "modal": 0,
+          "openai": 0,
+          "pem_private_key": 0,
+          "swarm_or_jwt": 0
+        },
+        "occurrence_increments": 17957,
+        "occurrence_rows": 12971,
+        "raw_and_alias_exact_before_after": true,
+        "raw_bytes": 4237239,
+        "raw_sha256": "c0816e91a2e05b01d49db47677122925108050e63504acd7834ebc84c383c7d5",
+        "scope": "Count/ordinal/schema/gzip-byte preflight only. No private native input or candidate unit read/replay; no policy/harmlessness or release conclusion.",
+        "status": "incomplete"
+      },
+      {
+        "all_occurrence_rows_positive_metadata_schema_and_conservative_flags_pass": true,
+        "attempt": "005",
+        "attribution_complete": false,
+        "canonical_raw_path": "/tmp/halo-remediation008-circle4-context-005/result.json",
+        "context_conclusions_valid": true,
+        "deterministic_second_pack_and_roundtrip_exact": true,
+        "full_count_policy_no_exceptions_pass": true,
+        "gzip_bytes": 63789,
+        "gzip_compresslevel": 9,
+        "gzip_filename": "",
+        "gzip_mtime": 0,
+        "gzip_preview_path": "/tmp/halo-joint-context-phase-gzip-preview001/joint-context005-result.json.gz",
+        "gzip_sha256": "2159931153fbc424687c0c9f0de9dccf75b0ce95ff1083c791a0df0dc3616245",
+        "identical_console_alias": "/tmp/halo-remediation008-joint-context005-console001.json",
+        "nine_targeted_pattern_counts": {
+          "aws_access_id": 0,
+          "baseten": 0,
+          "bearer_value": 0,
+          "github": 0,
+          "hf": 0,
+          "modal": 0,
+          "openai": 0,
+          "pem_private_key": 0,
+          "swarm_or_jwt": 0
+        },
+        "occurrence_increments": 21192,
+        "occurrence_rows": 15660,
+        "raw_and_alias_exact_before_after": true,
+        "raw_bytes": 5082431,
+        "raw_sha256": "033460680df7e5eb31036ed4dbfc2ad92e2dc83b742c1dca7e8e3d371d078ad0",
+        "scope": "Count/ordinal/schema/gzip-byte preflight only. No private native input or candidate unit read/replay; no policy/harmlessness or release conclusion.",
+        "status": "joint_diagnostic_complete_findings_unresolved"
+      }
+    ],
+    "total_gzip_bytes": 114987,
+    "whole_raw_preserved_no_fragmentation_or_reserialization": true
+  },
+  "limits": [
+    "004 remains incomplete; invalidated rows and serialized-row cap deviation are retained. No positive membership/selection conclusion is rescued from the failed attempt.",
+    "005 completed literal decoded/one-canonical/numeric-view traversal but attribution_complete remains false with6,432 protected unresolved required rows. Source-bound8/8/6 and catalog329 observations do not establish unique units, private-value replay or harmlessness. No further schema/policy/redaction/copy/scan work is assigned.",
+    "Public002 source and20 mock groups do not resolve final public URL/branch/C/App/release/current SDK/cost gates or demonstrate real reproduction. No new score, memory, strict isolation or release claim.",
+    "Only approved count policy and unchanged builder dry run plus finite stdlib metadata/gzip checks were executed. No native/scanner/provider/Git activity, module controls, repository edits/staging or publication.",
+    "Independent byte review remains required for both the small archive and large adjuncts. No actual-write authorization is inferred from a successful dry run."
+  ],
+  "measured_tmp_byte_totals": {
+    "combined_preview_payload_and_small_index_bytes": 523746,
+    "qualification": "Does not include future copied plan/review/ledger additions or represent a new selected-history bound; root must account actual final staged bytes separately.",
+    "small_index_plus_payloads": 408759,
+    "two_large_gzip_payloads": 114987
+  },
+  "preserved_dry001_failure": {
+    "correction": "Redundant builder body contained its own one literal PEM fixture. Omitted only that body from a NEW inventory; builder/policy source and execution pins unchanged. No pattern or empty-JSON exception; metadata/stderr preserve failure.",
+    "empty_stdout_retained_outside_builder_inputs": {
+      "bytes": 0,
+      "path": "/tmp/halo-joint-context-phase-small-archive-dry001.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "inventory002": {
+      "bytes": 30108,
+      "path": "/tmp/halo-joint-context-phase-inputs002.json",
+      "sha256": "2a7d798d711484006a68a8238b81acaea3f957edbef4f2f0b497a2758539febc"
+    },
+    "plan001": {
+      "bytes": 30961,
+      "path": "/tmp/halo-joint-context-phase-small-archive-plan001.json",
+      "sha256": "dd7e39430309af02cd37a10d76d50a803e400be370f7c1940dce5302d7b735d6"
+    },
+    "review": {
+      "bytes": 2194,
+      "path": "/tmp/halo-joint-context-phase-small-archive-dry001-failure-review.json",
+      "sha256": "073b313e9e879639e0f7d539cc673a3fb709277d543e0ea7edfb121aa396146a"
+    },
+    "stderr": {
+      "bytes": 659,
+      "path": "/tmp/halo-joint-context-phase-small-archive-dry001.stderr",
+      "sha256": "f1d605dc4862f02bd61107bd61c82cca95571a6b99249800e6a033db7bb6b634"
+    },
+    "wrapper": {
+      "bytes": 835,
+      "path": "/tmp/halo-joint-context-phase-small-archive-dry001-metadata.json",
+      "sha256": "a88cf558fa0dadea9cc0aa3399293b912e799b3e5ec895991fccd0d3c2fb0c8c"
+    }
+  },
+  "schema": "halo_joint_context_phase_evidence_archive_plan_001",
+  "scope": "Archive the immutable joint001-005 source/control/review/failure history and blocked002003 drafts, public-clone001 source blocker plus002 reviewed correction and20 fabricated controls, authorship correction, exact public decoder text aliases and historical checkpoint size/staged receipts. Two large result documents are complete byte-preserving gzip adjacencies. No native source body, finding value, private config/catalog, binary or real provider result is added.",
+  "small_archive": {
+    "all_9_patterns_zero": true,
+    "author_preview_checks": {
+      "bytes": 1289,
+      "path": "/tmp/halo-joint-context-phase-small-preview-byte-checks001.json",
+      "sha256": "97704598c744bcef570bbdb0ddddd99090485c4842e9b51e9f18ed6780f420ea"
+    },
+    "builder_dry_run_wrote_index_only": "Materialized payloads were separately generated under/tmp and checked against every index hash; not misreported as builder output.",
+    "builder_plan": {
+      "bytes": 32294,
+      "path": "/tmp/halo-joint-context-phase-small-archive-plan002.json",
+      "sha256": "09d03b46d9ed450d6113e95c200799efe60d824f537605a8b1f056a8b5ca9fcd"
+    },
+    "dry_index": {
+      "bytes": 60159,
+      "path": "/tmp/halo-mapper008-archive-dry-joint-phase002/trajectory008-joint-context-and-public-clone-001/index.json",
+      "sha256": "dafcb98b64a9b43fe8511bea72448580b4e2e876bde4586bb712c622e4be7d21"
+    },
+    "dry_stderr": {
+      "bytes": 0,
+      "path": "/tmp/halo-joint-context-phase-small-archive-dry002.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dry_stdout": {
+      "bytes": 366,
+      "path": "/tmp/halo-joint-context-phase-small-archive-dry002.json",
+      "sha256": "98edb3e6c46554e6f599d9c4880ccaf788aafeda199b5f2b0e267d36d9b137f6"
+    },
+    "exceptions": {
+      "count": 0,
+      "empty_json": 0,
+      "fabricated_patterns": 0
+    },
+    "gzip_bytes": 348600,
+    "index_bytes": 60159,
+    "materialized_preview_index": {
+      "bytes": 60159,
+      "path": "/tmp/halo-joint-context-phase-small-gzip-preview001/index.json",
+      "sha256": "dafcb98b64a9b43fe8511bea72448580b4e2e876bde4586bb712c622e4be7d21"
+    },
+    "materialized_preview_root": "/tmp/halo-joint-context-phase-small-gzip-preview001",
+    "new_inventory": {
+      "bytes": 32199,
+      "path": "/tmp/halo-joint-context-phase-inputs003.json",
+      "sha256": "dd17db53d427ded4981cce622502e2739c6daeb9781407108271f3a27e75e3a6"
+    },
+    "outer_wrapper": {
+      "bytes": 841,
+      "path": "/tmp/halo-joint-context-phase-small-archive-dry002-metadata.json",
+      "sha256": "96ae7a16bac13e597e38e2b5492000f815e5d380f70c05d9f8439a5cc4eff806"
+    },
+    "payloads": 106,
+    "source_aliases": 112,
+    "stored_bytes": 408759,
+    "unchanged_builder": {
+      "bytes": 11119,
+      "path": "/tmp/halo-mapper008-evidence-archive001.py",
+      "sha256": "cbaf44bd4dfe94372ee33008bc1f4cedabc54034389347d31bed76ca8d8d0cb1"
+    },
+    "unchanged_count_policy": {
+      "bytes": 7063,
+      "path": "/tmp/halo-archive-count-fields-policy001.py",
+      "sha256": "bd27843f8695a4f6fc57b729cca7dec46c8aadd7f98952451c4e33648b1fb5a3"
+    },
+    "unique_source_bytes": 1042984
+  },
+  "state_and_provenance": {
+    "all_3_public_alias_bytes_equal_pinned_original_source": true,
+    "early_inventory_preserved": {
+      "bytes": 11237,
+      "path": "/tmp/halo-joint-context-phase-inputs-draft001.json",
+      "sha256": "19faf87d3bef2acf02e54c025f8ce7885a8664795bda2ad7d3862d7e6e4a0e51"
+    },
+    "historical_selected_checkpoint_size": {
+      "bytes": 994,
+      "path": "/tmp/halo-identity-phase-selected-history-size-postcommit001.json",
+      "sha256": "82af7b396ecda488dd2b26a3f1849215bb58f28b6dc96da4a0d9e085927ccc52"
+    },
+    "historical_staged_bytes": {
+      "bytes": 24694,
+      "path": "/tmp/halo-identity-phase-staged-byte-review001.json",
+      "sha256": "05b0ae5d46e896583a1b5561dace0c15039cbc5302a89edbb1b09aa2e1ac5705"
+    },
+    "public002_authorship_correction": {
+      "bytes": 1231,
+      "path": "/tmp/halo-final-public-clone002-review-authorship-correction.json",
+      "sha256": "839204bdd63b0da23d8da0ec266c8fd1f6d9a062e82cc3b2662294237e976bbf"
+    },
+    "public002_controls_review": {
+      "bytes": 5828,
+      "path": "/tmp/halo-final-public-clone002-independent-controls-review.json",
+      "sha256": "55a2ed6ee95d2e371e080d70e75c9488c110db79000e0131a818115108c8510a"
+    },
+    "public_decoder_alias_receipt": {
+      "bytes": 1290,
+      "path": "/tmp/halo-joint-context-public-source-aliases001.json",
+      "sha256": "83a0a4984edc13de43cecf13267bce186616a11ef60e09aca1b77dba2dd423b4"
+    },
+    "scope": "The005 peer receipt arrived after the large-adjunct preview plan freeze and is now pinned in this final new inventory; that pending review condition is satisfied. Historical source-only/unrun/blocked labels are preserved, with later receipts distinguishing actual observations. No fresh Git/status/history claim.",
+    "terminal005_peer_actual_review": {
+      "bytes": 22190,
+      "path": "/tmp/halo-remediation008-joint-context005-independent-actual-review.json",
+      "sha256": "9dab3ffbfc72bfb14876ec8c51aa9c30d409cd5a3b008fce19a49c194e02baf4"
+    },
+    "terminal005_root_actual_review": {
+      "bytes": 2021,
+      "path": "/tmp/halo-remediation008-joint-context005-root-actual-review.json",
+      "sha256": "c676208e864a84e15e5793b0173ebcc14574e60813002b10e3a1cc97062bcd7f"
+    }
+  },
+  "status": "frozen_source_count_only_plan_and_tmp_dry_previews_independent_byte_review_pending"
+}

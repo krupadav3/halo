@@ -1,0 +1,63 @@
+{
+  "actual_write_staging_Git_or_publication_authorized": false,
+  "coordinator_plan": {
+    "bytes": 13226,
+    "path": "/tmp/halo-joint-context-phase-evidence-plan001.json",
+    "sha256": "0b99fc754959871ac72643623103f2b1c7e7a20d0e36560434a421b734a6c619"
+  },
+  "failed_first_dryrun_review": {
+    "bytes": 2194,
+    "path": "/tmp/halo-joint-context-phase-small-archive-dry001-failure-review.json",
+    "sha256": "073b313e9e879639e0f7d539cc673a3fb709277d543e0ea7edfb121aa396146a"
+  },
+  "inventory": {
+    "bytes": 32199,
+    "path": "/tmp/halo-joint-context-phase-inputs003.json",
+    "sha256": "dd17db53d427ded4981cce622502e2739c6daeb9781407108271f3a27e75e3a6"
+  },
+  "large_adjunct_plan": {
+    "bytes": 4957,
+    "path": "/tmp/halo-joint-context-phase-gzip-adjuncts-plan001.json",
+    "sha256": "82cc0f93eba3605523e2b1b027dab844c2926ce97409c027b2b510f2a6ad10e8"
+  },
+  "large_gzip_files": [
+    {
+      "bytes": 51198,
+      "path": "/tmp/halo-joint-context-phase-gzip-preview001/joint-context004-result.json.gz",
+      "sha256": "2548cb8ec8f6148882711fb87203e9d437e21a826f7c4e1d85ce72ad69055805"
+    },
+    {
+      "bytes": 63789,
+      "path": "/tmp/halo-joint-context-phase-gzip-preview001/joint-context005-result.json.gz",
+      "sha256": "2159931153fbc424687c0c9f0de9dccf75b0ce95ff1083c791a0df0dc3616245"
+    }
+  ],
+  "large_preview_checks": {
+    "bytes": 3557,
+    "path": "/tmp/halo-joint-context-phase-large-metadata-checks001.json",
+    "sha256": "f332940436d01e2ab13c87ad7c920b663b17a6c3c5d6a38573b869d526d88ac7"
+  },
+  "schema": "halo_joint_context_phase_archive_dry_handoff_001",
+  "small_builder_plan": {
+    "bytes": 32294,
+    "path": "/tmp/halo-joint-context-phase-small-archive-plan002.json",
+    "sha256": "09d03b46d9ed450d6113e95c200799efe60d824f537605a8b1f056a8b5ca9fcd"
+  },
+  "small_dry_index": {
+    "bytes": 60159,
+    "path": "/tmp/halo-mapper008-archive-dry-joint-phase002/trajectory008-joint-context-and-public-clone-001/index.json",
+    "sha256": "dafcb98b64a9b43fe8511bea72448580b4e2e876bde4586bb712c622e4be7d21"
+  },
+  "small_materialized_preview_root": "/tmp/halo-joint-context-phase-small-gzip-preview001",
+  "small_preview_checks": {
+    "bytes": 1289,
+    "path": "/tmp/halo-joint-context-phase-small-preview-byte-checks001.json",
+    "sha256": "97704598c744bcef570bbdb0ddddd99090485c4842e9b51e9f18ed6780f420ea"
+  },
+  "status": "frozen_tmp_only_pending_independent_byte_audits",
+  "terminal005_peer_review": {
+    "bytes": 22190,
+    "path": "/tmp/halo-remediation008-joint-context005-independent-actual-review.json",
+    "sha256": "9dab3ffbfc72bfb14876ec8c51aa9c30d409cd5a3b008fce19a49c194e02baf4"
+  }
+}

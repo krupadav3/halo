@@ -1,0 +1,76 @@
+{
+  "byte_audit_gates_before_any_write": [
+    "Independently audit the frozen small archive plan and dry-run index/source aliases, including current pins, decoded bytes/count policy and nine patterns.",
+    "Independently byte-audit each of these two actual preview gzip files: exact compressed size/hash, header filename empty/mtime0, complete decompressed identity to canonical raw and identical console alias, full count policy with no exceptions, nine patterns and positive metadata-only row schema.",
+    "Root alone may then authorize exact immutable copies into repository; no staged/Git/release action is part of this plan. Actual destination must be fresh and copied bytes re-audited before staging."
+  ],
+  "exclusion_from_small_builder": "Both canonical raw results and both identical console JSONs are >=2 MiB and excluded from unchanged builder inputs. Only this plan/check receipts and their fixed hash/size metadata may enter the small archive.",
+  "gzip_previews": [
+    {
+      "attempt": "004",
+      "canonical_raw_source_path": "/tmp/halo-remediation008-circle4-context-004/result.json",
+      "gzip": {
+        "compresslevel": 9,
+        "filename": "",
+        "mtime": 0
+      },
+      "gzip_preview": {
+        "bytes": 51198,
+        "path": "/tmp/halo-joint-context-phase-gzip-preview001/joint-context004-result.json.gz",
+        "sha256": "2548cb8ec8f6148882711fb87203e9d437e21a826f7c4e1d85ce72ad69055805"
+      },
+      "identical_console_alias_path": "/tmp/halo-remediation008-joint-context004-console001.json",
+      "independent_byte_audit_required": true,
+      "proposed_repository_adjacency": "competition/artifacts/gemma4-training-2026-12-02/joint-context004-count-metadata.json.gz",
+      "raw_bytes": 4237239,
+      "raw_sha256": "c0816e91a2e05b01d49db47677122925108050e63504acd7834ebc84c383c7d5",
+      "whole_raw_and_gzip_pins_required": true
+    },
+    {
+      "attempt": "005",
+      "canonical_raw_source_path": "/tmp/halo-remediation008-circle4-context-005/result.json",
+      "gzip": {
+        "compresslevel": 9,
+        "filename": "",
+        "mtime": 0
+      },
+      "gzip_preview": {
+        "bytes": 63789,
+        "path": "/tmp/halo-joint-context-phase-gzip-preview001/joint-context005-result.json.gz",
+        "sha256": "2159931153fbc424687c0c9f0de9dccf75b0ce95ff1083c791a0df0dc3616245"
+      },
+      "identical_console_alias_path": "/tmp/halo-remediation008-joint-context005-console001.json",
+      "independent_byte_audit_required": true,
+      "proposed_repository_adjacency": "competition/artifacts/gemma4-training-2026-12-02/joint-context005-count-metadata.json.gz",
+      "raw_bytes": 5082431,
+      "raw_sha256": "033460680df7e5eb31036ed4dbfc2ad92e2dc83b742c1dca7e8e3d371d078ad0",
+      "whole_raw_and_gzip_pins_required": true
+    }
+  ],
+  "limits": [
+    "The 004 metadata-bound failure remains incomplete, with every accepted identity/context flag invalidated and protected. Its postinvalidation row-size cap deviation is preserved.",
+    "The 005 completed traversal still has attribution_complete=false, protected unresolved required slots and all contexts unresolved. Source-bound constructor/member/catalog counts are observations, not unique credentials, independent private-value replay, harmlessness or redaction policy.",
+    "Gzip/count-policy/nine-pattern checks prove this bounded byte/metadata scope only; no complete privacy, provider result, policy, new scan/copy or release approval.",
+    "The pending frozen005 independent actual review will be added only after receipt to the new small inventory/coordinator evidence plan; no receipt or SHA is invented here."
+  ],
+  "parent004_independent_failure_review": {
+    "bytes": 11901,
+    "path": "/tmp/halo-remediation008-joint-context004-independent-actual-review.json",
+    "sha256": "51f9005c4a52241c2086bd66e1fa857b2821826491368d94e45c44ac0e9e682c"
+  },
+  "preflight_checks_receipt": {
+    "bytes": 3557,
+    "path": "/tmp/halo-joint-context-phase-large-metadata-checks001.json",
+    "sha256": "f332940436d01e2ab13c87ad7c920b663b17a6c3c5d6a38573b869d526d88ac7"
+  },
+  "repository_writes_staging_Git_native_inputs_private_findings_config_catalog_binary_or_provider_actions": false,
+  "root005_actual_metadata_review": {
+    "bytes": 2021,
+    "path": "/tmp/halo-remediation008-joint-context005-root-actual-review.json",
+    "sha256": "c676208e864a84e15e5793b0173ebcc14574e60813002b10e3a1cc97062bcd7f"
+  },
+  "schema": "halo_joint_phase_large_metadata_gzip_adjacencies_plan_001",
+  "scope": "Exactly two deterministic gzip adjacencies of immutable count/ordinal-only diagnostic result JSON, one canonical raw result per attempted run. Identical console aliases are bound to that same payload; no fragmentation, JSON rewrite, split, body/scalar redaction or data change.",
+  "small_archive_name": "trajectory008-joint-context-and-public-clone-001",
+  "status": "source_count_only_preview_plan_no_repository_write_authorized"
+}
