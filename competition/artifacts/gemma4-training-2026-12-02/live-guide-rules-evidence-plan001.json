@@ -1,0 +1,95 @@
+{
+  "archive_name": "live-guide-rules-and-release-001",
+  "exact_count_approvals": [],
+  "exact_empty_json_paths": [],
+  "excluded": [
+    "Native session bodies or finding values",
+    "Credentials, account claim codes and form inputs",
+    "Full public guide bodies and unrelated documents",
+    "Any new performance result or provider allocation"
+  ],
+  "inputs": [
+    {
+      "bytes": 24208,
+      "category": "coverage",
+      "path": "/tmp/halo-live-guide-full-coverage-review001.json",
+      "sha256": "a4888e447b6ed926dcb31a68bc3cf6d15f37cfafa02b5f78e361352e5f7e4798"
+    },
+    {
+      "bytes": 16158,
+      "category": "deadline",
+      "path": "/tmp/halo-live-deadline-delta-audit001.json",
+      "sha256": "b693ba6be339e7f27bacd17f55e4ad6ca6ea0b7b4a1a847d4bc346a45c6fed26"
+    },
+    {
+      "bytes": 12209,
+      "category": "modal-rules",
+      "path": "/tmp/halo-live-modal-best-use-audit001.json",
+      "sha256": "3e64fdaae327a858e3a6a1ef0ef65b6ba1a95f9c4faed7f6e837d42a4b5df129"
+    },
+    {
+      "bytes": 3699,
+      "category": "modal-proposal",
+      "path": "/tmp/halo-modal-best-use-proposed-language001.json",
+      "sha256": "8e253864dbea9833c111721ed8bc27028d40ac74a3d5acaade127b859ddc5fe7"
+    },
+    {
+      "bytes": 5753,
+      "category": "cpu-rule",
+      "path": "/tmp/halo-cpu-only-hardware-source-review001.json",
+      "sha256": "69cc69ac31fb7e8bec0af613adf0bf9ca865d3da1498484ab600a97e2d500ce8"
+    },
+    {
+      "bytes": 2297,
+      "category": "root-metadata",
+      "path": "/tmp/halo-live-rules-metadata-root-review001.json",
+      "sha256": "848474d9fcc119f346fe7b0f317927416f8166a89773241b0b3d905ecc813a49"
+    },
+    {
+      "bytes": 6395,
+      "category": "peer-metadata",
+      "path": "/tmp/halo-live-rules-metadata-independent-review001.json",
+      "sha256": "e0131b3f190e3f040943ff5ae549fe02d5d6b5767e1825066fc1b92c670abd9b"
+    },
+    {
+      "bytes": 5977,
+      "category": "writeup-draft",
+      "path": "/tmp/halo-public-writeup-draft-20261204-001.md",
+      "sha256": "953873f392a9779092b98651fd03a4af779cd4b29c36116d6cac38ecaed0fbb4"
+    },
+    {
+      "bytes": 5904,
+      "category": "writeup-review",
+      "path": "/tmp/halo-public-writeup-live-rule-independent-review001.json",
+      "sha256": "7752649d277c429ad2171f9bbdf1d082b5091715eaeec1f47eec60c4e4f8ef40"
+    },
+    {
+      "bytes": 13818,
+      "category": "notion-proposal",
+      "path": "/tmp/halo-plan-live-rule-update002.json",
+      "sha256": "f9a91d9b30b6f44ed57c79942cb1a0e739e4807f82b0f6f7f39fb647eb365b72"
+    },
+    {
+      "bytes": 1387,
+      "category": "notion-readback",
+      "path": "/tmp/halo-live-rules-notion-readback001.json",
+      "sha256": "47db7b69f4a5e937b208bd4d62697cf7b816f29fa1355bb101c714df7b3c41ca"
+    },
+    {
+      "bytes": 1296,
+      "category": "public-fork",
+      "path": "/tmp/halo-existing-public-fork-readonly-review001.json",
+      "sha256": "df2a4cad3caa01ce32c92e698641d0bec99d2d90f69208570c00920ca0a98387"
+    }
+  ],
+  "known_fabricated_pem_headers": {},
+  "limits": [
+    "Published Notion fetches omitted unsupported/truncation metadata. Browser form fields were root-observed, not independently replayed.",
+    "Deadline sources conflict; December10 internal target remains.",
+    "No safe-session archive, Modal award guarantee, actual public-clone run, participant reuse confirmation or publication.",
+    "Public fork already exists; App installation still awaits confirmation.",
+    "Host metadata checks reuse prior image tests for unchanged runtime."
+  ],
+  "scope": "34-page returned-render coverage and read-only browser supplements; explicit CPU-only hardware exception; scoped Modal declaration; unchanged selected result; reviewed unpublished writeup and verified shared-plan changes.",
+  "status": "private_rule_and_release_metadata_updated_per_primary_guidance"
+}

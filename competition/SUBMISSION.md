@@ -3,6 +3,7 @@
 ## Track
 
 - Track: opt-gemma
+- Best-use: modal
 - Model: google/gemma-4-26B-A4B-it
 - Category: data-processing
 - Reference row: gemma4-26b-a4b-data-processing-cpu16
@@ -15,7 +16,7 @@ Raw-text tokenization now drops rejected rows inside its mapping pass, removing 
 
 ## Result
 
-The official five-repeat comparison measured 3,629.9 baseline and 4,341.4 candidate input rows/s, a 19.6% gain. Both commits ran in one job on 16 pinned CPUs of an RTX PRO 6000 host; the GPU was unused. Every repeat passed the input, output-digest, cold-launch and whole-launch checks. The execution ledger retains the two earlier CPU VM development comparisons and failed diagnostics. Separate discarded-mask, HF-batching and native-ID experiments stayed within noise and are excluded.
+The official five-repeat comparison measured 3,629.9 baseline and 4,341.4 candidate input rows/s, a 19.6% gain. Both commits ran in one job on 16 pinned CPUs of an RTX PRO 6000 host; the GPU was unused. Every repeat passed the input, output-digest, cold-launch and whole-launch checks. The newer Discord FAQ requires empty run.hardware for CPU-only rows and specifies a default B200-node CPU rerun. The ledger retains development comparisons, failed diagnostics and three later experiments that stayed within noise.
 
 ## How to reproduce
 
@@ -29,11 +30,11 @@ The exact command passed from clean db5cca3f and stable-candidate worktrees on o
 
 ## What it builds on
 
-The baseline is official Halo db5cca3f. Its reference kit, fixed FineWeb-Edu sample and pinned Gemma tokenizer are unchanged. Agent-model entries record local Codex metadata and Krupa-reported transcript inspection. Participant published-reuse review remains pending.
+The baseline is official Halo db5cca3f. Its reference kit, fixed FineWeb-Edu sample and pinned Gemma tokenizer are unchanged. Agent entries record local Codex metadata and Krupa-reported transcript inspection. Participant published-reuse review remains pending. Modal hosted the paired comparison and cold rehearsals; section 6 records their scope and durations.
 
 ## Limits
 
-This result measures CPU preparation. SFT step time and peak memory improvements are unmeasured. The archived native implementation passed correctness checks without establishing an additional gain and remains on its separate branch. Cgroup CPU accounting and an OCI image digest were unavailable. The public branch, required final public-fork clean-clone rehearsal, published reuse review and public writeup remain pending. Extra read-only root, tmpfs and private IPC coverage is unverified and deferred. Unsafe trajectories stay private; core judging allows omission, while agent-use tracks need safe sessions. final_review remains false.
+This result measures CPU preparation. SFT step time and peak memory improvements are unmeasured. Cgroup CPU accounting and an OCI image digest were unavailable. The public branch, required final public-fork clean-clone rehearsal, reuse review and public writeup remain pending. Extra read-only root, tmpfs and private IPC coverage is unverified and deferred. Native sessions are withheld because privacy review is incomplete. The Discord FAQ says omission alone costs no core opt/ft points; agent-work judging needs safe sessions. final_review remains false.
 
 ## Acknowledgment
 

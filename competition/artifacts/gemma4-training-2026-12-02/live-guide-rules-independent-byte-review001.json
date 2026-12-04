@@ -1,0 +1,91 @@
+{
+  "archive": {
+    "directory_mode": "0o700",
+    "file_modes": {
+      "0o600": 13
+    },
+    "gzip_bytes": 36797,
+    "index_bytes": 8252,
+    "index_sha256": "6eb2d602f50234193cf8cfe421792778a371a5b3de83e5205a428054b69f293f",
+    "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/live-guide-rules-and-release-001",
+    "payloads": 12,
+    "regular_files": 13,
+    "source_aliases": 12,
+    "stored_bytes": 45049,
+    "unique_raw_bytes": 99101
+  },
+  "blockers": [],
+  "builder_sha256": "cbaf44bd4dfe94372ee33008bc1f4cedabc54034389347d31bed76ca8d8d0cb1",
+  "checks": {
+    "JSON_source_aliases": 11,
+    "all_JSON_duplicate_nonfinite_and_finding_field_guards": true,
+    "all_actual_files_owner_regular_singlelink_mode0600": true,
+    "all_gzip_bytes_equal_canonical_level9_RAM_repacking": true,
+    "all_gzip_headers_empty_filename_zero_mtime_and_CRC_roundtrip": true,
+    "all_source_and_actual_file_stat_tokens_stable": true,
+    "archive_directory_stat_token_stable": true,
+    "count_emptyJSON_header_public_key_exceptions": 0,
+    "every_source_alias_hash_size_and_actual_decompressed_bytes_equal": true,
+    "exact13_file_set": true,
+    "index_reconstructed_byte_exact_from_current_plan_and_sources": true,
+    "source_scope_regular_singlelink_tmp_allowed_suffix_and_native_signature_guards": true
+  },
+  "count_policy_sha256": "bd27843f8695a4f6fc57b729cca7dec46c8aadd7f98952451c4e33648b1fb5a3",
+  "nine_targeted_patterns": {
+    "AST_literals_match_frozen_prior_c7a8_writer": true,
+    "decompressed_sources": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    },
+    "stored_gzips": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    },
+    "stored_index": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    }
+  },
+  "plan": {
+    "bytes": 3850,
+    "path": "/tmp/halo-live-rules-evidence-archive-plan001.json",
+    "sha256": "e22dae64affa70948809706d5fc211fc894c230139a9703860ad6d0b6d10ccf6"
+  },
+  "reviewed_at_utc": "2026-12-04T08:50:36.283716+00:00",
+  "reviewer_actions": {
+    "code_module_import_or_provider_run": false,
+    "native_body_or_private_values_read": false,
+    "repository_write": false,
+    "source_or_draft_edit": false,
+    "stdlib_byte_JSON_AST_gzip_checks_only": true
+  },
+  "schema": "halo_live_rules_archive_independent_byte_review_001",
+  "scope_limits": [
+    "Byte-retention audit only. Retained source-review/Notion/provider-state statements are not independently re-fetched or re-decided here.",
+    "No native trajectory, finding value, claim input, credential, full public guide body or new provider result is included by this plan. These targeted guards are not a complete privacy or secret-free-history certificate.",
+    "Deadline conflict/internal Dec10, incomplete private-session review, public App/reuse/final-public-clone/writeup gates remain as qualified in the stored metadata. No award or release approval follows.",
+    "No source/draft/archive edit, builder/policy import or execution, scanner, provider run, Git mutation, staging, push or publication by reviewer."
+  ],
+  "status": "actual_archive_byte_review_pass"
+}

@@ -1,0 +1,237 @@
+{
+  "count_policy_sha256": "bd27843f8695a4f6fc57b729cca7dec46c8aadd7f98952451c4e33648b1fb5a3",
+  "excluded": [
+    "Native session bodies or finding values",
+    "Credentials, account claim codes and form inputs",
+    "Full public guide bodies and unrelated documents",
+    "Any new performance result or provider allocation"
+  ],
+  "files": [
+    {
+      "file": "000-halo-cpu-only-hardware-source-review001.json.gz",
+      "gzip_bytes": 2704,
+      "gzip_sha256": "330b9cc533d2fdc745334cebf7c272fcdb2d75db4d75811f5c6691888b27e2f8",
+      "source_bytes": 5753,
+      "source_categories": [
+        "cpu-rule"
+      ],
+      "source_paths": [
+        "/tmp/halo-cpu-only-hardware-source-review001.json"
+      ],
+      "source_sha256": "69cc69ac31fb7e8bec0af613adf0bf9ca865d3da1498484ab600a97e2d500ce8"
+    },
+    {
+      "file": "001-halo-existing-public-fork-readonly-review001.json.gz",
+      "gzip_bytes": 698,
+      "gzip_sha256": "59d06b20ade5134502ddbe9ea72570d55b2cd2336824ce704d5d7b7c9e427e33",
+      "source_bytes": 1296,
+      "source_categories": [
+        "public-fork"
+      ],
+      "source_paths": [
+        "/tmp/halo-existing-public-fork-readonly-review001.json"
+      ],
+      "source_sha256": "df2a4cad3caa01ce32c92e698641d0bec99d2d90f69208570c00920ca0a98387"
+    },
+    {
+      "file": "002-halo-live-deadline-delta-audit001.json.gz",
+      "gzip_bytes": 5122,
+      "gzip_sha256": "03e82de83ab6676fdda1dbcf2c2bbb18970cfcb350484da2ccce7d92a0d3241a",
+      "source_bytes": 16158,
+      "source_categories": [
+        "deadline"
+      ],
+      "source_paths": [
+        "/tmp/halo-live-deadline-delta-audit001.json"
+      ],
+      "source_sha256": "b693ba6be339e7f27bacd17f55e4ad6ca6ea0b7b4a1a847d4bc346a45c6fed26"
+    },
+    {
+      "file": "003-halo-live-guide-full-coverage-review001.json.gz",
+      "gzip_bytes": 6008,
+      "gzip_sha256": "0006d6116ff0d3c7ff8d8271f21357d568e60318e324a4806a7e11e24248140e",
+      "source_bytes": 24208,
+      "source_categories": [
+        "coverage"
+      ],
+      "source_paths": [
+        "/tmp/halo-live-guide-full-coverage-review001.json"
+      ],
+      "source_sha256": "a4888e447b6ed926dcb31a68bc3cf6d15f37cfafa02b5f78e361352e5f7e4798"
+    },
+    {
+      "file": "004-halo-live-modal-best-use-audit001.json.gz",
+      "gzip_bytes": 5156,
+      "gzip_sha256": "0e271eee4e2c764d69a356629bf896648afab0d39412c89b10bba062c6bfc4f1",
+      "source_bytes": 12209,
+      "source_categories": [
+        "modal-rules"
+      ],
+      "source_paths": [
+        "/tmp/halo-live-modal-best-use-audit001.json"
+      ],
+      "source_sha256": "3e64fdaae327a858e3a6a1ef0ef65b6ba1a95f9c4faed7f6e837d42a4b5df129"
+    },
+    {
+      "file": "005-halo-live-rules-metadata-independent-review001.json.gz",
+      "gzip_bytes": 2837,
+      "gzip_sha256": "f25b4365c6e76ff2e5b57bd6a7933fa3cc9464db0c8902213d661f375798e21b",
+      "source_bytes": 6395,
+      "source_categories": [
+        "peer-metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-live-rules-metadata-independent-review001.json"
+      ],
+      "source_sha256": "e0131b3f190e3f040943ff5ae549fe02d5d6b5767e1825066fc1b92c670abd9b"
+    },
+    {
+      "file": "006-halo-live-rules-metadata-root-review001.json.gz",
+      "gzip_bytes": 1239,
+      "gzip_sha256": "6a69149866ffdefcc63d5e9ad18931738e5406b7f71c5f18434f47677775b75e",
+      "source_bytes": 2297,
+      "source_categories": [
+        "root-metadata"
+      ],
+      "source_paths": [
+        "/tmp/halo-live-rules-metadata-root-review001.json"
+      ],
+      "source_sha256": "848474d9fcc119f346fe7b0f317927416f8166a89773241b0b3d905ecc813a49"
+    },
+    {
+      "file": "007-halo-live-rules-notion-readback001.json.gz",
+      "gzip_bytes": 832,
+      "gzip_sha256": "bac2259686f4166a82a325370c451f7e1aea2cff15a5ca29a19e2e46284d83c4",
+      "source_bytes": 1387,
+      "source_categories": [
+        "notion-readback"
+      ],
+      "source_paths": [
+        "/tmp/halo-live-rules-notion-readback001.json"
+      ],
+      "source_sha256": "47db7b69f4a5e937b208bd4d62697cf7b816f29fa1355bb101c714df7b3c41ca"
+    },
+    {
+      "file": "008-halo-modal-best-use-proposed-language001.json.gz",
+      "gzip_bytes": 1619,
+      "gzip_sha256": "85ec64f9aa3e7683cbd7aead7e1db471d1d034324f575568168fc7658d15a729",
+      "source_bytes": 3699,
+      "source_categories": [
+        "modal-proposal"
+      ],
+      "source_paths": [
+        "/tmp/halo-modal-best-use-proposed-language001.json"
+      ],
+      "source_sha256": "8e253864dbea9833c111721ed8bc27028d40ac74a3d5acaade127b859ddc5fe7"
+    },
+    {
+      "file": "009-halo-plan-live-rule-update002.json.gz",
+      "gzip_bytes": 4852,
+      "gzip_sha256": "4e00698880a450dab72f93d1266309209964126959bf7f98ac4a226e59f6ebc8",
+      "source_bytes": 13818,
+      "source_categories": [
+        "notion-proposal"
+      ],
+      "source_paths": [
+        "/tmp/halo-plan-live-rule-update002.json"
+      ],
+      "source_sha256": "f9a91d9b30b6f44ed57c79942cb1a0e739e4807f82b0f6f7f39fb647eb365b72"
+    },
+    {
+      "file": "010-halo-public-writeup-draft-20261204-001.md.gz",
+      "gzip_bytes": 2866,
+      "gzip_sha256": "691abd9c939bc2ed88baad4ac873db35eaceb2a414b87ca268e8bb5f6a9fe29b",
+      "source_bytes": 5977,
+      "source_categories": [
+        "writeup-draft"
+      ],
+      "source_paths": [
+        "/tmp/halo-public-writeup-draft-20261204-001.md"
+      ],
+      "source_sha256": "953873f392a9779092b98651fd03a4af779cd4b29c36116d6cac38ecaed0fbb4"
+    },
+    {
+      "file": "011-halo-public-writeup-live-rule-independent-review001.json.gz",
+      "gzip_bytes": 2864,
+      "gzip_sha256": "cf223a2efff3fcf7ce611e9fbf707b821c45b08565dda8981ab32a15251b3287",
+      "source_bytes": 5904,
+      "source_categories": [
+        "writeup-review"
+      ],
+      "source_paths": [
+        "/tmp/halo-public-writeup-live-rule-independent-review001.json"
+      ],
+      "source_sha256": "7752649d277c429ad2171f9bbdf1d082b5091715eaeec1f47eec60c4e4f8ef40"
+    }
+  ],
+  "limits": [
+    "Published Notion fetches omitted unsupported/truncation metadata. Browser form fields were root-observed, not independently replayed.",
+    "Deadline sources conflict; December10 internal target remains.",
+    "No safe-session archive, Modal award guarantee, actual public-clone run, participant reuse confirmation or publication.",
+    "Public fork already exists; App installation still awaits confirmation.",
+    "Host metadata checks reuse prior image tests for unchanged runtime."
+  ],
+  "run_id": "live-guide-rules-and-release-001",
+  "schema": 1,
+  "scope": "34-page returned-render coverage and read-only browser supplements; explicit CPU-only hardware exception; scoped Modal declaration; unchanged selected result; reviewed unpublished writeup and verified shared-plan changes.",
+  "source_plan_sha256": "e22dae64affa70948809706d5fc211fc894c230139a9703860ad6d0b6d10ccf6",
+  "status": "private_rule_and_release_metadata_updated_per_primary_guidance",
+  "totals": {
+    "gzip_bytes": 36797,
+    "payloads": 12,
+    "source_aliases": 12,
+    "unique_source_bytes": 99101
+  },
+  "verification": {
+    "all_count_approval_inputs_consumed": true,
+    "exact_count_approval_rows": 0,
+    "exact_empty_json_paths": [],
+    "gzip_filename": "",
+    "gzip_mtime": 0,
+    "known_fabricated_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    },
+    "known_public_scope_key_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    },
+    "source_aliases_exact": true,
+    "targeted_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    },
+    "unexpected_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "halo_live_rules_archive_root_byte_review_001",
+  "status": "passed",
+  "index_sha256": "6eb2d602f50234193cf8cfe421792778a371a5b3de83e5205a428054b69f293f",
+  "files": 13,
+  "stored_bytes": 45049,
+  "source_aliases": 12,
+  "source_and_gzip_hashes_roundtrip_exact": true,
+  "file_modes_owner_singlelink_exact": true,
+  "targeted_stored_and_decompressed_pattern_counts": {
+    "modal": 0,
+    "baseten": 0,
+    "hf": 0,
+    "openai": 0,
+    "github": 0,
+    "aws_access_id": 0,
+    "pem_private_key": 0,
+    "bearer_value": 0,
+    "swarm_or_jwt": 0
+  },
+  "setup_predicates_checked_individually": true,
+  "limits": [
+    "This is source/count/declaration metadata, not a safe native-session export or a broad secret-free certificate.",
+    "No provider job, public push or publication."
+  ]
+}
