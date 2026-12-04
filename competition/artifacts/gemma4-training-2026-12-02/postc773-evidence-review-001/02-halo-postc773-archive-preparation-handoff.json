@@ -1,0 +1,46 @@
+{
+  "status": "inert_preparation_complete_pending_root_plan_review",
+  "files": {
+    "/tmp/halo-text-producer-structural-design-independent-review.json": {
+      "bytes": 11324,
+      "sha256": "672044bebc851b0f89ca39b1c161053b1f326893a52811588318f7db08bf74c3"
+    },
+    "/tmp/halo-post-c773-evidence-inventory-001.json": {
+      "bytes": 21516,
+      "sha256": "bdfab2b5ecbccfe8bc19f66073e2dd2cfeac124f498f8cb2d2035ccddd2d9356"
+    },
+    "/tmp/halo-post-c773-evidence-inventory-002.json": {
+      "bytes": 29154,
+      "sha256": "22acbeff0baefd201be7933dd335f15db3766ac13578bb1fb1909d7c1cb743a0"
+    },
+    "/tmp/halo-archive-postc773-independent-source-review.json": {
+      "bytes": 2964,
+      "sha256": "686ee3da9107fab2a002190c18a564ad94a024f45afa961628d9630eec9781db"
+    },
+    "/tmp/halo-postc773-archive-execution-plan.json": {
+      "bytes": 31007,
+      "sha256": "ac83d92388ff1f88dc7c25e7cf62acf3691badea288b4b5ab62c8565eda15e45"
+    },
+    "/tmp/halo-archive-postc773-source-handoff.json": {
+      "bytes": 1351,
+      "sha256": "75bf4278f1ceb386102be86bfc9107d2c7133e06c41b0ba7022b70045e4367fa"
+    }
+  },
+  "summary": [
+    "The frozen producer report and its correction are both included. The source review verifies the command/message producer basis and the guardian delivery correction without a universal visibility claim.",
+    "The structural design exactly matches three unknown compacted routes and six component links. No actual structural records have been read.",
+    "Inventory 002 preserves the original 32 requested paths and adds frozen producer/design/review documents and relevant public Rust sources, for 47 paths. Inventory 001 remains unchanged.",
+    "The minimal c7a8 writer and 96d2 controls were statically reviewed. The execution adapter contains 53 exact input aliases and only the two prescribed PEM source/count exemptions.",
+    "The large public tree remains an immutable URL/SHA reference. Existing runtime prerequisites and the written billing archive/review are reference-only components, without duplicate payloads."
+  ],
+  "pending": [
+    "Root must review the exact execution-plan SHA before controls, dry run or archive writes.",
+    "Future structural resolver source, controls and observations remain outside this plan.",
+    "The execution plan and these final reviews need separate sidecar retention after any archive write."
+  ],
+  "not_done": [
+    "No writer/control import or execution, new compression, dry run or repository/archive write.",
+    "No private records, scalar contents, finding values, scanner, Git or provider actions.",
+    "No policy exception, copy, export or publication."
+  ]
+}

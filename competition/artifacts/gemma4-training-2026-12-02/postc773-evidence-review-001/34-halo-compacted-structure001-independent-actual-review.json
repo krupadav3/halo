@@ -1,0 +1,93 @@
+{
+  "status": "passed_independent_metadata_only_actual_review",
+  "blockers": [],
+  "runtime_receipt": {
+    "path": "/tmp/halo-trajectory-compacted-structure-001-run-001/result.json",
+    "bytes": 5622,
+    "sha256": "ec7beed441dd61a419577bf8e104732af2332cef8614bf9d07011517ef236592"
+  },
+  "console": {
+    "path": "/tmp/halo-compacted-structure001-console.json",
+    "bytes": 5960,
+    "sha256": "822bf568f80b76b52f6003cae3d9980dcd410041a9d543ef4a255ce28358f103"
+  },
+  "controls": {
+    "path": "/tmp/halo-compacted-structure001-root-controls.json",
+    "bytes": 1565,
+    "sha256": "e90c8c3f584432d2c689fccaf09d3479d1b88c2f5c0ad74288b812a8d08c1352"
+  },
+  "stderr": [
+    {
+      "path": "/tmp/halo-compacted-structure001-root-controls.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/tmp/halo-compacted-structure001-console.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "source_pins_rehashed": {
+    "resolver": {
+      "path": "/tmp/halo-trajectory-compacted-structure-001.py",
+      "bytes": 15816,
+      "sha256": "8797654489509b24506d37658339096df188400a713629420cba6116b1e121fc"
+    },
+    "diagnostic": {
+      "path": "/tmp/halo-trajectory-protected-leaves-001.py",
+      "bytes": 28818,
+      "sha256": "4772285af94c279d312998201c17cc850939f96610ca9ffb72b1b8a2ad4bf0b4"
+    },
+    "design": {
+      "path": "/tmp/halo-compacted-route-attribution-design.json",
+      "bytes": 8061,
+      "sha256": "fbd76eadf25af3937f3f647f52c02c41ae8f1547965779e50cfc373d11bde411"
+    },
+    "runtime_receipt": {
+      "path": "/tmp/halo-trajectory-protected-leaves-001-run-001/result.json",
+      "bytes": 412485,
+      "sha256": "7498bf06629b7c53b624885ba505e75c448ecd13b2ca1c3f807f494d00c91b26"
+    },
+    "runtime_audit": {
+      "path": "/tmp/halo-protected-leaves001-independent-actual-audit.json",
+      "bytes": 9645,
+      "sha256": "b306f54f83fe1ea8e244969c82430c5e2a7d0dda6c02e7902819a3493b1414be"
+    }
+  },
+  "python_executable_hash_matches": true,
+  "recomputed": {
+    "routes": 3,
+    "record_pairs": 3,
+    "component_links": 6,
+    "rows_exactly_match_design": true,
+    "each_schema_chain": "native_compacted_payload object hop0; field_id4 compaction_retained_context_protected object hop1",
+    "each_terminal_kind": "string",
+    "each_semantic_stop": "private_context",
+    "each_semantic_stop_hop": 1,
+    "each_fully_typed_path": false,
+    "each_protected": true,
+    "all_routes_fully_typed": false,
+    "errors": [],
+    "elapsed_seconds": 1.014004833996296,
+    "nine_input_identities_equal_prior_before_after": true,
+    "manifest_agrees_with_original7498_and_source_scan5dd6": true,
+    "console_equal_to_persisted_receipt": true,
+    "fabricated_controls_passed": 22,
+    "stderr_bytes": 0
+  },
+  "terminal_exit": {
+    "code": 0,
+    "basis": "Root reports the actual probe exited0; console/status and frozen main return agree. No distinct host-exit receipt was supplied."
+  },
+  "interpretation": [
+    "All six existing original component obligations resolve under the compaction retained_context field. Semantic attribution stops at that private checkpoint boundary; no deeper field or matched value is inferred.",
+    "The original118 individually accepted/10 blocked outcomes remain unchanged. Structural completion does not mean full typed-leaf attribution or redaction eligibility.",
+    "The next finite question is whether the entire retained_context checkpoint should be excluded by a separate privacy policy. No candidate-based deep discovery is needed to answer that public-source question."
+  ],
+  "limits": [
+    "This reviewer opened approved result/console/control/source metadata only. No native role body was opened or rehashed, and no resolver/control/scanner was executed by this reviewer.",
+    "Input/source stability during the probe is supported by the reviewed pinned resolver and its completed receipt. This audit did not replay native path resolution.",
+    "No policy,mapper,private copy,export,archive or repository file was modified. Prior source review,receipts and failure artifacts remain intact."
+  ]
+}

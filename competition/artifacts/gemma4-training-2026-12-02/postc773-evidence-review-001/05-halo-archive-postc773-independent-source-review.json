@@ -1,0 +1,42 @@
+{
+  "status": "passed_static_minimal_archive_writer_and_control_review",
+  "blockers": [],
+  "execution_performed": false,
+  "handoff": {
+    "path": "/tmp/halo-archive-postc773-source-handoff.json",
+    "bytes": 1351,
+    "sha256": "75bf4278f1ceb386102be86bfc9107d2c7133e06c41b0ba7022b70045e4367fa"
+  },
+  "verified_pins": {
+    "writer": {
+      "path": "/tmp/halo-archive-postc773.py",
+      "sha256": "c7a8d6abda3d8bbe4b54298e5a87665e359ad2b01cee52ce301435ea059e201b",
+      "bytes": 12571
+    },
+    "controls": {
+      "path": "/tmp/halo-archive-postc773-root-controls.py",
+      "sha256": "96d2ea6f774d51ae2c07776b76dc7aaa0e55ab0323cbc3cbb62f22d296581da8",
+      "bytes": 6467,
+      "authored_groups": 23
+    },
+    "diff": {
+      "path": "/tmp/halo-archive-postc773-reuse.diff",
+      "sha256": "e9912a153e59b08c4f57e014a5c5c843357b58045daa08bfe6b1f00bd911e622",
+      "bytes": 1671
+    }
+  },
+  "exact_source_delta": "Compared with frozen b040137f, the writer changes only its fixed plan path and two guarded suffix sets to admit .rs public source. Only require_bytes changes among functions; all other function ASTs, patterns and finding-field guards are unchanged.",
+  "control_delta": "Compared with the reviewed 22-group controls, only the source pointer and one pinned Rust-source acceptance case are added. All privacy, framing, exact hash/count exemption and alias/determinism controls remain. The resulting 23 groups were inspected, not executed.",
+  "scope": "The .rs exemption applies only to explicitly allowlisted, reviewed public source bytes with exact hashes. It does not authorize renaming private bodies or weaken JSON finding-container checks.",
+  "retained_guards": [
+    "Default inert CLI and mandatory external exact execution-plan SHA.",
+    "One archive only, every input regular and pinned below 2 MiB, source-before/after checks, fixed JSON framing, forbidden finding containers and nine limited byte patterns.",
+    "Deterministic zero-time, empty-filename gzip; exact source aliases; prior stored/raw reference checks and written round trips.",
+    "Plan-pinned fabricated PEM exceptions remain exact source hash plus exact header count only. Current writer has two literal test headers and the controls source has one; no broader exemption is approved."
+  ],
+  "plan_scope": "The 47-path inventory 22acbeff contains frozen diagnostics, preserved drafts, public Rust sources and producer correction. The final execution adapter remains subject to independent root review before controls, dry run or archive writes. Its own bytes must be retained separately to avoid a self-reference cycle.",
+  "limits": [
+    "No authored module imports, controls, compression, dry run, scanner, provider, private bodies or repository/archive writes occurred.",
+    "Existing filesystem race, partial-write, privacy and history-size qualifications remain unchanged. This review grants no publication or actual archive-write approval."
+  ]
+}

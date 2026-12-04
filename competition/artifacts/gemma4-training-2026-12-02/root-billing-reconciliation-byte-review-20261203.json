@@ -1,0 +1,63 @@
+{
+  "status": "passed_independent_actual_byte_review",
+  "blockers": [],
+  "archive": {
+    "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/root-billing-reconciliation-2026-12-03",
+    "index_sha256": "3a04fa715eb73b393d50969ee7e178e7831745b73e4f8e083f1b17135c79f847",
+    "index_bytes": 3069,
+    "payloads": 4,
+    "regular_files_including_index": 5,
+    "symlinks": 0,
+    "file_modes": {
+      "0o644": 5
+    },
+    "gzip_bytes": 13505,
+    "total_stored_bytes": 16574
+  },
+  "verified_file_pins": [
+    {
+      "file": "halo-root-modal-billing-readonly-20261203.py.gz",
+      "gzip_bytes": 3416,
+      "gzip_sha256": "0ddda30fbedc054c37d0e38c640836ab0162f8c34ef3f20e06ce6eb0e8c5684f",
+      "source_bytes": 8713,
+      "source_path": "/tmp/halo-root-modal-billing-readonly-20261203.py",
+      "source_sha256": "fd88fae45e2ad2c6470eb2968fdbcb0be1fae2ba5691302ccaab9a54350e11bd"
+    },
+    {
+      "file": "halo-root-modal-cost-reconciliation-20261203.json.gz",
+      "gzip_bytes": 6187,
+      "gzip_sha256": "ea366104feac9e240b1032482306d0610444d32c924b5a8eb39df862deefba6f",
+      "source_bytes": 22293,
+      "source_path": "/tmp/halo-root-modal-cost-reconciliation-20261203.json",
+      "source_sha256": "81266c44c135796de9be36f1dd97fb4ed78fbd3ec56f425a2c0bb2290bd6614b"
+    },
+    {
+      "file": "halo-root-modal-cost-summary-20261203.json.gz",
+      "gzip_bytes": 3200,
+      "gzip_sha256": "b936aec363d9a7d6ce7aa51bd6cbb525c117a8f20df53bc449ae2aedb94c648d",
+      "source_bytes": 8663,
+      "source_path": "/tmp/halo-root-modal-cost-summary-20261203.json",
+      "source_sha256": "58abd3ed10048fe2bfa5f2d64391b36f7e0a76034d43c5b588bf99c2cf0a13ac"
+    },
+    {
+      "file": "halo-root-modal-cost-root-review-20261203.json.gz",
+      "gzip_bytes": 702,
+      "gzip_sha256": "0f6a3f99f0552a412e7def776140790e4383b37b592ef05027e0b8052dff0841",
+      "source_bytes": 1159,
+      "source_path": "/tmp/halo-root-modal-cost-root-review-20261203.json",
+      "source_sha256": "6e7861a43213de53db3a9128381c7cb4b5417f1cec52d3dd682e5a7035544959"
+    }
+  ],
+  "checks": [
+    "The exact file set consists of the index and four declared gzip files.",
+    "All four compressed hashes and sizes, gzip CRC decompressions, uncompressed hashes and sizes, and current source byte equality pass.",
+    "Every gzip header has an empty filename flag and zero modification time. No recompression was performed.",
+    "The index retains separate metered, billed, hourly-report and unattributed quantities, the provider category discrepancy, rate distinctions, and the absence of wallet, invoice or team-wide attribution proof.",
+    "The root review explicitly qualifies that raw provider object rows were not retained for independent join replay. This audit adds no financial or attribution claim."
+  ],
+  "limits": [
+    "This is an actual-byte retention review only. The accounting results are preserved, not re-queried or newly certified.",
+    "No billing/provider query, scanner, collector execution, source/archive change or repository mutation was performed.",
+    "The approved four source/metadata files contain no raw session or finding bodies. The narrow scope does not establish a general privacy certificate."
+  ]
+}

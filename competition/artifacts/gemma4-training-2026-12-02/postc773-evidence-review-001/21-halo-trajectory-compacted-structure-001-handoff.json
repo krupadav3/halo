@@ -1,0 +1,49 @@
+{
+  "status": "frozen_inert_ready_for_root_and_independent_review_before_controls_or_private_inputs",
+  "source": {
+    "path": "/tmp/halo-trajectory-compacted-structure-001.py",
+    "bytes": 15816,
+    "sha256": "8797654489509b24506d37658339096df188400a713629420cba6116b1e121fc"
+  },
+  "controls": {
+    "path": "/tmp/halo-trajectory-compacted-structure-001-controls.py",
+    "bytes": 10803,
+    "sha256": "1b8c6863c2561e7d6e03e54fe05f7138e5f849207be28ef7330e722e5490667b",
+    "authored_groups": 22,
+    "executed": false
+  },
+  "protocol": {
+    "path": "/tmp/halo-trajectory-compacted-structure-001-protocol.json",
+    "bytes": 6987,
+    "sha256": "e372c0cb4cc9d6167181ac1de14a78ea68842f2290bb399b0f94754c4d17fdf2"
+  },
+  "static_proof": {
+    "path": "/tmp/halo-trajectory-compacted-structure-001-static-proof.json",
+    "bytes": 991,
+    "sha256": "67c9abcd76dfed91c45b690a5f717cbc30cc985e98de16527f8e56a158742ded"
+  },
+  "focused_delta": {
+    "path": "/tmp/halo-trajectory-compacted-structure-001-final-delta.diff",
+    "bytes": 4599,
+    "sha256": "ecec8f5d775d3de205d8e970ba7ca580bf3aa8ee4bb92ccc126fc88879243c1a"
+  },
+  "design": {
+    "path": "/tmp/halo-compacted-route-attribution-design.json",
+    "bytes": 8061,
+    "sha256": "fbd76eadf25af3937f3f647f52c02c41ae8f1547965779e50cfc373d11bde411"
+  },
+  "runtime_receipt": {
+    "path": "/tmp/halo-trajectory-protected-leaves-001-run-001/result.json",
+    "bytes": 412485,
+    "sha256": "7498bf06629b7c53b624885ba505e75c448ecd13b2ca1c3f807f494d00c91b26"
+  },
+  "actual_audit": {
+    "path": "/tmp/halo-protected-leaves001-independent-actual-audit.json",
+    "bytes": 9645,
+    "sha256": "b306f54f83fe1ea8e244969c82430c5e2a7d0dda6c02e7902819a3493b1414be"
+  },
+  "not_done": [
+    "No control/module import,private input,scanner,Git/provider/network execution.",
+    "No mapper/policy/export/oldpacket/repository mutation."
+  ]
+}

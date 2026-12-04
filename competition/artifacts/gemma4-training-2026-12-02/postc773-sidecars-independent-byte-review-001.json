@@ -1,0 +1,298 @@
+{
+  "status": "passed_independent_stable_sidecar_byte_review",
+  "blockers": [],
+  "archive_directory": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/postc773-evidence-review-001",
+  "index": {
+    "path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/postc773-evidence-review-001/index.json",
+    "bytes": 9899,
+    "sha256": "581dc631f2e1d8b32627c06a69fa2513699f82c770131b20bd059e89bcdedc52"
+  },
+  "counts": {
+    "exact_files_including_index": 35,
+    "uncompressed_payload_files": 34,
+    "payload_bytes": 144231,
+    "index_bytes": 9899,
+    "total_bytes": 154130,
+    "source_aliases_verified": 34,
+    "json_documents_including_index": 26,
+    "json_objects_checked": 306,
+    "finding_value_fields_present": 0,
+    "native_record_dicts_present": 0,
+    "native_jsonl_payloads": 0
+  },
+  "targeted_pattern_counts": {
+    "modal": 0,
+    "baseten": 0,
+    "hf": 0,
+    "openai": 0,
+    "github": 0,
+    "aws_access_id": 0,
+    "pem_private_key": 0,
+    "bearer_value": 0,
+    "swarm_or_jwt": 0
+  },
+  "pattern_source": {
+    "path": "/tmp/halo-archive-postc773.py",
+    "sha256": "c7a8d6abda3d8bbe4b54298e5a87665e359ad2b01cee52ce301435ea059e201b",
+    "method": "AST parse and literal_eval of the exact nine byte-pattern definitions; no authored module import or execution."
+  },
+  "payloads": [
+    {
+      "file": "01-halo-postc773-archive-execution-plan.json",
+      "bytes": 31007,
+      "sha256": "ac83d92388ff1f88dc7c25e7cf62acf3691badea288b4b5ab62c8565eda15e45",
+      "source_path": "/tmp/halo-postc773-archive-execution-plan.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "02-halo-postc773-archive-preparation-handoff.json",
+      "bytes": 2664,
+      "sha256": "fd2b99febf5b122af1233481c08028f03c5cfe6b3cde285ec70df2910b474343",
+      "source_path": "/tmp/halo-postc773-archive-preparation-handoff.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "03-halo-archive-postc773-source-handoff.json",
+      "bytes": 1351,
+      "sha256": "75bf4278f1ceb386102be86bfc9107d2c7133e06c41b0ba7022b70045e4367fa",
+      "source_path": "/tmp/halo-archive-postc773-source-handoff.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "04-halo-archive-postc773-root-source-review.json",
+      "bytes": 1182,
+      "sha256": "b9113cbbed939e46dea048e9acb7fb70390387da465938e72184c9f063d90736",
+      "source_path": "/tmp/halo-archive-postc773-root-source-review.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "05-halo-archive-postc773-independent-source-review.json",
+      "bytes": 2964,
+      "sha256": "686ee3da9107fab2a002190c18a564ad94a024f45afa961628d9630eec9781db",
+      "source_path": "/tmp/halo-archive-postc773-independent-source-review.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "06-halo-archive-postc773-root-controls.json",
+      "bytes": 1291,
+      "sha256": "4745a946d11288ed2280255db1d541f6821e3113653c8f12dd71a23016acf5e5",
+      "source_path": "/tmp/halo-archive-postc773-root-controls.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "07-plan-summary.json",
+      "bytes": 1758,
+      "sha256": "d6c6136c4225dce09efceaf14b1c760433b3aae0056e988af2bd7ccb3f0c1da1",
+      "source_path": "/tmp/halo-postc773-archive-dryrun-001/plan-summary.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "08-halo-postc773-archive-dryrun-001-console.json",
+      "bytes": 1606,
+      "sha256": "956c08b2a05495997f5c42cfc48bd82d9a31b2fbf67705b38ae475d93440fd51",
+      "source_path": "/tmp/halo-postc773-archive-dryrun-001-console.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "09-halo-postc773-archive-dryrun-001-console.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_path": "/tmp/halo-postc773-archive-dryrun-001-console.stderr",
+      "source_alias_equal": true
+    },
+    {
+      "file": "10-halo-postc773-dryrun-independent-review.json",
+      "bytes": 2296,
+      "sha256": "b80946b3d4e01af39ecf78672f5948931917f928a5b96b275b92a6d1a4eca8b2",
+      "source_path": "/tmp/halo-postc773-dryrun-independent-review.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "11-halo-postc773-selected-history-size-independent001.py",
+      "bytes": 4686,
+      "sha256": "82a8ba6ca4648896129eeaa055c598cb54f6ca18902ce33303b563c7049c04e2",
+      "source_path": "/tmp/halo-postc773-selected-history-size-independent001.py",
+      "source_alias_equal": true
+    },
+    {
+      "file": "12-halo-postc773-selected-history-size-independent001.json",
+      "bytes": 1496,
+      "sha256": "70036aa23315e026c5a6e73e8be7925cf52b95ad219db292d3a60e78ec2c4f71",
+      "source_path": "/tmp/halo-postc773-selected-history-size-independent001.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "13-halo-postc773-archive-root-write-authorization.json",
+      "bytes": 1001,
+      "sha256": "6190e1fd9927019b90f8e7d9ae03c4a182dd3879220a5c6fa660d8f9d6fc5575",
+      "source_path": "/tmp/halo-postc773-archive-root-write-authorization.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "14-halo-postc773-archive-write001-console.json",
+      "bytes": 1600,
+      "sha256": "e870a8c3e080541b50c496c7e04aabb00e6872a73f3c3e8f9b6b33c3033cb4e4",
+      "source_path": "/tmp/halo-postc773-archive-write001-console.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "15-halo-postc773-archive-write001-console.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_path": "/tmp/halo-postc773-archive-write001-console.stderr",
+      "source_alias_equal": true
+    },
+    {
+      "file": "16-halo-postc773-root-actual-archive-review.json",
+      "bytes": 546,
+      "sha256": "58273faa58a4faa666287c093a958dabcf84f37be459b10f4fa6289f53d612da",
+      "source_path": "/tmp/halo-postc773-root-actual-archive-review.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "17-halo-postc773-independent-actual-archive-review.json",
+      "bytes": 2753,
+      "sha256": "841e5e85509811a06c11e3533b7a031d925f46bd4f6d32deff40ca209f03a1a6",
+      "source_path": "/tmp/halo-postc773-independent-actual-archive-review.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "18-halo-trajectory-compacted-structure-001.py",
+      "bytes": 15816,
+      "sha256": "8797654489509b24506d37658339096df188400a713629420cba6116b1e121fc",
+      "source_path": "/tmp/halo-trajectory-compacted-structure-001.py",
+      "source_alias_equal": true
+    },
+    {
+      "file": "19-halo-trajectory-compacted-structure-001-controls.py",
+      "bytes": 10803,
+      "sha256": "1b8c6863c2561e7d6e03e54fe05f7138e5f849207be28ef7330e722e5490667b",
+      "source_path": "/tmp/halo-trajectory-compacted-structure-001-controls.py",
+      "source_alias_equal": true
+    },
+    {
+      "file": "20-halo-trajectory-compacted-structure-001-protocol.json",
+      "bytes": 6987,
+      "sha256": "e372c0cb4cc9d6167181ac1de14a78ea68842f2290bb399b0f94754c4d17fdf2",
+      "source_path": "/tmp/halo-trajectory-compacted-structure-001-protocol.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "21-halo-trajectory-compacted-structure-001-handoff.json",
+      "bytes": 1889,
+      "sha256": "831182d56446a68a876c8a4117c6585314118ce4514d33e90a2e61d7fcd6ad18",
+      "source_path": "/tmp/halo-trajectory-compacted-structure-001-handoff.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "22-halo-trajectory-compacted-structure-001-static-proof.json",
+      "bytes": 991,
+      "sha256": "67c9abcd76dfed91c45b690a5f717cbc30cc985e98de16527f8e56a158742ded",
+      "source_path": "/tmp/halo-trajectory-compacted-structure-001-static-proof.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "23-halo-trajectory-compacted-structure-001-final-delta.diff",
+      "bytes": 4599,
+      "sha256": "ecec8f5d775d3de205d8e970ba7ca580bf3aa8ee4bb92ccc126fc88879243c1a",
+      "source_path": "/tmp/halo-trajectory-compacted-structure-001-final-delta.diff",
+      "source_alias_equal": true
+    },
+    {
+      "file": "24-halo-trajectory-compacted-structure-001-draftc79.py",
+      "bytes": 15359,
+      "sha256": "c79cff0ef09c413c75f42c6e229a8ca14bcd774dfe789db5096c47c017a842d1",
+      "source_path": "/tmp/halo-trajectory-compacted-structure-001-draftc79.py",
+      "source_alias_equal": true
+    },
+    {
+      "file": "25-halo-compacted-structure001-root-source-review.json",
+      "bytes": 951,
+      "sha256": "ab76184d6bd612e1816f823e637ff9383778239bee26f70ad5a6a90501905088",
+      "source_path": "/tmp/halo-compacted-structure001-root-source-review.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "26-halo-compacted-structure001-independent-source-review.json",
+      "bytes": 9680,
+      "sha256": "7c11167c5c3c05c4a37ede7284bd0a77f1fe097c9058d477d08dc4b947459f99",
+      "source_path": "/tmp/halo-compacted-structure001-independent-source-review.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "27-halo-compacted-structure001-root-controls.json",
+      "bytes": 1565,
+      "sha256": "e90c8c3f584432d2c689fccaf09d3479d1b88c2f5c0ad74288b812a8d08c1352",
+      "source_path": "/tmp/halo-compacted-structure001-root-controls.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "28-halo-compacted-structure001-root-controls.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_path": "/tmp/halo-compacted-structure001-root-controls.stderr",
+      "source_alias_equal": true
+    },
+    {
+      "file": "29-halo-compacted-structure001-root-run-authorization.json",
+      "bytes": 776,
+      "sha256": "ef7bfee218c984276808f88cb373f5de919f3c8586cf8f2b6974eeb8d2338301",
+      "source_path": "/tmp/halo-compacted-structure001-root-run-authorization.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "30-result.json",
+      "bytes": 5622,
+      "sha256": "ec7beed441dd61a419577bf8e104732af2332cef8614bf9d07011517ef236592",
+      "source_path": "/tmp/halo-trajectory-compacted-structure-001-run-001/result.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "31-halo-compacted-structure001-console.json",
+      "bytes": 5960,
+      "sha256": "822bf568f80b76b52f6003cae3d9980dcd410041a9d543ef4a255ce28358f103",
+      "source_path": "/tmp/halo-compacted-structure001-console.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "32-halo-compacted-structure001-console.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_path": "/tmp/halo-compacted-structure001-console.stderr",
+      "source_alias_equal": true
+    },
+    {
+      "file": "33-halo-compacted-structure001-root-actual-review.json",
+      "bytes": 799,
+      "sha256": "d8a591c67cad6212bda674b256d8f0b8e82b8586cee11860bdf2a1b260612c4f",
+      "source_path": "/tmp/halo-compacted-structure001-root-actual-review.json",
+      "source_alias_equal": true
+    },
+    {
+      "file": "34-halo-compacted-structure001-independent-actual-review.json",
+      "bytes": 4233,
+      "sha256": "16ea8370302b08824fca650ac89f4c9f5307ee3dd06fa40af15fbc9ae5d7dd21",
+      "source_path": "/tmp/halo-compacted-structure001-independent-actual-review.json",
+      "source_alias_equal": true
+    }
+  ],
+  "stage_interpretation": {
+    "earlier_stage_claims_qualified_by_index": true,
+    "archive_controls": 23,
+    "archive_dryrun_mode": "dry_run_only_indexes",
+    "archive_actual_write_mode": "explicit_write",
+    "archive_actual_byte_review": 402720,
+    "structural_controls": 22,
+    "structural_actual_receipt": "ec7beed441dd61a419577bf8e104732af2332cef8614bf9d07011517ef236592",
+    "structural_receipt_console_equal": true,
+    "structural_all_routes_fully_typed": false,
+    "finding": "Frozen source/preparation/dry-run limitations remain historical stage records. Index explicitly points to separate later controls/run receipts; no assertion of full typed descendants,policy change or export is introduced."
+  },
+  "limits": [
+    "This verifies the35 sidecar files and their34 current local aliases. It does not rerun the archived programs,Git size auditor,controls,resolver or any scanner.",
+    "The six forbidden JSON fields were checked recursively:Raw,RawV2,SecretParts,Redacted,ExtraData,StructuredData. Source literals and fabricated tests may name these fields; they do not persist real finding values.",
+    "The nine targeted byte patterns plus exact reviewed source/metadata scope are bounded checks,not a universal secret-free or privacy certificate.",
+    "The selected-history size report is retained as a prior snapshot,with all-ref history explicitly excluded; this audit makes no current history-size or final-public-submission claim.",
+    "No native body was opened. No repository file,archive,existing failure or prior review was modified. Two reviewer metadata-helper type errors were corrected before this completed pass; they did not change or execute any packet."
+  ]
+}

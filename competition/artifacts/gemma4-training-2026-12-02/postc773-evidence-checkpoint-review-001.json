@@ -1,0 +1,71 @@
+{
+  "status": "private_evidence_checkpoint_review_passed",
+  "main_archive": {
+    "path": "protected-leaf-diagnostic-001/index.json",
+    "index_sha256": "6367c51820a2aaffecd101d748f9ef81ca04baab55d044aa9eefcd5ccae40dc6",
+    "stored_bytes": 402720,
+    "root_actual_review_sha256": "58273faa58a4faa666287c093a958dabcf84f37be459b10f4fa6289f53d612da",
+    "independent_actual_review_sha256": "841e5e85509811a06c11e3533b7a031d925f46bd4f6d32deff40ca209f03a1a6"
+  },
+  "sidecars": {
+    "path": "postc773-evidence-review-001/index.json",
+    "index_sha256": "581dc631f2e1d8b32627c06a69fa2513699f82c770131b20bd059e89bcdedc52",
+    "stored_bytes": 154130,
+    "byte_reviews": [
+      {
+        "file": "postc773-sidecars-root-byte-review-001.json",
+        "bytes": 367,
+        "sha256": "f4a7c11c711e3346cff5b5af9a4ffc4cf001aa30c81f96af998190dfc67a22a8"
+      },
+      {
+        "file": "postc773-sidecars-independent-byte-review-001.json",
+        "bytes": 13202,
+        "sha256": "0bd5436ae68d0818af647a594ee8cace4fdbaa399a7938823ca168373f97c925"
+      }
+    ]
+  },
+  "billing": {
+    "path": "root-billing-reconciliation-2026-12-03/index.json",
+    "index_sha256": "3a04fa715eb73b393d50969ee7e178e7831745b73e4f8e083f1b17135c79f847",
+    "stored_bytes": 16574,
+    "byte_review_file": "root-billing-reconciliation-byte-review-20261203.json",
+    "byte_review_sha256": "1fe6fdabc4a137ee7b7232f657788fe6af8877543334c936e08834441bbe861e"
+  },
+  "selected_history_before_these_review_files": {
+    "status": "passed",
+    "base": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+    "head": "c773517a487202d420d66916e3ff218247c3f4e6",
+    "commits_after_excluding_base_ancestry": 21,
+    "distinct_path_blob_versions": 4196,
+    "distinct_blob_versions": 3212,
+    "conservative_per_path_version_bytes": 95579798,
+    "unique_blob_bytes": 83934889,
+    "maximum_changed_blob_bytes": 885173,
+    "working_paths": 94,
+    "working_bytes": 861738,
+    "limit_bytes": 100000000,
+    "remaining_conservative_bytes": 4420202,
+    "method": "Selected integration HEAD history, distinct(path,blob) versions differing from approved official base, plus working versions; deleted historical files included. Public base ancestry excluded. Shared blobs counted again per path. Unmerged private experimental branches are not included; their aggregate is retained in the separate all-ref report.",
+    "scope": "Changed-file contents per competition AGENTS rule, not a whole-repository disk/object size or final public-fork certification."
+  },
+  "validation": {
+    "docs_links_and_figures": "passed make docs",
+    "manifest_keys_and_types": "passed against current official template",
+    "runtime_manifest_kit_and_dependencies_unchanged_since_previous_checkpoint": true,
+    "git_diff_check": {
+      "status": "preserved_patch_context_whitespace_warnings_only",
+      "returncode": 2,
+      "warnings": 4,
+      "file": "competition/artifacts/gemma4-training-2026-12-02/postc773-evidence-review-001/23-halo-trajectory-compacted-structure-001-final-delta.diff",
+      "lines": [
+        4,
+        5,
+        13,
+        14
+      ],
+      "classification": "Each is the required one-space context prefix on a blank line in the exact preserved unified diff. Source evidence remains unchanged; this is not an executed-source formatting defect. No check disabled.",
+      "artifact_sha256": "ecec8f5d775d3de205d8e970ba7ca580bf3aa8ee4bb92ccc126fc88879243c1a"
+    }
+  },
+  "limits": "Private source/count metadata only. Three exact synthetic PEM markers remain inside reviewed source payloads; unexpected targeted matches zero. No universal privacy certificate. Selected history scope excludes unmerged private branches, whose aggregate exceeds100MB. No public release, final_review or new optimization measurement."
+}

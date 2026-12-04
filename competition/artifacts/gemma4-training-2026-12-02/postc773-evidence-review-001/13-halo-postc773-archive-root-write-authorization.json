@@ -1,0 +1,11 @@
+{
+  "status": "root_authorized_one_private_metadata_archive_write",
+  "writer_sha256": "c7a8d6abda3d8bbe4b54298e5a87665e359ad2b01cee52ce301435ea059e201b",
+  "plan_sha256": "ac83d92388ff1f88dc7c25e7cf62acf3691badea288b4b5ab62c8565eda15e45",
+  "independent_dryrun_review_sha256": "b80946b3d4e01af39ecf78672f5948931917f928a5b96b275b92a6d1a4eca8b2",
+  "selected_history_size_review_sha256": "70036aa23315e026c5a6e73e8be7925cf52b95ad219db292d3a60e78ec2c4f71",
+  "stored_bytes": 402720,
+  "sidecar_reserve_bytes": 200000,
+  "authorization": "One frozen write of protected-leaf-diagnostic-001 under private stable checkout, then root and independent actual-byte verification. No native trajectories or finding values, runtime, dependencies, reference kit, publication or final_review changes.",
+  "known_scope": "Nine targeted detectors and exact synthetic PEM exemptions; not a universal privacy certificate. Selected branch size excludes unmerged private branches; all-ref history already exceeds100MB."
+}

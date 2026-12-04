@@ -1,0 +1,16 @@
+{
+  "status": "root_actual_metadata_review_passed",
+  "receipt_sha256": "ec7beed441dd61a419577bf8e104732af2332cef8614bf9d07011517ef236592",
+  "console_matches_receipt": true,
+  "nine_current_input_hashes_sizes_and_record_counts_match": true,
+  "records": 3,
+  "component_links": 6,
+  "all_three_category": "compaction_retained_context_protected",
+  "all_three_terminal_kind": "string",
+  "semantic_stop": "private_context_at_hop1",
+  "all_rows_protected": true,
+  "all_routes_fully_typed": false,
+  "elapsed_seconds": 1.014004833996296,
+  "stderr_bytes": 0,
+  "limits": "Typed parent ownership only. Private descendants remain untyped; no eligibility, benignness, source visibility, policy change or export proof. Root checked current input bytes via hashes only and did not print native values."
+}

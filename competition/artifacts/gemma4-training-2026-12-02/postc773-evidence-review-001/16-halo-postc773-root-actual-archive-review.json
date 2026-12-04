@@ -1,0 +1,11 @@
+{
+  "status": "root_actual_archive_byte_review_passed",
+  "index_sha256": "6367c51820a2aaffecd101d748f9ef81ca04baab55d044aa9eefcd5ccae40dc6",
+  "plan_sha256": "ac83d92388ff1f88dc7c25e7cf62acf3691badea288b4b5ab62c8565eda15e45",
+  "payloads": 51,
+  "source_aliases": 51,
+  "external_empty_references": 2,
+  "file_set_exact": true,
+  "stored_bytes": 402720,
+  "scope": "All stored gzip/raw/source aliases and referenced empty payloads checked. Nine-pattern review is bounded, not a universal privacy certificate. No native trajectories included."
+}

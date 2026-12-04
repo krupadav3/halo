@@ -1,0 +1,9 @@
+{
+  "status": "root_sidecar_byte_review_passed",
+  "index_sha256": "581dc631f2e1d8b32627c06a69fa2513699f82c770131b20bd059e89bcdedc52",
+  "payloads": 34,
+  "exact_files": 35,
+  "stored_bytes": 154130,
+  "all_source_aliases_match": true,
+  "scope": "Exact source and count metadata only. No native inputs. Nine-pattern limited review already performed before write."
+}

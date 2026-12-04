@@ -1,0 +1,30 @@
+{
+  "status": "inert_minimal_writer_adaptation_not_executed",
+  "writer": {
+    "path": "/tmp/halo-archive-postc773.py",
+    "sha256": "c7a8d6abda3d8bbe4b54298e5a87665e359ad2b01cee52ce301435ea059e201b",
+    "bytes": 12571
+  },
+  "controls": {
+    "path": "/tmp/halo-archive-postc773-root-controls.py",
+    "sha256": "96d2ea6f774d51ae2c07776b76dc7aaa0e55ab0323cbc3cbb62f22d296581da8",
+    "bytes": 6467,
+    "authored_groups": 23
+  },
+  "diff": {
+    "path": "/tmp/halo-archive-postc773-reuse.diff",
+    "sha256": "e9912a153e59b08c4f57e014a5c5c843357b58045daa08bfe6b1f00bd911e622",
+    "bytes": 1671
+  },
+  "predecessor_sha256": "b040137f49f54af07e1e65017d3e0e56505280a6c702926b1dc2118f367283be",
+  "changes": [
+    "Fixed new JSON execution-plan path.",
+    "Add exact .rs public-source suffix and the same source-marker exemption as .py/.go.",
+    "Root controls add one actual Rust-source allowlist case; all existing privacy/integrity negatives retained."
+  ],
+  "unchanged": "Deterministic gzip, source hashes/size limits, JSON container checks, prior-byte references, exact output/alias checks, external plan SHA and fabricated PEM sourcehash/count rules.",
+  "not_done": [
+    "No imports/controls/dryrun/archive or repository writes from this packet.",
+    "Execution plan not frozen; provider/native-body/scanner actions not performed."
+  ]
+}

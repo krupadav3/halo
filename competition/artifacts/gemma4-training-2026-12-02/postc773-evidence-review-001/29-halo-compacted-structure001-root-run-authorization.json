@@ -1,0 +1,9 @@
+{
+  "status": "root_authorized_one_exact_three_record_structural_observation",
+  "source_sha256": "8797654489509b24506d37658339096df188400a713629420cba6116b1e121fc",
+  "independent_source_review_sha256": "7c11167c5c3c05c4a37ede7284bd0a77f1fe097c9058d477d08dc4b947459f99",
+  "fabricated_controls_sha256": "e90c8c3f584432d2c689fccaf09d3479d1b88c2f5c0ad74288b812a8d08c1352",
+  "scope": "Three frozen compaction routes and six original links; public fixed field IDs and type metadata only. All rows remain protected. No scanner, candidate lookup, provider, network, native copy, policy expansion or export.",
+  "input_manifest_sha256": "b3acf6e746f89949384c8937daf43f535216959a4b886a6957741df817e7bde7",
+  "fresh_workdir": "/tmp/halo-trajectory-compacted-structure-001-run-001"
+}

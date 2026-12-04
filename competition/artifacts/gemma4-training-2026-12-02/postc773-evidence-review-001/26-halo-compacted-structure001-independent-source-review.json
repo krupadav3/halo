@@ -1,0 +1,229 @@
+{
+  "status": "passed_independent_exact_hash_source_review_not_executed",
+  "blockers": [],
+  "reviewer": "Codex structural_review independent subagent",
+  "scope": "Static source and existing approved metadata only. No authored resolver/control import or execution and no private role body access.",
+  "artifacts": {
+    "source": {
+      "path": "/tmp/halo-trajectory-compacted-structure-001.py",
+      "bytes": 15816,
+      "sha256": "8797654489509b24506d37658339096df188400a713629420cba6116b1e121fc"
+    },
+    "controls": {
+      "path": "/tmp/halo-trajectory-compacted-structure-001-controls.py",
+      "bytes": 10803,
+      "sha256": "1b8c6863c2561e7d6e03e54fe05f7138e5f849207be28ef7330e722e5490667b"
+    },
+    "protocol": {
+      "path": "/tmp/halo-trajectory-compacted-structure-001-protocol.json",
+      "bytes": 6987,
+      "sha256": "e372c0cb4cc9d6167181ac1de14a78ea68842f2290bb399b0f94754c4d17fdf2"
+    },
+    "handoff": {
+      "path": "/tmp/halo-trajectory-compacted-structure-001-handoff.json",
+      "bytes": 1889,
+      "sha256": "831182d56446a68a876c8a4117c6585314118ce4514d33e90a2e61d7fcd6ad18"
+    },
+    "static_proof": {
+      "path": "/tmp/halo-trajectory-compacted-structure-001-static-proof.json",
+      "bytes": 991,
+      "sha256": "67c9abcd76dfed91c45b690a5f717cbc30cc985e98de16527f8e56a158742ded"
+    },
+    "final_delta": {
+      "path": "/tmp/halo-trajectory-compacted-structure-001-final-delta.diff",
+      "bytes": 4599,
+      "sha256": "ecec8f5d775d3de205d8e970ba7ca580bf3aa8ee4bb92ccc126fc88879243c1a"
+    },
+    "design": {
+      "path": "/tmp/halo-compacted-route-attribution-design.json",
+      "bytes": 8061,
+      "sha256": "fbd76eadf25af3937f3f647f52c02c41ae8f1547965779e50cfc373d11bde411"
+    },
+    "runtime_receipt": {
+      "path": "/tmp/halo-trajectory-protected-leaves-001-run-001/result.json",
+      "bytes": 412485,
+      "sha256": "7498bf06629b7c53b624885ba505e75c448ecd13b2ca1c3f807f494d00c91b26"
+    },
+    "actual_audit": {
+      "path": "/tmp/halo-protected-leaves001-independent-actual-audit.json",
+      "bytes": 9645,
+      "sha256": "b306f54f83fe1ea8e244969c82430c5e2a7d0dda6c02e7902819a3493b1414be"
+    },
+    "source_scan_receipt": {
+      "path": "/tmp/halo-trajectory-native-context004-scan-001/result.json",
+      "bytes": 6138,
+      "sha256": "5dd63b5449741d4948225f6643952a56120b32774b858cb5631b870b6c8638a5"
+    }
+  },
+  "recomputed_inventory": [
+    {
+      "basename": "competition_repo.jsonl",
+      "record_index": 5592,
+      "leaf_route": [
+        "record",
+        5592,
+        "dict",
+        3,
+        "value",
+        "dict",
+        3,
+        "value",
+        "dict",
+        4,
+        "value",
+        "list",
+        1,
+        "dict",
+        4,
+        "value"
+      ],
+      "receipt_match_links": [
+        {
+          "finding_ordinal": 25,
+          "subject_ordinal": 0
+        },
+        {
+          "finding_ordinal": 25,
+          "subject_ordinal": 1
+        }
+      ]
+    },
+    {
+      "basename": "root.jsonl",
+      "record_index": 15776,
+      "leaf_route": [
+        "record",
+        15776,
+        "dict",
+        3,
+        "value",
+        "dict",
+        3,
+        "value",
+        "dict",
+        4,
+        "value",
+        "list",
+        7,
+        "dict",
+        4,
+        "value"
+      ],
+      "receipt_match_links": [
+        {
+          "finding_ordinal": 79,
+          "subject_ordinal": 0
+        },
+        {
+          "finding_ordinal": 79,
+          "subject_ordinal": 1
+        }
+      ]
+    },
+    {
+      "basename": "root.jsonl",
+      "record_index": 21349,
+      "leaf_route": [
+        "record",
+        21349,
+        "dict",
+        3,
+        "value",
+        "dict",
+        3,
+        "value",
+        "dict",
+        4,
+        "value",
+        "list",
+        4,
+        "dict",
+        4,
+        "value"
+      ],
+      "receipt_match_links": [
+        {
+          "finding_ordinal": 106,
+          "subject_ordinal": 0
+        },
+        {
+          "finding_ordinal": 106,
+          "subject_ordinal": 1
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "check": "frozen_packet",
+      "result": "pass",
+      "evidence": "Full 254-line resolver and 187-line controls read; exact hashes above verified before and after. Both parsed with ast.parse without importing."
+    },
+    {
+      "check": "receipt_and_audit_binding",
+      "result": "pass",
+      "evidence": "Original7498 has 128 detections, return183, zero errors/signals/stderr,118 accepted/10 blocked, complete capture/traversal and false attribution. b306 is passed with blockers[] and binds runtime_receipt.sha2567498."
+    },
+    {
+      "check": "three_routes_six_links",
+      "result": "pass",
+      "evidence": "Independent metadata derivation equals frozen design. Findings25,79,106 each retain subject ordinals0 and1 in three unique records; no candidate values used."
+    },
+    {
+      "check": "source_scan_lineage",
+      "result": "pass",
+      "evidence": "Resolver lines208 and227 call unchanged mapper.verify_source_scan before and after, which checks pinned5dd6 receipt and128 detections. Existing7498 and5dd6 input-before/input-after identities and manifest agree."
+    },
+    {
+      "check": "dependency_composition",
+      "result": "pass",
+      "evidence": "Resolver loads pinned477 for dependency checks, then pinned mapper/gate/codec/scanner proof modules. Called verification functions hash sources/binary and parse metadata; the resolver does not instantiate Census/Mapper, invoke scanner.supervise, GitReader/Catalog or provider/network code."
+    },
+    {
+      "check": "fixed_schema_output",
+      "result": "pass",
+      "evidence": "Resolver lines26-40 match public CompactedItemWire fields at rollout_payload.rs506-533. Lines114-137 emit fixed schema/field IDs/categories/JSON kinds, approved ordinal route metadata and protected=true; no arbitrary key spelling or scalar value is returned."
+    },
+    {
+      "check": "irreversible_semantic_stop",
+      "result": "pass",
+      "evidence": "Line114 guards all schema advancement with stop is None. Private_context,unreviewed_child,unknown shapes,keys and uninspected scalar domains set the first stop permanently while later hops only validate ordinal containers."
+    },
+    {
+      "check": "fully_typed_contract",
+      "result": "pass",
+      "evidence": "Only the direct native payload/compaction_response_id string path can set fully_typed_path=true, and it remains protected. All three selected routes extend beyond a root compaction field, so this source cannot classify their full deep path as typed; it may provide partial field ownership or fail fixed."
+    },
+    {
+      "check": "no_scalar_disclosure",
+      "result": "pass",
+      "evidence": "resolve reads terminal types only. It neither formats,compares,hashes,searches nor decodes terminal/private-summary contents. Known discriminator and public key comparisons stay in memory. Report errors are fixed; unexpected exceptions suppress tracebacks. Input/source whole-file identities remain approved metadata, not candidate fingerprints."
+    },
+    {
+      "check": "bounds_and_lifetime",
+      "result": "pass",
+      "evidence": "Three routes/six links/three distinct records;512 route tokens,128 hops,ordinal<=1000000,32MiB newline record,64KiB row,1MiB receipt and cooperative60s deadline. O_NOFOLLOW and offset/index bounds are enforced. Only three target records are JSON-parsed; selected full files are indexed and all nine inputs hashed. Record/row references are deleted before the next target."
+    },
+    {
+      "check": "fabricated_controls",
+      "result": "pass_source_only",
+      "evidence": "22 authored groups:8 direct plus8 private-root and6 malformed-route expansions. QuietString and fabricated key/value fixtures,synthetic128 census/routes,temporary fabricated JSONL,source-pin drift,inert help and fixed-error cases use no real role/finding inputs. Controls call resolve/targets/read_record/verify and default or invalid-pin CLI subprocesses; they never call m.run with valid pins."
+    },
+    {
+      "check": "failure_and_policy_preservation",
+      "result": "pass",
+      "evidence": "All rows remain protected. Exceptions leave status incomplete, with fixed codes; partial rows do not create completed status. No mapper eligibility/outcome,policy,copy,export or publication path is changed. Draftc79 and other failures were not edited."
+    }
+  ],
+  "controls_execution": false,
+  "private_resolver_execution": false,
+  "original_protected_outcomes_changed": false,
+  "limits": [
+    "Source review does not demonstrate actual native field ownership or replay the three paths. No actual role body was opened or rehashed by this reviewer.",
+    "The control file runs its fabricated groups at module top level when deliberately invoked or imported. It was read and AST-parsed only here; describe it as unexecuted, not import-inert. The resolver CLI defaults to help unless --run is explicit.",
+    "Imported dependency implementations and their invoked verification functions were followed by source. Scanner binary execution and new whole-input identity verification were not performed.",
+    "The60s deadline is cooperative; synchronous hashing,indexing,reading or parsing can overrun before a later check rejects. No total RSS bound,secure-erasure guarantee or general secret-free certificate is claimed.",
+    "This review supports the exact frozen source/control hashes only. It does not execute or authorize a private-input run,copy,policy change or publication."
+  ],
+  "preserved_failures": "No existing packet,review,draft,receipt or failure output was modified or removed."
+}

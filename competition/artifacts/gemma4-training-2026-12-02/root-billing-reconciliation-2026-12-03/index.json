@@ -1,0 +1,63 @@
+{
+  "files": [
+    {
+      "file": "halo-root-modal-billing-readonly-20261203.py.gz",
+      "gzip_bytes": 3416,
+      "gzip_sha256": "0ddda30fbedc054c37d0e38c640836ab0162f8c34ef3f20e06ce6eb0e8c5684f",
+      "source_bytes": 8713,
+      "source_path": "/tmp/halo-root-modal-billing-readonly-20261203.py",
+      "source_sha256": "fd88fae45e2ad2c6470eb2968fdbcb0be1fae2ba5691302ccaab9a54350e11bd"
+    },
+    {
+      "file": "halo-root-modal-cost-reconciliation-20261203.json.gz",
+      "gzip_bytes": 6187,
+      "gzip_sha256": "ea366104feac9e240b1032482306d0610444d32c924b5a8eb39df862deefba6f",
+      "source_bytes": 22293,
+      "source_path": "/tmp/halo-root-modal-cost-reconciliation-20261203.json",
+      "source_sha256": "81266c44c135796de9be36f1dd97fb4ed78fbd3ec56f425a2c0bb2290bd6614b"
+    },
+    {
+      "file": "halo-root-modal-cost-summary-20261203.json.gz",
+      "gzip_bytes": 3200,
+      "gzip_sha256": "b936aec363d9a7d6ce7aa51bd6cbb525c117a8f20df53bc449ae2aedb94c648d",
+      "source_bytes": 8663,
+      "source_path": "/tmp/halo-root-modal-cost-summary-20261203.json",
+      "source_sha256": "58abd3ed10048fe2bfa5f2d64391b36f7e0a76034d43c5b588bf99c2cf0a13ac"
+    },
+    {
+      "file": "halo-root-modal-cost-root-review-20261203.json.gz",
+      "gzip_bytes": 702,
+      "gzip_sha256": "0f6a3f99f0552a412e7def776140790e4383b37b592ef05027e0b8052dff0841",
+      "source_bytes": 1159,
+      "source_path": "/tmp/halo-root-modal-cost-root-review-20261203.json",
+      "source_sha256": "6e7861a43213de53db3a9128381c7cb4b5417f1cec52d3dd682e5a7035544959"
+    }
+  ],
+  "interpretation": [
+    "Root December summary:USD30.75926928 metered,USD0 billed after adjustments. Not remaining credit balance or final invoice.",
+    "Hourly report:USD29.63989190;exact retained app-ID joinsUSD17.76416481,unattributedUSD11.87572709. Unattributed workspace usage is not assumedHalo.",
+    "Report throughDecember3 20:00UTC interval maylag/revise. Selected teammate comparison charge and total teamcost unavailable.",
+    "Summarycategory inconsistency ofUSD0.00081819 retained, not forced to reconcile.",
+    "Sandbox CPU/RAM rates differ from corresponding function rates;caps and old estimates remain distinct from charges.",
+    "Collector and retained arithmetic/source review included;raw provider rows/accountidentifiers are not retained, so root did not independently replay raw object-ID charge joins."
+  ],
+  "observed_utc": "2026-12-03T22:25:47.335452+00:00",
+  "privacy_scope": "Four exact reviewed metadata/source files only; targeted patterns supplement scope review, not a general privacy certificate. No credentials, raw billing replies, account/object identifiers, native sessions or finding values.",
+  "schema": 1,
+  "status": "root_billing_metadata_retained_with_attribution_limits",
+  "targeted_pattern_counts": {
+    "aws_access_id": 0,
+    "baseten": 0,
+    "bearer_value": 0,
+    "github": 0,
+    "hf": 0,
+    "modal": 0,
+    "openai": 0,
+    "pem_private_key": 0,
+    "swarm_or_jwt": 0
+  },
+  "totals": {
+    "gzip_bytes": 13505,
+    "payloads": 4
+  }
+}

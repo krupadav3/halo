@@ -1,0 +1,30 @@
+{
+  "status": "AST_only_no_import_or_execution",
+  "source": {
+    "path": "/tmp/halo-trajectory-compacted-structure-001.py",
+    "bytes": 15816,
+    "sha256": "8797654489509b24506d37658339096df188400a713629420cba6116b1e121fc"
+  },
+  "controls": {
+    "path": "/tmp/halo-trajectory-compacted-structure-001-controls.py",
+    "bytes": 10803,
+    "sha256": "1b8c6863c2561e7d6e03e54fe05f7138e5f849207be28ef7330e722e5490667b"
+  },
+  "direct_control_groups": 8,
+  "loop_control_expansions": [
+    8,
+    6
+  ],
+  "total_groups": 22,
+  "own_source_process_or_network_calls": false,
+  "own_source_scanner_invocation": false,
+  "dependency_source_verified_not_modified": {
+    "path": "/tmp/halo-trajectory-protected-leaves-001.py",
+    "bytes": 28818,
+    "sha256": "4772285af94c279d312998201c17cc850939f96610ca9ffb72b1b8a2ad4bf0b4"
+  },
+  "actual_audit_schema_read_metadata_only": {
+    "status": "passed_independent_metadata_only_actual_audit",
+    "binding_field": "runtime_receipt.sha256"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "status": "root_source_review_passed_pending_independent_review",
+  "source_sha256": "8797654489509b24506d37658339096df188400a713629420cba6116b1e121fc",
+  "controls_sha256": "1b8c6863c2561e7d6e03e54fe05f7138e5f849207be28ef7330e722e5490667b",
+  "reviewed": "Full final resolver and fabricated controls, final delta, protocol and metadata binding. Before/after source-scan identity checks added. Three exact routes and six links derive from pinned receipt and audited source identities. Semantic classification stops permanently at private or unreviewed boundaries. Output uses fixed field IDs and JSON kinds; every row remains protected.",
+  "bounds": "Three records parsed; all input hashes and selected file offset indexes read. Cooperative clock, no total RSS or secure erasure guarantee.",
+  "execution": "No authored controls or private probe executed yet. No scanner/provider/network execution authorized by this review.",
+  "blockers": []
+}

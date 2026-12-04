@@ -1,0 +1,14 @@
+{
+  "status": "root_postc773_writer_and_exact_plan_review_passed",
+  "writer_sha256": "c7a8d6abda3d8bbe4b54298e5a87665e359ad2b01cee52ce301435ea059e201b",
+  "execution_plan_sha256": "ac83d92388ff1f88dc7c25e7cf62acf3691badea288b4b5ab62c8565eda15e45",
+  "peer_writer_review_sha256": "686ee3da9107fab2a002190c18a564ad94a024f45afa961628d9630eec9781db",
+  "input_aliases": 53,
+  "all_input_hashes_sizes_and_scope_reviewed": true,
+  "runtime_prior_references_rechecked": 6,
+  "only_changed_function": "require_bytes",
+  "source_delta": "Fixed new plan path and .rs extension in two source sets; all other function ASTs identical.",
+  "targeted_pattern_scope": "Exactly3 known fabricated PEM test headers:2writer+1controls by fullsourcehash/count. All unexpected targeted matches zero; not a universal privacy certificate.",
+  "retention": "Executionplan/handoff/finalreviews will be retained separately after write, avoiding self-reference. Fullpublictree remains immutableURL/hash reference; selected publicsourcefiles retained.",
+  "execution_authorization": "23fabricatedcontrols and one metadata-only dryrun only. Repositorywrite separately gated after actual dryrun and sizecheck."
+}

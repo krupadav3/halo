@@ -1,0 +1,64 @@
+--- /tmp/halo-trajectory-compacted-structure-001-draftc79.py
++++ /tmp/halo-trajectory-compacted-structure-001.py
+@@ -72,6 +72,7 @@
+ 
+ 
+ def route_steps(route,number):
++    if type(number) is not int or number<0:raise Rejected('structural_record_index')
+     if not isinstance(route,list) or not 2<=len(route)<=MAX_ROUTE_TOKENS or route[:2]!=['record',number] or type(route[1]) is not int:
+         raise Rejected('structural_route_shape')
+     steps=[];position=2
+@@ -172,6 +173,17 @@
+     diag.verify_sources(base,mapper,gate,helper,scanner,comparator,DIAGNOSTIC_SHA)
+ 
+ 
++def read_record(path,offset,helper,deadline):
++    deadline_check(deadline)
++    fd=os.open(path,os.O_RDONLY|os.O_NOFOLLOW)
++    with os.fdopen(fd,'rb') as stream:
++        stream.seek(offset);raw=stream.readline(MAX_RECORD_BYTES+1)
++    if len(raw)>MAX_RECORD_BYTES or not raw.endswith(b'\n'):raise Rejected('structural_record_bound')
++    record=helper.parse_record(raw)
++    deadline_check(deadline)
++    return record
++
++
+ def run(manifest_sha,self_sha,workdir):
+     if re.fullmatch('[0-9a-f]{64}',self_sha) is None or Path(__file__).is_symlink() or digest(Path(__file__))!=self_sha:
+         raise Rejected('external_structural_source_pin')
+@@ -193,26 +205,26 @@
+         if audit.get('status')!='passed_independent_metadata_only_actual_audit' or audit.get('blockers')!=[] or audit.get('runtime_receipt',{}).get('sha256')!=RECEIPT_SHA:raise Rejected('structural_actual_audit_binding')
+         selected=targets(receipt,design,gate.ROLES)
+         before,counts=gate.verify_export(manifest_sha,mapper.CONTEXT_PREFLIGHT_SHA256)
+-        if receipt.get('source_manifest_sha256')!=manifest_sha or receipt.get('input_before')!=before or receipt.get('input_after')!=before:raise Rejected('structural_input_lineage')
+-        indexes={name:mapper.index_records(mapper.SOURCE/name,before[name]['newline_records']) for name in {row['basename'] for row in selected}}
++        if receipt.get('source_manifest_sha256')!=manifest_sha or receipt.get('input_before')!=before or receipt.get('input_after')!=before or mapper.verify_source_scan(gate,manifest_sha,before)!=128:raise Rejected('structural_input_lineage')
++        indexes={}
++        for name in sorted({row['basename'] for row in selected}):
++            deadline_check(deadline)
++            indexes[name]=mapper.index_records(mapper.SOURCE/name,before[name]['newline_records'])
++            deadline_check(deadline)
+         for target in selected:
+             deadline_check(deadline)
+             name,number=target['basename'],target['record_index']
+             if number>=len(indexes[name]):raise Rejected('structural_index_bound')
+-            fd=os.open(mapper.SOURCE/name,os.O_RDONLY|os.O_NOFOLLOW)
+-            with os.fdopen(fd,'rb') as stream:
+-                stream.seek(indexes[name][number]);raw=stream.readline(MAX_RECORD_BYTES+1)
+-            if len(raw)>MAX_RECORD_BYTES or not raw.endswith(b'\n'):raise Rejected('structural_record_bound')
+-            record=helper.parse_record(raw)
++            record=read_record(mapper.SOURCE/name,indexes[name][number],helper,deadline)
+             row=resolve(record,number,target['leaf_route'],deadline)
+             if row['terminal_kind']!='string':raise Rejected('structural_record_leaf_kind_changed')
+             row.update(basename=name,record_index=number,receipt_match_links=target['receipt_match_links'])
+             if len(report['rows'])>=3 or len(helper.encode_json(row).encode('ascii'))>65536:raise Rejected('structural_output_bound')
+             report['rows'].append(row)
+-            del row,record,raw
++            del row,record
+         after,after_counts=gate.verify_export(manifest_sha,mapper.CONTEXT_PREFLIGHT_SHA256)
+         verify(diag,base,mapper,gate,helper,scanner,comparator,self_sha)
+-        if before!=after or counts!=after_counts or digest(Path(sys.executable))!=python_sha:raise Rejected('structural_input_or_tool_changed')
++        if before!=after or counts!=after_counts or mapper.verify_source_scan(gate,manifest_sha,after)!=128 or digest(Path(sys.executable))!=python_sha:raise Rejected('structural_input_or_tool_changed')
+         deadline_check(deadline)
+         report.update(status='structural_route_attribution_complete',all_routes_fully_typed=all(row['fully_typed_path'] for row in report['rows']),input_before=before,input_after=after,
+             source_manifest_sha256=manifest_sha,source_pins={'resolver':self_sha,'diagnostic':DIAGNOSTIC_SHA,'design':DESIGN_SHA,'runtime_receipt':RECEIPT_SHA,'runtime_audit':AUDIT_SHA},python_executable_sha256=python_sha)
