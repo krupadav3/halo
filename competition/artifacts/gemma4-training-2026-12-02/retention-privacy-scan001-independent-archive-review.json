@@ -1,0 +1,60 @@
+{
+  "status": "passed_independent_archive_byte_review",
+  "blockers": [],
+  "archive_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/trajectory-retention-privacy-and-scan-001",
+  "index_sha256": "c787d1cbe29e4aa6d4e95bab169a6c448f22fb87dc94ce7c72c8f4fbbfa19995",
+  "index_bytes": 35965,
+  "exact_files": 79,
+  "payloads": 78,
+  "source_aliases": 88,
+  "source_bytes": 477033,
+  "gzip_bytes": 160189,
+  "total_stored_bytes": 196154,
+  "gzip_raw_and_all_source_alias_sizes_hashes_verified": true,
+  "deterministic_empty_filename_zero_mtime_header_and_recompression_verified": 78,
+  "prior_index_references_verified": [
+    {
+      "path": "protected-leaf-diagnostic-001/index.json",
+      "sha256": "6367c51820a2aaffecd101d748f9ef81ca04baab55d044aa9eefcd5ccae40dc6"
+    },
+    {
+      "path": "postc773-evidence-review-001/index.json",
+      "sha256": "581dc631f2e1d8b32627c06a69fa2513699f82c770131b20bd059e89bcdedc52"
+    }
+  ],
+  "targeted_pattern_source_sha256": "c7a8d6abda3d8bbe4b54298e5a87665e359ad2b01cee52ce301435ea059e201b",
+  "targeted_pattern_counts": {
+    "modal": 0,
+    "baseten": 0,
+    "hf": 0,
+    "openai": 0,
+    "github": 0,
+    "aws_access_id": 0,
+    "pem_private_key": 0,
+    "bearer_value": 0,
+    "swarm_or_jwt": 0
+  },
+  "json_documents_checked_per_alias": 56,
+  "forbidden_finding_fields_present": 0,
+  "empty_JSON_exception": {
+    "path": "/tmp/halo-retained007-write001-console.json",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0,
+    "count": 1,
+    "interpretation": "Exact preserved failed-CLI stdout; empty stderr aliases may share its deduplicated payload."
+  },
+  "prewrite_empty_console_failure_preserved": {
+    "sha256": "bc255b934b1a265a74fbe1a26de77b1c24cb032851970938e0829319c8a4f02f",
+    "source_paths": [
+      "/tmp/halo-retention-archive-prewrite-failure001.json"
+    ]
+  },
+  "final_source_payload_and_index_pins_reverified": true,
+  "native_JSONL_binary_model_payloads": 0,
+  "payloads_executed": false,
+  "repository_written": false,
+  "proof_limits": [
+    "Exact frozen metadata/source allowlist plus nine targeted patterns, not a universal privacy certificate. Public Rust sources are code artifacts, not native trajectory bodies.",
+    "Historical failures, drafts and measured124 scan remain evidence only. No accepted credential-redacted release, complete session coverage, candidate benignness, old-to-new count attribution or publication approval follows."
+  ]
+}

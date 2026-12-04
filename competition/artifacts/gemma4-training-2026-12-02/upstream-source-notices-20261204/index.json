@@ -1,0 +1,80 @@
+{
+  "files": [
+    {
+      "bytes": 10926,
+      "file": "codex-LICENSE.txt",
+      "git_blob_sha1": "4606e72e042564097e8780d66c1d4dcb611869bd",
+      "http_status": 200,
+      "repository": "openai/codex",
+      "revision": "081295be9d4f8733980d003ed84ec17b47834d8b",
+      "sha256": "d17f227e4df5da1600391338865ce0f3055211760a36688f816941d58232d8dc",
+      "upstream_file": "LICENSE",
+      "url": "https://raw.githubusercontent.com/openai/codex/081295be9d4f8733980d003ed84ec17b47834d8b/LICENSE"
+    },
+    {
+      "bytes": 242,
+      "file": "codex-NOTICE.txt",
+      "git_blob_sha1": "2805899d56d0332d175cfc613c67d45d6f006db7",
+      "http_status": 200,
+      "repository": "openai/codex",
+      "revision": "081295be9d4f8733980d003ed84ec17b47834d8b",
+      "sha256": "9d71575ecfd9a843fc1677b0efb08053c6ba9fd686a0de1a6f5382fd3c220915",
+      "upstream_file": "NOTICE",
+      "url": "https://raw.githubusercontent.com/openai/codex/081295be9d4f8733980d003ed84ec17b47834d8b/NOTICE"
+    },
+    {
+      "bytes": 35449,
+      "file": "trufflehog-LICENSE.txt",
+      "git_blob_sha1": "d2bc34f9900abd088bfd0d914641ecf434aa5a52",
+      "http_status": 200,
+      "repository": "trufflesecurity/trufflehog",
+      "revision": "4ef51f69ca6347aaa76a5e64a87eac9c0c909f71",
+      "sha256": "33d580ea3d93edcb787c2fa826bbf5afcec3058ce4c894a6beaad3eb4f389d2b",
+      "upstream_file": "LICENSE",
+      "url": "https://raw.githubusercontent.com/trufflesecurity/trufflehog/4ef51f69ca6347aaa76a5e64a87eac9c0c909f71/LICENSE"
+    },
+    {
+      "http_status": 404,
+      "repository": "trufflesecurity/trufflehog",
+      "revision": "4ef51f69ca6347aaa76a5e64a87eac9c0c909f71",
+      "scope": "No root NOTICE at this exact public reference; HTTP404 only, not a claim about all nested notices.",
+      "upstream_file": "NOTICE",
+      "url": "https://raw.githubusercontent.com/trufflesecurity/trufflehog/4ef51f69ca6347aaa76a5e64a87eac9c0c909f71/NOTICE"
+    },
+    {
+      "bytes": 3464,
+      "file": "pytorch-LICENSE.txt",
+      "git_blob_sha1": "c23172f7aff0254e4f0f163fb2e6e355cbaec5f4",
+      "http_status": 200,
+      "repository": "pytorch/pytorch",
+      "revision": "v2.11.0",
+      "sha256": "bd018feef8825e88181c84eb7e3aa4eafb8f08a20d9fd6ef948569610c4a3e43",
+      "upstream_file": "LICENSE",
+      "url": "https://raw.githubusercontent.com/pytorch/pytorch/v2.11.0/LICENSE"
+    },
+    {
+      "bytes": 11418,
+      "file": "transformers-LICENSE.txt",
+      "git_blob_sha1": "68b7d66c97d66c58de883ed0c451af2b3183e6f3",
+      "http_status": 200,
+      "repository": "huggingface/transformers",
+      "revision": "v5.24.1",
+      "sha256": "77fd4710def9ec3c0f6225800e0235f15a425abd4a8b03559127fcd782612049",
+      "upstream_file": "LICENSE",
+      "url": "https://raw.githubusercontent.com/huggingface/transformers/v5.24.1/LICENSE"
+    },
+    {
+      "http_status": 404,
+      "repository": "huggingface/transformers",
+      "revision": "v5.24.1",
+      "scope": "No root NOTICE at this exact public reference; HTTP404 only, not a claim about all nested notices.",
+      "upstream_file": "NOTICE",
+      "url": "https://raw.githubusercontent.com/huggingface/transformers/v5.24.1/NOTICE"
+    }
+  ],
+  "limits": "This is a record of exact upstream bytes and reference HTTP statuses, not a comprehensive legal assessment or claim covering unlisted nested/third-party code. Participant reuse confirmation and final publication review remain pending.",
+  "observed_utc": "2026-12-04T02:51:15Z",
+  "schema": 1,
+  "scope": "Published source retained as research evidence in this private submission: Codex protocol/producer, TruffleHog scanner, PyTorch kernel and Transformers model source. These notices preserve provenance; third-party files keep their own upstream terms. No inference of additional participant reuse, no change to Halo runtime/license or final builds_on declaration.",
+  "status": "official_upstream_license_and_notice_bytes_retained"
+}

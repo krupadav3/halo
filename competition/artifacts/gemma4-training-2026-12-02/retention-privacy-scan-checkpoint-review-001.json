@@ -1,0 +1,44 @@
+{
+  "status": "private_retention_and_scan_evidence_checkpoint_ready",
+  "archives": [
+    {
+      "index": "trajectory-retention-privacy-and-scan-001/index.json",
+      "sha256": "c787d1cbe29e4aa6d4e95bab169a6c448f22fb87dc94ce7c72c8f4fbbfa19995",
+      "stored_bytes": 196154,
+      "independent_byte_review": "retention-privacy-scan001-independent-archive-review.json",
+      "independent_review_sha256": "c1229c73fa8dc2bbeac55d17558a42b892b3db781886aa9f9de99f0bc44a34c4"
+    },
+    {
+      "index": "upstream-source-notices-20261204/index.json",
+      "sha256": "888f4503fce1201f48e4a6114375d72c3667ba2f2a123d3994bd0628aeb41af4",
+      "stored_bytes": 65433,
+      "independent_byte_review": "upstream-source-notices-independent-byte-review-20261204.json",
+      "independent_review_sha256": "08e4d91547d9f2da5506490242b61853c6cda2fda7de4dbeef64f5c72bf35fdd"
+    }
+  ],
+  "actual007_audit_sha256": "d7a7677edadc36b78c201b57284380b7dfb8423526cd8a26f466ee9be8d60685",
+  "actual007_scan_sha256": "9b9021352bd2c2483cef69142f79fe7ba34f7a46a29518e1885aaa8af08f4158",
+  "scan_emitted_detections": 124,
+  "records_paired": 57110,
+  "retention_objects_removed": 36,
+  "runtime_manifest_kit_and_dependencies_unchanged": true,
+  "docs_links_and_figures": "make docs passed",
+  "history_size_before_this_file": {
+    "status": "passed",
+    "base": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+    "head": "173b5b38f00e6c008a2a89b71ddf42ff91885d8b",
+    "commits_after_excluding_base_ancestry": 22,
+    "distinct_path_blob_versions": 4287,
+    "distinct_blob_versions": 3302,
+    "conservative_per_path_version_bytes": 96158681,
+    "unique_blob_bytes": 84513752,
+    "maximum_changed_blob_bytes": 885173,
+    "working_paths": 88,
+    "working_bytes": 561520,
+    "limit_bytes": 100000000,
+    "remaining_conservative_bytes": 3841319,
+    "method": "Selected integration HEAD history, distinct(path,blob) versions differing from approved official base, plus working versions; deleted historical files included. Public base ancestry excluded. Shared blobs counted again per path. Unmerged private experimental branches are not included; their aggregate is retained in the separate all-ref report.",
+    "scope": "Changed-file contents per competition AGENTS rule, not a whole-repository disk/object size or final public-fork certification."
+  },
+  "limits": "Source/count evidence only. No native session bodies or finding values committed. Remaining literal remediation, full final session coverage, final privacy/relevance review and public reproduction/release remain pending. Selected history excludes unmerged private branches, whose aggregate exceeds100MB. No new optimization measurement or public publishing authorization."
+}

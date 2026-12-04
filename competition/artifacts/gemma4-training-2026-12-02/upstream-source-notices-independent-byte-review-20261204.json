@@ -1,0 +1,43 @@
+{
+  "status": "passed_independent_upstream_notice_byte_review",
+  "blockers": [],
+  "archive_path": "/Users/suryasure/projects/halo-private/competition/artifacts/gemma4-training-2026-12-02/upstream-source-notices-20261204",
+  "source_tmp_path": "/tmp/halo-upstream-source-notices-20261204",
+  "index_sha256": "888f4503fce1201f48e4a6114375d72c3667ba2f2a123d3994bd0628aeb41af4",
+  "exact_files": 6,
+  "total_stored_bytes": 65433,
+  "raw_file_bytes": 61499,
+  "all_successful_upstream_files": 5,
+  "raw_size_sha256_git_blob_and_source_alias_checks": true,
+  "index_source_alias_exact": true,
+  "codex_public_tree_sha256": "7916d77e570589d5fb3c1987d902d4f36167b51a44eb76d3b352e3f5c040e9e2",
+  "codex_root_license_notice_blob_ids_match_pinned_tree": 2,
+  "recorded_404_rows": [
+    {
+      "http_status": 404,
+      "repository": "trufflesecurity/trufflehog",
+      "revision": "4ef51f69ca6347aaa76a5e64a87eac9c0c909f71",
+      "scope": "No root NOTICE at this exact public reference; HTTP404 only, not a claim about all nested notices.",
+      "upstream_file": "NOTICE",
+      "url": "https://raw.githubusercontent.com/trufflesecurity/trufflehog/4ef51f69ca6347aaa76a5e64a87eac9c0c909f71/NOTICE"
+    },
+    {
+      "http_status": 404,
+      "repository": "huggingface/transformers",
+      "revision": "v5.24.1",
+      "scope": "No root NOTICE at this exact public reference; HTTP404 only, not a claim about all nested notices.",
+      "upstream_file": "NOTICE",
+      "url": "https://raw.githubusercontent.com/huggingface/transformers/v5.24.1/NOTICE"
+    }
+  ],
+  "HTTP_requeried_by_this_review": false,
+  "scope": "Exact local upstream-byte/provenance record only; no legal conclusion, no assertion about unlisted nested/third-party notices, no runtime/root LICENSE/builds_on change by this audit.",
+  "reuse_state": "Additional participant reuse remains unanswered; no blanket NoReuse claim or final builds_on declaration.",
+  "observed_source_date_preserved": "2026-12-04T02:51:15Z",
+  "repository_written": false,
+  "proof_limits": [
+    "Recorded HTTP statuses are those in the pinned source metadata and were not independently re-fetched.",
+    "Successful bytes match the archived metadata and exact tmp aliases. Codex root LICENSE/NOTICE also match two entries in the pinned complete public tree.",
+    "The two404 records concern only the exact root NOTICE URLs and revisions; no nested absence or comprehensive licensing conclusion follows."
+  ]
+}
