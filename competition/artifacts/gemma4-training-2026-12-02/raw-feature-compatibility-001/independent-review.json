@@ -1,0 +1,50 @@
+{
+  "archive_origins_not_duplicated_in_private_backup": [
+    "/tmp/halo-final-public-clone-worker002.py",
+    "/tmp/halo-raw-feature-prerequisite-live-revisions001.json"
+  ],
+  "archive_sha256": "cb6a419bdd23e229db408f82560e89b3d7a3f63a0bde1fc7fe82025c9b1f505d",
+  "bytes": 50720,
+  "canonical_tar_and_xz_byte_equal_rebuild": true,
+  "externals": {
+    "payload/source.tar": {
+      "bytes": 149504000,
+      "sha256": "707b824034347d83027a60f08d2cb694367bdf5e6cc3a84b23d20fdb841e259d"
+    },
+    "source-manifest.json": {
+      "bytes": 4151969,
+      "sha256": "0901c011a85aa455a15ca23208fd6335aac2b858a480df0798ebad9b05a1ed8f"
+    }
+  },
+  "index_sha256": "3553485ecbaa9776d1df70029ce927749bd50c00f40f2bcf43abc26a79ffc442",
+  "junit": {
+    "case_records": 770,
+    "errors": 19,
+    "failed_by_kernel_port_range": 41,
+    "failed_by_missing_clear_refs": 1,
+    "failure": 23,
+    "passed": 724,
+    "passed_subtests": 4149,
+    "skipped": 4
+  },
+  "members": 29,
+  "original_member_aliases": 28,
+  "pattern_exceptions": [],
+  "private_backup_aliases_verified": 28,
+  "private_backup_index_sha256": "6acf4da531fcea7dd04fbabe5c478c5860430529637111a0662219dd1d136ae4",
+  "scope": "Read only. No native session files or pattern exceptions beyond the source data in this receipt. Targeted pattern scan is not a comprehensive secret scan.",
+  "status": "independent_archive_review_passed",
+  "stored_tar_index_and_all_decoded_pattern_counts_zero": {
+    "aws_access_id": 0,
+    "baseten": 0,
+    "bearer_value": 0,
+    "github": 0,
+    "hf": 0,
+    "modal": 0,
+    "openai": 0,
+    "pem_private_key": 0,
+    "swarm_or_jwt": 0
+  },
+  "summary": "All original non-tree fields and each complete tree canonical SHA/count preserved. Full manifest and source tar verified externally. Packet is not a complete frozen payload.",
+  "worker": "Failed conventions; data and schema regressions unreached. Ruff lint and format passed. Artifact retention verified; live console recorded its independent SSL/deadline errors."
+}

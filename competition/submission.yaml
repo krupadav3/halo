@@ -34,7 +34,7 @@ partner_tracks: ["modal"]
 title: "Fuse raw-text filtering into Gemma data preparation"
 
 # What you changed, where, and why it is better. Anyone can read it once you push this file to your public fork.
-description: "Remove the separate raw-text rejection pass by filtering inside tokenization mapping, preserving per-document tokenizer calls and packed outputs. The official five-repeat Gemma data-processing row ran on 16 pinned CPUs of an RTX PRO 6000 host with its GPU unused."
+description: "Fuse rejection filtering into ordinary raw-text tokenization while preserving per-document calls and packed outputs. Sources with pre-existing token columns retain the original map/filter and feature inference. Focused image validation passed; fresh performance measurements are pending and the result block is empty."
 
 # The commit of whitecircle/halo's competition branch that your work starts from: 40 lowercase hex
 # characters. It has to be a Halo commit, not one of your own. setup.sh fills it in. Everything between it
@@ -68,24 +68,18 @@ run:
 # and the same data. With a reference row, python scripts/benchmarks/reference/compare.py run measures both,
 # and compare.py report prints the block for this section (README, "Measuring an optimization").
 result:
+  metric: ""        # what you measured, for example "tokens per second per GPU" or "task success"
+  unit: ""
+  baseline: null    # headline number WITHOUT your change (base commit, or the base model)
+  value: null       # the same WITH it
+  repeats: null     # how many times you measured each side. At least 3.
   seed: null
-  metric: rows per second over the whole pinned text sample, on 16 pinned CPUs
-  unit: rows/s
-  repeats: 5
-  baseline: 3629.9
-  value: 4341.4
-  conditions: 'reference row gemma4-26b-a4b-data-processing-cpu16 (scripts/benchmarks/reference/rows.yaml), CPU only, 16 map
-    workers on CPUs 0-15, a cold run of the whole sample per launch, one discarded warm-up launch per side, 5 interleaved
-    repeats per side, base db5cca3f2f529557a50dc9c76d116469dfbbdb32, gain 1.1960 (+19.60%): the geometric mean of the speedups
-    of the 1 points both sides fit, a point within noise counted as 1.0 (none). Not measured: none. Checks passed on every
-    repeat: inputs, batch_digests, cold_launches, whole_launch. Seconds from launch to exit, the median base/head and the
-    head''s warm-up launch: whole sample 41.7/37.0, 33.9. Seconds the head''s median saves in the clock and from launch to
-    exit: whole sample 4.5/4.7. The head''s warm-up launch in the clock over its measured median: whole sample 0.85. CPU seconds
-    in the clock per pinned CPU and second, the median base/head: whole sample 0.49/0.43 by process tree, -/- by cgroup.'
-  points:
-  - label: whole sample
-    baseline: 3629.9
-    value: 4341.4
+  conditions: ""    # anything else that fixes the measurement: batch size, context length, sampling settings
+  # Every point you measured, slowdowns included, and every point your category requires. A submission that
+  # leaves one out isn't judged. For SFT step time the required points are sequence lengths 1k, 2k, 4k, 8k,
+  # 16k and 32k, each at batch size 1 and at the largest batch that fits. Long-context work also needs 64k
+  # and 128k.
+  points: []        # - {label: "seq 4k, batch 1", baseline: 41200, value: 48900}
 
 # ------------------------------------------------------------------------------------------------------------
 # 4. Optimization tracks                                                                         (opt-* only)
@@ -126,7 +120,7 @@ finetune:
 # Every platform you list must also be in the "Platforms used" section of your writeup: what ran where, how
 # much, and why. A platform you don't disclose there can't count toward its partner's track.
 partner:
-  used: "Modal Sandboxes hosted the selected Gemma CPU comparison, with 12 launches (five timed repeats and one warm-up per side), and a four-command cold rehearsal. The rehearsal requested one RTX PRO 6000 host, 16 pinned CPUs and 32 GiB RAM; the GPU was unused. Commands took 283.408095595 seconds combined and the worker took 335.007183948 seconds including setup and verification. Modal provided controlled baseline/candidate workspaces, empty caches and retained logs, configs and digests. These durations are not billed GPU-hours or per-job charges. Final public-fork clean-clone verification remains pending."
+  used: "Historical Modal Sandboxes hosted the earlier Gemma CPU comparison, with 12 launches (five timed repeats and one warm-up per side), and a four-command cold rehearsal. The rehearsal requested one RTX PRO 6000 host, 16 pinned CPUs and 32 GiB RAM; the GPU was unused. Commands took 283.408095595 seconds combined and the worker took 335.007183948 seconds including setup and verification. A separate secondary Qwen comparison added eight launches (three timed repeats and one warm-up per side), 337.9 seconds of comparison wall time and 351.237965737 seconds of worker time, on 16 pinned CPUs of one RTX PRO 6000 host with its GPU unused. Modal provided controlled baseline/candidate workspaces, empty caches and retained logs, configs and digests. Three CPU-only validation attempts used one 4-CPU/16-GiB sandbox and two 8-CPU/32-GiB VMs, with worker times of 400.029026579, 261.82637574299997 and 589.22616062 seconds. The first two failed; the third passed its declared focused scope. These durations are not billed GPU-hours or per-job charges. Final public-fork clean-clone verification remains pending."
   url: ""           # where to look at what you built, for example a demo
   video: ""
 
@@ -163,12 +157,12 @@ writeup: ""         # address of your writeup on your HuggingFace Space or on Lo
                     # a "Platforms used" section.
 artifacts: ["competition/artifacts/gemma4-training-2026-12-02"]       # paths with logs, traces or profiles
 agents:
-  - {name: "Codex coordinator and three agents", model: "gpt-6.1-sol"}
+  - {name: "Codex coordinator and project subagents", model: "gpt-6.1-sol"}
   - {name: "Claude Code main agent", model: "claude-sonnet-5-5"}
   - {name: "Claude Code read-only agents", model: "claude-haiku-5-5"}
   - {name: "Claude Code initial setup", model: "claude-sonnet-4-6"}
-notes: "Development submission, final_review false. Eligible-host paired rehearsal used exact db5 versus signed source 21f486dd96fb5ccf833d2f3d27476765192aebb6. The result block is copied unchanged from that official report, with template seed:null retained. Both CPU VM development comparisons and all failed diagnostics are retained in artifacts. Cold command rehearsal 002 used exact db5 and stable d339163d from clean worktrees with a verified candidate Git bundle and separate empty caches. Complete CLI times were 87.832691974 s and 69.543647245 s; run.minutes: 1.5 rounds the slower time upward without changing the five-repeat result. Four actual base/head/head/base cold commands on db5 and selected 20b3ffc4 passed with separate worktrees and empty caches: 283.408095595 s combined, 76.746876566 s maximum, 335.007183948 s worker including setup and verification. Keep run.minutes: 1.5 to cover the earlier slower observation; this is functional/timing evidence, not a new five-repeat result."
-limitations: "CPU preparation only; SFT step time, GPU compute and peak memory improvements are unmeasured. Separate discarded-mask, HF-batching and native-ID experiments stayed within noise and are excluded. Cold timing used a verified candidate Git bundle; four actual cold commands passed. The final public-fork clean-clone rehearsal is required. Extra read-only root, tmpfs and private IPC coverage is unverified and deferred. Cgroup CPU accounting and OCI digest were unavailable. Agent IDs come from local Codex metadata and Krupa-reported transcript inspection. Participant published-reuse review and public writeup remain incomplete. Native trajectories are withheld because privacy review is incomplete; no release-ready archive is available. The Discord FAQ says omission alone loses no core opt/ft points; agent-work judging needs safe sessions. No Modal-specific trajectory condition was found in the reviewed partner guidance."
+notes: "Compatibility-correction development checkpoint, final_review false. Current-runtime result fields are intentionally empty pending fresh paired measurements. Focused processor tests, meaningful old-code controls, paired factory prerequisite checks and full conventions passed in the image. The earlier broad data-directory run timed out; all failed attempts and cache-dependent skips are retained. Historical Gemma and Qwen results and cold rehearsals describe preceding revisions whose runtime matched 21f486dd; complete logs, slower observations and failed diagnostics remain in artifacts and the ledgers. The retained run.minutes estimate is historical until the corrected command is revalidated. Both acknowledgments and the approved db5 baseline are unchanged. Surya confirmed no additional published work was reused. Root has held the earlier ee270 public rehearsal push pending this correction; no replacement public checkpoint or final submission is authorized."
+limitations: "Corrected runtime is not yet measured. Prior claims and cold timings are historical until revalidated. Focused consumer checks include 41 stock tokenizer-cache skips; the full 2053-case data directory did not complete. CPU preparation only; SFT step time, GPU compute and peak memory improvements are unmeasured. Separate discarded-mask, HF-batching and native-ID experiments stayed within noise and are excluded. Cold timing used a verified candidate Git bundle; four actual cold commands passed. The final public-fork clean-clone rehearsal is required. Extra read-only root, tmpfs and private IPC coverage is unverified and deferred. Cgroup CPU accounting and OCI digest were unavailable. Agent IDs come from local Codex metadata and Krupa-reported transcript inspection. Public writeup remains incomplete. Native trajectories are withheld because privacy review is incomplete; no release-ready archive is available. The Discord FAQ says omission alone loses no core opt/ft points; agent-work judging needs safe sessions. No Modal-specific trajectory condition was found in the reviewed partner guidance."
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.
@@ -176,3 +170,6 @@ extra:
   model: "google/gemma-4-26B-A4B-it"
   model_revision: "4d7ae4984b7db7de8f8457170b3f1a419ee76d52"
   reference_row: "gemma4-26b-a4b-data-processing-cpu16"
+  secondary_reference_row: "qwen3-4b-data-processing-cpu16 (historical modularity evidence on preceding runtime)"
+  secondary_evidence: "competition/artifacts/gemma4-training-2026-12-02/qwen-secondary-and-release-001/index.json"
+  compatibility_evidence: "competition/artifacts/gemma4-training-2026-12-02/raw-feature-compatibility-003/index.json"

@@ -265,8 +265,10 @@ A second run to an output exits before the input loads while another bakes it wi
 (the lock sits beside the scratch directory). Bakes of one output from hosts with different caches are not
 serialized.
 
-Raw-text tokenization drops rejected documents inside its batched map, preserving retained order, token IDs and
-masks without a separate filter pass. Chat and VLM tokenization keep their separate filter step.
+Raw-text sources without pre-existing `input_ids` or `attention_mask` columns drop rejected documents inside
+their batched map, preserving retained order, token IDs and masks without a separate filter pass. A source with
+either output column uses the per-row map and separate filter, with an INFO message: datasets can retain that
+column's original type and order when replacing its values. Chat and VLM tokenization keep their separate filter step.
 
 Each enabled tokenize, filter, label and pack step writes a full copy of the corpus. The tool writes them to a
 scratch directory under `HF_DATASETS_CACHE`, removed when the bake ends, so peak disk there is those

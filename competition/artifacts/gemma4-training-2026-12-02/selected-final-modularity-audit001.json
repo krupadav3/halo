@@ -1,0 +1,249 @@
+{
+  "baseline_commit": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
+  "branch": "codex/training-optimization",
+  "concrete_risks": [
+    {
+      "observation": "Two legacy inference data additions account for 551 added lines but have no direct selected-command reference found. They can confuse readers about the selected CPU data-processing scope; this is not evidence of inference runtime contamination.",
+      "paths": [
+        "competition/workloads/gemma4-correctness-v1.json",
+        "competition/workloads/gemma4-correctness-v1.sha256"
+      ],
+      "recommendation": "Keep their legacy provenance clear in final scope accounting; no removal is performed or required by this audit.",
+      "risk": "scope_noise"
+    },
+    {
+      "observation": "A two-line correction documents Gemma aligned-width behavior and is unrelated to the selected raw-text preparation mechanism. It adds no executable path.",
+      "path": "agent-docs/infrastructure/deepep.md:333",
+      "recommendation": "Treat it as an explicit small ancillary correctness correction, rather than part of the measured optimization.",
+      "risk": "unrelated_doc_correction"
+    },
+    {
+      "observation": "4,623 artifact paths include 646 legacy inference evidence paths and four plain training diagnostic source/control snapshots. These are evidence provenance, not selected runtime files. No artifact bodies were reviewed here.",
+      "recommendation": "Keep evidence and all original failures/results/old branches. Do not prune evidence merely for size.",
+      "risk": "evidence_vs_runtime"
+    },
+    {
+      "observation": "Net path/line accounting is not cumulative introduced-history byte accounting. Parent reported 540,633 bytes remaining; this audit did not independently recompute that history budget.",
+      "recommendation": "Use the existing full-history size gate for any later forward commit; no branching/rebase/deletion/history maneuver is proposed to evade the 100 MB rule.",
+      "risk": "history_budget"
+    }
+  ],
+  "created_utc": "2026-12-04T08:59:00.772157+00:00",
+  "decision": "no_added_or_modified_inference_executable_or_test_found_in_net_diff; no_modularity_blocker_identified_in_bounded_review",
+  "end_head": "ee270b3121eb2745762fa1802017ac325b959a01",
+  "end_worktree_clean": true,
+  "inference_assessment": {
+    "changed_or_new_vs_base": [],
+    "fixture_json_bytes": 15442,
+    "legacy_added_data": [
+      {
+        "added_lines": 550,
+        "path": "competition/workloads/gemma4-correctness-v1.json"
+      },
+      {
+        "added_lines": 1,
+        "path": "competition/workloads/gemma4-correctness-v1.sha256"
+      }
+    ],
+    "method": "Path-selected tracked Python candidates compared by exact Git blob ID; complete nonartifact diff inventory independently contains only two runtime data files and two data test files.",
+    "recommendation": "Do not remove unchanged upstream inference modules or tests. No unrelated inference executable/test cleanup is indicated by this net diff.",
+    "scoped_reference_search": "rg filename/path literals over halo, scripts, tests, competition excluding artifacts, pyproject.toml, README.md and agent-docs found only a self-reference in the JSON fixture. This does not prove absence of dynamically constructed or external consumers.",
+    "tracked_inference_or_submission_python_paths_checked": 34
+  },
+  "limits": [
+    "No proof of removability or full dynamically constructed dependency closure.",
+    "No fresh benchmark, code import, test execution or actual public-clone rehearsal.",
+    "No release, publication, final_review or eligibility decision."
+  ],
+  "net_inventory": {
+    "artifact_paths": 4623,
+    "artifact_roots": {
+      "competition/artifacts/gemma4-inference-2026-12-01": 646,
+      "competition/artifacts/gemma4-training-2026-12-02": 3977
+    },
+    "changed_paths": 4635,
+    "compressed_gzip_paths": 4121,
+    "groups": {
+      "docs": {
+        "added_lines": 972,
+        "deleted_lines": 3,
+        "paths": 4
+      },
+      "legacy_inference_data": {
+        "added_lines": 551,
+        "deleted_lines": 0,
+        "paths": 2
+      },
+      "runtime": {
+        "added_lines": 109,
+        "deleted_lines": 60,
+        "paths": 2
+      },
+      "submission_metadata": {
+        "added_lines": 60,
+        "deleted_lines": 48,
+        "paths": 2
+      },
+      "tests": {
+        "added_lines": 206,
+        "deleted_lines": 2,
+        "paths": 2
+      }
+    },
+    "nonartifact": [
+      {
+        "added_lines": 4,
+        "deleted_lines": 1,
+        "group": "docs",
+        "path": "agent-docs/data/dataset-preparation.md",
+        "sha256": "cfbde444a1f3549d741389968f965c9d18b5852fb0fa3ff3cfa505c3c0689183"
+      },
+      {
+        "added_lines": 2,
+        "deleted_lines": 2,
+        "group": "docs",
+        "path": "agent-docs/infrastructure/deepep.md",
+        "sha256": "1421cff4602dfb8d1e57756868f9111eff8e85a7fbbb29a89a9651a304920004"
+      },
+      {
+        "added_lines": 1,
+        "deleted_lines": 0,
+        "group": "docs",
+        "path": "agent-docs/optimization/README.md",
+        "sha256": "47bac2f836eaf30aa97e9164090e9d1b5164e62d22365033f5ece6174fe72212"
+      },
+      {
+        "added_lines": 965,
+        "deleted_lines": 0,
+        "group": "docs",
+        "path": "agent-docs/optimization/ledger.md",
+        "sha256": "1642c48929a1f9db2557bf03d956b37477f5bd92e72d49255ffe337d14e809f9"
+      },
+      {
+        "added_lines": 17,
+        "deleted_lines": 18,
+        "group": "submission_metadata",
+        "path": "competition/SUBMISSION.md",
+        "sha256": "6bc071426beb323fc0268161b57a2c314fc971793737840250bef47e7feb9651"
+      },
+      {
+        "added_lines": 43,
+        "deleted_lines": 30,
+        "group": "submission_metadata",
+        "path": "competition/submission.yaml",
+        "sha256": "2f3311472a58bd37a8be42312692e0259fcb16948a456b9681803d81ce7f6731"
+      },
+      {
+        "added_lines": 550,
+        "deleted_lines": 0,
+        "group": "legacy_inference_data",
+        "path": "competition/workloads/gemma4-correctness-v1.json",
+        "sha256": "a6cf06b7b08100658a910d119a4eab2e004859a338055d8302b5de0e33b4db27"
+      },
+      {
+        "added_lines": 1,
+        "deleted_lines": 0,
+        "group": "legacy_inference_data",
+        "path": "competition/workloads/gemma4-correctness-v1.sha256",
+        "sha256": "c3674a4b39251d75184fdc97500e21e55d6a1c203c080e73a6f092c2e0a25b6b"
+      },
+      {
+        "added_lines": 43,
+        "deleted_lines": 22,
+        "group": "runtime",
+        "path": "halo/data/pipeline/text_rows.py",
+        "sha256": "47409671aae25f5041c090788b55ce2ae15b1ea478c8a43bb6cc8cedf4156fc1"
+      },
+      {
+        "added_lines": 66,
+        "deleted_lines": 38,
+        "group": "runtime",
+        "path": "halo/data/preprocessed/tokenization.py",
+        "sha256": "131f0f28b58a258b1ab072b3e62ec962f67c34b3b157e77f7cc8337a773b4f5b"
+      },
+      {
+        "added_lines": 2,
+        "deleted_lines": 2,
+        "group": "tests",
+        "path": "tests/cpu/data/test_rejection_sentinels.py",
+        "sha256": "06ed4736503fbcc5aa0b1579d43c9ef2c7d85d99e2b98fb0f229201dd43b7d99"
+      },
+      {
+        "added_lines": 204,
+        "deleted_lines": 0,
+        "group": "tests",
+        "path": "tests/cpu/data/test_text_batch_processor.py",
+        "sha256": "490ad5136025e0f0c1f3d24b49609bed54c5427c24c1ce6ce438a9388c63fb24"
+      }
+    ],
+    "nonartifact_paths": 12,
+    "plain_evidence_python_paths": [
+      {
+        "added_lines": 92,
+        "deleted_lines": 0,
+        "path": "competition/artifacts/gemma4-training-2026-12-02/postc773-evidence-review-001/11-halo-postc773-selected-history-size-independent001.py"
+      },
+      {
+        "added_lines": 254,
+        "deleted_lines": 0,
+        "path": "competition/artifacts/gemma4-training-2026-12-02/postc773-evidence-review-001/18-halo-trajectory-compacted-structure-001.py"
+      },
+      {
+        "added_lines": 187,
+        "deleted_lines": 0,
+        "path": "competition/artifacts/gemma4-training-2026-12-02/postc773-evidence-review-001/19-halo-trajectory-compacted-structure-001-controls.py"
+      },
+      {
+        "added_lines": 242,
+        "deleted_lines": 0,
+        "path": "competition/artifacts/gemma4-training-2026-12-02/postc773-evidence-review-001/24-halo-trajectory-compacted-structure-001-draftc79.py"
+      }
+    ]
+  },
+  "next_step": "Preserve the current focused runtime patch and evidence. Finish required final clean public-fork clone rehearsal against the final approved candidate after publication authorization and exact binding gates; no inference-code removal or new benchmark is indicated by this audit.",
+  "public_clone002": {
+    "actual_final_public_clone_run_not_performed_by_this_review": true,
+    "command_location": "/tmp/halo-final-public-clone-worker002.py:22",
+    "complete_tree_inventory_location": "/tmp/halo-final-public-clone-controller002.py:100",
+    "identity_dependency": "Controller inventories every tracked base/candidate blob and mode; worker verifies complete worktree bytes. Legacy data and evidence therefore affect clone/tree identity and transport even without semantic execution. Any ordinary final content edit changes candidate/tree inventory and requires fresh final public binding/prepare evidence.",
+    "runtime_scope_location": "/tmp/halo-final-public-clone-worker002.py:39",
+    "semantic_dependency": "Runs the same bare reference CPU command. No custom inference or legacy correctness fixture execution/import was found in the runner sources. The existing Modal volume name contains inference; that storage label is not an inference execution path.",
+    "sources": [
+      {
+        "bytes": 23350,
+        "path": "/tmp/halo-final-public-clone-controller002.py",
+        "sha256": "02829a9aee58f41f1f84051f5b87493fbbc1108935d8ee0fb478f8af3e969585"
+      },
+      {
+        "bytes": 37451,
+        "path": "/tmp/halo-final-public-clone-worker002.py",
+        "sha256": "69f4109d082418b8abd5a7a585375544b3ddc8abcf768b4a7b9253a95f1f2889"
+      }
+    ],
+    "verify_tree_location": "/tmp/halo-final-public-clone-worker002.py:278"
+  },
+  "repository": "/Users/suryasure/projects/halo-private",
+  "runtime_mechanism": {
+    "not_a_new_correctness_or_performance_certification": true,
+    "observation": "Shared raw-text batch processor drops rejected rows inside the batched map; existing EOS/truncation handling is factored into one helper and shared kept-row reporting avoids a second raw-text filter pass. Chat mapping remains on its existing row/filter path.",
+    "paths": [
+      "halo/data/pipeline/text_rows.py",
+      "halo/data/preprocessed/tokenization.py"
+    ],
+    "tests": "One 204-line new data batch test file; the other test change is a two-line docstring update. No inference test addition or modification in net diff."
+  },
+  "schema": "halo_selected_final_modularity_audit_001",
+  "scope": "Read-only current selected net path/line inventory, runtime source diff and direct reference-command/public-clone002 dependency inspection. No artifact-body sweep, raw logs, imports, tests, benchmark, provider, mutation or history rewrite.",
+  "selected_command_dependencies": {
+    "command": "python scripts/benchmarks/reference/compare.py measure gemma4-26b-a4b-data-processing-cpu16",
+    "data_processing_call": "scripts/benchmarks/reference/preparation.py:391-400",
+    "manifest_location": "competition/submission.yaml:57",
+    "observation": "Selected CPU data-processing row uses the reference preparation path, which directly imports tokenize_dataset and invokes run_dataset_preparation; the reviewed changed data processor is reached by that path. No direct legacy correctness fixture or experimental inference dependency found. Transitive runtime dependency completeness was not re-proven in this bounded review.",
+    "official_protected_paths_unchanged_vs_base": true,
+    "preparation_imports": "scripts/benchmarks/reference/preparation.py:51-61",
+    "row_location": "scripts/benchmarks/reference/rows.yaml:1482",
+    "selected_runtime_paths_unchanged_vs_measured_21f": true
+  },
+  "selected_head": "ee270b3121eb2745762fa1802017ac325b959a01",
+  "worktree_clean": true
+}

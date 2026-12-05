@@ -1,0 +1,117 @@
+{
+  "count_policy_sha256": "bd27843f8695a4f6fc57b729cca7dec46c8aadd7f98952451c4e33648b1fb5a3",
+  "excluded": [
+    "Native sessions, credentials and model/data/cache payloads",
+    "Full source-manifest/history scan and named old documents: preserved privately; see finite plan",
+    "Final public-clone rehearsal and final submission"
+  ],
+  "files": [
+    {
+      "file": "000-halo-qwen-compact-evidence-plan001.json.gz",
+      "gzip_bytes": 8777,
+      "gzip_sha256": "4003a9616b38f34b39ccd75dd08988e90259ff0c1a1a990cdba8673e28ff7a5d",
+      "source_bytes": 37104,
+      "source_categories": [
+        "finite-roster-plan"
+      ],
+      "source_paths": [
+        "/tmp/halo-qwen-compact-evidence-plan001.json"
+      ],
+      "source_sha256": "8ab3ee15c31223aebb72d755fab0b943bbc3b20dcbfe9849ad55ddc0a8bb159a"
+    },
+    {
+      "file": "001-evidence-original-texts.json.gz",
+      "gzip_bytes": 81166,
+      "gzip_sha256": "f83d4dbcd7f82168c48dc1c423e7114bef38e3fb48e80f6a15cea312d092c2cf",
+      "source_bytes": 509618,
+      "source_categories": [
+        "exact-original-texts"
+      ],
+      "source_paths": [
+        "/tmp/halo-qwen-evidence-pack-001/evidence-original-texts.json"
+      ],
+      "source_sha256": "516d27d661ac2f16a7bd173fbaa44ac4a3aceef0d4036f57b2736494b11443a1"
+    },
+    {
+      "file": "002-halo-qwen-evidence-text-wrapper001.py.gz",
+      "gzip_bytes": 2943,
+      "gzip_sha256": "cd951c0d5d43f64ab206365b6f29b555b5ecda0f7863cbeb9b22dc9d50bc73ba",
+      "source_bytes": 7857,
+      "source_categories": [
+        "wrapper-source"
+      ],
+      "source_paths": [
+        "/tmp/halo-qwen-evidence-text-wrapper001.py"
+      ],
+      "source_sha256": "1a8f8777b5e9c63e4ddeac0503435c4dcbbed490aed100c77cad53cc26d4b600"
+    }
+  ],
+  "limits": [
+    "Only listed originals are byte complete. Private raw backup preserved; public reconstruction requires exact candidate objects.",
+    "Nine pattern checks are limited; no privacy, session, memory or invoice certificate.",
+    "Failures and slower repeats retained; no kit or benchmark altered."
+  ],
+  "run_id": "qwen-secondary-and-release-001",
+  "schema": 1,
+  "scope": "Exact UTF8 wrapper of sources, controls, all eight Qwen launch logs/records and named metadata; primary Gemma unchanged. See finite plan for roster and external originals.",
+  "source_plan_sha256": "dc30b731b82c2895de78199f49f7f18facb164aa5dcbf2b0efc0a151024096fd",
+  "status": "secondary_reference_comparison_passed_with_full_listed_original_bytes",
+  "totals": {
+    "gzip_bytes": 92886,
+    "payloads": 3,
+    "source_aliases": 3,
+    "unique_source_bytes": 554579
+  },
+  "verification": {
+    "all_count_approval_inputs_consumed": true,
+    "exact_count_approval_rows": 0,
+    "exact_empty_json_paths": [],
+    "gzip_filename": "",
+    "gzip_mtime": 0,
+    "known_fabricated_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    },
+    "known_public_scope_key_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    },
+    "source_aliases_exact": true,
+    "targeted_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    },
+    "unexpected_pattern_counts": {
+      "aws_access_id": 0,
+      "baseten": 0,
+      "bearer_value": 0,
+      "github": 0,
+      "hf": 0,
+      "modal": 0,
+      "openai": 0,
+      "pem_private_key": 0,
+      "swarm_or_jwt": 0
+    }
+  }
+}

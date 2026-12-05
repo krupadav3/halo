@@ -1,0 +1,38 @@
+{
+  "archive_name": "qwen-secondary-and-release-001",
+  "exact_count_approvals": [],
+  "exact_empty_json_paths": [],
+  "excluded": [
+    "Native sessions, credentials and model/data/cache payloads",
+    "Full source-manifest/history scan and named old documents: preserved privately; see finite plan",
+    "Final public-clone rehearsal and final submission"
+  ],
+  "inputs": [
+    {
+      "bytes": 509618,
+      "category": "exact-original-texts",
+      "path": "/tmp/halo-qwen-evidence-pack-001/evidence-original-texts.json",
+      "sha256": "516d27d661ac2f16a7bd173fbaa44ac4a3aceef0d4036f57b2736494b11443a1"
+    },
+    {
+      "bytes": 7857,
+      "category": "wrapper-source",
+      "path": "/tmp/halo-qwen-evidence-text-wrapper001.py",
+      "sha256": "1a8f8777b5e9c63e4ddeac0503435c4dcbbed490aed100c77cad53cc26d4b600"
+    },
+    {
+      "bytes": 37104,
+      "category": "finite-roster-plan",
+      "path": "/tmp/halo-qwen-compact-evidence-plan001.json",
+      "sha256": "8ab3ee15c31223aebb72d755fab0b943bbc3b20dcbfe9849ad55ddc0a8bb159a"
+    }
+  ],
+  "known_fabricated_pem_headers": {},
+  "limits": [
+    "Only listed originals are byte complete. Private raw backup preserved; public reconstruction requires exact candidate objects.",
+    "Nine pattern checks are limited; no privacy, session, memory or invoice certificate.",
+    "Failures and slower repeats retained; no kit or benchmark altered."
+  ],
+  "scope": "Exact UTF8 wrapper of sources, controls, all eight Qwen launch logs/records and named metadata; primary Gemma unchanged. See finite plan for roster and external originals.",
+  "status": "secondary_reference_comparison_passed_with_full_listed_original_bytes"
+}

@@ -26,6 +26,7 @@ from halo.data.pipeline.rejected_rows import is_valid_example, report_rejected_r
 from halo.data.pipeline.text_rows import (
     build_chat_row_processor,
     build_text_batch_processor,
+    build_text_row_processor,
     text_render_kwargs,
 )
 from halo.data.pipeline.vlm_rows import build_vlm_history
@@ -171,7 +172,15 @@ def _reject_fully_masked_labels(tokenized: Dataset, split_name: str) -> None:
 def _row_processor(
     config: PreprocessingConfig, tokenizer: PreTrainedTokenizer, eos_token_ids: frozenset[int] | None
 ) -> Callable:
-    """The chat-mode row map; raw text is tokenized in batches by :func:`tokenize_dataset`."""
+    """The per-row map for chat or raw text that retains source feature inference."""
+    if config.mode == "text":
+        return build_text_row_processor(
+            tokenizer=tokenizer,
+            max_length=config.max_length,
+            text_field=config.text_field,
+            append_eos=config.append_eos,
+            truncate=not config.pack_sequences,
+        )
     return build_chat_row_processor(
         tokenizer=tokenizer,
         max_length=config.max_length,
@@ -248,7 +257,14 @@ def tokenize_dataset(
         "context": f"tokenization of '{split_name}' (rows over max_length={config.max_length})",
     }
     # Every source column goes, as at runtime: a source `labels` column would otherwise be baked as targets.
-    if config.mode == "text":
+    text_features = (
+        Features({"input_ids": Sequence(Value("int32")), "attention_mask": Sequence(Value("int8"))})
+        if config.mode == "text"
+        else None
+    )
+    # datasets tries the source features and preserves their column order when output names overlap them.
+    source_output_columns = set(dataset.column_names).intersection(text_features or ())
+    if text_features is not None and not source_output_columns:
         # Raw text drops its rejected rows inside the batched map, so no filter pass reads the split again.
         tokenized = coordinated_map(
             dataset,
@@ -265,11 +281,17 @@ def tokenize_dataset(
             batched=True,
             # Declared, since a batch that keeps no row emits empty columns, which datasets would type as null. The
             # types are the ones datasets' map narrows these two column names to when it infers them.
-            features=Features({"input_ids": Sequence(Value("int32")), "attention_mask": Sequence(Value("int8"))}),
+            features=text_features,
             remove_columns=list(dataset.column_names),
         )
         _report_kept_rows(len(dataset), len(tokenized), split_name, max_length=config.max_length, **rejection)
     else:
+        if source_output_columns:
+            logger.info(
+                "Raw-text input has mapped columns %s; using row tokenization to preserve "
+                "source features and column order.",
+                sorted(source_output_columns),
+            )
         tokenized = coordinated_map(
             dataset,
             _row_processor(config, tokenizer, eos_token_ids),

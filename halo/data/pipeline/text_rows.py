@@ -171,6 +171,31 @@ def build_chat_row_processor(
     return process_row
 
 
+def build_text_row_processor(
+    tokenizer: PreTrainedTokenizer,
+    max_length: int,
+    text_field: str = "text",
+    append_eos: bool = True,
+    truncate: bool = True,
+) -> Callable[[dict[str, Any]], dict[str, Any]]:
+    """A per-document raw-text map; invalid text emits a rejection row for a following filter."""
+    finish = functools.partial(
+        _finish_text_ids,
+        eos_id=tokenizer.eos_token_id,
+        max_length=max_length,
+        append_eos=append_eos,
+        truncate=truncate,
+    )
+
+    def process_row(row: dict[str, Any]) -> dict[str, Any]:
+        text = row.get(text_field)
+        if not _is_tokenizable_text(text):
+            return build_rejection_row()
+        return finish(tokenizer(text, add_special_tokens=False, truncation=False)["input_ids"])
+
+    return process_row
+
+
 def build_text_batch_processor(
     tokenizer: PreTrainedTokenizer,
     max_length: int,

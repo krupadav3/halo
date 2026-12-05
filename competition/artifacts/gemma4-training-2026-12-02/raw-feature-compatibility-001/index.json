@@ -1,0 +1,157 @@
+{
+  "archive": {
+    "bytes": 50720,
+    "format": "USTAR with canonical member metadata, XZ preset6",
+    "path": "cpu-001.tar.xz",
+    "sha256": "cb6a419bdd23e229db408f82560e89b3d7a3f63a0bde1fc7fe82025c9b1f505d",
+    "uncompressed_tar_bytes": 522240
+  },
+  "excluded": [
+    {
+      "bytes": 4151969,
+      "name": "source-manifest.json",
+      "reason": "Full repeated Git inventories exceed remaining history margin; exact original retained in private content-addressed backup. Derived summary included; this is not a complete frozen payload.",
+      "sha256": "0901c011a85aa455a15ca23208fd6335aac2b858a480df0798ebad9b05a1ed8f"
+    },
+    {
+      "bytes": 149504000,
+      "name": "payload/source.tar",
+      "reason": "Full committed parent source archive remains external; parent ee270 and four overlay identities are recorded.",
+      "sha256": "707b824034347d83027a60f08d2cb694367bdf5e6cc3a84b23d20fdb841e259d"
+    }
+  ],
+  "members": {
+    "derived-001/manifest-inventory-summary.json": {
+      "bytes": 2747,
+      "sha256": "94a082bf7f47ca91b5587de09bb65ceedaeec95d7be80e9249f08e8bce345948"
+    },
+    "host-001/artifacts.json": {
+      "bytes": 1592,
+      "sha256": "fe1077739e2fdef7da1bf750e14f134aec5a0c1e2c3d3a0665f9f2e2d9364bfc"
+    },
+    "host-001/controller.json": {
+      "bytes": 735,
+      "sha256": "e28db217ff7a856e5a2b9b7c0a119eb3c99280371fdfee6fdca7c05cc2f6bbc1"
+    },
+    "host-001/sandbox.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "host-001/sandbox.stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "run-001/conventions.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "run-001/conventions.stdout.log": {
+      "bytes": 139269,
+      "sha256": "9169b5f40be2a079bb478179c94e8242d4fe45a3230e165bb2904699a85a4227"
+    },
+    "run-001/conventions.supervision.json": {
+      "bytes": 4282,
+      "sha256": "9ff27eff8744585c629816152d3c26db4f399aa17a6f0e90abc0975e16dc3622"
+    },
+    "run-001/conventions.xml": {
+      "bytes": 248699,
+      "sha256": "5523998252eeae32b8dd9c4c1eecaeed61479c84e607bc2a02e53af35f0fa73a"
+    },
+    "run-001/result.json": {
+      "bytes": 2322,
+      "sha256": "64f99861d7f0ccacfb20db40575f4f100d024ec46dd4804f0d93555551e6096c"
+    },
+    "run-001/ruff-format.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "run-001/ruff-format.stdout.log": {
+      "bytes": 26,
+      "sha256": "eee76f865de5a9f2456950f710ae5d5f9b5bd0ea02aa54f614c5eed6642a0bfd"
+    },
+    "run-001/ruff-format.supervision.json": {
+      "bytes": 525,
+      "sha256": "d9d9782a8601a141fc67da68201eed997ec2a1ddadcdb7aee5c7b201e02b8f9b"
+    },
+    "run-001/ruff.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "run-001/ruff.stdout.log": {
+      "bytes": 19,
+      "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    "run-001/ruff.supervision.json": {
+      "bytes": 505,
+      "sha256": "db5c5955a9e55ac3d1e36373964df88a14abb6f66e0bda8a2439509035e5d8ac"
+    },
+    "sources/halo-final-public-clone-worker002.py": {
+      "bytes": 37451,
+      "sha256": "69f4109d082418b8abd5a7a585375544b3ddc8abcf768b4a7b9253a95f1f2889"
+    },
+    "sources/halo-raw-feature-cpu-actual-independent-review001.json": {
+      "bytes": 1668,
+      "sha256": "da0cadb3a4807f488334a81aa0513719a723179a121d661de61dd33b837f456f"
+    },
+    "sources/halo-raw-feature-cpu-independent-junit001.json": {
+      "bytes": 496,
+      "sha256": "a8ac2e450b82034354c7bcf18d594e56cc2c0378feb95103131ea40479860d1f"
+    },
+    "sources/halo-raw-feature-cpu-independent-runner-review001.json": {
+      "bytes": 2266,
+      "sha256": "cf7f1b85dd3154e43d822da6289fc4bafea830d86b33432477fa2d250b5f36a8"
+    },
+    "sources/halo-raw-feature-cpu-runner-controls001.json": {
+      "bytes": 992,
+      "sha256": "3e3b8ab4676a0fe8dac7b342fd97d402f093aff48a31e303d43f34e3969121af"
+    },
+    "sources/halo-raw-feature-cpu-runner-controls001.py": {
+      "bytes": 3339,
+      "sha256": "ab3c622610ffad13340379248ceef8bf6addfaab330bb448d17b2ebe8d7575bd"
+    },
+    "sources/halo-raw-feature-cpu-runner001.py": {
+      "bytes": 27728,
+      "sha256": "94ad9d510ee98f6e5ccd5000d2e1c6903f952a7a85b4991f646d1eb63360c257"
+    },
+    "sources/halo-raw-feature-cpu-sdk-pricing-review001.json": {
+      "bytes": 3718,
+      "sha256": "064e1591b47a24fd3c86f70e0462e489453a04129148dc490bc033730c500f0c"
+    },
+    "sources/halo-raw-feature-cpu-source-review001.md": {
+      "bytes": 5304,
+      "sha256": "4f104f49c14c05585c2898b44b2f4ec16783c1a45f5f059dabb8c19bca79a8dd"
+    },
+    "sources/halo-raw-feature-cpu001-historical-prereq-review.json": {
+      "bytes": 4557,
+      "sha256": "e2da6bffd90a0ba9b302c2a05ea92b19fb86fe3e14ac495682564d6d9e5ca2b2"
+    },
+    "sources/halo-raw-feature-cpu001-root-failure-audit.json": {
+      "bytes": 1175,
+      "sha256": "a05987eaec94e177c5a5d753b9fca5fe5bc07b9617d8ecb048bb07e05545abba"
+    },
+    "sources/halo-raw-feature-independent-review001.json": {
+      "bytes": 1898,
+      "sha256": "7c96caa518f29533fb7ee8105713efaa97e5ecadc97de8c6220ce0afaff92e0a"
+    },
+    "sources/halo-raw-feature-prerequisite-live-revisions001.json": {
+      "bytes": 719,
+      "sha256": "ac8c11b11e01b157c90bdcf35aeb5e83dd196e4ebd62b18615147551d0250c8b"
+    }
+  },
+  "pattern_counts_all_member_bytes": {
+    "aws_access_id": 0,
+    "baseten": 0,
+    "bearer_value": 0,
+    "github": 0,
+    "hf": 0,
+    "modal": 0,
+    "openai": 0,
+    "pem_private_key": 0,
+    "swarm_or_jwt": 0
+  },
+  "pattern_source_sha256": "cbaf44bd4dfe94372ee33008bc1f4cedabc54034389347d31bed76ca8d8d0cb1",
+  "scan_limit": "Nine targeted patterns only; no broad secret-free certificate.",
+  "schema": "halo_cpu_validation_evidence_001",
+  "scope": "Complete CPU001 logs, supervision, result, original artifact index, host status and source/review records; failed attempt remains failed. No native sessions.",
+  "status": "failed_before_data_and_regression_tests"
+}

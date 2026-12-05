@@ -1,11 +1,11 @@
 #!/usr/bin/env python
-"""Raw-text tokenization keeps exactly the rows the former row map plus ``is_valid_example`` filter kept, in order,
-with the same columns, types, ids, masks, report and all-dropped refusal, without a separate filter pass."""
+"""Raw-text mapping preserves the former rows, schema, order and rejection behavior. Plain-text sources need no
+filter pass; overlapping output columns keep the source feature inference of the per-row map."""
 
 import logging
 
 import pytest
-from datasets import Dataset
+from datasets import Dataset, Features, Sequence, Value
 
 from halo.data.pipeline.coordinated_map import coordinated_filter, coordinated_map
 from halo.data.pipeline.map_cache_key import map_cache_file_name
@@ -114,6 +114,24 @@ def test_matches_the_former_map_and_filter(eos_token_id, append_eos, pack, num_p
     assert actual["attention_mask"] == expected["attention_mask"]
 
 
+@pytest.mark.parametrize("num_proc", [1, 2])
+@pytest.mark.parametrize("source_columns", [("input_ids",), ("attention_mask",), ("attention_mask", "input_ids")])
+def test_source_output_columns_keep_former_features_and_order(source_columns, num_proc, caplog):
+    columns = {name: [[-1]] * 4 for name in source_columns}
+    columns["text"] = ["one two", "", "three", "__empty__"]
+    features = Features({name: Sequence(Value("int64")) for name in source_columns} | {"text": Value("string")})
+    dataset = Dataset.from_dict(columns, features=features)
+    expected = _former(dataset, _WordTokenizer(), 16, True, True, num_proc)
+
+    with caplog.at_level(logging.INFO):
+        actual = tokenize_dataset(dataset, _WordTokenizer(), _config(True, False, num_proc))
+
+    assert actual.column_names == expected.column_names
+    assert actual.features == expected.features
+    assert actual.to_dict() == expected.to_dict()
+    assert "source features and column order" in caplog.text
+
+
 @pytest.mark.parametrize("append_eos", [False, True])
 def test_batch_callable_keeps_what_the_former_row_map_and_predicate_kept(append_eos):
     """Per row: empty text is dropped; text with no ids (whitespace here, ``__empty__``) is dropped without an EOS
@@ -174,7 +192,7 @@ def test_rejection_report_counts_match(caplog):
     assert "Filtered out 2/4 examples (50.0%)" in caplog.text
 
 
-def test_text_mode_runs_no_filter_pass(monkeypatch):
+def test_plain_text_mode_runs_no_filter_pass(monkeypatch):
     calls = []
     real = tokenization.coordinated_filter
 

@@ -1,0 +1,202 @@
+{
+  "archive": {
+    "bytes": 23252,
+    "format": "USTAR with canonical member metadata, XZ preset6",
+    "path": "cpu-002.tar.xz",
+    "sha256": "1ca004e6dba1b4a0571f794d0e0b8b9a91d75e9c78d97fb4edd32a5d3eced78e",
+    "uncompressed_tar_bytes": 122880
+  },
+  "excluded": [
+    {
+      "bytes": 4152074,
+      "name": "source-manifest.json",
+      "reason": "Repeated full Git inventories remain external; derived summary preserves non-tree fields and tree hashes. Original retained privately.",
+      "sha256": "9fa18f7b668c1ff239a269beb96f0be04f9abcf87afa06d78fc9f1da20ea1736"
+    },
+    {
+      "bytes": 149504000,
+      "name": "payload/source.tar",
+      "reason": "Full committed parent source archive remains external. This packet is not a complete frozen job payload.",
+      "sha256": "707b824034347d83027a60f08d2cb694367bdf5e6cc3a84b23d20fdb841e259d"
+    }
+  ],
+  "members": {
+    "derived-002/manifest-inventory-summary.json": {
+      "bytes": 2843,
+      "sha256": "b37e695ae03cd0684ace6cc410caec956eeb734251f1b9a55887955d318268ce"
+    },
+    "host-002/artifacts.json": {
+      "bytes": 3344,
+      "sha256": "51cb15abd3a8f1ae3e6a157286ff71d5d938b72e89ee1f3898ae6616ed2a3019"
+    },
+    "host-002/controller.json": {
+      "bytes": 681,
+      "sha256": "56236abc3244704d21cc7c837fa49a53553251e2b426e9befeba7fbe11ffafa4"
+    },
+    "host-002/sandbox.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "host-002/sandbox.stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "run-002/data.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "run-002/data.stdout.log": {
+      "bytes": 2842,
+      "sha256": "861b4d4f63271005652938bb98c28a35fde4108240816d5db359df76fa10fbda"
+    },
+    "run-002/data.supervision.json": {
+      "bytes": 1310,
+      "sha256": "40b7e3ed8b2f8ed3aea4a9487be5b4fb0317b4ab33753acbc34671af87de2aa7"
+    },
+    "run-002/result.json": {
+      "bytes": 5088,
+      "sha256": "6417e139c784b3ed2cd01452d787b4258a489c3df1a3682635d6c2c1c4ce33cf"
+    },
+    "run-002/ruff-format.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "run-002/ruff-format.stdout.log": {
+      "bytes": 26,
+      "sha256": "eee76f865de5a9f2456950f710ae5d5f9b5bd0ea02aa54f614c5eed6642a0bfd"
+    },
+    "run-002/ruff-format.supervision.json": {
+      "bytes": 526,
+      "sha256": "3d911a58e4b56b96f392328c30075ab7a11a9d49df406d259e7927dccaf95228"
+    },
+    "run-002/ruff.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "run-002/ruff.stdout.log": {
+      "bytes": 19,
+      "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    "run-002/ruff.supervision.json": {
+      "bytes": 511,
+      "sha256": "131985fff2237cabc7e3979735b492bf11c177b5586b647f619dc0b8ca1e5f02"
+    },
+    "run-002/seed-initial.json": {
+      "bytes": 2879,
+      "sha256": "df5d90fed895e1864ab5b9b748ba9011ef3c80b9f3ae0fec4f9ea3766d694d8e"
+    },
+    "run-002/seed-initial.stderr.log": {
+      "bytes": 1034,
+      "sha256": "1bd53ff9ca3d24d443f2198a73d9a709ca4f6991d7c66d44e077ee62db00759b"
+    },
+    "run-002/seed-initial.stdout.log": {
+      "bytes": 200,
+      "sha256": "0b3992de27b75c2c0d3e60ae675481bcbd66b903e3dc7927c6c615f45362cf50"
+    },
+    "run-002/seed-initial.supervision.json": {
+      "bytes": 426,
+      "sha256": "0bb2612802822a95a714a680ca084343409ce9da316abbbdc7d971f27f71c0a0"
+    },
+    "run-002/seed-remote.json": {
+      "bytes": 3445,
+      "sha256": "ceddd2bb5c65726245beee7a1a0e9abee820ec8c6476b367b22e3bec5658c40b"
+    },
+    "run-002/seed-remote.stderr.log": {
+      "bytes": 1020,
+      "sha256": "5811ca0404d482fa1ace35472ec8b95eecab8f368e086de862f181fef271d085"
+    },
+    "run-002/seed-remote.stdout.log": {
+      "bytes": 200,
+      "sha256": "55052d1f2872630ae919df221baa4b9decd60d0dd75d00975d10fb8eb35e0d33"
+    },
+    "run-002/seed-remote.supervision.json": {
+      "bytes": 437,
+      "sha256": "de48319c548d065c69c69f50295c0ad2401ddd22a34c47b6e1a24cc51115fd8c"
+    },
+    "run-002/thread-mkl-unset.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "run-002/thread-mkl-unset.stdout.log": {
+      "bytes": 65,
+      "sha256": "2d59962fa28fa9921b8c0529bca210e3d31c048d0c4f434662e35c187ffb6b35"
+    },
+    "run-002/thread-mkl-unset.supervision.json": {
+      "bytes": 531,
+      "sha256": "72ed30a76ae8690bb818157420f38a4e1d390550622bc30afe082dfcc8cfe021"
+    },
+    "run-002/thread-mkl4.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "run-002/thread-mkl4.stdout.log": {
+      "bytes": 64,
+      "sha256": "69ea2fcb2e5a9dc4bbb9eae3f2eb36817efa6b6846245e9564a30d4589e922a4"
+    },
+    "run-002/thread-mkl4.supervision.json": {
+      "bytes": 531,
+      "sha256": "b28b9022716d460a485286f53cc23ebddd31313c0fc08c59bbfba09c82524da8"
+    },
+    "sources/halo-cpu-seed002-independent-controls.json": {
+      "bytes": 347,
+      "sha256": "8078d6c3e5d961638ecdf2d6a086a27e5dd457def25dca113fbffd18396f09f3"
+    },
+    "sources/halo-raw-feature-cpu-002-independent-review001.json": {
+      "bytes": 3436,
+      "sha256": "17b1041acff5fc1b076bcc32415c74530c091b63478ea3d642417b91a5dbec7b"
+    },
+    "sources/halo-raw-feature-cpu-actual-002-independent-review001.json": {
+      "bytes": 2835,
+      "sha256": "df4977a80783a32ee9f335eb70650c441482a7d518cd5c8155231d28d0e1bbc5"
+    },
+    "sources/halo-raw-feature-cpu-runner-controls002.json": {
+      "bytes": 1507,
+      "sha256": "8b906927396087bf442c26ff49b989f4f11f2b64104a274fb46f7f71620c01a7"
+    },
+    "sources/halo-raw-feature-cpu-runner-controls002.py": {
+      "bytes": 5806,
+      "sha256": "30267dae94882b99bd53a27a7fb5f7d36259db13346e104dba524318ee60984e"
+    },
+    "sources/halo-raw-feature-cpu-runner002.py": {
+      "bytes": 33263,
+      "sha256": "b52105af92a34b3e13968694ea9e2319db7e6a1f136d1a4763f28c07ed3fd000"
+    },
+    "sources/halo-raw-feature-cpu-sdk-pricing-review002.json": {
+      "bytes": 4101,
+      "sha256": "382a413b5135678aeabd6669c294c754f691e0d45db4c4fa86d66c6a00f97d6f"
+    },
+    "sources/halo-raw-feature-cpu-seed002.py": {
+      "bytes": 3538,
+      "sha256": "4475226b1321e99f6ab9b7aef370717ae85645cc1c0e1ffcab143dc0e58598e0"
+    },
+    "sources/halo-raw-feature-cpu-source-review002.md": {
+      "bytes": 4666,
+      "sha256": "49edc23ede9a97ab397c2ac884a348a971aeb8c538e8d0032f8c6874b766da92"
+    },
+    "sources/halo-raw-feature-ling3-live-revision001.json": {
+      "bytes": 300,
+      "sha256": "9f58a128c52f52e48f6ce8d235f85064db1ed5f1480056ea615c3b92b339cdc5"
+    }
+  },
+  "pattern_counts_all_member_bytes": {
+    "aws_access_id": 0,
+    "baseten": 0,
+    "bearer_value": 0,
+    "github": 0,
+    "hf": 0,
+    "modal": 0,
+    "openai": 0,
+    "pem_private_key": 0,
+    "swarm_or_jwt": 0
+  },
+  "pattern_source_sha256": "cbaf44bd4dfe94372ee33008bc1f4cedabc54034389347d31bed76ca8d8d0cb1",
+  "scan_limit": "Nine targeted patterns only; no broad secret-free certificate.",
+  "schema": "halo_cpu_validation_evidence_002",
+  "scope": "Complete indexed CPU002 logs, supervision, seeds, result, original artifact index, host status and source/review records except explicitly external inventories. Partial broad-suite run remains failed; no native sessions.",
+  "shared_source": {
+    "archive": "../raw-feature-compatibility-001/cpu-001.tar.xz",
+    "member": "sources/halo-final-public-clone-worker002.py",
+    "sha256": "69f4109d082418b8abd5a7a585375544b3ddc8abcf768b4a7b9253a95f1f2889"
+  },
+  "status": "failed_full_data_deadline_before_core_regressions"
+}

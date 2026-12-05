@@ -12,11 +12,11 @@
 
 ## What changed and why
 
-Raw-text tokenization now drops rejected rows inside its mapping pass, removing a separate full-corpus filter. Per-document tokenizer calls, EOS handling, rejection behavior, Arrow schema and packed row order are preserved. Chat and image preparation retain their existing path.
+Ordinary raw-text tokenization drops rejected rows inside its mapping pass, removing a separate full-corpus filter. A source that already has input_ids or attention_mask keeps the original row map and filter, preserving compatible source Arrow types and column order. Per-document tokenizer calls, EOS handling, retained values and packing remain unchanged. Chat and image preparation retain their existing path.
 
 ## Result
 
-The official five-repeat comparison measured 3,629.9 baseline and 4,341.4 candidate input rows/s, a 19.6% gain. Both commits ran in one job on 16 pinned CPUs of an RTX PRO 6000 host; the GPU was unused. Every repeat passed the input, output-digest, cold-launch and whole-launch checks. The newer Discord FAQ requires empty run.hardware for CPU-only rows and specifies a default B200-node CPU rerun. The ledger retains development comparisons, failed diagnostics and three later experiments that stayed within noise.
+The compatibility-corrected runtime has no claimed performance result yet. The manifest result block is empty pending fresh paired measurements. Focused image tests, old-code regression controls and conventions passed; auxiliary cache-dependent cases were skipped and earlier failed attempts remain recorded. Earlier Gemma and Qwen comparisons remain historical evidence in artifacts; their measured source predates this correction. No hidden-point failure has been demonstrated.
 
 ## How to reproduce
 
@@ -26,15 +26,15 @@ On the official Halo image, from each clean checkout:
 python scripts/benchmarks/reference/compare.py measure gemma4-26b-a4b-data-processing-cpu16
 ```
 
-The exact command passed from clean db5cca3f and stable-candidate worktrees on one RTX PRO 6000 host, with the GPU hidden from the CPU workloads. Four actual base/head/head/base invocations also passed with separate empty caches and finished together within 30 minutes. The candidate came from a verified Git bundle. `run.minutes: 1.5` retains the earlier slower cold-command estimate.
+The same command exists on db5cca3f. Earlier cold rehearsals passed on preceding runtime; the corrected checkpoint and final public-fork clean-clone rehearsal remain pending. The historical run.minutes estimate is retained until verified again.
 
 ## What it builds on
 
-The baseline is official Halo db5cca3f. Its reference kit, fixed FineWeb-Edu sample and pinned Gemma tokenizer are unchanged. Agent entries record local Codex metadata and Krupa-reported transcript inspection. Participant published-reuse review remains pending. Modal hosted the paired comparison and cold rehearsals; section 6 records their scope and durations.
+The baseline is official Halo db5cca3f. Its reference kit, fixed FineWeb-Edu sample and pinned Gemma tokenizer are unchanged. Surya confirmed no additional published optimization or method was reused beyond Halo and documented libraries. Modal hosted the historical comparisons and rehearsals; section 6 records their scope. Agent entries record local metadata and Krupa-reported transcript inspection.
 
 ## Limits
 
-This result measures CPU preparation. SFT step time and peak memory improvements are unmeasured. Cgroup CPU accounting and an OCI image digest were unavailable. The public branch, required final public-fork clean-clone rehearsal, reuse review and public writeup remain pending. Extra read-only root, tmpfs and private IPC coverage is unverified and deferred. Native sessions are withheld because privacy review is incomplete. The Discord FAQ says omission alone costs no core opt/ft points; agent-work judging needs safe sessions. final_review remains false.
+This change targets CPU preparation; training-loop, GPU-compute and peak-memory improvements are unmeasured. The public branch, corrected-runtime measurements, final public-clone rehearsal, participant text review and public writeup remain pending. Native sessions stay private while privacy review is incomplete. The FAQ permits core judging without them; agent-work judging needs safe sessions. final_review remains false.
 
 ## Acknowledgment
 
