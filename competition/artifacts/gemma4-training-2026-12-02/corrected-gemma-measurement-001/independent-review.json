@@ -1,0 +1,53 @@
+{
+  "archive_bytes": 49604,
+  "archive_sha256": "319c490194185032663c932ecbb46c4c903634402ca27d338c87aab2ab8cb2ac",
+  "byte_checks": "All 119 exact raw-member aliases matched. Canonical USTAR and XZ preset6 rebuilt byte-for-byte for both layouts. The repack inventory preserves the original catalog evidence fields and adds an inventory-specific schema and scope note.",
+  "external": {
+    "payload/candidate.bundle": {
+      "bytes": 21659487,
+      "sha256": "6b7776c0d6fc1b5ee075bde794b95e6e219a391593b93373ebfe65b7fb0a40c2"
+    },
+    "source-manifest.json": {
+      "bytes": 1858156,
+      "sha256": "93cbfe0f42d38be16c1eb9c1d4947612c58df401f4031dc94b4e0c91c79c1920"
+    }
+  },
+  "first_layout_preserved": {
+    "archive_sha256": "4acbdd5a11dc580d521f8db920193b737f89afd8516b6b2d11176e2555c19640",
+    "index_sha256": "9f04c5a6626ff3a9c90619b577feef5bd8512524ec07ab33704f3916bc271491",
+    "same_original_members": true
+  },
+  "inner_inventory_sha256": "4503cc96492d11bfa40df5173b972480df5d496b04206910e700b61650a8738c",
+  "member_count": 121,
+  "member_roster": {
+    "derived_manifest_summary": 1,
+    "host_files": 4,
+    "indexed_runtime_files": 104,
+    "internal_inventory": 1,
+    "source_and_review_files": 11
+  },
+  "official_result_block_sha256": "b5214d6adc1b316232e7ef5e2bee44c6aa5e50d0d7592d22aad11f98d9c1e880",
+  "outer_catalog_bytes": 2155,
+  "outer_catalog_sha256": "e6ed2f4c074f21acad5a5fe41a6d1456dbb0cd3345106d87b3a9f712d15297e4",
+  "pattern_exceptions": [],
+  "pattern_source_sha256": "cbaf44bd4dfe94372ee33008bc1f4cedabc54034389347d31bed76ca8d8d0cb1",
+  "pattern_views": "Original decoded members, internal inventory, raw USTAR, XZ bytes and outer catalog, plus the preserved first layout. No native sessions.",
+  "preserved_metadata": "Original and successor review bytes both retained. Successor records 87 digest blocks in one group; rates, gain, and raw run bytes are unchanged.",
+  "private_backup_aliases_verified": 121,
+  "private_backup_index_sha256": "143dd5834e20164ef6f17b79a005515678441066056a48897ca10dffea7c5b41",
+  "schema": "halo_corrected_gemma_archive_independent_review_001",
+  "scope": "Fresh corrected C1 measurements cover five timed pairs and two warmups. Terminal exit zero and retention confirmed. Neither a complete frozen job payload nor a broad secret scan.",
+  "status": "passed",
+  "summary": "All original non-tree manifest fields and both canonical tree hashes and counts verified. The pinned helper resolves from the CPU001 archive. Full inventories and bundle remain external.",
+  "targeted_pattern_counts": {
+    "aws_access_id": 0,
+    "baseten": 0,
+    "bearer_value": 0,
+    "github": 0,
+    "hf": 0,
+    "modal": 0,
+    "openai": 0,
+    "pem_private_key": 0,
+    "swarm_or_jwt": 0
+  }
+}
