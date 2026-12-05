@@ -12,11 +12,11 @@ description: "Fuse rejection filtering into ordinary raw-text tokenization while
 base_commit: "db5cca3f2f529557a50dc9c76d116469dfbbdb32"
 
 run:
-  command: "python scripts/benchmarks/reference/compare.py measure gemma4-26b-a4b-data-processing-cpu16"       # ONE command that reproduces your result
-  config: "scripts/benchmarks/reference/configs/preparation-fineweb-edu.yaml"        # path of the configuration it uses, if any
-  gpus: 1           # GPUs it needs, 1 to 8, on one node
-  hardware: ""      # CPU-only exception in the Dec 3 Discord FAQ; judges rerun on default B200-node CPUs.
-  minutes: 1.5     # 87.8327 s complete cold command, rounded upward to the next 0.1 minute
+  command: "python scripts/benchmarks/reference/compare.py measure gemma4-26b-a4b-data-processing-cpu16"
+  config: "scripts/benchmarks/reference/configs/preparation-fineweb-edu.yaml"
+  gpus: 1
+  hardware: ""
+  minutes: 1.5
 
 result:
   seed: null
@@ -43,22 +43,22 @@ optimization:
   dataset: "HuggingFaceFW/fineweb-edu"
   subset: "sample-10BT"
   dataset_reason: "Use the official fixed FineWeb-Edu sample, revision 87f09149ef4734204d70ed1d046ddc9ca3f2b8f9, unchanged on base and candidate."
-  post: ""          # Optional: address of your post on X (https://x.com/<you>/status/<number>) about your
+  post: ""
 
 finetune:
-  checkpoint: ""        # HuggingFace repo with your checkpoint or adapter. Private while you work;
-  recipe: ""            # path of the Halo config you trained with
-  command: ""           # the training command you ran. Its seed goes in result.seed.
-  dataset: ""           # where your FULL training dataset is, on HuggingFace
-  dataset_code: ""      # path of the code that generated it
-  generated_with: []    # models that generated the data, each as "<service>: <model>"
-  eval_command: ""      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
-  eval_data: ""         # where your eval data is. Scores for the base model and yours go in result.baseline/.value
-  post: ""              # FOR YOUR FINAL SUBMISSION: address of your post on X (https://x.com/<you>/status/<number>)
+  checkpoint: ""
+  recipe: ""
+  command: ""
+  dataset: ""
+  dataset_code: ""
+  generated_with: []
+  eval_command: ""
+  eval_data: ""
+  post: ""
 
 partner:
-  used: "Historical Modal Sandboxes hosted the earlier Gemma CPU comparison, with 12 launches (five timed repeats and one warm-up per side), and a four-command cold rehearsal. The rehearsal requested one RTX PRO 6000 host, 16 pinned CPUs and 32 GiB RAM; the GPU was unused. Commands took 283.408095595 seconds combined and the worker took 335.007183948 seconds including setup and verification. A separate secondary Qwen comparison added eight launches (three timed repeats and one warm-up per side), 337.9 seconds of comparison wall time and 351.237965737 seconds of worker time, on 16 pinned CPUs of one RTX PRO 6000 host with its GPU unused. Modal provided controlled baseline/candidate workspaces, empty caches and retained logs, configs and digests. Three CPU-only validation attempts used one 4-CPU/16-GiB sandbox and two 8-CPU/32-GiB VMs, with worker times of 400.029026579, 261.82637574299997 and 589.22616062 seconds. The first two failed; the third passed its declared focused scope. These durations are not billed GPU-hours or per-job charges. The fresh corrected-runtime Gemma comparison added 12 launches (five timed repeats and one warm-up per side), 593.6 seconds of comparison wall time and 607.753481173 seconds of worker time, on 16 pinned CPUs and 32 GiB RAM of one RTX PRO 6000 host; its GPU was unused. Final public-fork clean-clone verification remains pending."
-  url: ""           # where to look at what you built, for example a demo
+  used: "Modal hosted the fresh twelve-launch Gemma comparison: five timed repeats and a warm-up per side, 593.6 comparison seconds and 607.753481173 worker seconds. The fresh four-command private-clone rehearsal took 259.40991529999997 command seconds and 282.449877056 worker seconds. Each used 16 pinned CPUs and 32 GiB RAM on an RTX PRO 6000 host, with the GPU unused. Historical evidence includes another 12-launch Gemma comparison, four cold commands (335.007183948 worker seconds), and eight Qwen launches (351.237965737 worker seconds). Three CPU-only validation attempts took 400.029026579, 261.82637574299997, 589.22616062 worker seconds; first two failed, third passed its declared focused scope. Logs and all slower observations remain in artifacts. These are named-job durations, not invoice charges or account totals."
+  url: ""
   video: ""
 
 # 7. Which submission is judged, and the rest                                                   (every track)
@@ -75,33 +75,17 @@ partner:
 #     post-training track (finetune.post), push your final code to your public fork, and make your HuggingFace
 #     model and datasets public. Push nothing after the cutoff, to GitHub or to HuggingFace.
 final_review: false
-# TRAJECTORIES. Some tracks judge how you worked with coding agents and models. If you used agents and don't
-# submit your trajectories, you're not in those tracks. A submission without trajectories is still judged.
-# Trajectories are the session logs your agents saved while you worked, from your own harness too. Send only
-# the sessions you used for this submission.
-#   1. Remove secrets: run a scanner such as `trufflehog filesystem ./trajectories`, then redact what it finds.
-#   2. Compress: tar -czf trajectories.tar.gz trajectories/
-#   3. Upload the archive to a Hugging Face repository, public by your final submission, and list its
-#      https://huggingface.co/ address here. An archive under 10 MB can be committed instead: list its path,
-#      for example trajectories.tar.gz.
 trajectories: []
-builds_on: []       # anyone else's published work you reused. You only get credit for what you add on top.
-writeup: ""         # address of your writeup on your HuggingFace Space or on Lovable, open to anyone
-                    # without signing in. Required with final_review: true. Keep it online until results
-                    # are out. Cover: what you did and why, method, results, how to
-                    # reproduce, third-party materials, your team lead (Team lead: @your-github-handle), and
-                    # a "Platforms used" section.
-artifacts: ["competition/artifacts/gemma4-training-2026-12-02"]       # paths with logs, traces or profiles
+builds_on: []
+writeup: ""
+artifacts: ["competition/artifacts/gemma4-training-2026-12-02"]
 agents:
   - {name: "Codex coordinator and project subagents", model: "gpt-6.1-sol"}
   - {name: "Claude Code main agent", model: "claude-sonnet-5-5"}
   - {name: "Claude Code read-only agents", model: "claude-haiku-5-5"}
   - {name: "Claude Code initial setup", model: "claude-sonnet-4-6"}
-notes: "Measured corrected-runtime checkpoint, final_review false. The official result block comes unchanged from the fresh five-pair Gemma report; seed remains the template null. All slower repeats and both discarded warm-ups are retained. All 12 launches produced 22,159 ordered packed rows and 90,458,604 tokens with 87 equal digest blocks. The tested source overlays match runtime commit 2139512f799579372c997b873034469dbae0f52c. Focused processor tests, six meaningful old-code controls, paired factory prerequisite checks and full conventions passed in the image. Failed CPU attempts and 41 cache-dependent consumer skips remain recorded. Earlier Gemma +19.6% and Qwen +33.0% results describe preceding runtime and are historical. The run.minutes estimate comes from the earlier cold rehearsal, pending corrected public-clone verification. Both acknowledgments and approved db5 base are unchanged. Surya confirmed no additional published work was reused. No replacement public checkpoint or final submission is authorized."
-limitations: "CPU preparation only; SFT step time, GPU compute and peak-memory improvements are unmeasured. The full 2053-case data directory timed out; focused consumer checks include 41 stock tokenizer-cache skips. The final corrected-runtime public-fork clean-clone rehearsal and public writeup remain pending. Separate discarded-mask, HF-batching and native-ID experiments stayed within noise and are excluded. Earlier cold timing used a verified candidate Git bundle; extra read-only-root, tmpfs and private-IPC coverage is deferred. Cgroup CPU accounting and OCI digest were unavailable. Agent IDs come from local Codex metadata and Krupa-reported transcript inspection. Native trajectories remain withheld pending privacy review. The FAQ permits core judging without them; agent-work judging needs safe sessions. No Modal-specific trajectory condition was found in reviewed partner guidance."
-# Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
-# model and GPU type. If you measured with a reference row, also name it as `reference_row`.
-# Every value under `extra` is a quoted string.
+notes: "Corrected runtime 2139512f; the official five-pair Gemma result body is unchanged, with the template null seed. All 12 launches have 22,159 ordered packed rows, 90,458,604 tokens and 87 equal digest blocks. Four exact bare measure commands passed on separate fresh db5/C2 clones, with distinct empty caches; the slowest took 69.034908015 seconds, covered by run.minutes 1.5. All raw observations are retained. Focused processor tests, six expected old-code failures, paired factory checks and all conventions passed; failed attempts and cache skips remain documented. Earlier Gemma 19.6 percent and Qwen 33.0 percent results are historical. Acknowledgments and db5 are unchanged; Surya confirmed no additional published reuse. Public code, writeup and final review await participant instructions."
+limitations: "CPU preparation only; SFT step time, GPU compute and peak-memory gains unmeasured. The full 2053-case data directory timed out; focused consumers include 41 stock tokenizer-cache skips. Fresh private-clone bare-command reproduction passed; anonymous public checkout and public writeup remain pending. Earlier discarded-mask, HF-batching and native-ID experiments stayed within noise. Read-only-root, tmpfs, private IPC, cgroup CPU totals and OCI digest are unverified. A late clone-volume preflight proposal did not execute. Wrapper sources/full Git inventories are explicitly private-backed; retained raw observations are not a complete frozen provider payload. Native trajectories remain withheld during privacy review; core judging permits omission, agent-work judging needs safe sessions. No Modal-specific trajectory condition was found."
 extra:
   model: "google/gemma-4-26B-A4B-it"
   model_revision: "4d7ae4984b7db7de8f8457170b3f1a419ee76d52"
@@ -110,3 +94,4 @@ extra:
   secondary_evidence: "competition/artifacts/gemma4-training-2026-12-02/qwen-secondary-and-release-001/index.json"
   compatibility_evidence: "competition/artifacts/gemma4-training-2026-12-02/raw-feature-compatibility-003/index.json"
   measurement_evidence: "competition/artifacts/gemma4-training-2026-12-02/corrected-gemma-measurement-001/index.json"
+  reproduction_evidence: "competition/artifacts/gemma4-training-2026-12-02/private-cold-rehearsal-001/index.json"

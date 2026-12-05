@@ -24,7 +24,7 @@ From each clean checkout in the official Halo image:
 python scripts/benchmarks/reference/compare.py measure gemma4-26b-a4b-data-processing-cpu16
 ```
 
-The command exists on unchanged db5cca3f and the corrected candidate. Final public-fork clean-clone verification remains pending; run.minutes retains the earlier cold estimate.
+The command passed four cold executions from separate fresh db5cca3f and corrected C2 clones, each with empty caches. Every complete command finished inside the conservative 1.5-minute estimate. Anonymous public checkout verification remains pending until publication is approved.
 
 ## What it builds on
 
@@ -32,7 +32,7 @@ Official Halo db5cca3f, its unchanged kit, fixed FineWeb-Edu sample and pinned G
 
 ## Limits
 
-This measures CPU preparation. Training-loop, GPU-compute and memory gains are unmeasured. Focused tests and all conventions passed; the six old-code checks failed as expected; 41 cache-dependent consumer cases skipped, and the full data-directory attempt timed out. Failed attempts remain recorded. Public code, writeup and participant text review are pending. Native sessions remain private during privacy review; core judging permits their omission, while agent-work judging needs safe sessions. final_review remains false.
+This measures CPU preparation. Training-loop, GPU-compute and memory gains are unmeasured. Focused tests and all conventions passed; the six old-code checks failed as expected; 41 cache-dependent consumer cases skipped, and the full data-directory attempt timed out. Failed attempts remain recorded. Public code, anonymous checkout verification, writeup and participant text review are pending. Native sessions remain private during privacy review; core judging permits their omission, while agent-work judging needs safe sessions. final_review remains false.
 
 ## Acknowledgment
 

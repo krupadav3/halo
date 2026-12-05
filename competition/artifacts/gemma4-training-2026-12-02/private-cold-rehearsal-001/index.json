@@ -1,0 +1,24 @@
+{
+  "actual_audits": 2,
+  "archive": {
+    "bytes": 26688,
+    "format": "standard USTAR/XZ preset6",
+    "path": "private-cold-001.tar.xz",
+    "sha256": "caef58a7213bae2b6a7f8aa5a359be6b087a767fa1a5cfd70db87ab8b6950c10"
+  },
+  "cache_cleanup_receipt": true,
+  "derived_summary": "summary/manifest.json",
+  "inventory": {
+    "bytes": 16120,
+    "member": "inventory.json",
+    "other_members": 131,
+    "sha256": "08b880d370150e9cae4e28937dcb0484a95d44d539273231442265b64cbc5105"
+  },
+  "raw_observations": {
+    "excluded_full_manifest": true,
+    "host_included": 4,
+    "indexed_included": 123
+  },
+  "schema": "halo_private_cold_rehearsal_evidence001",
+  "scope": "Actual four-command private fresh-clone correctness and duration. All raw observations retained. Wrapper sources, full manifest/bundle and prelaunch mocks are explicitly pinned private exclusions. Halo optimization code/tests and run.command remain in Git. Later guard was not executed; no new score, complete frozen payload or public-fork proof."
+}

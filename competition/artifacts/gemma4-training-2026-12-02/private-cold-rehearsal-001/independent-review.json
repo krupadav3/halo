@@ -1,0 +1,44 @@
+{
+  "actual_audits_matched": 2,
+  "actual_controls_sha256": "7b024805750db43f3c08b08fe532a11d9d2650464dedd27ff0a4cb63cab15f94",
+  "actual_mock_groups": 20,
+  "actual_worker_sha256": "73fc920d2654fae755dfd6abe15fb3500a44ee90d2bec5729b9eadb61bbe2276",
+  "all_member_hashes_verified": 132,
+  "archive": {
+    "bytes": 26688,
+    "sha256": "caef58a7213bae2b6a7f8aa5a359be6b087a767fa1a5cfd70db87ab8b6950c10"
+  },
+  "canonical_ustar_xz6_roundtrip": true,
+  "cleanup_receipt_matched": true,
+  "full_manifest_non_tree_fields_and_tree_digests_preserved": true,
+  "full_manifest_private": {
+    "bytes": 1859094,
+    "sha256": "21ab7fc16c9135da7c26ec9c227b6faee9b32d592148f330c4de7967d91e6e93"
+  },
+  "helper_reuse_sha256": "69f4109d082418b8abd5a7a585375544b3ddc8abcf768b4a7b9253a95f1f2889",
+  "late_worker_executed": false,
+  "original_raw_files_matched": 127,
+  "outer_index": {
+    "bytes": 1021,
+    "sha256": "c42c4d27a79a97d6b4b2f50871a61abc859fc10fc9858a98ff56f0d8b042d91d"
+  },
+  "private_backup_hashes_verified": {
+    "actual_evidence": 128,
+    "excluded_support": 26,
+    "frozen_inputs": 11
+  },
+  "scope": "Raw evidence archive and targeted nine-pattern checks only. Private support remains external. No complete frozen payload or public-fork proof.",
+  "status": "independent_archive_review_passed",
+  "targeted_pattern_counts": {
+    "aws_access_id": 0,
+    "baseten": 0,
+    "bearer_value": 0,
+    "github": 0,
+    "hf": 0,
+    "modal": 0,
+    "openai": 0,
+    "pem_private_key": 0,
+    "swarm_or_jwt": 0
+  },
+  "targeted_pattern_source_sha256": "cbaf44bd4dfe94372ee33008bc1f4cedabc54034389347d31bed76ca8d8d0cb1"
+}
